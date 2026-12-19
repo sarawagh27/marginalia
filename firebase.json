@@ -1,0 +1,20 @@
+{
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Marginalia",
+        "supportEmail": "sarawagh9@gmail.com",
+        "authorizedRedirectUris": [
+          "https://marginalia-test.firebaseapp.com/__/auth/handler",
+          "http://localhost:5173",
+          "http://localhost:4173"
+        ]
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

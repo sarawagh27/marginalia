@@ -1,0 +1,65 @@
+import tailwindcss from '@tailwindcss/vite'
+import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite'
+import { VitePWA } from 'vite-plugin-pwa'
+
+// Set base to '/your-repo-name/' if deploying to GitHub Pages.
+export default defineConfig({
+  base: './',
+  worker: {
+    format: 'es',
+  },
+  plugins: [
+    react(),
+    tailwindcss(),
+    VitePWA({
+      registerType: 'autoUpdate',
+      includeAssets: ['favicon.svg'],
+      manifest: {
+        name: 'Marginalia',
+        short_name: 'Marginalia',
+        description: 'Read classic literature with margin definitions, plain-English help, audio narration, and spaced-repetition vocabulary.',
+        theme_color: '#1b1412',
+        background_color: '#f8f5ef',
+        display: 'standalone',
+        start_url: '.',
+        icons: [
+          { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
+        globIgnores: ['dictionary.json', 'books/*/*.json', 'assets/kokoro*', 'og-card.png', 'brand/**'],
+        runtimeCaching: [
+          {
+            urlPattern: /\/assets\/(kokoro[^/]*|ort-wasm[^/]*)$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'studio-voice-runtime-v1', expiration: { maxEntries: 10 } },
+          },
+          {
+            urlPattern: /^https:\/\/huggingface\.co\/.*/i,
+            handler: 'CacheFirst',
+            options: { cacheName: 'studio-voice-models-v1', expiration: { maxEntries: 30 } },
+          },
+          {
+            urlPattern: /\/books\/[^/]+\/chapter-[^/]+\.json$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'offline-books-v1', expiration: { maxEntries: 500 } },
+          },
+          {
+            urlPattern: /\/dictionary\.json$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'offline-dictionary', expiration: { maxEntries: 1 } },
+          },
+          {
+            urlPattern: /^https:\/\/api\.dictionaryapi\.dev\/.*/i,
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'dictionary-api', expiration: { maxEntries: 500 } },
+          },
+        ],
+      },
+    }),
+  ],
+})

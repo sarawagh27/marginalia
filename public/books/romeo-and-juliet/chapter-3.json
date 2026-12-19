@@ -1,0 +1,220 @@
+{
+  "title": "Act I · Scene II. A Street",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Capulet, Paris and Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "But Montague is bound as well as I,\nIn penalty alike; and ’tis not hard, I think,\nFor men so old as we to keep the peace.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Of honourable reckoning are you both,\nAnd pity ’tis you liv’d at odds so long.\nBut now my lord, what say you to my suit?",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "But saying o’er what I have said before.\nMy child is yet a stranger in the world,\nShe hath not seen the change of fourteen years;\nLet two more summers wither in their pride\nEre we may think her ripe to be a bride.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Younger than she are happy mothers made.",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "And too soon marr’d are those so early made.\nThe earth hath swallowed all my hopes but she,\nShe is the hopeful lady of my earth:\nBut woo her, gentle Paris, get her heart,\nMy will to her consent is but a part;\nAnd she agree, within her scope of choice\nLies my consent and fair according voice.\nThis night I hold an old accustom’d feast,\nWhereto I have invited many a guest,\nSuch as I love, and you among the store,\nOne more, most welcome, makes my number more.\nAt my poor house look to behold this night\nEarth-treading stars that make dark heaven light:\nSuch comfort as do lusty young men feel\nWhen well apparell’d April on the heel\nOf limping winter treads, even such delight\nAmong fresh female buds shall you this night\nInherit at my house. Hear all, all see,\nAnd like her most whose merit most shall be:\nWhich, on more view of many, mine, being one,\nMay stand in number, though in reckoning none.\nCome, go with me. Go, sirrah, trudge about\nThrough fair Verona; find those persons out\nWhose names are written there, [gives a paper] and to them say,\nMy house and welcome on their pleasure stay.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Exeunt Capulet and Paris.",
+      "kind": "stage"
+    },
+    {
+      "id": "p8",
+      "text": "Find them out whose names are written here! It is written that the\nshoemaker should meddle with his yard and the tailor with his last, the\nfisher with his pencil, and the painter with his nets; but I am sent to\nfind those persons whose names are here writ, and can never find what\nnames the writing person hath here writ. I must to the learned. In good\ntime!",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Enter Benvolio and Romeo.",
+      "kind": "stage"
+    },
+    {
+      "id": "p10",
+      "text": "Tut, man, one fire burns out another’s burning,\nOne pain is lessen’d by another’s anguish;\nTurn giddy, and be holp by backward turning;\nOne desperate grief cures with another’s languish:\nTake thou some new infection to thy eye,\nAnd the rank poison of the old will die.",
+      "speaker": "Benvolio",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Your plantain leaf is excellent for that.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "For what, I pray thee?",
+      "speaker": "Benvolio",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "For your broken shin.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Why, Romeo, art thou mad?",
+      "speaker": "Benvolio",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Not mad, but bound more than a madman is:\nShut up in prison, kept without my food,\nWhipp’d and tormented and—God-den, good fellow.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "God gi’ go-den. I pray, sir, can you read?",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Ay, mine own fortune in my misery.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Perhaps you have learned it without book.\nBut I pray, can you read anything you see?",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Ay, If I know the letters and the language.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Ye say honestly, rest you merry!",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Stay, fellow; I can read.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "He reads the letter.",
+      "kind": "stage"
+    },
+    {
+      "id": "p23",
+      "text": "Signior Martino and his wife and daughters;\nCounty Anselmo and his beauteous sisters;\nThe lady widow of Utruvio;\nSignior Placentio and his lovely nieces;\nMercutio and his brother Valentine;\nMine uncle Capulet, his wife, and daughters;\nMy fair niece Rosaline and Livia;\nSignior Valentio and his cousin Tybalt;\nLucio and the lively Helena. ",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "A fair assembly. [Gives back the paper] Whither should they come?",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Up.",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Whither to supper?",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "To our house.",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Whose house?",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "My master’s.",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "Indeed I should have ask’d you that before.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "Now I’ll tell you without asking. My master is the great rich Capulet,\nand if you be not of the house of Montagues, I pray come and crush a\ncup of wine. Rest you merry.",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p33",
+      "text": "At this same ancient feast of Capulet’s\nSups the fair Rosaline whom thou so lov’st;\nWith all the admired beauties of Verona.\nGo thither and with unattainted eye,\nCompare her face with some that I shall show,\nAnd I will make thee think thy swan a crow.",
+      "speaker": "Benvolio",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "When the devout religion of mine eye\nMaintains such falsehood, then turn tears to fire;\nAnd these who, often drown’d, could never die,\nTransparent heretics, be burnt for liars.\nOne fairer than my love? The all-seeing sun\nNe’er saw her match since first the world begun.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "Tut, you saw her fair, none else being by,\nHerself pois’d with herself in either eye:\nBut in that crystal scales let there be weigh’d\nYour lady’s love against some other maid\nThat I will show you shining at this feast,\nAnd she shall scant show well that now shows best.",
+      "speaker": "Benvolio",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "I’ll go along, no such sight to be shown,\nBut to rejoice in splendour of my own.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

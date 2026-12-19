@@ -1,0 +1,74 @@
+{
+  "title": "Act V · Scene II. Friar Lawrence’S Cell",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Friar John.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Holy Franciscan Friar! Brother, ho!",
+      "speaker": "Friar John",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Enter Friar Lawrence.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "This same should be the voice of Friar John.\nWelcome from Mantua. What says Romeo?\nOr, if his mind be writ, give me his letter.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Going to find a barefoot brother out,\nOne of our order, to associate me,\nHere in this city visiting the sick,\nAnd finding him, the searchers of the town,\nSuspecting that we both were in a house\nWhere the infectious pestilence did reign,\nSeal’d up the doors, and would not let us forth,\nSo that my speed to Mantua there was stay’d.",
+      "speaker": "Friar John",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Who bare my letter then to Romeo?",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "I could not send it,—here it is again,—\nNor get a messenger to bring it thee,\nSo fearful were they of infection.",
+      "speaker": "Friar John",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Unhappy fortune! By my brotherhood,\nThe letter was not nice, but full of charge,\nOf dear import, and the neglecting it\nMay do much danger. Friar John, go hence,\nGet me an iron crow and bring it straight\nUnto my cell.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Brother, I’ll go and bring it thee.",
+      "speaker": "Friar John",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p11",
+      "text": "Now must I to the monument alone.\nWithin this three hours will fair Juliet wake.\nShe will beshrew me much that Romeo\nHath had no notice of these accidents;\nBut I will write again to Mantua,\nAnd keep her at my cell till Romeo come.\nPoor living corse, clos’d in a dead man’s tomb.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Exit.",
+      "kind": "stage"
+    }
+  ]
+}
