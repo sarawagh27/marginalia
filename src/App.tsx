@@ -1,3 +1,4 @@
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import { onAuthStateChanged, type User } from 'firebase/auth'
 import { ArrowLeft, Bookmark, Search, SlidersHorizontal, User as UserIcon } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
@@ -591,6 +592,18 @@ export default function App() {
     'inline-flex items-center gap-1.5 rounded-xl border border-line bg-card px-2.5 py-1.5 text-xs font-medium text-ink transition-colors hover:bg-raised sm:px-3'
   const onboardingActive = showOnboarding && books !== null && book === null && view === 'read'
   const hideHeader = onboardingActive || (settings.focusMode && view === 'read' && book !== null)
+  const isLocalHost =
+    typeof window !== 'undefined' &&
+    (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+  const speedInsightsRoute = onboardingActive
+    ? '/welcome'
+    : view === 'saved'
+      ? '/saved'
+      : view === 'search'
+        ? '/search'
+        : book
+          ? `/read/${book.custom ? 'custom' : book.id}`
+          : '/library'
 
   return (
     <div className="min-h-screen bg-bg text-ink">
@@ -838,6 +851,7 @@ export default function App() {
           />
         )}
       </div>
+      <SpeedInsights route={isLocalHost ? null : speedInsightsRoute} />
     </div>
   )
 }

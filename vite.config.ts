@@ -30,6 +30,7 @@ export default defineConfig({
         ],
       },
       workbox: {
+        navigateFallbackDenylist: [/^\/_vercel\//],
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
         globIgnores: ['dictionary.json', 'books/*/*.json', 'assets/kokoro*', 'og-card.png', 'brand/**'],
         runtimeCaching: [
