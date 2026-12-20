@@ -1,0 +1,320 @@
+rules_version = '2';
+
+// ============================================================================
+// Assumed Data Model (Marginalia / Classics Reader)
+// ============================================================================
+//
+// All user data is strictly isolated under /users/{userId}/... and is readable,
+// writable, and deletable ONLY by the authenticated owner (request.auth.uid == userId).
+// Timestamps/epochs are stored as non-negative numbers (epoch milliseconds) to
+// support offline-first local state synchronization.
+//
+// 1. Document: /users/{userId}/state/settings
+//    Fields (all required, no extras):
+//      - settings: map (size <= 30) - user reader preferences
+//      - updatedAt: number (>= 0) - sync timestamp in ms
+//
+// 2. Document: /users/{userId}/state/activity
+//    Fields (all required, no extras):
+//      - stats: map (size <= 2000) - daily reading seconds keyed by YYYY-MM-DD
+//      - freezes: list (size <= 500) - streak freeze date keys
+//      - completed: list (size <= 5000) - completed chapter entries
+//      - updatedAt: number (>= 0) - sync timestamp in ms
+//
+// 3. Collection: /users/{userId}/progress/{bookId}
+//    Document ID: bookId (matches data.bookId, immutable via path match)
+//    Fields (all required, no extras):
+//      - bookId: string (1..120, == bookId)
+//      - chapter: int (>= 0)
+//      - scroll: number (0..500000) - vertical scroll offset in pixels
+//      - at: number (>= 0)
+//      - updatedAt: number (>= 0)
+//
+// 4. Collection: /users/{userId}/vocab/{wordKey}
+//    Fields (required, optional box/due, no extras):
+//      - word: string (1..120)
+//      - meaning: string (1..2000)
+//      - context: string (0..2000)
+//      - bookTitle: string (1..300)
+//      - chapter: string (1..300)
+//      - savedAt: number (>= 0)
+//      - updatedAt: number (>= 0)
+//      - box: int (optional, 0..5)
+//      - due: number (optional, >= 0)
+//
+// 5. Collection: /users/{userId}/bookmarks/{bookmarkId}
+//    Document ID: bookmarkId (matches data.id, immutable via path match)
+//    Fields (all required, no extras):
+//      - id: string (1..200, == bookmarkId)
+//      - bookId: string (1..120)
+//      - bookTitle: string (1..300)
+//      - chapter: int (>= 0)
+//      - chapterTitle: string (1..300)
+//      - paragraphId: string (1..120)
+//      - snippet: string (0..500)
+//      - savedAt: number (>= 0)
+//      - updatedAt: number (>= 0)
+//
+// 6. Collection: /users/{userId}/highlights/{highlightId}
+//    Document ID: highlightId (matches data.id, immutable via path match)
+//    Fields (required, optional note, no extras):
+//      - id: string (1..200, == highlightId)
+//      - bookId: string (1..120)
+//      - bookTitle: string (1..300)
+//      - chapter: int (>= 0)
+//      - chapterTitle: string (1..300)
+//      - paragraphId: string (1..120)
+//      - start: int (>= 0)
+//      - end: int (>= data.start)
+//      - quote: string (1..5000)
+//      - color: string in ['yellow', 'green', 'blue', 'pink']
+//      - note: string (optional, 0..4000)
+//      - savedAt: number (>= 0)
+//      - updatedAt: number (>= 0)
+//
+// 7. Collection: /users/{userId}/customBooks/{bookId}
+//    Document ID: bookId (matches data.id, immutable via path match)
+//    Fields (all required, no extras):
+//      - id: string (1..120, == bookId)
+//      - meta: map (size <= 30)
+//      - updatedAt: number (>= 0)
+//
+// 8. Collection: /users/{userId}/customBookChapters/{chapterDocId}
+//    Fields (all required, no extras):
+//      - bookId: string (1..120)
+//      - chapterIndex: int (>= 0)
+//      - title: string (1..300)
+//      - paragraphs: list (size <= 5000)
+//      - updatedAt: number (>= 0)
+//
+// ============================================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ========================================================================
+    // Helper Functions
+    // ========================================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    function hasExactFields(data, fields) {
+      return hasOnlyAllowedFields(data, fields) && hasRequiredFields(data, fields);
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isNonNegativeNumber(val) {
+      return val is number && val >= 0;
+    }
+
+    function isNonNegativeInt(val) {
+      return val is int && val >= 0;
+    }
+
+    function isValidList(val, maxSize) {
+      return val is list && val.size() <= maxSize;
+    }
+
+    function isValidMap(val, maxSize) {
+      return val is map && val.size() <= maxSize;
+    }
+
+    // ========================================================================
+    // Domain Validators (Applied on BOTH create and update)
+    // ========================================================================
+
+    function isValidSettingsDoc(data) {
+      return hasExactFields(data, ['settings', 'updatedAt']) &&
+             isValidMap(data.settings, 30) &&
+             isNonNegativeNumber(data.updatedAt);
+    }
+
+    function isValidActivityDoc(data) {
+      return hasExactFields(data, ['stats', 'freezes', 'completed', 'updatedAt']) &&
+             isValidMap(data.stats, 2000) &&
+             isValidList(data.freezes, 500) &&
+             isValidList(data.completed, 5000) &&
+             isNonNegativeNumber(data.updatedAt);
+    }
+
+    function isValidProgressDoc(data, bookId) {
+      return hasExactFields(data, ['bookId', 'chapter', 'scroll', 'at', 'updatedAt']) &&
+             isValidString(data.bookId, 1, 120) &&
+             data.bookId == bookId &&
+             isNonNegativeInt(data.chapter) &&
+             data.scroll is number && data.scroll >= 0 && data.scroll <= 500000 &&
+             isNonNegativeNumber(data.at) &&
+             isNonNegativeNumber(data.updatedAt);
+    }
+
+    function isValidVocabDoc(data) {
+      return hasOnlyAllowedFields(data, [
+               'word', 'meaning', 'context', 'bookTitle', 'chapter',
+               'savedAt', 'updatedAt', 'box', 'due'
+             ]) &&
+             hasRequiredFields(data, [
+               'word', 'meaning', 'context', 'bookTitle', 'chapter',
+               'savedAt', 'updatedAt'
+             ]) &&
+             isValidString(data.word, 1, 120) &&
+             isValidString(data.meaning, 1, 2000) &&
+             isValidString(data.context, 0, 2000) &&
+             isValidString(data.bookTitle, 1, 300) &&
+             isValidString(data.chapter, 1, 300) &&
+             isNonNegativeNumber(data.savedAt) &&
+             isNonNegativeNumber(data.updatedAt) &&
+             (!('box' in data) || (data.box is int && data.box >= 0 && data.box <= 5)) &&
+             (!('due' in data) || isNonNegativeNumber(data.due));
+    }
+
+    function isValidBookmarkDoc(data, bookmarkId) {
+      return hasExactFields(data, [
+               'id', 'bookId', 'bookTitle', 'chapter', 'chapterTitle',
+               'paragraphId', 'snippet', 'savedAt', 'updatedAt'
+             ]) &&
+             isValidString(data.id, 1, 200) &&
+             data.id == bookmarkId &&
+             isValidString(data.bookId, 1, 120) &&
+             isValidString(data.bookTitle, 1, 300) &&
+             isNonNegativeInt(data.chapter) &&
+             isValidString(data.chapterTitle, 1, 300) &&
+             isValidString(data.paragraphId, 1, 120) &&
+             isValidString(data.snippet, 0, 500) &&
+             isNonNegativeNumber(data.savedAt) &&
+             isNonNegativeNumber(data.updatedAt);
+    }
+
+    function isValidHighlightDoc(data, highlightId) {
+      return hasOnlyAllowedFields(data, [
+               'id', 'bookId', 'bookTitle', 'chapter', 'chapterTitle',
+               'paragraphId', 'start', 'end', 'quote', 'color', 'note',
+               'savedAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(data, [
+               'id', 'bookId', 'bookTitle', 'chapter', 'chapterTitle',
+               'paragraphId', 'start', 'end', 'quote', 'color',
+               'savedAt', 'updatedAt'
+             ]) &&
+             isValidString(data.id, 1, 200) &&
+             data.id == highlightId &&
+             isValidString(data.bookId, 1, 120) &&
+             isValidString(data.bookTitle, 1, 300) &&
+             isNonNegativeInt(data.chapter) &&
+             isValidString(data.chapterTitle, 1, 300) &&
+             isValidString(data.paragraphId, 1, 120) &&
+             isNonNegativeInt(data.start) &&
+             data.end is int && data.end >= data.start &&
+             isValidString(data.quote, 1, 5000) &&
+             data.color in ['yellow', 'green', 'blue', 'pink'] &&
+             (!('note' in data) || isValidString(data.note, 0, 4000)) &&
+             isNonNegativeNumber(data.savedAt) &&
+             isNonNegativeNumber(data.updatedAt);
+    }
+
+    function isValidCustomBookDoc(data, bookId) {
+      return hasExactFields(data, ['id', 'meta', 'updatedAt']) &&
+             isValidString(data.id, 1, 120) &&
+             data.id == bookId &&
+             isValidMap(data.meta, 30) &&
+             isNonNegativeNumber(data.updatedAt);
+    }
+
+    function isValidCustomBookChapterDoc(data) {
+      return hasExactFields(data, [
+               'bookId', 'chapterIndex', 'title', 'paragraphs', 'updatedAt'
+             ]) &&
+             isValidString(data.bookId, 1, 120) &&
+             isNonNegativeInt(data.chapterIndex) &&
+             isValidString(data.title, 1, 300) &&
+             isValidList(data.paragraphs, 5000) &&
+             isNonNegativeNumber(data.updatedAt);
+    }
+
+    // ========================================================================
+    // User Data Rules (/users/{userId}/...)
+    // ========================================================================
+
+    match /users/{userId} {
+      // 1. Reader settings singleton
+      match /state/settings {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidSettingsDoc(request.resource.data);
+        allow delete: if isOwner(userId);
+      }
+
+      // 2. Reading activity & streak stats singleton
+      match /state/activity {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidActivityDoc(request.resource.data);
+        allow delete: if isOwner(userId);
+      }
+
+      // 3. Per-book reading progress
+      match /progress/{bookId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidProgressDoc(request.resource.data, bookId);
+        allow delete: if isOwner(userId);
+      }
+
+      // 4. Saved vocabulary cards (Spaced Repetition)
+      match /vocab/{wordKey} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidVocabDoc(request.resource.data);
+        allow delete: if isOwner(userId);
+      }
+
+      // 5. Bookmarks
+      match /bookmarks/{bookmarkId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidBookmarkDoc(request.resource.data, bookmarkId);
+        allow delete: if isOwner(userId);
+      }
+
+      // 6. Highlights & margin notes
+      match /highlights/{highlightId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidHighlightDoc(request.resource.data, highlightId);
+        allow delete: if isOwner(userId);
+      }
+
+      // 7. Imported custom books metadata
+      match /customBooks/{bookId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidCustomBookDoc(request.resource.data, bookId);
+        allow delete: if isOwner(userId);
+      }
+
+      // 8. Imported custom book chapters
+      match /customBookChapters/{chapterDocId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidCustomBookChapterDoc(request.resource.data);
+        allow delete: if isOwner(userId);
+      }
+    }
+
+    // ========================================================================
+    // Root Fallback: Default Deny Everything Else
+    // ========================================================================
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

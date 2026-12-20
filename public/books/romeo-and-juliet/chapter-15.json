@@ -1,0 +1,294 @@
+{
+  "title": "Act III · Scene III. Friar Lawrence’S Cell",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Friar Lawrence.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Romeo, come forth; come forth, thou fearful man.\nAffliction is enanmour’d of thy parts\nAnd thou art wedded to calamity.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Enter Romeo.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "Father, what news? What is the Prince’s doom?\nWhat sorrow craves acquaintance at my hand,\nThat I yet know not?",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Too familiar\nIs my dear son with such sour company.\nI bring thee tidings of the Prince’s doom.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "What less than doomsday is the Prince’s doom?",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "A gentler judgment vanish’d from his lips,\nNot body’s death, but body’s banishment.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Ha, banishment? Be merciful, say death;\nFor exile hath more terror in his look,\nMuch more than death. Do not say banishment.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Hence from Verona art thou banished.\nBe patient, for the world is broad and wide.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "There is no world without Verona walls,\nBut purgatory, torture, hell itself.\nHence banished is banish’d from the world,\nAnd world’s exile is death. Then banished\nIs death misterm’d. Calling death banished,\nThou cutt’st my head off with a golden axe,\nAnd smilest upon the stroke that murders me.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "O deadly sin, O rude unthankfulness!\nThy fault our law calls death, but the kind Prince,\nTaking thy part, hath brush’d aside the law,\nAnd turn’d that black word death to banishment.\nThis is dear mercy, and thou see’st it not.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "’Tis torture, and not mercy. Heaven is here\nWhere Juliet lives, and every cat and dog,\nAnd little mouse, every unworthy thing,\nLive here in heaven and may look on her,\nBut Romeo may not. More validity,\nMore honourable state, more courtship lives\nIn carrion flies than Romeo. They may seize\nOn the white wonder of dear Juliet’s hand,\nAnd steal immortal blessing from her lips,\nWho, even in pure and vestal modesty\nStill blush, as thinking their own kisses sin.\nBut Romeo may not, he is banished.\nThis may flies do, when I from this must fly.\nThey are free men but I am banished.\nAnd say’st thou yet that exile is not death?\nHadst thou no poison mix’d, no sharp-ground knife,\nNo sudden mean of death, though ne’er so mean,\nBut banished to kill me? Banished?\nO Friar, the damned use that word in hell.\nHowling attends it. How hast thou the heart,\nBeing a divine, a ghostly confessor,\nA sin-absolver, and my friend profess’d,\nTo mangle me with that word banished?",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Thou fond mad man, hear me speak a little,",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "O, thou wilt speak again of banishment.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "I’ll give thee armour to keep off that word,\nAdversity’s sweet milk, philosophy,\nTo comfort thee, though thou art banished.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Yet banished? Hang up philosophy.\nUnless philosophy can make a Juliet,\nDisplant a town, reverse a Prince’s doom,\nIt helps not, it prevails not, talk no more.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "O, then I see that mad men have no ears.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "How should they, when that wise men have no eyes?",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Let me dispute with thee of thy estate.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Thou canst not speak of that thou dost not feel.\nWert thou as young as I, Juliet thy love,\nAn hour but married, Tybalt murdered,\nDoting like me, and like me banished,\nThen mightst thou speak, then mightst thou tear thy hair,\nAnd fall upon the ground as I do now,\nTaking the measure of an unmade grave.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Knocking within.",
+      "kind": "stage"
+    },
+    {
+      "id": "p22",
+      "text": "Arise; one knocks. Good Romeo, hide thyself.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Not I, unless the breath of heartsick groans\nMist-like infold me from the search of eyes.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Knocking.",
+      "kind": "stage"
+    },
+    {
+      "id": "p25",
+      "text": "Hark, how they knock!—Who’s there?—Romeo, arise,\nThou wilt be taken.—Stay awhile.—Stand up.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Knocking.",
+      "kind": "stage"
+    },
+    {
+      "id": "p27",
+      "text": "Run to my study.—By-and-by.—God’s will,\nWhat simpleness is this.—I come, I come.",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Knocking.",
+      "kind": "stage"
+    },
+    {
+      "id": "p29",
+      "text": "Who knocks so hard? Whence come you, what’s your will?",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "[Within.] Let me come in, and you shall know my errand.\nI come from Lady Juliet.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "Welcome then.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Enter Nurse.",
+      "kind": "stage"
+    },
+    {
+      "id": "p33",
+      "text": "O holy Friar, O, tell me, holy Friar,\nWhere is my lady’s lord, where’s Romeo?",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "There on the ground, with his own tears made drunk.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "O, he is even in my mistress’ case.\nJust in her case! O woeful sympathy!\nPiteous predicament. Even so lies she,\nBlubbering and weeping, weeping and blubbering.\nStand up, stand up; stand, and you be a man.\nFor Juliet’s sake, for her sake, rise and stand.\nWhy should you fall into so deep an O?",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Nurse.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "Ah sir, ah sir, death’s the end of all.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "Spakest thou of Juliet? How is it with her?\nDoth not she think me an old murderer,\nNow I have stain’d the childhood of our joy\nWith blood remov’d but little from her own?\nWhere is she? And how doth she? And what says\nMy conceal’d lady to our cancell’d love?",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "O, she says nothing, sir, but weeps and weeps;\nAnd now falls on her bed, and then starts up,\nAnd Tybalt calls, and then on Romeo cries,\nAnd then down falls again.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "As if that name,\nShot from the deadly level of a gun,\nDid murder her, as that name’s cursed hand\nMurder’d her kinsman. O, tell me, Friar, tell me,\nIn what vile part of this anatomy\nDoth my name lodge? Tell me, that I may sack\nThe hateful mansion.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "Drawing his sword.",
+      "kind": "stage"
+    },
+    {
+      "id": "p42",
+      "text": "Hold thy desperate hand.\nArt thou a man? Thy form cries out thou art.\nThy tears are womanish, thy wild acts denote\nThe unreasonable fury of a beast.\nUnseemly woman in a seeming man,\nAnd ill-beseeming beast in seeming both!\nThou hast amaz’d me. By my holy order,\nI thought thy disposition better temper’d.\nHast thou slain Tybalt? Wilt thou slay thyself?\nAnd slay thy lady, that in thy life lives,\nBy doing damned hate upon thyself?\nWhy rail’st thou on thy birth, the heaven and earth?\nSince birth, and heaven and earth, all three do meet\nIn thee at once; which thou at once wouldst lose.\nFie, fie, thou sham’st thy shape, thy love, thy wit,\nWhich, like a usurer, abound’st in all,\nAnd usest none in that true use indeed\nWhich should bedeck thy shape, thy love, thy wit.\nThy noble shape is but a form of wax,\nDigressing from the valour of a man;\nThy dear love sworn but hollow perjury,\nKilling that love which thou hast vow’d to cherish;\nThy wit, that ornament to shape and love,\nMisshapen in the conduct of them both,\nLike powder in a skilless soldier’s flask,\nIs set afire by thine own ignorance,\nAnd thou dismember’d with thine own defence.\nWhat, rouse thee, man. Thy Juliet is alive,\nFor whose dear sake thou wast but lately dead.\nThere art thou happy. Tybalt would kill thee,\nBut thou slew’st Tybalt; there art thou happy.\nThe law that threaten’d death becomes thy friend,\nAnd turns it to exile; there art thou happy.\nA pack of blessings light upon thy back;\nHappiness courts thee in her best array;\nBut like a misshaped and sullen wench,\nThou putt’st up thy Fortune and thy love.\nTake heed, take heed, for such die miserable.\nGo, get thee to thy love as was decreed,\nAscend her chamber, hence and comfort her.\nBut look thou stay not till the watch be set,\nFor then thou canst not pass to Mantua;\nWhere thou shalt live till we can find a time\nTo blaze your marriage, reconcile your friends,\nBeg pardon of the Prince, and call thee back\nWith twenty hundred thousand times more joy\nThan thou went’st forth in lamentation.\nGo before, Nurse. Commend me to thy lady,\nAnd bid her hasten all the house to bed,\nWhich heavy sorrow makes them apt unto.\nRomeo is coming.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p43",
+      "text": "O Lord, I could have stay’d here all the night\nTo hear good counsel. O, what learning is!\nMy lord, I’ll tell my lady you will come.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p44",
+      "text": "Do so, and bid my sweet prepare to chide.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "Here sir, a ring she bid me give you, sir.\nHie you, make haste, for it grows very late.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p46",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p47",
+      "text": "How well my comfort is reviv’d by this.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p48",
+      "text": "Go hence, good night, and here stands all your state:\nEither be gone before the watch be set,\nOr by the break of day disguis’d from hence.\nSojourn in Mantua. I’ll find out your man,\nAnd he shall signify from time to time\nEvery good hap to you that chances here.\nGive me thy hand; ’tis late; farewell; good night.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p49",
+      "text": "But that a joy past joy calls out on me,\nIt were a grief so brief to part with thee.\nFarewell.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p50",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "title": "Act II · Scene V. Capulet’S Garden",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Juliet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "The clock struck nine when I did send the Nurse,\nIn half an hour she promised to return.\nPerchance she cannot meet him. That’s not so.\nO, she is lame. Love’s heralds should be thoughts,\nWhich ten times faster glides than the sun’s beams,\nDriving back shadows over lowering hills:\nTherefore do nimble-pinion’d doves draw love,\nAnd therefore hath the wind-swift Cupid wings.\nNow is the sun upon the highmost hill\nOf this day’s journey, and from nine till twelve\nIs three long hours, yet she is not come.\nHad she affections and warm youthful blood,\nShe’d be as swift in motion as a ball;\nMy words would bandy her to my sweet love,\nAnd his to me.\nBut old folks, many feign as they were dead;\nUnwieldy, slow, heavy and pale as lead.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Enter Nurse and Peter.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "O God, she comes. O honey Nurse, what news?\nHast thou met with him? Send thy man away.",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Peter, stay at the gate.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Exit Peter.",
+      "kind": "stage"
+    },
+    {
+      "id": "p7",
+      "text": "Now, good sweet Nurse,—O Lord, why look’st thou sad?\nThough news be sad, yet tell them merrily;\nIf good, thou sham’st the music of sweet news\nBy playing it to me with so sour a face.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "I am aweary, give me leave awhile;\nFie, how my bones ache! What a jaunt have I had!",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "I would thou hadst my bones, and I thy news:\nNay come, I pray thee speak; good, good Nurse, speak.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Jesu, what haste? Can you not stay a while? Do you not see that I am\nout of breath?",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "How art thou out of breath, when thou hast breath\nTo say to me that thou art out of breath?\nThe excuse that thou dost make in this delay\nIs longer than the tale thou dost excuse.\nIs thy news good or bad? Answer to that;\nSay either, and I’ll stay the circumstance.\nLet me be satisfied, is’t good or bad?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Well, you have made a simple choice; you know not how to choose a man.\nRomeo? No, not he. Though his face be better than any man’s, yet his\nleg excels all men’s, and for a hand and a foot, and a body, though\nthey be not to be talked on, yet they are past compare. He is not the\nflower of courtesy, but I’ll warrant him as gentle as a lamb. Go thy\nways, wench, serve God. What, have you dined at home?",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "No, no. But all this did I know before.\nWhat says he of our marriage? What of that?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Lord, how my head aches! What a head have I!\nIt beats as it would fall in twenty pieces.\nMy back o’ t’other side,—O my back, my back!\nBeshrew your heart for sending me about\nTo catch my death with jauncing up and down.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "I’faith, I am sorry that thou art not well.\nSweet, sweet, sweet Nurse, tell me, what says my love?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Your love says like an honest gentleman,\nAnd a courteous, and a kind, and a handsome,\nAnd I warrant a virtuous,—Where is your mother?",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Where is my mother? Why, she is within.\nWhere should she be? How oddly thou repliest.\n‘Your love says, like an honest gentleman,\n‘Where is your mother?’",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "O God’s lady dear,\nAre you so hot? Marry, come up, I trow.\nIs this the poultice for my aching bones?\nHenceforward do your messages yourself.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Here’s such a coil. Come, what says Romeo?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Have you got leave to go to shrift today?",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "I have.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Then hie you hence to Friar Lawrence’ cell;\nThere stays a husband to make you a wife.\nNow comes the wanton blood up in your cheeks,\nThey’ll be in scarlet straight at any news.\nHie you to church. I must another way,\nTo fetch a ladder by the which your love\nMust climb a bird’s nest soon when it is dark.\nI am the drudge, and toil in your delight;\nBut you shall bear the burden soon at night.\nGo. I’ll to dinner; hie you to the cell.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Hie to high fortune! Honest Nurse, farewell.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

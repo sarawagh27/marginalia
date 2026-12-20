@@ -1,0 +1,35 @@
+import type { BookMeta, Chapter } from '../types'
+import { fetchAllCustomChaptersCloud, fetchCustomChapterCloud } from './cloudSync'
+import { loadAllCustomChapters, loadCustomChapter } from './customBooks'
+import { auth } from './firebase'
+
+export async function fetchBookChapter(book: BookMeta, chapterIndex: number): Promise<Chapter> {
+  if (book.custom) {
+    const ch = loadCustomChapter(book.id, chapterIndex)
+    if (ch) return ch
+    const uid = auth.currentUser?.uid
+    if (uid) {
+      const remote = await fetchCustomChapterCloud(uid, book.id, chapterIndex)
+      if (remote) return remote
+    }
+    throw new Error('Imported chapter not found')
+  }
+  const file = book.chapters[chapterIndex]?.file
+  if (!file) throw new Error('Chapter not found')
+  const res = await fetch(`${import.meta.env.BASE_URL}books/${book.id}/${file}`)
+  if (!res.ok) throw new Error(String(res.status))
+  return res.json() as Promise<Chapter>
+}
+
+export async function fetchAllBookChapters(book: BookMeta): Promise<Chapter[]> {
+  if (book.custom) {
+    const local = loadAllCustomChapters(book.id)
+    if (local && local.length > 0) return local
+    const uid = auth.currentUser?.uid
+    if (uid) {
+      return fetchAllCustomChaptersCloud(uid, book.id)
+    }
+    return []
+  }
+  return Promise.all(book.chapters.map((_, i) => fetchBookChapter(book, i)))
+}

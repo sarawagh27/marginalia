@@ -1,0 +1,80 @@
+{
+  "title": "Act II · Scene VI. Friar Lawrence’S Cell",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Friar Lawrence and Romeo.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "So smile the heavens upon this holy act\nThat after-hours with sorrow chide us not.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Amen, amen, but come what sorrow can,\nIt cannot countervail the exchange of joy\nThat one short minute gives me in her sight.\nDo thou but close our hands with holy words,\nThen love-devouring death do what he dare,\nIt is enough I may but call her mine.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "These violent delights have violent ends,\nAnd in their triumph die; like fire and powder,\nWhich as they kiss consume. The sweetest honey\nIs loathsome in his own deliciousness,\nAnd in the taste confounds the appetite.\nTherefore love moderately: long love doth so;\nToo swift arrives as tardy as too slow.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Enter Juliet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p6",
+      "text": "Here comes the lady. O, so light a foot\nWill ne’er wear out the everlasting flint.\nA lover may bestride the gossamers\nThat idles in the wanton summer air\nAnd yet not fall; so light is vanity.",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Good even to my ghostly confessor.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Romeo shall thank thee, daughter, for us both.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "As much to him, else is his thanks too much.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Ah, Juliet, if the measure of thy joy\nBe heap’d like mine, and that thy skill be more\nTo blazon it, then sweeten with thy breath\nThis neighbour air, and let rich music’s tongue\nUnfold the imagin’d happiness that both\nReceive in either by this dear encounter.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Conceit more rich in matter than in words,\nBrags of his substance, not of ornament.\nThey are but beggars that can count their worth;\nBut my true love is grown to such excess,\nI cannot sum up sum of half my wealth.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Come, come with me, and we will make short work,\nFor, by your leaves, you shall not stay alone\nTill holy church incorporate two in one.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

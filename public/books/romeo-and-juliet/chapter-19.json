@@ -1,0 +1,154 @@
+{
+  "title": "Act IV · Scene II. Hall In Capulet’S House",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Capulet, Lady Capulet, Nurse and Servants.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "So many guests invite as here are writ.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Exit first Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "Sirrah, go hire me twenty cunning cooks.",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "You shall have none ill, sir; for I’ll try if they can lick their\nfingers.",
+      "speaker": "Second Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "How canst thou try them so?",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Marry, sir, ’tis an ill cook that cannot lick his own fingers;\ntherefore he that cannot lick his fingers goes not with me.",
+      "speaker": "Second Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Go, begone.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Exit second Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p10",
+      "text": "We shall be much unfurnish’d for this time.\nWhat, is my daughter gone to Friar Lawrence?",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Ay, forsooth.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Well, he may chance to do some good on her.\nA peevish self-will’d harlotry it is.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Enter Juliet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p14",
+      "text": "See where she comes from shrift with merry look.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "How now, my headstrong. Where have you been gadding?",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Where I have learnt me to repent the sin\nOf disobedient opposition\nTo you and your behests; and am enjoin’d\nBy holy Lawrence to fall prostrate here,\nTo beg your pardon. Pardon, I beseech you.\nHenceforward I am ever rul’d by you.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Send for the County, go tell him of this.\nI’ll have this knot knit up tomorrow morning.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "I met the youthful lord at Lawrence’ cell,\nAnd gave him what becomed love I might,\nNot stepping o’er the bounds of modesty.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Why, I am glad on’t. This is well. Stand up.\nThis is as’t should be. Let me see the County.\nAy, marry. Go, I say, and fetch him hither.\nNow afore God, this reverend holy Friar,\nAll our whole city is much bound to him.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Nurse, will you go with me into my closet,\nTo help me sort such needful ornaments\nAs you think fit to furnish me tomorrow?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "No, not till Thursday. There is time enough.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Go, Nurse, go with her. We’ll to church tomorrow.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Exeunt Juliet and Nurse.",
+      "kind": "stage"
+    },
+    {
+      "id": "p24",
+      "text": "We shall be short in our provision,\n’Tis now near night.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Tush, I will stir about,\nAnd all things shall be well, I warrant thee, wife.\nGo thou to Juliet, help to deck up her.\nI’ll not to bed tonight, let me alone.\nI’ll play the housewife for this once.—What, ho!—\nThey are all forth: well, I will walk myself\nTo County Paris, to prepare him up\nAgainst tomorrow. My heart is wondrous light\nSince this same wayward girl is so reclaim’d.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

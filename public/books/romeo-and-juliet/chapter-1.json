@@ -1,0 +1,42 @@
+{
+  "title": "The Prologue",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Chorus.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Two households, both alike in dignity,\nIn fair Verona, where we lay our scene,\nFrom ancient grudge break to new mutiny,\nWhere civil blood makes civil hands unclean.\nFrom forth the fatal loins of these two foes\nA pair of star-cross’d lovers take their life;\nWhose misadventur’d piteous overthrows\nDoth with their death bury their parents’ strife.\nThe fearful passage of their death-mark’d love,\nAnd the continuance of their parents’ rage,\nWhich, but their children’s end, nought could remove,\nIs now the two hours’ traffic of our stage;\nThe which, if you with patient ears attend,\nWhat here shall miss, our toil shall strive to mend.",
+      "speaker": "Chorus",
+      "kind": "speech",
+      "modern": "Two families of equal social status, in the beautiful city of Verona where our story is set, are letting an old feud erupt into new violence, where citizens' hands are stained with the blood of their fellow citizens. From the dangerous families of these two enemies, a pair of lovers doomed by the stars commit suicide. Their unfortunate and tragic downfall, along with their deaths, finally ends their parents' conflict. The terrifying journey of their doomed love, and the ongoing anger of their parents—which nothing except the children's deaths could stop—will now be the focus of our two-hour play. If you listen with patience, our hard work will try to make up for anything we leave out here."
+    },
+    {
+      "id": "p3",
+      "text": "Exit.",
+      "kind": "stage"
+    }
+  ],
+  "recap": "A speaker called the Chorus introduces a tragic story set in the city of Verona, where two wealthy families hold an old and bitter grudge against each other. Two young lovers from these rival families are doomed to die, but their tragic deaths will finally end the long feud between their parents. The Chorus asks the audience to patiently watch the play as it brings this famous story to life on the stage.",
+  "characters": [
+    {
+      "name": "Chorus",
+      "note": "A single speaker who introduces the play and outlines the main plot for the audience."
+    }
+  ],
+  "glossary": {
+    "dignity": "high social standing or noble rank.",
+    "mutiny": "violent rebellion, riot, or fighting.",
+    "civil": "relating to citizens of the same country, meaning the fighting is between neighbors.",
+    "loins": "the reproductive organs or lineage, referring here to the parents as the biological source of the lovers.",
+    "star-cross’d": "thwarted by bad luck or destined for disaster by unfavorable stars.",
+    "misadventur’>**": "unfortunate or full of bad luck.",
+    "nought": "nothing.",
+    "traffic": "business, trade, or in this case, the movement and action taking place during the performance.",
+    "toil": "hard work or effort put in by the actors."
+  },
+  "difficulty": "medium"
+}

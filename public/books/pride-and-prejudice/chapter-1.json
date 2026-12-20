@@ -1,0 +1,229 @@
+{
+  "title": "Chapter I",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.",
+      "modern": "Everyone agrees that a single man with a lot of money must be looking for a wife. (This is ironic.)"
+    },
+    {
+      "id": "p2",
+      "text": "However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.",
+      "modern": "Even if people in a new neighborhood do not know what such a man thinks or wants, local families are so sure of this rule that they view him as the rightful property of one of their daughters."
+    },
+    {
+      "id": "p3",
+      "text": "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”",
+      "modern": "“My dear Mr. Bennet,” his wife said to him one day, “have you heard that Netherfield Park has finally been rented out?”"
+    },
+    {
+      "id": "p4",
+      "text": "Mr. Bennet replied that he had not.",
+      "modern": "Mr. Bennet answered that he had not."
+    },
+    {
+      "id": "p5",
+      "text": "“But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.”",
+      "modern": "“Well, it has,” she replied, “because Mrs. Long was just here and told me all about it.”"
+    },
+    {
+      "id": "p6",
+      "text": "Mr. Bennet made no answer.",
+      "modern": "Mr. Bennet did not say anything."
+    },
+    {
+      "id": "p7",
+      "text": "“Do not you want to know who has taken it?” cried his wife, impatiently.",
+      "modern": "“Don't you want to know who has rented it?” his wife shouted impatiently."
+    },
+    {
+      "id": "p8",
+      "text": "“You want to tell me, and I have no objection to hearing it.”",
+      "modern": "“You want to tell me, and I don't mind listening to it.”"
+    },
+    {
+      "id": "p12",
+      "text": "This was invitation enough.",
+      "modern": "This was all the encouragement she needed to continue."
+    },
+    {
+      "id": "p13",
+      "text": "“Why, my dear, you must know, Mrs. Long says that Netherfield is taken by a young man of large fortune from the north of England; that he came down on Monday in a chaise and four to see the place, and was so much delighted with it that he agreed with Mr. Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.”",
+      "modern": "“Well, my dear, you must know that Mrs. Long says Netherfield has been rented by a very wealthy young man from northern England. She says he arrived on Monday in a carriage pulled by four horses to look at the property, and he liked it so much that he made a deal with Mr. Morris right away. He is going to move in before Michaelmas, and some of his servants will be at the house by the end of next week.”"
+    },
+    {
+      "id": "p14",
+      "text": "“What is his name?”",
+      "modern": "“What is his name?”"
+    },
+    {
+      "id": "p15",
+      "text": "“Bingley.”",
+      "modern": "“Bingley.”"
+    },
+    {
+      "id": "p16",
+      "text": "“Is he married or single?”",
+      "modern": "“Is he married or single?”"
+    },
+    {
+      "id": "p17",
+      "text": "“Oh, single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!”",
+      "modern": "“Oh, he is unmarried, my dear, obviously! A single man with a big fortune; making four or five thousand a year. What a wonderful opportunity for our daughters!”"
+    },
+    {
+      "id": "p18",
+      "text": "“How so? how can it affect them?”",
+      "modern": "“How so? How could it possibly concern them?”"
+    },
+    {
+      "id": "p19",
+      "text": "“My dear Mr. Bennet,” replied his wife, “how can you be so tiresome? You must know that I am thinking of his marrying one of them.”",
+      "modern": "“My dear Mr. Bennet,” his wife replied, “how can you be so annoying? You must know that I am thinking of him marrying one of them.”"
+    },
+    {
+      "id": "p20",
+      "text": "“Is that his design in settling here?”",
+      "modern": "“Is that his plan for moving here?”"
+    },
+    {
+      "id": "p21",
+      "text": "“Design? Nonsense, how can you talk so! But it is very likely that he may fall in love with one of them, and therefore you must visit him as soon as he comes.”",
+      "modern": "“Plan? Nonsense, how can you say such a thing! But it is very possible that he might fall in love with one of them, and therefore you must go visit him as soon as he arrives.”"
+    },
+    {
+      "id": "p22",
+      "text": "“I see no occasion for that. You and the girls may go--or you may send them by themselves, which perhaps will be still better; for as you are as handsome as any of them, Mr. Bingley might like you the best of the party.”",
+      "modern": "“I don't see any reason for that. You and the girls can go—or you could send them by themselves, which might be even better; since you are as good-looking as any of them, Mr. Bingley might like you the best out of the whole group.” (This is sarcastic.)"
+    },
+    {
+      "id": "p23",
+      "text": "“My dear, you flatter me. I certainly have had my share of beauty, but I do not pretend to be anything extraordinary now. When a woman has five grown-up daughters, she ought to give over thinking of her own beauty.”",
+      "modern": "“My dear, you flatter me. I certainly used to be quite attractive, but I don't claim to be anything special now. Once a woman has five grown daughters, she should stop thinking about her own looks.”"
+    },
+    {
+      "id": "p24",
+      "text": "“In such cases, a woman has not often much beauty to think of.”",
+      "modern": "“In situations like that, a woman doesn't usually have much beauty left to think about.”"
+    },
+    {
+      "id": "p25",
+      "text": "“But, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood.”",
+      "modern": "“But, my dear, you really must go visit Mr. Bingley when he moves into the neighborhood.”"
+    },
+    {
+      "id": "p26",
+      "text": "“It is more than I engage for, I assure you.”",
+      "modern": "“That is more than I promise to do, I assure you.”"
+    },
+    {
+      "id": "p27",
+      "text": "“But consider your daughters. Only think what an establishment it would be for one of them. Sir William and Lady Lucas are determined to go, merely on that account; for in general, you know, they visit no new comers. Indeed you must go, for it will be impossible for us to visit him, if you do not.”",
+      "modern": "“But think of your daughters. Just imagine what a great marriage that would be for one of them. Sir William and Lady Lucas have decided to go just for that reason, because you know they usually do not visit newcomers. Indeed, you must go, because it will be impossible for us to visit him if you do not.”"
+    },
+    {
+      "id": "p28",
+      "text": "“You are over scrupulous, surely. I dare say Mr. Bingley will be very glad to see you; and I will send a few lines by you to assure him of my hearty consent to his marrying whichever he chooses of the girls--though I must throw in a good word for my little Lizzy.”",
+      "modern": "“You are being too careful, surely. I dare say Mr. Bingley will be very glad to see you; and I will send a short note with you to assure him that I gladly agree to his marrying whichever of the girls he chooses—though I must put in a good word for my little Lizzy.”"
+    },
+    {
+      "id": "p29",
+      "text": "“I desire you will do no such thing. Lizzy is not a bit better than the others: and I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia. But you are always giving her the preference.”",
+      "modern": "“I insist that you do no such thing. Lizzy is no better than the others: and I am sure she is not half as handsome as Jane, nor half as cheerful as Lydia. But you always favor her.”"
+    },
+    {
+      "id": "p30",
+      "text": "“They have none of them much to recommend them,” replied he: “they are all silly and ignorant like other girls; but Lizzy has something more of quickness than her sisters.”",
+      "modern": "“None of them have much to recommend them,” he replied: “they are all silly and ignorant like other girls; but Lizzy has a bit more quickness of mind than her sisters.”"
+    },
+    {
+      "id": "p31",
+      "text": "“Mr. Bennet, how can you abuse your own children in such a way? You take delight in vexing me. You have no compassion on my poor nerves.”",
+      "modern": "“Mr. Bennet, how can you insult your own children like that? You take pleasure in annoying me. You have no sympathy for my poor nerves.”"
+    },
+    {
+      "id": "p32",
+      "text": "“You mistake me, my dear. I have a high respect for your nerves. They are my old friends. I have heard you mention them with consideration these twenty years at least.”",
+      "modern": "“You misunderstand me, my dear. I have a high respect for your nerves. They are my old friends. I have heard you speak of them with respect for at least these twenty years.” (This is sarcastic.)"
+    },
+    {
+      "id": "p33",
+      "text": "“Ah, you do not know what I suffer.”",
+      "modern": "“Ah, you don’t know how much I am suffering.”"
+    },
+    {
+      "id": "p34",
+      "text": "“But I hope you will get over it, and live to see many young men of four thousand a year come into the neighbourhood.”",
+      "modern": "“But I hope you will get over it, and live to see many young men with four thousand a year move into the area.”"
+    },
+    {
+      "id": "p35",
+      "text": "“It will be no use to us, if twenty such should come, since you will not visit them.”",
+      "modern": "“It won’t do us any good if twenty such men come, since you refuse to visit them.”"
+    },
+    {
+      "id": "p36",
+      "text": "“Depend upon it, my dear, that when there are twenty, I will visit them all.”",
+      "modern": "“Trust me, my dear, that when there are twenty, I will visit every single one of them.”"
+    },
+    {
+      "id": "p37",
+      "text": "Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three-and-twenty years had been insufficient to make his wife understand his character. Her mind was less difficult to develope. She was a woman of mean understanding, little information, and uncertain temper. When she was discontented, she fancied herself nervous. The business of her life was to get her daughters married: its solace was visiting and news.",
+      "modern": "Mr. Bennet was such a strange combination of sharp intelligence, sarcastic humor (sarcastic), quietness, and sudden mood changes that twenty-three years of marriage had not been enough for his wife to figure out his personality. Her mind was much easier to understand. She was a woman of low intelligence, little education, and an unpredictable temper. When she was unhappy, she imagined she had a nervous condition. Her main goal in life was to get her daughters married, and her only comfort was visiting people and hearing the latest news."
+    }
+  ],
+  "recap": "Mr. and Mrs. Bennet discuss the exciting news that a wealthy young bachelor named Mr. Bingley has rented the nearby estate of Netherfield Park. Mrs. Bennet is eager for her husband to visit Mr. Bingley immediately so their daughters have a chance to marry him. Mr. Bennet teases his wife and resists going, leading to a humorous banter about their family and Mrs. Bennet's sensitive nerves.",
+  "characters": [
+    {
+      "name": "Mr. Bennet",
+      "note": "A sarcastic, quick-witted, and teasing husband who enjoys poking fun at his wife's worries."
+    },
+    {
+      "name": "Mrs. Bennet",
+      "note": "Mr. Bennet's excitable wife whose main goal in life is to find husbands for their five daughters."
+    },
+    {
+      "name": "Mrs. Long",
+      "note": "A local neighbor who brings the initial news about Netherfield Park being rented."
+    },
+    {
+      "name": "Mr. Morris",
+      "note": "The owner of Netherfield Park who agreed to rent the estate to Mr. Bingley."
+    },
+    {
+      "name": "Mr. Bingley",
+      "note": "A wealthy young single man from the north of England who has rented Netherfield Park."
+    },
+    {
+      "name": "Sir William Lucas",
+      "note": "A local resident who, along with his wife, plans to visit Mr. Bingley for the sake of their daughters."
+    },
+    {
+      "name": "Lady Lucas",
+      "note": "Sir William's wife, who also intends to visit the new arrival despite usually avoiding newcomers."
+    },
+    {
+      "name": "Lizzy",
+      "note": "One of the Bennet daughters, singled out by her father as having more quickness than her sisters."
+    },
+    {
+      "name": "Jane",
+      "note": "One of the Bennet daughters, described by her mother as very handsome."
+    },
+    {
+      "name": "Lydia",
+      "note": "One of the Bennet daughters, described by her mother as good-humoured."
+    }
+  ],
+  "glossary": {
+    "netherfield park": "a large estate or country house newly rented by a wealthy bachelor in the neighborhood.",
+    "chaise and four": "a light, horse-drawn carriage pulled by four horses, used for fast or wealthy travel.",
+    "michaelmas": "a traditional christian festival and legal quarter day celebrated on september twenty-ninth.",
+    "establishment": "a secure and wealthy household or marriage settlement that provides financial stability.",
+    "over scrupulous": "being excessively or unnecessarily careful and hesitant about what is proper or correct.",
+    "parts": "natural abilities, intelligence, or talents belonging to a person.",
+    "caprice": "a sudden and unaccountable change of mood or behavior.",
+    "develope": "to uncover, reveal, or understand the true nature of someone's character."
+  },
+  "difficulty": "medium"
+}

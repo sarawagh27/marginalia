@@ -1,0 +1,210 @@
+{
+  "title": "Act I · Scene III. Room In Capulet’S House",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Lady Capulet and Nurse.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Nurse, where’s my daughter? Call her forth to me.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Now, by my maidenhead, at twelve year old,\nI bade her come. What, lamb! What ladybird!\nGod forbid! Where’s this girl? What, Juliet!",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Enter Juliet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p5",
+      "text": "How now, who calls?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Your mother.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Madam, I am here. What is your will?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "This is the matter. Nurse, give leave awhile,\nWe must talk in secret. Nurse, come back again,\nI have remember’d me, thou’s hear our counsel.\nThou knowest my daughter’s of a pretty age.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Faith, I can tell her age unto an hour.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "She’s not fourteen.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "I’ll lay fourteen of my teeth,\nAnd yet, to my teen be it spoken, I have but four,\nShe is not fourteen. How long is it now\nTo Lammas-tide?",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "A fortnight and odd days.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Even or odd, of all days in the year,\nCome Lammas Eve at night shall she be fourteen.\nSusan and she,—God rest all Christian souls!—\nWere of an age. Well, Susan is with God;\nShe was too good for me. But as I said,\nOn Lammas Eve at night shall she be fourteen;\nThat shall she, marry; I remember it well.\n’Tis since the earthquake now eleven years;\nAnd she was wean’d,—I never shall forget it—,\nOf all the days of the year, upon that day:\nFor I had then laid wormwood to my dug,\nSitting in the sun under the dovehouse wall;\nMy lord and you were then at Mantua:\nNay, I do bear a brain. But as I said,\nWhen it did taste the wormwood on the nipple\nOf my dug and felt it bitter, pretty fool,\nTo see it tetchy, and fall out with the dug!\nShake, quoth the dovehouse: ’twas no need, I trow,\nTo bid me trudge.\nAnd since that time it is eleven years;\nFor then she could stand alone; nay, by th’rood\nShe could have run and waddled all about;\nFor even the day before she broke her brow,\nAnd then my husband,—God be with his soul!\nA was a merry man,—took up the child:\n‘Yea,’ quoth he, ‘dost thou fall upon thy face?\nThou wilt fall backward when thou hast more wit;\nWilt thou not, Jule?’ and, by my holidame,\nThe pretty wretch left crying, and said ‘Ay’.\nTo see now how a jest shall come about.\nI warrant, and I should live a thousand years,\nI never should forget it. ‘Wilt thou not, Jule?’ quoth he;\nAnd, pretty fool, it stinted, and said ‘Ay.’",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Enough of this; I pray thee hold thy peace.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Yes, madam, yet I cannot choose but laugh,\nTo think it should leave crying, and say ‘Ay’;\nAnd yet I warrant it had upon it brow\nA bump as big as a young cockerel’s stone;\nA perilous knock, and it cried bitterly.\n‘Yea,’ quoth my husband, ‘fall’st upon thy face?\nThou wilt fall backward when thou comest to age;\nWilt thou not, Jule?’ it stinted, and said ‘Ay’.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "And stint thou too, I pray thee, Nurse, say I.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Peace, I have done. God mark thee to his grace\nThou wast the prettiest babe that e’er I nurs’d:\nAnd I might live to see thee married once, I have my wish.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Marry, that marry is the very theme\nI came to talk of. Tell me, daughter Juliet,\nHow stands your disposition to be married?",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "It is an honour that I dream not of.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "An honour! Were not I thine only nurse,\nI would say thou hadst suck’d wisdom from thy teat.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Well, think of marriage now: younger than you,\nHere in Verona, ladies of esteem,\nAre made already mothers. By my count\nI was your mother much upon these years\nThat you are now a maid. Thus, then, in brief;\nThe valiant Paris seeks you for his love.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "A man, young lady! Lady, such a man\nAs all the world—why he’s a man of wax.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Verona’s summer hath not such a flower.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Nay, he’s a flower, in faith a very flower.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "What say you, can you love the gentleman?\nThis night you shall behold him at our feast;\nRead o’er the volume of young Paris’ face,\nAnd find delight writ there with beauty’s pen.\nExamine every married lineament,\nAnd see how one another lends content;\nAnd what obscur’d in this fair volume lies,\nFind written in the margent of his eyes.\nThis precious book of love, this unbound lover,\nTo beautify him, only lacks a cover:\nThe fish lives in the sea; and ’tis much pride\nFor fair without the fair within to hide.\nThat book in many’s eyes doth share the glory,\nThat in gold clasps locks in the golden story;\nSo shall you share all that he doth possess,\nBy having him, making yourself no less.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "No less, nay bigger. Women grow by men.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "Speak briefly, can you like of Paris’ love?",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "I’ll look to like, if looking liking move:\nBut no more deep will I endart mine eye\nThan your consent gives strength to make it fly.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "Enter a Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p30",
+      "text": "Madam, the guests are come, supper served up, you called, my young lady\nasked for, the Nurse cursed in the pantry, and everything in extremity.\nI must hence to wait, I beseech you follow straight.",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "We follow thee.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Exit Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p33",
+      "text": "Juliet, the County stays.",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "Go, girl, seek happy nights to happy days.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

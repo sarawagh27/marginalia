@@ -1,0 +1,131 @@
+{
+  "title": "Act V · Scene I. Mantua. A Street",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Romeo.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "If I may trust the flattering eye of sleep,\nMy dreams presage some joyful news at hand.\nMy bosom’s lord sits lightly in his throne;\nAnd all this day an unaccustom’d spirit\nLifts me above the ground with cheerful thoughts.\nI dreamt my lady came and found me dead,—\nStrange dream, that gives a dead man leave to think!—\nAnd breath’d such life with kisses in my lips,\nThat I reviv’d, and was an emperor.\nAh me, how sweet is love itself possess’d,\nWhen but love’s shadows are so rich in joy.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Enter Balthasar.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "News from Verona! How now, Balthasar?\nDost thou not bring me letters from the Friar?\nHow doth my lady? Is my father well?\nHow fares my Juliet? That I ask again;\nFor nothing can be ill if she be well.",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Then she is well, and nothing can be ill.\nHer body sleeps in Capel’s monument,\nAnd her immortal part with angels lives.\nI saw her laid low in her kindred’s vault,\nAnd presently took post to tell it you.\nO pardon me for bringing these ill news,\nSince you did leave it for my office, sir.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Is it even so? Then I defy you, stars!\nThou know’st my lodging. Get me ink and paper,\nAnd hire post-horses. I will hence tonight.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "I do beseech you sir, have patience.\nYour looks are pale and wild, and do import\nSome misadventure.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Tush, thou art deceiv’d.\nLeave me, and do the thing I bid thee do.\nHast thou no letters to me from the Friar?",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "No, my good lord.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "No matter. Get thee gone,\nAnd hire those horses. I’ll be with thee straight.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Exit Balthasar.",
+      "kind": "stage"
+    },
+    {
+      "id": "p12",
+      "text": "Well, Juliet, I will lie with thee tonight.\nLet’s see for means. O mischief thou art swift\nTo enter in the thoughts of desperate men.\nI do remember an apothecary,—\nAnd hereabouts he dwells,—which late I noted\nIn tatter’d weeds, with overwhelming brows,\nCulling of simples, meagre were his looks,\nSharp misery had worn him to the bones;\nAnd in his needy shop a tortoise hung,\nAn alligator stuff’d, and other skins\nOf ill-shaped fishes; and about his shelves\nA beggarly account of empty boxes,\nGreen earthen pots, bladders, and musty seeds,\nRemnants of packthread, and old cakes of roses\nWere thinly scatter’d, to make up a show.\nNoting this penury, to myself I said,\nAnd if a man did need a poison now,\nWhose sale is present death in Mantua,\nHere lives a caitiff wretch would sell it him.\nO, this same thought did but forerun my need,\nAnd this same needy man must sell it me.\nAs I remember, this should be the house.\nBeing holiday, the beggar’s shop is shut.\nWhat, ho! Apothecary!",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Enter Apothecary.",
+      "kind": "stage"
+    },
+    {
+      "id": "p14",
+      "text": "Who calls so loud?",
+      "speaker": "Apothecary",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Come hither, man. I see that thou art poor.\nHold, there is forty ducats. Let me have\nA dram of poison, such soon-speeding gear\nAs will disperse itself through all the veins,\nThat the life-weary taker may fall dead,\nAnd that the trunk may be discharg’d of breath\nAs violently as hasty powder fir’d\nDoth hurry from the fatal cannon’s womb.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Such mortal drugs I have, but Mantua’s law\nIs death to any he that utters them.",
+      "speaker": "Apothecary",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Art thou so bare and full of wretchedness,\nAnd fear’st to die? Famine is in thy cheeks,\nNeed and oppression starveth in thine eyes,\nContempt and beggary hangs upon thy back.\nThe world is not thy friend, nor the world’s law;\nThe world affords no law to make thee rich;\nThen be not poor, but break it and take this.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "My poverty, but not my will consents.",
+      "speaker": "Apothecary",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "I pay thy poverty, and not thy will.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Put this in any liquid thing you will\nAnd drink it off; and, if you had the strength\nOf twenty men, it would despatch you straight.",
+      "speaker": "Apothecary",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "There is thy gold, worse poison to men’s souls,\nDoing more murder in this loathsome world\nThan these poor compounds that thou mayst not sell.\nI sell thee poison, thou hast sold me none.\nFarewell, buy food, and get thyself in flesh.\nCome, cordial and not poison, go with me\nTo Juliet’s grave, for there must I use thee.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

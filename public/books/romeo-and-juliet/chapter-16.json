@@ -1,0 +1,64 @@
+{
+  "title": "Act III · Scene IV. A Room In Capulet’S House",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Capulet, Lady Capulet and Paris.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Things have fallen out, sir, so unluckily\nThat we have had no time to move our daughter.\nLook you, she lov’d her kinsman Tybalt dearly,\nAnd so did I. Well, we were born to die.\n’Tis very late; she’ll not come down tonight.\nI promise you, but for your company,\nI would have been abed an hour ago.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "These times of woe afford no tune to woo.\nMadam, good night. Commend me to your daughter.",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "I will, and know her mind early tomorrow;\nTonight she’s mew’d up to her heaviness.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Sir Paris, I will make a desperate tender\nOf my child’s love. I think she will be rul’d\nIn all respects by me; nay more, I doubt it not.\nWife, go you to her ere you go to bed,\nAcquaint her here of my son Paris’ love,\nAnd bid her, mark you me, on Wednesday next,\nBut, soft, what day is this?",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Monday, my lord.",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Monday! Ha, ha! Well, Wednesday is too soon,\nA Thursday let it be; a Thursday, tell her,\nShe shall be married to this noble earl.\nWill you be ready? Do you like this haste?\nWe’ll keep no great ado,—a friend or two,\nFor, hark you, Tybalt being slain so late,\nIt may be thought we held him carelessly,\nBeing our kinsman, if we revel much.\nTherefore we’ll have some half a dozen friends,\nAnd there an end. But what say you to Thursday?",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "My lord, I would that Thursday were tomorrow.",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Well, get you gone. A Thursday be it then.\nGo you to Juliet ere you go to bed,\nPrepare her, wife, against this wedding day.\nFarewell, my lord.—Light to my chamber, ho!\nAfore me, it is so very very late that we\nMay call it early by and by. Good night.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}
