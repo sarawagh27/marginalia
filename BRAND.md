@@ -16,9 +16,9 @@ Marginalia is built to feel like a quiet, well-set edition rather than a SaaS da
 
 ## 3. Surface Tokens (`tokens.json` & `src/index.css`)
 - **Paper (default)**: canvas `#f8f5ef`, surface `#fcfaf6`, raised `#efe9de`, ink `#1e1a15`, accent `#8a3b2a`.
-- **Sepia**: aged folio canvas `#f1e6ce`, surface `#f8efdb`, ink `#352919`, accent `#844218`.
-- **Dark**: warm lamp-lit charcoal `#161513`, surface `#1f1d1a`, ink `#efe9de`, desaturated terracotta `#e0a074`.
-- **Midnight**: deep slate `#0b0d12`, surface `#13161f`, ink `#e8ecf4`, cool slate accent `#7cb2e8`.
+- **Sepia**: aged folio canvas `#f3ebd9`, surface `#faf4e8`, ink `#2c2218`, accent `#944424`.
+- **Dark**: warm lamp-lit charcoal `#171614`, surface `#211f1c`, ink `#ebe5da`, desaturated terracotta `#d99b6c`.
+- **Midnight**: deep slate `#0c0e14`, surface `#141822`, ink `#e7ebf3`, cool slate accent `#95b5d8`.
 - Browser `<meta name="theme-color">` updates dynamically on theme change in `src/App.tsx`.
 
 ## 4. Voice & Microcopy

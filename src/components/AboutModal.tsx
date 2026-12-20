@@ -64,8 +64,9 @@ export default function AboutModal({ open, onClose }: Props) {
               Princeton WordNet 3.1
             </a>{' '}
             (WordNet License), with optional online lookup via Free Dictionary API when you request
-            more senses. Your reading progress, imported books, highlights, and saved words never leave
-            this device unless you export a JSON backup.
+            more senses. Your reading progress, imported books, highlights, and saved words stay
+            local to this device by default—or sync privately across your devices if you choose to
+            sign in.
           </p>
         </section>
 

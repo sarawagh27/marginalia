@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/react'
 import { onAuthStateChanged, type User } from 'firebase/auth'
 import { ArrowLeft, Bookmark, Search, SlidersHorizontal, User as UserIcon } from 'lucide-react'
@@ -91,9 +92,9 @@ type View = 'read' | 'saved' | 'search'
 
 const THEME_BAR_COLORS: Record<Settings['theme'], string> = {
   light: '#f8f5ef',
-  sepia: '#f1e6ce',
-  dark: '#161513',
-  midnight: '#0b0d12',
+  sepia: '#f3ebd9',
+  dark: '#171614',
+  midnight: '#0c0e14',
 }
 
 export default function App() {
@@ -851,6 +852,7 @@ export default function App() {
           />
         )}
       </div>
+      {!isLocalHost && <Analytics route={speedInsightsRoute} path={speedInsightsRoute} />}
       <SpeedInsights route={isLocalHost ? null : speedInsightsRoute} />
     </div>
   )

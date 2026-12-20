@@ -26,9 +26,9 @@ type SettingsTab = 'display' | 'aids'
 
 const THEMES: { id: Theme; label: string; bg: string; ink: string; accent: string }[] = [
   { id: 'light', label: 'Paper', bg: '#f8f5ef', ink: '#1e1a15', accent: '#8a3b2a' },
-  { id: 'sepia', label: 'Sepia', bg: '#f1e6ce', ink: '#352919', accent: '#844218' },
-  { id: 'dark', label: 'Dark', bg: '#161513', ink: '#efe9de', accent: '#e0a074' },
-  { id: 'midnight', label: 'Midnight', bg: '#0b0d12', ink: '#e8ecf4', accent: '#7cb2e8' },
+  { id: 'sepia', label: 'Sepia', bg: '#f3ebd9', ink: '#2c2218', accent: '#944424' },
+  { id: 'dark', label: 'Dark', bg: '#171614', ink: '#ebe5da', accent: '#d99b6c' },
+  { id: 'midnight', label: 'Midnight', bg: '#0c0e14', ink: '#e7ebf3', accent: '#95b5d8' },
 ]
 
 const FONTS: { id: FontFamily; label: string; faceName: string; sampleFont: string }[] = [

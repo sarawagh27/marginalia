@@ -24,9 +24,9 @@ interface Props {
 
 const THEMES: { id: Theme; label: string; note: string; bg: string; ink: string; accent: string }[] = [
   { id: 'light', label: 'Paper', note: 'Warm daylight', bg: '#f8f5ef', ink: '#1e1a15', accent: '#8a3b2a' },
-  { id: 'sepia', label: 'Sepia', note: 'Aged folio', bg: '#f1e6ce', ink: '#352919', accent: '#844218' },
-  { id: 'dark', label: 'Dark', note: 'Evening lamp', bg: '#161513', ink: '#efe9de', accent: '#e0a074' },
-  { id: 'midnight', label: 'Midnight', note: 'Deep night', bg: '#0b0d12', ink: '#e8ecf4', accent: '#7cb2e8' },
+  { id: 'sepia', label: 'Sepia', note: 'Warm parchment', bg: '#f3ebd9', ink: '#2c2218', accent: '#944424' },
+  { id: 'dark', label: 'Dark', note: 'Evening lamp', bg: '#171614', ink: '#ebe5da', accent: '#d99b6c' },
+  { id: 'midnight', label: 'Midnight', note: 'Moonlit slate', bg: '#0c0e14', ink: '#e7ebf3', accent: '#95b5d8' },
 ]
 
 const FONTS: { id: FontFamily; label: string; faceName: string; stack: string; note: string }[] = [
@@ -76,7 +76,7 @@ const GENRE_CARDS: { genre: string; subtitle: string }[] = [
   { genre: 'Gothic Sci-Fi', subtitle: 'Ambition, creation, haunting solitude' },
   { genre: 'Detective Fiction', subtitle: 'Fast mysteries, deduction, Baker Street' },
   { genre: 'Fantasy', subtitle: 'Wordplay, riddles, surreal wonder' },
-  { genre: 'American Classic', subtitle: 'Jazz Age glamour, longing, West Egg' },
+  { genre: 'American Classic', subtitle: 'Jazz Age longing, independence, classic prose' },
   { genre: 'Tragedy · Play', subtitle: 'Early Modern verse, dialogue, dramatic scenes' },
 ]
 
@@ -142,7 +142,7 @@ export default function OnboardingView({
     window.speechSynthesis.speak(utter)
   }
 
-  const progressPct = ((step + 1) / 4) * 100
+  const STEP_LABELS = ['Mood', 'Paper', 'Voice', 'Ready']
 
   return (
     <div className="flex min-h-[100svh] flex-col bg-bg text-ink">
@@ -153,15 +153,30 @@ export default function OnboardingView({
             <span className="font-editorial text-lg font-medium">Marginalia</span>
           </div>
 
-          <div className="hidden items-center gap-3 sm:flex">
-            <span className="text-xs tabular-nums text-muted">Step {step + 1} of 4</span>
-            <div className="h-1.5 w-28 overflow-hidden rounded-full bg-raised">
-              <div
-                className="h-full w-full origin-left bg-accent transition-transform duration-200"
-                style={{ transform: `scaleX(${progressPct / 100})` }}
-              />
-            </div>
-          </div>
+          <nav aria-label="Setup steps" className="hidden items-center gap-1.5 sm:flex">
+            {STEP_LABELS.map((label, idx) => {
+              const current = idx === step
+              const done = idx < step
+              return (
+                <button
+                  key={label}
+                  type="button"
+                  onClick={() => setStep(idx)}
+                  aria-current={current ? 'step' : undefined}
+                  className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs transition-colors ${
+                    current
+                      ? 'bg-raised font-medium text-ink'
+                      : done
+                        ? 'text-accent hover:bg-raised/60'
+                        : 'text-muted hover:bg-raised/60 hover:text-ink'
+                  }`}
+                >
+                  <span className="tabular-nums opacity-70">{idx + 1}.</span>
+                  <span>{label}</span>
+                </button>
+              )
+            })}
+          </nav>
 
           <button
             type="button"
@@ -238,134 +253,174 @@ export default function OnboardingView({
         )}
 
         {step === 1 && (
-          <section aria-labelledby="ob-step-2" className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:items-center">
-            <div className="space-y-6">
-              <div>
-                <h1 id="ob-step-2" className="font-editorial text-3xl font-medium sm:text-4xl">
-                  Choose your paper and typeface
-                </h1>
-                <p className="mt-2 text-sm text-muted">
-                  The entire room shifts live as you pick. You can fine-tune this anytime under Aa.
-                </p>
-              </div>
-
-              <div>
-                <span className="mb-2 block text-xs font-medium text-muted">Paper theme</span>
-                <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
-                  {THEMES.map((t) => {
-                    const active = settings.theme === t.id
-                    return (
-                      <button
-                        key={t.id}
-                        type="button"
-                        aria-pressed={active}
-                        onClick={() => onChangeSettings({ ...settings, theme: t.id })}
-                        className={`flex flex-col items-start gap-2 rounded-xl border p-3 text-left transition-colors ${
-                          active
-                            ? 'border-accent bg-raised'
-                            : 'border-line bg-card hover:border-accent/60'
-                        }`}
-                      >
-                        <span
-                          className="flex h-7 w-11 items-center justify-center rounded-md border border-line font-editorial text-xs font-medium"
-                          style={{ background: t.bg, color: t.ink }}
-                          aria-hidden="true"
-                        >
-                          Aa
-                        </span>
-                        <span>
-                          <span className="block text-xs font-medium text-ink">{t.label}</span>
-                          <span className="block text-[11px] text-muted">{t.note}</span>
-                        </span>
-                      </button>
-                    )
-                  })}
-                </div>
-              </div>
-
-              <div>
-                <span className="mb-2 block text-xs font-medium text-muted">Typeface</span>
-                <div className="grid grid-cols-3 gap-2.5">
-                  {FONTS.map((f) => {
-                    const active = settings.fontFamily === f.id
-                    return (
-                      <button
-                        key={f.id}
-                        type="button"
-                        aria-pressed={active}
-                        onClick={() => onChangeSettings({ ...settings, fontFamily: f.id })}
-                        className={`rounded-xl border p-3 text-left transition-colors ${
-                          active
-                            ? 'border-accent bg-accent text-bg'
-                            : 'border-line bg-card text-ink hover:bg-raised'
-                        }`}
-                      >
-                        <span
-                          className="block text-xl font-medium leading-tight"
-                          style={{ fontFamily: f.stack }}
-                        >
-                          Aa
-                        </span>
-                        <span className="mt-1 block text-xs font-medium">{f.label}</span>
-                        <span
-                          className={`block text-[11px] ${active ? 'opacity-85' : 'text-muted'}`}
-                        >
-                          {f.faceName}
-                        </span>
-                      </button>
-                    )
-                  })}
-                </div>
-              </div>
-
-              <div>
-                <span className="mb-2 block text-xs font-medium text-muted">Text size</span>
-                <div className="grid grid-cols-4 overflow-hidden rounded-xl border border-line bg-card">
-                  {SIZES.map((sz) => {
-                    const active = settings.fontSize === sz
-                    return (
-                      <button
-                        key={sz}
-                        type="button"
-                        aria-pressed={active}
-                        onClick={() => onChangeSettings({ ...settings, fontSize: sz })}
-                        className={`py-2 text-xs font-medium tabular-nums transition-colors ${
-                          active ? 'bg-accent text-bg' : 'text-ink hover:bg-raised'
-                        }`}
-                      >
-                        {sz}px
-                      </button>
-                    )
-                  })}
-                </div>
-              </div>
+          <section aria-labelledby="ob-step-2" className="space-y-6">
+            <div className="max-w-2xl">
+              <p className="text-xs font-medium text-accent">Step 2 of 4 · Appearance</p>
+              <h1 id="ob-step-2" className="font-editorial mt-1.5 text-3xl font-medium sm:text-4xl">
+                Choose your paper and typeface
+              </h1>
+              <p className="mt-2 text-sm text-muted">
+                The entire room shifts live as you pick. Fine-tune anytime under Aa.
+              </p>
             </div>
 
-            <div className="rounded-2xl border border-line bg-card p-6 shadow-sm sm:p-8">
-              <div className="mb-4 flex items-center justify-between gap-2 border-b border-line pb-3 text-xs text-muted">
-                <span>{specimenBook ? specimenBook.title : 'Pride and Prejudice'}</span>
-                <span className="tabular-nums">
-                  {activeTheme.label}, {activeFont.faceName}, {settings.fontSize}px
-                </span>
+            <div className="grid gap-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:items-start">
+              <div className="space-y-5">
+                <div>
+                  <span className="mb-2 block text-xs font-medium text-muted">Paper theme</span>
+                  <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+                    {THEMES.map((t) => {
+                      const active = settings.theme === t.id
+                      return (
+                        <button
+                          key={t.id}
+                          type="button"
+                          aria-pressed={active}
+                          onClick={() => onChangeSettings({ ...settings, theme: t.id })}
+                          className={`flex flex-col items-start gap-2 rounded-xl border p-3 text-left transition-colors ${
+                            active
+                              ? 'border-accent bg-raised ring-1 ring-accent/25'
+                              : 'border-line bg-card hover:border-accent/50 hover:bg-raised/50'
+                          }`}
+                        >
+                          <span
+                            className="flex h-7 w-11 items-center justify-center rounded-md border border-line font-editorial text-xs font-medium"
+                            style={{ background: t.bg, color: t.ink }}
+                            aria-hidden="true"
+                          >
+                            Aa
+                          </span>
+                          <span>
+                            <span className="block text-xs font-medium text-ink">{t.label}</span>
+                            <span className="block text-[11px] text-muted">{t.note}</span>
+                          </span>
+                        </button>
+                      )
+                    })}
+                  </div>
+                </div>
+
+                <div>
+                  <span className="mb-2 block text-xs font-medium text-muted">Typeface</span>
+                  <div className="grid grid-cols-3 gap-2.5">
+                    {FONTS.map((f) => {
+                      const active = settings.fontFamily === f.id
+                      return (
+                        <button
+                          key={f.id}
+                          type="button"
+                          aria-pressed={active}
+                          onClick={() => onChangeSettings({ ...settings, fontFamily: f.id })}
+                          className={`rounded-xl border p-3 text-left transition-colors ${
+                            active
+                              ? 'border-accent bg-raised ring-1 ring-accent/25'
+                              : 'border-line bg-card hover:border-accent/50 hover:bg-raised/50'
+                          }`}
+                        >
+                          <span
+                            className={`block text-xl font-medium leading-tight ${
+                              active ? 'text-accent' : 'text-ink'
+                            }`}
+                            style={{ fontFamily: f.stack }}
+                          >
+                            Aa
+                          </span>
+                          <span className="mt-1.5 block text-xs font-medium text-ink">
+                            {f.label}
+                          </span>
+                          <span className="block text-[11px] text-muted">{f.faceName}</span>
+                        </button>
+                      )
+                    })}
+                  </div>
+                </div>
+
+                <div>
+                  <div className="mb-2 flex items-center justify-between text-xs">
+                    <span className="font-medium text-muted">Text size</span>
+                    <span className="tabular-nums text-muted">{settings.fontSize}px</span>
+                  </div>
+                  <div className="grid grid-cols-4 gap-1 rounded-xl border border-line bg-card p-1">
+                    {SIZES.map((sz) => {
+                      const active = settings.fontSize === sz
+                      return (
+                        <button
+                          key={sz}
+                          type="button"
+                          aria-pressed={active}
+                          onClick={() => onChangeSettings({ ...settings, fontSize: sz })}
+                          className={`rounded-lg py-2 text-xs font-medium tabular-nums transition-colors ${
+                            active
+                              ? 'bg-accent text-bg'
+                              : 'text-muted hover:bg-raised hover:text-ink'
+                          }`}
+                        >
+                          {sz}px
+                        </button>
+                      )
+                    })}
+                  </div>
+                </div>
               </div>
-              <p
-                className="leading-relaxed text-ink"
-                style={{
-                  fontFamily: activeFont.stack,
-                  fontSize: `${settings.fontSize}px`,
-                }}
-              >
-                <span className="font-editorial float-left mr-2 text-[2.3em] font-medium leading-[0.84] text-accent">
-                  {(specimenBook?.openingLine ?? 'It is a truth')[0]}
-                </span>
-                {(
-                  specimenBook?.openingLine ??
-                  'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.'
-                ).slice(1)}
-              </p>
-              <p className="mt-5 text-xs text-muted">
-                Tap any word while reading for instant offline definitions and plain-English help.
-              </p>
+
+              <div className="rounded-2xl border border-line bg-card p-6 shadow-sm sm:p-7">
+                <div className="mb-4 flex items-center justify-between gap-2 border-b border-line pb-3 text-xs text-muted">
+                  <span className="font-medium text-ink">
+                    {specimenBook ? specimenBook.title : 'Pride and Prejudice'}
+                  </span>
+                  <span className="tabular-nums">
+                    {activeTheme.label} · {activeFont.faceName} · {settings.fontSize}px
+                  </span>
+                </div>
+
+                <p
+                  className="leading-[1.7] text-ink"
+                  style={{
+                    fontFamily: activeFont.stack,
+                    fontSize: `${settings.fontSize}px`,
+                  }}
+                >
+                  {(() => {
+                    const words = (
+                      specimenBook?.openingLine ??
+                      'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.'
+                    ).split(' ')
+                    const matchIdx = words.findIndex((w) =>
+                      [
+                        'vulnerable',
+                        'acknowledged',
+                        'despondency',
+                        'capricious',
+                        'possession',
+                        'possible',
+                      ].includes(
+                        w.replace(/[^a-z]/gi, '').toLowerCase(),
+                      ),
+                    )
+                    const sampleIdx = matchIdx >= 0 ? matchIdx : Math.min(5, words.length - 1)
+                    return words.map((word, idx) => (
+                      <span key={`${idx}-${word}`}>
+                        {idx === sampleIdx ? (
+                          <span className="rounded bg-accent/15 px-1 underline decoration-accent/60 decoration-dotted underline-offset-4">
+                            {word}
+                          </span>
+                        ) : (
+                          word
+                        )}
+                        {idx < words.length - 1 ? ' ' : ''}
+                      </span>
+                    ))
+                  })()}
+                </p>
+
+                <div className="mt-5 border-l-2 border-accent/30 pl-3.5 text-xs">
+                  <span className="font-medium text-accent">In the margin</span>
+                  <p className="mt-0.5 leading-relaxed text-muted">
+                    Tap any highlighted or unfamiliar word for instant offline definitions and
+                    plain-English notes right beside the page.
+                  </p>
+                </div>
+              </div>
             </div>
           </section>
         )}
@@ -529,9 +584,10 @@ export default function OnboardingView({
                     <button
                       type="button"
                       onClick={() => onStartBook(b.id)}
+                      aria-label={`Start ${b.title}`}
                       className="mt-4 inline-flex w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-accent px-4 py-2.5 text-xs font-medium text-bg transition-opacity hover:opacity-90"
                     >
-                      Start {b.title}
+                      Start reading
                       <ArrowRight size={14} strokeWidth={1.6} aria-hidden="true" />
                     </button>
                   </div>

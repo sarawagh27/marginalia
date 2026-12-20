@@ -5,36 +5,40 @@
 <h1 align="center">Marginalia</h1>
 
 <p align="center">
-  Read classic literature with margin glossaries, plain-English notes, neural studio narration, and cross-device cloud sync.<br/>
-  <strong><a href="https://marginalia-nine-xi.vercel.app">Open Marginalia</a></strong> · <a href="#screenshots">Screenshots</a> · <a href="#included-library">Library</a> · <a href="#run-locally">Run locally</a>
+  <em>Classic literature, with quiet help in the margins.</em><br/>
+  Instant offline definitions, plain-English margin notes, studio neural narration, and optional cross-device sync.
+</p>
+
+<p align="center">
+  <strong><a href="https://read-marginalia.vercel.app">Open Marginalia</a></strong>
+  &nbsp;·&nbsp;
+  <a href="#reading-experience">Reading Experience</a>
+  &nbsp;·&nbsp;
+  <a href="#included-library">Library</a>
+  &nbsp;·&nbsp;
+  <a href="#architecture">Architecture</a>
+  &nbsp;·&nbsp;
+  <a href="#run-locally">Run Locally</a>
 </p>
 
 ---
 
-## Screenshots
+Marginalia is a local-first reading room for timeless public-domain literature. Open any book immediately with zero sign-up required—or sign in to sync your shelf, highlights, flashcards, and imported books across devices.
 
-| Desktop Reading Room (Margin Notes) | Reading Studio & Presets |
-| :---: | :---: |
-| <img src="docs/screenshots/desktop.png" alt="Desktop side-by-side modern English reader" width="460" /> | <img src="docs/screenshots/settings.png" alt="Non-blocking Reading Studio popover" width="460" /> |
+## Reading Experience
 
-| Mobile Library (Paper) | Mobile Reader (Dark) | Cloud Account (Midnight) |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/home.png" alt="Mobile library shelf" width="240" /> | <img src="docs/screenshots/reader-dark.png" alt="Mobile reader in dark theme" width="240" /> | <img src="docs/screenshots/auth-midnight.png" alt="Cloud sync account dialog in midnight theme" width="340" /> |
-
----
-
-## Features
-
-- **Editorial Reading Room**: Four calibrated rooms (**Paper**, **Sepia**, **Dark**, **Midnight**), `Newsreader` serif / `Instrument Sans` / `Atkinson Hyperlegible` typefaces, narrow–wide measure controls, drop caps, reading ruler, and Focus Mode.
-- **Tap-a-Word & Margin Help**: Instant meanings layered from per-chapter glossaries, the bundled **Princeton WordNet 3.1** offline dictionary (`~76,500` words), and live dictionary lookup when online.
-- **Plain-English Notes & Chapter Guides**: Toggle paragraph translations off, on tap, or side-by-side in the margin, paired with *"Before you read"* recaps and spoiler-safe character lists.
-- **Studio Neural Read Aloud**: Offline `kokoro-js` WebAssembly neural speech inside a dedicated Web Worker plus browser speech fallback, with pace control and paragraph tracking.
-- **Vocabulary Flashcards, Highlights & PDF Import**: Save words in context for Leitner spaced-repetition review, highlight passages in four ink tints, export PNG quote cards, and import `.pdf` or `.txt` books client-side.
-- **Offline PWA & Cloud Sync**: Works offline once cached; optional **Firebase Auth** (Google & Email) and **Cloud Firestore** sync progress, vocabulary, notes, and imported books across devices.
+- **Calibrated Reading Studio** — Four paper and night rooms (**Paper**, **Sepia**, **Dark**, **Midnight**), self-hosted **Newsreader**, **Instrument Sans**, and **Atkinson Hyperlegible** typefaces, adjustable measure (`60ch–72ch`), drop caps, reading ruler, Focus Mode, and keyboard navigation (`j`/`k`, `t`, `m`, `/`, `Esc`).
+- **Layered Margin Help** — Tap any word for instant meanings drawn from per-chapter literary glossaries, the bundled **Princeton WordNet 3.1** offline lexicon (`42,120` headwords), and live dictionary lookup when online.
+- **Plain-English Notes & Chapter Guides** — Toggle paragraph paraphrases off, on tap, or side-by-side in the margin alongside *"Before you read"* recaps and spoiler-safe character lists.
+- **Studio Neural Read Aloud** — Client-side `kokoro-js` WebAssembly neural narration running in a dedicated Web Worker (with browser speech fallback), pace control, and active paragraph tracking.
+- **Study, Collect & Import** — Highlight passages in four ink tints, save words in context for Leitner spaced-repetition flashcards, export PNG quote cards, search across an entire book, and import your own `.pdf` or `.txt` editions client-side.
+- **Offline PWA & Optional Cloud Sync** — Installable Progressive Web App with offline book caching and JSON backup/restore; optional **Firebase Auth** (Google & Email) and **Cloud Firestore** keep progress, notes, vocabulary, and imported books in step across devices.
 
 ---
 
 ## Included Library
+
+Ten curated public-domain classics (~751,000 words total), plus client-side `.pdf` and `.txt` import for personal reading:
 
 | # | Title | Author | Year | Genre | Length | Guided Chapters |
 | ---: | --- | --- | ---: | --- | --- | --- |
@@ -51,13 +55,39 @@
 
 ---
 
+## Architecture
+
+| Layer | Implementation |
+| --- | --- |
+| **Interface & Typography** | React 19, TypeScript, Vite 8, Tailwind CSS v4, Lucide icons, self-hosted `@fontsource` fonts |
+| **Offline & Audio** | `vite-plugin-pwa` (Workbox), `kokoro-js` in a dedicated Web Worker (ONNX WASM cached on demand), `pdfjs-dist` |
+| **Cloud & Telemetry** | Firebase Auth + Cloud Firestore (per-user security rules), Vercel Analytics & Speed Insights |
+| **Quality & Testing** | `oxlint`, Vitest (`jsdom`), Playwright end-to-end smoke suite |
+
+```text
+├── public/
+│   ├── books/             # Curated catalog (index.json + per-chapter JSONs)
+│   ├── brand/             # Light, dark, and monochrome SVG marks
+│   ├── dictionary.json    # Bundled WordNet 3.1 offline lexicon (42,120 headwords)
+│   └── og-card.png        # 1200×630 Open Graph bookplate
+├── scripts/               # Optional Python pipeline to ingest & verify public-domain texts
+├── src/
+│   ├── components/        # Library, Reader, MarginNotesRail, ReadAloudBar, WordSheet, Modals
+│   └── lib/               # Book loader, dictionary, Kokoro TTS, PDF import, Leitner vocab, cloud sync
+├── tests/                 # Playwright E2E smoke suite (e2e_smoke.py)
+├── BRAND.md               # Editorial brand, typography, and microcopy guidelines
+└── tokens.json            # Design tokens synced with src/index.css
+```
+
+---
+
 ## Run Locally
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173
-npm run lint       # oxlint
-npm test           # Vitest unit suite
+npm run dev        # Start local dev server at http://localhost:5173
+npm run lint       # Run oxlint across the codebase
+npm test           # Run Vitest unit suite
 npm run build      # TypeScript check + production PWA build
 ```
 
@@ -65,7 +95,8 @@ npm run build      # TypeScript check + production PWA build
 
 ```bash
 pip install playwright && playwright install chromium
-npm run build && npx vite preview --port 4173 &
+npm run build
+npx vite preview --port 4173 --strictPort
 python tests/e2e_smoke.py
 ```
 
@@ -83,6 +114,6 @@ python scripts/check_book.py --id pride-and-prejudice
 
 ## Brand & Licences
 
-- **Design Tokens & Brand Assets**: [tokens.json](tokens.json), [BRAND.md](BRAND.md), and SVG marks in [`public/brand/`](public/brand/).
+- **Brand & Design Tokens**: [BRAND.md](BRAND.md), [tokens.json](tokens.json), and vector marks in [`public/brand/`](public/brand/).
 - **WordNet 3.1**: Princeton WordNet is copyright 2006 by Princeton University and licensed for free use, modification, and distribution without fee, provided attribution is kept.
 - **Texts**: All bundled books are public-domain editions sourced via Project Gutenberg.
