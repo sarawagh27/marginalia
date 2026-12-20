@@ -71,6 +71,7 @@ import AboutModal from './components/AboutModal'
 import AuthModal, { type SyncStatus } from './components/AuthModal'
 import BrandMark from './components/BrandMark'
 import ImportBookModal from './components/ImportBookModal'
+import IntroView from './components/IntroView'
 import Library from './components/Library'
 import { LibraryLoadError, LibrarySkeleton } from './components/LibrarySkeleton'
 import MyStuffView from './components/MyStuffView'
@@ -90,6 +91,11 @@ interface Open {
 
 type View = 'read' | 'saved' | 'search'
 
+function isAboutPath(): boolean {
+  if (typeof window === 'undefined') return false
+  return window.location.pathname.replace(/\/+$/, '') === '/about'
+}
+
 const THEME_BAR_COLORS: Record<Settings['theme'], string> = {
   light: '#f8f5ef',
   sepia: '#f3ebd9',
@@ -106,6 +112,7 @@ export default function App() {
   const [showSettings, setShowSettings] = useState(false)
   const [showImport, setShowImport] = useState(false)
   const [showAbout, setShowAbout] = useState(false)
+  const [showIntro, setShowIntro] = useState<boolean>(isAboutPath)
   const [showAuth, setShowAuth] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [open, setOpen] = useState<Open | null>(null)
@@ -589,22 +596,55 @@ export default function App() {
     }
   }, [])
 
+  useEffect(() => {
+    const onPopState = () => setShowIntro(isAboutPath())
+    window.addEventListener('popstate', onPopState)
+    return () => window.removeEventListener('popstate', onPopState)
+  }, [])
+
+  const openIntro = useCallback(() => {
+    if (typeof window !== 'undefined' && !isAboutPath()) {
+      window.history.pushState({}, '', '/about')
+    }
+    setShowIntro(true)
+    window.scrollTo(0, 0)
+  }, [])
+
+  const closeIntro = useCallback((openBookId?: string) => {
+    if (typeof window !== 'undefined' && isAboutPath()) {
+      window.history.pushState({}, '', '/')
+    }
+    setShowIntro(false)
+    saveOnboarded(true)
+    setShowOnboarding(false)
+    if (openBookId) {
+      const p = loadProgress(openBookId)
+      nonce.current += 1
+      setOpen({ bookId: openBookId, chapter: p?.chapter ?? 0, scroll: p?.scroll ?? 0, nonce: nonce.current })
+    } else {
+      window.scrollTo(0, 0)
+    }
+  }, [])
+
   const headerButton =
     'inline-flex items-center gap-1.5 rounded-xl border border-line bg-card px-2.5 py-1.5 text-xs font-medium text-ink transition-colors hover:bg-raised sm:px-3'
-  const onboardingActive = showOnboarding && books !== null && book === null && view === 'read'
-  const hideHeader = onboardingActive || (settings.focusMode && view === 'read' && book !== null)
+  const introActive = showIntro && books !== null && book === null && view === 'read'
+  const onboardingActive = !introActive && showOnboarding && books !== null && book === null && view === 'read'
+  const hideHeader = introActive || onboardingActive || (settings.focusMode && view === 'read' && book !== null)
   const isLocalHost =
     typeof window !== 'undefined' &&
     (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
-  const speedInsightsRoute = onboardingActive
-    ? '/welcome'
-    : view === 'saved'
-      ? '/saved'
-      : view === 'search'
-        ? '/search'
-        : book
-          ? `/read/${book.custom ? 'custom' : book.id}`
-          : '/library'
+  const speedInsightsRoute = introActive
+    ? '/about'
+    : onboardingActive
+      ? '/welcome'
+      : view === 'saved'
+        ? '/saved'
+        : view === 'search'
+          ? '/search'
+          : book
+            ? `/read/${book.custom ? 'custom' : book.id}`
+            : '/library'
 
   return (
     <div className="min-h-screen bg-bg text-ink">
@@ -788,6 +828,17 @@ export default function App() {
         )}
         {!books && !loadFailed && <LibrarySkeleton />}
 
+        {books && !book && introActive && (
+          <IntroView
+            books={books}
+            theme={settings.theme}
+            onChangeTheme={(theme) => updateSettings({ ...settings, theme })}
+            onOpenLibrary={() => closeIntro()}
+            onStartBook={(bookId) => closeIntro(bookId)}
+            onOpenAbout={() => setShowAbout(true)}
+          />
+        )}
+
         {books && !book && onboardingActive && (
           <OnboardingView
             books={books}
@@ -800,7 +851,7 @@ export default function App() {
           />
         )}
 
-        {books && !book && !onboardingActive && (
+        {books && !book && !introActive && !onboardingActive && (
           <Library
             books={books}
             stats={stats}
@@ -814,6 +865,7 @@ export default function App() {
             onOpenImport={() => setShowImport(true)}
             onDeleteCustomBook={handleDeleteCustomBook}
             onOpenOnboarding={() => setShowOnboarding(true)}
+            onOpenIntro={openIntro}
             onOpenAbout={() => setShowAbout(true)}
           />
         )}

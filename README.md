@@ -12,6 +12,8 @@
 <p align="center">
   <strong><a href="https://read-marginalia.vercel.app">Open Marginalia</a></strong>
   &nbsp;·&nbsp;
+  <a href="https://read-marginalia.vercel.app/about">Overview</a>
+  &nbsp;·&nbsp;
   <a href="#reading-experience">Reading Experience</a>
   &nbsp;·&nbsp;
   <a href="#included-library">Library</a>

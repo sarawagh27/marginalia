@@ -49,6 +49,7 @@ interface Props {
   onOpenImport: () => void
   onDeleteCustomBook: (bookId: string) => void
   onOpenOnboarding?: () => void
+  onOpenIntro?: () => void
   onOpenAbout: () => void
 }
 
@@ -104,6 +105,7 @@ export default function Library({
   onOpenImport,
   onDeleteCustomBook,
   onOpenOnboarding,
+  onOpenIntro,
   onOpenAbout,
 }: Props) {
   const install = useInstallPrompt()
@@ -639,6 +641,15 @@ export default function Library({
           </a>
         </p>
         <div className="flex items-center gap-4">
+          {onOpenIntro && (
+            <button
+              type="button"
+              onClick={onOpenIntro}
+              className="font-medium text-muted underline-offset-2 hover:text-ink hover:underline"
+            >
+              Overview
+            </button>
+          )}
           {onOpenOnboarding && (
             <button
               type="button"
