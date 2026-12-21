@@ -1,6 +1,7 @@
 import { FileText, Upload, X } from 'lucide-react'
 import { useId, useRef, useState } from 'react'
-import { parseImportedBook } from '../lib/customBooks'
+import { buildImportedBook, parseImportedBook } from '../lib/customBooks'
+import { extractEpub } from '../lib/epubImport'
 import { extractPdfText } from '../lib/pdfImport'
 import type { BookCover, BookMeta, Chapter } from '../types'
 import ModalDialog from './ModalDialog'
@@ -26,6 +27,7 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
   const [author, setAuthor] = useState('')
   const [cover, setCover] = useState<BookCover>('slate')
   const [rawText, setRawText] = useState('')
+  const [epubChapters, setEpubChapters] = useState<Chapter[] | null>(null)
   const [pdfStatus, setPdfStatus] = useState<string | null>(null)
   const [dragging, setDragging] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -34,9 +36,30 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
     if (!file) return
     setError(null)
     setPdfStatus(null)
+    setEpubChapters(null)
     const fallbackTitle = file.name.replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' ')
+    const lowerName = file.name.toLowerCase()
 
-    if (file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf')) {
+    if (file.type === 'application/epub+zip' || lowerName.endsWith('.epub')) {
+      try {
+        setPdfStatus('Reading EPUB…')
+        const bytes = new Uint8Array(await file.arrayBuffer())
+        const extracted = await extractEpub(bytes, (done, total) => {
+          setPdfStatus(`Reading EPUB… ${done} of ${total} sections`)
+        })
+        setEpubChapters(extracted.chapters)
+        setRawText(extracted.previewText)
+        if (!title.trim()) setTitle(extracted.title || fallbackTitle)
+        if (!author.trim() && extracted.author) setAuthor(extracted.author)
+        setPdfStatus(`Extracted ${extracted.chapters.length} chapters`)
+      } catch (err) {
+        setPdfStatus(null)
+        setError(err instanceof Error ? err.message : 'Could not read that EPUB file.')
+      }
+      return
+    }
+
+    if (file.type === 'application/pdf' || lowerName.endsWith('.pdf')) {
       try {
         setPdfStatus('Opening PDF…')
         const extracted = await extractPdfText(file, (page, total) => {
@@ -62,11 +85,14 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
     e.preventDefault()
     setError(null)
     try {
-      const parsed = parseImportedBook({ title, author, cover, rawText })
+      const parsed = epubChapters
+        ? buildImportedBook({ title, author, cover, chapters: epubChapters })
+        : parseImportedBook({ title, author, cover, rawText })
       onImport(parsed.meta, parsed.chapters)
       setTitle('')
       setAuthor('')
       setRawText('')
+      setEpubChapters(null)
       setPdfStatus(null)
       onClose()
     } catch (err) {
@@ -84,7 +110,7 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
       <form onSubmit={submit} className="space-y-4 p-5 text-sm">
         <div className="flex items-center justify-between border-b border-line pb-3">
           <h1 id={titleId} className="font-editorial text-xl font-medium">
-            Import a book (.pdf or .txt)
+            Import a book (.epub, .pdf or .txt)
           </h1>
           <button
             type="button"
@@ -97,9 +123,8 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
         </div>
 
         <p className="text-xs leading-relaxed text-muted">
-          Drop a PDF or plain text file (for example your own PDF edition or a Project Gutenberg
-          file), or paste text below. Chapters are detected automatically and saved privately on this
-          device.
+          Drop an EPUB, PDF, or plain text file (for example a Project Gutenberg edition), or paste
+          text below. Chapters are detected automatically and saved privately on this device.
         </p>
 
         <div
@@ -124,7 +149,7 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
               className="inline-flex items-center gap-2 rounded-lg border border-line bg-card px-3 py-2 text-xs font-medium text-ink transition-colors hover:bg-raised"
             >
               <Upload size={15} strokeWidth={1.5} aria-hidden="true" />
-              Choose .pdf or .txt
+              Choose .epub, .pdf or .txt
             </button>
             <span className="hidden text-xs text-muted sm:inline">or drop file here</span>
           </div>
@@ -132,7 +157,7 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
           <input
             ref={fileRef}
             type="file"
-            accept=".pdf,application/pdf,.txt,text/plain,.md"
+            accept=".epub,application/epub+zip,.pdf,application/pdf,.txt,text/plain,.md"
             className="hidden"
             onChange={(e) => void handleFile(e.target.files?.[0])}
           />
@@ -208,8 +233,11 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
             rows={6}
             required
             value={rawText}
-            onChange={(e) => setRawText(e.target.value)}
-            placeholder="Extracted PDF text or pasted text appears here"
+            onChange={(e) => {
+              setRawText(e.target.value)
+              if (epubChapters) setEpubChapters(null)
+            }}
+            placeholder="Extracted book text or pasted text appears here"
             className="w-full rounded-lg border border-line bg-bg px-3 py-2 text-xs leading-relaxed text-ink"
           />
         </div>

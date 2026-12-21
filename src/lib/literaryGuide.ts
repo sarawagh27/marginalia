@@ -194,3 +194,54 @@ export function breakIntoClauses(text: string): string[] {
     .filter((s) => s.length > 0)
   return parts.length > 1 ? parts : [text]
 }
+
+const HONORIFIC_PREFIX_RE = /^(?:mr|mrs|miss|ms|dr|sir|lady|lord|captain|count|princess|prince)\.?\s+/i
+
+/** Match a tapped word (and surrounding sentence) against the current chapter's spoiler-safe character list. */
+export function findCharacterMatch(
+  word: string,
+  sentence: string,
+  characters?: Character[],
+): Character | null {
+  if (!characters || characters.length === 0) return null
+  const cleanTarget = cleanWord(word)
+  if (!cleanTarget || cleanTarget.length < 3) return null
+  const lowerSentence = sentence.toLowerCase()
+
+  // Prefer multi-word full-name matches present in the sentence (e.g. "Mr. Bennet" vs "Mrs. Bennet")
+  for (const ch of characters) {
+    const fullLower = ch.name.toLowerCase()
+    const parts = fullLower
+      .replace(HONORIFIC_PREFIX_RE, '')
+      .split(/\s+/)
+      .map((p) => cleanWord(p))
+      .filter((p) => p.length >= 3)
+    if (!parts.includes(cleanTarget)) continue
+    if (lowerSentence.includes(fullLower)) return ch
+  }
+
+  for (const ch of characters) {
+    const parts = ch.name
+      .toLowerCase()
+      .replace(HONORIFIC_PREFIX_RE, '')
+      .split(/\s+/)
+      .map((p) => cleanWord(p))
+      .filter((p) => p.length >= 3)
+    if (parts.includes(cleanTarget)) return ch
+  }
+  return null
+}
+
+/** Check whether a raw prose token corresponds to a character name in the current chapter. */
+export function isCharacterToken(rawWord: string, characters?: Character[]): boolean {
+  if (!characters || characters.length === 0) return false
+  if (!/^[A-Z]/.test(rawWord)) return false
+  const cleaned = cleanWord(rawWord)
+  if (!cleaned || cleaned.length < 3) return false
+  return characters.some((ch) =>
+    ch.name
+      .replace(HONORIFIC_PREFIX_RE, '')
+      .split(/\s+/)
+      .some((part) => cleanWord(part) === cleaned),
+  )
+}

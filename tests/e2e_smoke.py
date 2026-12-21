@@ -59,16 +59,21 @@ with sync_playwright() as p:
     expect(page.get_by_text("0 of 10 min today")).to_be_visible()
     expect(page.get_by_role("region", name="Weekly summary")).to_be_visible()
     page.get_by_role("button", name="First lines").nth(1).click()
-    expect(page.get_by_text("only possible when we are young")).to_be_visible()
+    expect(page.get_by_text("only possible when we are young").first).to_be_visible()
     page.screenshot(path="tests/out/home.png")
 
-    # library filters: check Plays filter shows Romeo and Juliet
+    # library filters: check Plays filter shows Romeo and Juliet + Reading paths
+    page.get_by_role("button", name="Finish in a weekend").click()
+    expect(page.get_by_role("heading", name="The Awakening")).to_be_visible()
+    expect(page.get_by_role("heading", name="Crime and Punishment")).to_have_count(0)
+    page.get_by_role("button", name="Show full shelf").click()
+    expect(page.get_by_role("heading", name="Crime and Punishment")).to_be_visible()
     page.get_by_role("button", name="Plays").click()
     expect(page.get_by_role("heading", name="Romeo and Juliet")).to_be_visible()
     page.get_by_role("button", name=re.compile(r"^All \(\d+\)$")).click()
 
     # import a custom text and remove it cleanly
-    page.get_by_role("button", name="Import PDF / text").click()
+    page.get_by_role("button", name="Import EPUB / PDF / text").click()
     imp_dlg = page.locator("dialog[open]")
     imp_dlg.get_by_label("Title", exact=True).fill("My Sample Story")
     imp_dlg.get_by_label("Book or passage text").fill(
@@ -86,9 +91,10 @@ with sync_playwright() as p:
     expect(auth_dlg.get_by_role("button", name="Continue with Google")).to_be_visible()
     auth_dlg.get_by_role("button", name="Close account dialog").click()
 
-    # open Pride and Prejudice
+    # open Pride and Prejudice and verify URL route updates
     page.get_by_role("button", name="Pride and Prejudice").first.click()
     expect(page.get_by_role("heading", name="Chapter I").first).to_be_visible()
+    expect(page).to_have_url(re.compile(r"/read/pride-and-prejudice/1$"))
     expect(page.get_by_text("min read")).to_be_visible()
 
     # open Contents & guide drawer and check Characters + Recap tabs
@@ -117,9 +123,10 @@ with sync_playwright() as p:
         modern_btn.click()
         expect(page.get_by_role("button", name="Hide modern English").first).to_be_visible()
 
-    # bookmark a paragraph
+    # bookmark a paragraph (also checks quiet toast confirmation)
     page.get_by_role("button", name="Bookmark paragraph").nth(2).click()
     expect(page.get_by_role("button", name="Remove bookmark")).to_have_count(1)
+    expect(page.get_by_role("status")).to_contain_text("Bookmark saved")
 
     # search jumps to the passage
     page.get_by_role("button", name="Search", exact=True).click()
@@ -140,8 +147,13 @@ with sync_playwright() as p:
     expect(page.get_by_text("Nothing due to review right now")).to_be_visible()
     page.get_by_role("tab", name="Bookmarks (1)").click()
     expect(page.get_by_role("button", name="Go to passage")).to_be_visible()
+    page.get_by_role("tab", name="Ledger").click()
+    expect(page.get_by_text("Books finished")).to_be_visible()
     page.get_by_role("tab", name="Highlights (0)").click()
+    expect(page.get_by_role("tab", name="Backup")).to_be_visible()
     page.get_by_role("tab", name="Backup").click()
+    expect(page.get_by_role("button", name="Export notes (.md)")).to_be_visible()
+    expect(page.get_by_role("button", name="Export vocabulary (.csv)")).to_be_visible()
     with page.expect_download() as dl:
         page.get_by_role("button", name="Download backup").click()
     print("backup file:", dl.value.suggested_filename)
@@ -194,6 +206,11 @@ with sync_playwright() as p:
     d.get_by_role("button", name="Account and cloud sync").click()
     d_auth = d.get_by_role("dialog", name="Sign in to Marginalia")
     expect(d_auth).to_be_visible()
+    expect(d_auth.get_by_role("button", name="Start 1-click guest backup (no email)")).to_be_visible()
+    expect(d_auth.get_by_role("button", name="Email me a sign-in link (no password)")).to_be_visible()
+    d_auth.get_by_role("button", name="Email me a sign-in link (no password)").click()
+    expect(d_auth.get_by_role("button", name="Send sign-in link")).to_be_visible()
+    d_auth.get_by_role("button", name="Sign in with password").click()
     box = d_auth.bounding_box()
     assert box is not None and abs((box["x"] + box["width"] / 2) - 640) < 40, f"AuthModal not centered: {box}"
     d.wait_for_timeout(150)
@@ -233,10 +250,43 @@ with sync_playwright() as p:
 
     # verify play format rendering on Romeo and Juliet
     d.get_by_role("button", name="Back to library").click()
+    expect(d.get_by_role("region", name="Passage of the day")).to_be_visible()
+    d.wait_for_timeout(150)
+    d.screenshot(path="tests/out/desktop-library.png")
+    d.get_by_role("region", name="Weekly summary").scroll_into_view_if_needed()
+    d.get_by_role("region", name="Weekly summary").screenshot(path="tests/out/reading-activity.png")
+
+    # Command palette via Quick actions button -> verify command filtering & close
+    d.get_by_role("button", name="Quick actions").click()
+    d_cmd = d.get_by_role("dialog", name="Quick actions and navigation")
+    expect(d_cmd).to_be_visible()
+    d_cmd.get_by_role("searchbox").fill("midnight")
+    expect(d_cmd.get_by_role("option", name=re.compile(r"Midnight room"))).to_be_visible()
+    d.keyboard.press("Escape")
+    expect(d_cmd).to_be_hidden()
     d.get_by_role("button", name="Romeo and Juliet").first.click()
     d.get_by_role("button", name="Next scene").click()
     expect(d.get_by_text("Enter Sampson and Gregory", exact=False)).to_be_visible()
     expect(d.get_by_text("Sampson", exact=True).first).to_be_visible()
+
+    # verify paginated mode + previous-chapter recap + character card lookup
+    d.get_by_role("button", name="Reading settings").click()
+    d_pag = d.get_by_role("dialog", name="Reading studio")
+    d_pag.get_by_role("button", name="Book pages").click()
+    d_pag.get_by_role("tab", name="Aids, audio & goal").click()
+    d_pag.get_by_role("button", name="Rain", exact=True).click()
+    d_pag.get_by_role("button", name="Close settings").click()
+    expect(d.get_by_text(re.compile(r"Page 1 of \d+"))).to_be_visible()
+    d.get_by_role("button", name="Mute ambient sound").click()
+    expect(d.get_by_role("button", name="Unmute ambient sound")).to_be_visible()
+    d.wait_for_timeout(120)
+    d.screenshot(path="tests/out/desktop-paginated.png")
+
+    # One-tap Evening Routine -> switches to midnight, starts rain & live 30m countdown, then restores
+    d.get_by_role("button", name="Evening routine").click()
+    assert d.evaluate("document.documentElement.dataset.theme") == "midnight"
+    expect(d.get_by_text(re.compile(r"^(29|30):\d{2}$"))).to_be_visible()
+    d.get_by_role("button", name="Evening routine").click()
     b.close()
 
 print("ERRORS:", errors if errors else "none")

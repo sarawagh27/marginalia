@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { analyzeChapter, breakIntoClauses, extractChapterKeyWords } from './literaryGuide'
+import {
+  analyzeChapter,
+  breakIntoClauses,
+  extractChapterKeyWords,
+  findCharacterMatch,
+  isCharacterToken,
+} from './literaryGuide'
 
 describe('literaryGuide on-device intelligence', () => {
   it('computes readability and extracts speakers for play scenes', () => {
@@ -44,5 +50,20 @@ describe('literaryGuide on-device intelligence', () => {
       'He had a pleasant countenance; however, his circumspection made everyone pause: nobody spoke.',
     )
     expect(clauses).toHaveLength(3)
+  })
+
+  it('matches inline characters from context without spoiling', () => {
+    const chars = [
+      { name: 'Mr. Bennet', note: 'Dry patriarch of Longbourn.' },
+      { name: 'Mrs. Bennet', note: 'Eager matchmaker for her daughters.' },
+    ]
+    expect(
+      findCharacterMatch('Bennet', '“My dear Mr. Bennet,” said his lady.', chars)?.name,
+    ).toBe('Mr. Bennet')
+    expect(
+      findCharacterMatch('Bennet', 'Mrs. Bennet replied quickly.', chars)?.name,
+    ).toBe('Mrs. Bennet')
+    expect(isCharacterToken('Bennet', chars)).toBe(true)
+    expect(isCharacterToken('fortune', chars)).toBe(false)
   })
 })

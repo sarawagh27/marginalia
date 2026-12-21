@@ -44,17 +44,23 @@ function extractOpeningLine(paragraphs: Paragraph[]): string | undefined {
   return first.length > 150 ? `${first.slice(0, 147).trimEnd()}…` : first
 }
 
-export function parseImportedBook(input: {
+export function buildImportedBook(input: {
   title: string
   author?: string
   cover?: BookCover
-  rawText: string
+  chapters: Chapter[]
 }): { meta: BookMeta; chapters: Chapter[] } {
   const title = input.title.trim() || 'Untitled Book'
   const author = input.author?.trim() || 'Personal Import'
-  const clean = stripGutenberg(input.rawText)
-  if (!clean) {
-    throw new Error('The text is empty. Paste or choose a file with readable text.')
+  const chapters = input.chapters
+    .map((c, idx) => ({
+      title: c.title.trim() || `Section ${idx + 1}`,
+      paragraphs: c.paragraphs.filter((p) => p.text.trim().length > 0),
+    }))
+    .filter((c) => c.paragraphs.length > 0)
+
+  if (chapters.length === 0) {
+    throw new Error('The file has no readable chapters or paragraphs.')
   }
 
   const slugBase = title
@@ -63,6 +69,46 @@ export function parseImportedBook(input: {
     .replace(/^-|-$/g, '')
     .slice(0, 32)
   const id = `custom-${slugBase || 'book'}-${Date.now().toString(36)}`
+
+  const wordCount = chapters.reduce(
+    (sum, c) => sum + c.paragraphs.reduce((n, p) => n + p.text.split(/\s+/).length, 0),
+    0,
+  )
+
+  const cover = input.cover ?? COVERS[title.length % COVERS.length]
+  const firstParas = chapters[0]?.paragraphs ?? []
+  const meta: BookMeta = {
+    id,
+    title,
+    author,
+    year: new Date().getFullYear(),
+    genre: 'My Import',
+    cover,
+    format: 'prose',
+    wordCount,
+    guidedChapters: 0,
+    difficulty: estimateDifficulty(firstParas),
+    editionNote: 'Personal import · stored locally on this device',
+    openingLine: extractOpeningLine(firstParas),
+    custom: true,
+    blurb: `Imported on this device · ${chapters.length} ${chapters.length === 1 ? 'section' : 'chapters'}.`,
+    chapters: chapters.map((c, idx) => ({ title: c.title, file: `chapter-${idx + 1}.json` })),
+  }
+
+  return { meta, chapters }
+}
+
+export function parseImportedBook(input: {
+  title: string
+  author?: string
+  cover?: BookCover
+  rawText: string
+}): { meta: BookMeta; chapters: Chapter[] } {
+  const title = input.title.trim() || 'Untitled Book'
+  const clean = stripGutenberg(input.rawText)
+  if (!clean) {
+    throw new Error('The text is empty. Paste or choose a file with readable text.')
+  }
 
   const headingRe =
     /^(?:(?:chapter|CHAPTER|Chapter|part|PART|Part|letter|LETTER|Letter|book|BOOK)\s+(?:[IVXLCDM]+|\d+)\b.*|(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH)\s+NIGHT\b.*|(?:PROLOGUE|EPILOGUE|MORNING)\b.*)$/gm
@@ -112,32 +158,12 @@ export function parseImportedBook(input: {
     }
   }
 
-  const wordCount = chapters.reduce(
-    (sum, c) => sum + c.paragraphs.reduce((n, p) => n + p.text.split(/\s+/).length, 0),
-    0,
-  )
-
-  const cover = input.cover ?? COVERS[title.length % COVERS.length]
-  const firstParas = chapters[0]?.paragraphs ?? []
-  const meta: BookMeta = {
-    id,
+  return buildImportedBook({
     title,
-    author,
-    year: new Date().getFullYear(),
-    genre: 'My Import',
-    cover,
-    format: 'prose',
-    wordCount,
-    guidedChapters: 0,
-    difficulty: estimateDifficulty(firstParas),
-    editionNote: 'Personal import · stored locally on this device',
-    openingLine: extractOpeningLine(firstParas),
-    custom: true,
-    blurb: `Imported on this device · ${chapters.length} ${chapters.length === 1 ? 'section' : 'chapters'}.`,
-    chapters: chapters.map((c, idx) => ({ title: c.title, file: `chapter-${idx + 1}.json` })),
-  }
-
-  return { meta, chapters }
+    author: input.author,
+    cover: input.cover,
+    chapters,
+  })
 }
 
 export function loadCustomBooks(): BookMeta[] {

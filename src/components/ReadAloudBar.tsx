@@ -1,8 +1,11 @@
-import { Loader2, Pause, Play, SkipBack, SkipForward, Volume2, X } from 'lucide-react'
+import { Loader2, Moon, Pause, Play, SkipBack, SkipForward, Volume2, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { subscribeNeuralStatus, type NeuralStatus } from '../lib/neuralTts'
 import { isKokoroVoice } from '../lib/speech'
+import AudioBars from './AudioBars'
 import VoiceSelect from './VoiceSelect'
+
+export type SleepTimerMode = 'off' | '15' | '30' | '45' | 'chapter'
 
 interface Props {
   playing: boolean
@@ -10,6 +13,10 @@ interface Props {
   total: number
   rate: number
   voiceUri: string
+  sleepMode?: SleepTimerMode
+  sleepSecondsLeft?: number
+  onSleepChange?: (mode: SleepTimerMode) => void
+  onExtendSleep?: () => void
   onTogglePlay: () => void
   onPrev: () => void
   onNext: () => void
@@ -26,6 +33,10 @@ export default function ReadAloudBar({
   total,
   rate,
   voiceUri,
+  sleepMode = 'off',
+  sleepSecondsLeft = 0,
+  onSleepChange,
+  onExtendSleep,
   onTogglePlay,
   onPrev,
   onNext,
@@ -48,53 +59,101 @@ export default function ReadAloudBar({
     <div
       role="region"
       aria-label="Read aloud controls"
-      className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-card px-4 py-3 shadow-2xl md:inset-x-auto md:bottom-5 md:left-1/2 md:w-[35rem] md:-translate-x-1/2 md:rounded-2xl md:border"
+      className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-card px-4 py-3 shadow-2xl md:inset-x-auto md:bottom-5 md:left-1/2 md:w-[38rem] md:-translate-x-1/2 md:rounded-2xl md:border"
     >
-      <div className="flex flex-wrap items-center justify-between gap-2.5">
-        <div className="flex items-center gap-1.5">
+      <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={onPrev}
+              disabled={currentIndex <= 0}
+              aria-label="Previous paragraph"
+              className="rounded-lg p-1.5 text-muted transition-colors hover:bg-raised hover:text-ink disabled:opacity-40"
+            >
+              <SkipBack size={16} strokeWidth={1.5} aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              onClick={onTogglePlay}
+              aria-label={playing ? 'Pause reading aloud' : 'Play reading aloud'}
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-accent text-bg transition-opacity hover:opacity-90"
+            >
+              {usingStudio && playing && (neuralStatus.state === 'loading' || neuralStatus.state === 'generating') ? (
+                <Loader2 size={16} className="animate-spin" aria-hidden="true" />
+              ) : playing ? (
+                <Pause size={16} strokeWidth={1.75} aria-hidden="true" />
+              ) : (
+                <Play size={16} strokeWidth={1.75} aria-hidden="true" />
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={onNext}
+              disabled={currentIndex >= total - 1}
+              aria-label="Next paragraph"
+              className="rounded-lg p-1.5 text-muted transition-colors hover:bg-raised hover:text-ink disabled:opacity-40"
+            >
+              <SkipForward size={16} strokeWidth={1.5} aria-hidden="true" />
+            </button>
+            <span className="ml-1 inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-xs text-muted tabular-nums">
+              <AudioBars active={playing} className="text-accent" />
+              {currentIndex + 1}/{total}
+            </span>
+          </div>
+
           <button
             type="button"
-            onClick={onPrev}
-            disabled={currentIndex <= 0}
-            aria-label="Previous paragraph"
-            className="rounded-lg p-2 text-muted transition-colors hover:bg-raised hover:text-ink disabled:opacity-40"
+            onClick={onClose}
+            aria-label="Close read aloud"
+            className="rounded-lg p-1.5 text-muted transition-colors hover:bg-raised hover:text-ink sm:hidden"
           >
-            <SkipBack size={16} strokeWidth={1.5} aria-hidden="true" />
+            <X size={16} strokeWidth={1.5} aria-hidden="true" />
           </button>
-          <button
-            type="button"
-            onClick={onTogglePlay}
-            aria-label={playing ? 'Pause reading aloud' : 'Play reading aloud'}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-accent text-bg transition-opacity hover:opacity-90"
-          >
-            {usingStudio && playing && (neuralStatus.state === 'loading' || neuralStatus.state === 'generating') ? (
-              <Loader2 size={16} className="animate-spin" aria-hidden="true" />
-            ) : playing ? (
-              <Pause size={16} strokeWidth={1.75} aria-hidden="true" />
-            ) : (
-              <Play size={16} strokeWidth={1.75} aria-hidden="true" />
-            )}
-          </button>
-          <button
-            type="button"
-            onClick={onNext}
-            disabled={currentIndex >= total - 1}
-            aria-label="Next paragraph"
-            className="rounded-lg p-2 text-muted transition-colors hover:bg-raised hover:text-ink disabled:opacity-40"
-          >
-            <SkipForward size={16} strokeWidth={1.5} aria-hidden="true" />
-          </button>
-          <span className="ml-1 text-xs text-muted tabular-nums">
-            {currentIndex + 1}/{total}
-          </span>
         </div>
 
-        <div className="flex min-w-0 flex-1 items-center justify-end gap-2">
+        <div className="flex min-w-0 flex-1 items-center justify-between gap-2 sm:justify-end">
+          {onSleepChange && (
+            <div className="inline-flex shrink-0 items-center gap-1 text-xs text-muted">
+              <Moon size={12} strokeWidth={1.5} aria-hidden="true" />
+              <select
+                aria-label="Sleep timer"
+                value={sleepMode}
+                onChange={(e) => onSleepChange(e.target.value as SleepTimerMode)}
+                className="rounded-lg border border-line bg-bg px-1.5 py-1 text-xs text-ink"
+              >
+                <option value="off">Timer</option>
+                <option value="15">15m</option>
+                <option value="30">30m</option>
+                <option value="45">45m</option>
+                <option value="chapter">Ch. end</option>
+              </select>
+              {sleepSecondsLeft > 0 && sleepMode !== 'chapter' && (
+                <>
+                  <span className="tabular-nums text-[11px] font-medium text-accent">
+                    {Math.floor(sleepSecondsLeft / 60)}:
+                    {String(sleepSecondsLeft % 60).padStart(2, '0')}
+                  </span>
+                  {onExtendSleep && (
+                    <button
+                      type="button"
+                      onClick={onExtendSleep}
+                      aria-label="Extend sleep timer by 5 minutes"
+                      className="rounded-md border border-line bg-bg px-1.5 py-0.5 text-[10px] font-medium text-ink hover:border-accent"
+                    >
+                      +5m
+                    </button>
+                  )}
+                </>
+              )}
+            </div>
+          )}
+
           <select
             aria-label="Reading speed"
             value={rate}
             onChange={(e) => onRateChange(Number(e.target.value))}
-            className="rounded-lg border border-line bg-bg px-2 py-1 text-xs tabular-nums text-ink"
+            className="shrink-0 rounded-lg border border-line bg-bg px-2 py-1 text-xs tabular-nums text-ink"
           >
             {RATES.map((r) => (
               <option key={r} value={r}>
@@ -107,14 +166,14 @@ export default function ReadAloudBar({
             ariaLabel="Voice"
             value={voiceUri}
             onChange={onVoiceChange}
-            className="min-w-0 max-w-[13.5rem] flex-1 rounded-lg border border-line bg-bg px-2 py-1 text-xs text-ink sm:flex-initial"
+            className="min-w-0 flex-1 rounded-lg border border-line bg-bg px-2 py-1 text-xs text-ink sm:max-w-[12.5rem] sm:flex-initial"
           />
 
           <button
             type="button"
             onClick={onClose}
             aria-label="Close read aloud"
-            className="rounded-lg p-1.5 text-muted transition-colors hover:bg-raised hover:text-ink"
+            className="hidden rounded-lg p-1.5 text-muted transition-colors hover:bg-raised hover:text-ink sm:inline-flex"
           >
             <X size={16} strokeWidth={1.5} aria-hidden="true" />
           </button>

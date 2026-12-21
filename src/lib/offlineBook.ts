@@ -1,4 +1,5 @@
 import type { BookMeta } from '../types'
+import { appBaseUrl } from './routes'
 
 export const OFFLINE_BOOKS_CACHE = 'offline-books-v1'
 
@@ -7,7 +8,7 @@ export function isOfflineCacheSupported(): boolean {
 }
 
 function chapterUrls(book: BookMeta): string[] {
-  const base = `${import.meta.env.BASE_URL}books/${book.id}/`
+  const base = `${appBaseUrl()}books/${book.id}/`
   return book.chapters.map((c) => new URL(`${base}${c.file}`, window.location.href).href)
 }
 

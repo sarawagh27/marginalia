@@ -1,3 +1,5 @@
+import { appBaseUrl } from './routes'
+
 export interface DictionarySense {
   partOfSpeech?: string
   definition: string
@@ -26,7 +28,7 @@ let dictPromise: Promise<Record<string, string> | null> | null = null
 
 export function loadOfflineDictionary(): Promise<Record<string, string> | null> {
   if (!dictPromise) {
-    dictPromise = fetch(`${import.meta.env.BASE_URL}dictionary.json`)
+    dictPromise = fetch(`${appBaseUrl()}dictionary.json`)
       .then((res) => (res.ok ? (res.json() as Promise<Record<string, string>>) : null))
       .catch(() => null)
   }

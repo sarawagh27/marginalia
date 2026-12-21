@@ -5,6 +5,7 @@ export type KokoroVoiceKey = NonNullable<GenerateOptions['voice']>
 export type WorkerRequest =
   | { type: 'init' }
   | { type: 'speak'; id: number; text: string; voice: KokoroVoiceKey; speed: number }
+  | { type: 'prefetch'; id: number; text: string; voice: KokoroVoiceKey; speed: number }
   | { type: 'cancel'; id: number }
 
 export type WorkerResponse =
@@ -12,6 +13,8 @@ export type WorkerResponse =
   | { type: 'ready' }
   | { type: 'chunk'; id: number; wav: ArrayBuffer }
   | { type: 'done'; id: number }
+  | { type: 'prefetch-chunk'; id: number; wav: ArrayBuffer }
+  | { type: 'prefetch-done'; id: number }
   | { type: 'error'; id?: number; message: string }
 
 interface WorkerPort {
@@ -24,6 +27,7 @@ const MODEL_ID = 'onnx-community/Kokoro-82M-v1.0-ONNX'
 
 let ttsPromise: Promise<KokoroTTS> | null = null
 let activeId = 0
+let prefetchId = 0
 
 function loadModel(): Promise<KokoroTTS> {
   if (ttsPromise) return ttsPromise
@@ -85,6 +89,7 @@ port.addEventListener('message', async (event) => {
   const msg = event.data
   if (msg.type === 'cancel') {
     if (msg.id === activeId) activeId = 0
+    if (msg.id === prefetchId) prefetchId = 0
     return
   }
 
@@ -97,9 +102,43 @@ port.addEventListener('message', async (event) => {
     return
   }
 
+  if (msg.type === 'prefetch') {
+    const id = msg.id
+    prefetchId = id
+    try {
+      const tts = await loadModel()
+      if (activeId !== 0 || prefetchId !== id) return
+
+      const { TextSplitterStream } = await import('kokoro-js')
+      if (activeId !== 0 || prefetchId !== id) return
+
+      const splitter = new TextSplitterStream()
+      splitter.push(msg.text)
+      splitter.close()
+
+      for await (const { audio } of tts.stream(splitter, {
+        voice: msg.voice,
+        speed: msg.speed,
+      })) {
+        if (activeId !== 0 || prefetchId !== id) break
+        const wav = audio.toWav()
+        port.postMessage({ type: 'prefetch-chunk', id, wav }, [wav])
+      }
+
+      if (activeId === 0 && prefetchId === id) {
+        prefetchId = 0
+        port.postMessage({ type: 'prefetch-done', id })
+      }
+    } catch {
+      if (prefetchId === id) prefetchId = 0
+    }
+    return
+  }
+
   if (msg.type === 'speak') {
     const id = msg.id
     activeId = id
+    prefetchId = 0
     try {
       const tts = await loadModel()
       if (activeId !== id) return
@@ -121,10 +160,12 @@ port.addEventListener('message', async (event) => {
       }
 
       if (activeId === id) {
+        activeId = 0
         port.postMessage({ type: 'done', id })
       }
     } catch (err) {
       if (activeId === id) {
+        activeId = 0
         port.postMessage({ type: 'error', id, message: errorText(err) })
       }
     }

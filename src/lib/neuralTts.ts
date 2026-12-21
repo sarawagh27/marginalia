@@ -12,6 +12,7 @@ export interface SpeakKokoroOptions {
   text: string
   voice: KokoroVoiceKey
   speed: number
+  prefetchText?: string
   onEnd: () => void
   onError: (message: string) => void
 }
@@ -21,6 +22,9 @@ let currentStatus: NeuralStatus = { state: 'idle', pct: 0 }
 const listeners = new Set<(status: NeuralStatus) => void>()
 
 let requestSeq = 0
+let masterVolume = 1
+let fadeTimer: number | undefined
+
 let activeRequest: {
   id: number
   audio: HTMLAudioElement | null
@@ -28,9 +32,50 @@ let activeRequest: {
   streamDone: boolean
   playing: boolean
   cancelled: boolean
+  prefetch?: { text: string; voice: KokoroVoiceKey; speed: number }
   onEnd: () => void
   onError: (message: string) => void
 } | null = null
+
+let pendingPrefetch: {
+  id: number
+  key: string
+  urls: string[]
+  done: boolean
+} | null = null
+
+let cachedPrefetch: {
+  key: string
+  urls: string[]
+} | null = null
+
+function makePrefetchKey(voice: KokoroVoiceKey, speed: number, text: string): string {
+  return `${voice}|${speed}|${text}`
+}
+
+function clearPrefetch(): void {
+  if (pendingPrefetch) {
+    for (const url of pendingPrefetch.urls) URL.revokeObjectURL(url)
+    if (worker) worker.postMessage({ type: 'cancel', id: pendingPrefetch.id } satisfies WorkerRequest)
+    pendingPrefetch = null
+  }
+  if (cachedPrefetch) {
+    for (const url of cachedPrefetch.urls) URL.revokeObjectURL(url)
+    cachedPrefetch = null
+  }
+}
+
+function startPrefetch(text: string, voice: KokoroVoiceKey, speed: number): void {
+  if (!isNeuralSpeechSupported() || !text.trim()) return
+  const key = makePrefetchKey(voice, speed, text)
+  if (cachedPrefetch?.key === key || pendingPrefetch?.key === key) return
+
+  clearPrefetch()
+  const id = ++requestSeq
+  pendingPrefetch = { id, key, urls: [], done: false }
+  const w = ensureWorker()
+  w.postMessage({ type: 'prefetch', id, text, voice, speed } satisfies WorkerRequest)
+}
 
 function emitStatus(next: NeuralStatus): void {
   currentStatus = next
@@ -55,6 +100,13 @@ export function subscribeNeuralStatus(listener: (status: NeuralStatus) => void):
   return () => listeners.delete(listener)
 }
 
+export function setNeuralVolume(volume: number): void {
+  masterVolume = Math.max(0, Math.min(1, volume))
+  if (activeRequest?.audio) {
+    activeRequest.audio.volume = masterVolume
+  }
+}
+
 function playNextQueued(req: NonNullable<typeof activeRequest>): void {
   if (req.cancelled || activeRequest !== req) return
   if (req.playing) return
@@ -73,6 +125,7 @@ function playNextQueued(req: NonNullable<typeof activeRequest>): void {
 
   req.playing = true
   const audio = new Audio(url)
+  audio.volume = masterVolume
   req.audio = audio
 
   const cleanupUrl = () => {
@@ -136,12 +189,28 @@ function ensureWorker(): Worker {
     if (msg.type === 'done') {
       if (!activeRequest || activeRequest.id !== msg.id || activeRequest.cancelled) return
       activeRequest.streamDone = true
+      const nextToPrefetch = activeRequest.prefetch
       if (!activeRequest.playing && activeRequest.queue.length === 0) {
         const doneReq = activeRequest
         activeRequest = null
         emitStatus({ state: 'ready', pct: 100 })
         doneReq.onEnd()
       }
+      if (nextToPrefetch) {
+        startPrefetch(nextToPrefetch.text, nextToPrefetch.voice, nextToPrefetch.speed)
+      }
+      return
+    }
+    if (msg.type === 'prefetch-chunk') {
+      if (!pendingPrefetch || pendingPrefetch.id !== msg.id) return
+      const blobUrl = URL.createObjectURL(new Blob([msg.wav], { type: 'audio/wav' }))
+      pendingPrefetch.urls.push(blobUrl)
+      return
+    }
+    if (msg.type === 'prefetch-done') {
+      if (!pendingPrefetch || pendingPrefetch.id !== msg.id) return
+      cachedPrefetch = { key: pendingPrefetch.key, urls: pendingPrefetch.urls }
+      pendingPrefetch = null
       return
     }
     if (msg.type === 'error') {
@@ -165,6 +234,9 @@ function ensureWorker(): Worker {
 }
 
 export function stopNeuralSpeech(resetStatus = true): void {
+  window.clearInterval(fadeTimer)
+  fadeTimer = undefined
+  masterVolume = 1
   if (activeRequest) {
     const req = activeRequest
     req.cancelled = true
@@ -183,9 +255,31 @@ export function stopNeuralSpeech(resetStatus = true): void {
       worker.postMessage(cancelMsg)
     }
   }
+  clearPrefetch()
   if (resetStatus && currentStatus.state === 'generating') {
     emitStatus({ state: 'ready', pct: 100 })
   }
+}
+
+export function fadeOutNeuralSpeech(durationMs = 4500, onComplete?: () => void): void {
+  window.clearInterval(fadeTimer)
+  fadeTimer = undefined
+  if (!activeRequest) {
+    stopNeuralSpeech()
+    onComplete?.()
+    return
+  }
+  const steps = Math.max(10, Math.round(durationMs / 100))
+  const stepVol = masterVolume / steps
+  let count = 0
+  fadeTimer = window.setInterval(() => {
+    count += 1
+    setNeuralVolume(Math.max(0, masterVolume - stepVol))
+    if (count >= steps) {
+      stopNeuralSpeech()
+      onComplete?.()
+    }
+  }, 100)
 }
 
 export function preloadNeuralVoice(): void {
@@ -201,6 +295,7 @@ export function speakWithKokoro({
   text,
   voice,
   speed,
+  prefetchText,
   onEnd,
   onError,
 }: SpeakKokoroOptions): () => void {
@@ -210,7 +305,55 @@ export function speakWithKokoro({
     return () => {}
   }
 
-  stopNeuralSpeech(false)
+  window.clearInterval(fadeTimer)
+  fadeTimer = undefined
+  masterVolume = 1
+
+  // Cancel any prior active playback without clearing a matching prefetched hit yet
+  if (activeRequest) {
+    const prev = activeRequest
+    prev.cancelled = true
+    activeRequest = null
+    if (prev.audio) {
+      prev.audio.onended = null
+      prev.audio.onerror = null
+      prev.audio.pause()
+      prev.audio.src = ''
+      prev.audio = null
+    }
+    for (const url of prev.queue) URL.revokeObjectURL(url)
+    prev.queue = []
+    if (worker) worker.postMessage({ type: 'cancel', id: prev.id } satisfies WorkerRequest)
+  }
+
+  const wantedKey = makePrefetchKey(voice, speed, text)
+  const prefetch = prefetchText ? { text: prefetchText, voice, speed } : undefined
+
+  if (cachedPrefetch && cachedPrefetch.key === wantedKey) {
+    const hitUrls = cachedPrefetch.urls
+    cachedPrefetch = null
+    const id = ++requestSeq
+    const req = {
+      id,
+      audio: null,
+      queue: [...hitUrls],
+      streamDone: true,
+      playing: false,
+      cancelled: false,
+      prefetch,
+      onEnd,
+      onError,
+    }
+    activeRequest = req
+    emitStatus({ state: 'ready', pct: 100 })
+    playNextQueued(req)
+    if (prefetch) startPrefetch(prefetch.text, prefetch.voice, prefetch.speed)
+    return () => {
+      if (activeRequest?.id === id) stopNeuralSpeech()
+    }
+  }
+
+  clearPrefetch()
   const id = ++requestSeq
   const req = {
     id,
@@ -219,6 +362,7 @@ export function speakWithKokoro({
     streamDone: false,
     playing: false,
     cancelled: false,
+    prefetch,
     onEnd,
     onError,
   }

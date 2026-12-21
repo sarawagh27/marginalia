@@ -23,15 +23,22 @@ import {
 } from '../lib/vocab'
 import type { Bookmark } from '../lib/bookmarks'
 import { HIGHLIGHT_COLORS, type Highlight, type HighlightColor } from '../lib/highlights'
-import { downloadText, exportBackup, importBackup } from '../lib/backup'
-import { downloadQuoteCard } from '../lib/quoteCard'
+import { downloadText, exportBackup, exportNotesMarkdown, exportVocabCsv, importBackup } from '../lib/backup'
+import { type QuoteCardInput } from '../lib/quoteCard'
+import { bookProgressPct, type CompletedChapter } from '../lib/stats'
+import type { BookMeta } from '../types'
 import { isSpeechSupported, speakSingleWord } from '../lib/speech'
+import BookCover from './BookCover'
 import ModalDialog from './ModalDialog'
+import QuoteCardModal from './QuoteCardModal'
 
 interface Props {
   vocab: VocabEntry[]
   bookmarks: Bookmark[]
   highlights: Highlight[]
+  books?: BookMeta[]
+  completed?: CompletedChapter[]
+  totalMinutes?: number
   onGrade: (word: string, knewIt: boolean) => void
   onRemoveWord: (word: string) => void
   onRemoveBookmark: (id: string) => void
@@ -41,7 +48,7 @@ interface Props {
   onClose: () => void
 }
 
-type Tab = 'words' | 'bookmarks' | 'highlights' | 'backup'
+type Tab = 'words' | 'bookmarks' | 'highlights' | 'ledger' | 'backup'
 type StudyMode = 'flashcard' | 'quiz'
 type WordFilter = 'all' | 'due' | 'learning' | 'mastered'
 
@@ -222,7 +229,15 @@ function Review({
   )
 }
 
-function Backup() {
+function Backup({
+  vocab,
+  highlights,
+  bookmarks,
+}: {
+  vocab: VocabEntry[]
+  highlights: Highlight[]
+  bookmarks: Bookmark[]
+}) {
   const fileRef = useRef<HTMLInputElement>(null)
   const [message, setMessage] = useState<string | null>(null)
 
@@ -238,42 +253,82 @@ function Backup() {
   }
 
   return (
-    <div className="space-y-4 rounded-2xl border border-line bg-card p-5 text-sm">
-      <p className="leading-relaxed text-muted">
-        Everything (your reading progress, saved words, highlights, notes, and imported books) is
-        saved on this device only. Download a JSON backup to keep it safe or move it to another
-        device.
-      </p>
-      <div className="flex flex-wrap gap-3">
-        <button
-          type="button"
-          onClick={() => downloadText('marginalia-backup.json', exportBackup())}
-          className="inline-flex items-center gap-1.5 rounded-xl bg-accent px-4 py-2.5 text-xs font-medium text-bg"
-        >
-          <Download size={14} strokeWidth={1.5} aria-hidden="true" />
-          Download backup
-        </button>
-        <button
-          type="button"
-          onClick={() => fileRef.current?.click()}
-          className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-bg px-4 py-2.5 text-xs font-medium hover:bg-raised"
-        >
-          <Upload size={14} strokeWidth={1.5} aria-hidden="true" />
-          Restore from file
-        </button>
-        <input
-          ref={fileRef}
-          type="file"
-          accept="application/json,.json"
-          className="hidden"
-          onChange={(e) => void onImport(e.target.files?.[0])}
-        />
-      </div>
-      {message && (
-        <p role="status" className="text-xs font-medium text-accent">
-          {message}
+    <div className="space-y-5">
+      <div className="space-y-4 rounded-2xl border border-line bg-card p-5 text-sm">
+        <p className="leading-relaxed text-muted">
+          Everything (your reading progress, saved words, highlights, notes, and imported books) is
+          saved on this device only. Download a JSON backup to keep it safe or move it to another
+          device.
         </p>
-      )}
+        <div className="flex flex-wrap gap-3">
+          <button
+            type="button"
+            onClick={() => downloadText('marginalia-backup.json', exportBackup())}
+            className="inline-flex items-center gap-1.5 rounded-xl bg-accent px-4 py-2.5 text-xs font-medium text-bg"
+          >
+            <Download size={14} strokeWidth={1.5} aria-hidden="true" />
+            Download backup
+          </button>
+          <button
+            type="button"
+            onClick={() => fileRef.current?.click()}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-bg px-4 py-2.5 text-xs font-medium hover:bg-raised"
+          >
+            <Upload size={14} strokeWidth={1.5} aria-hidden="true" />
+            Restore from file
+          </button>
+          <input
+            ref={fileRef}
+            type="file"
+            accept="application/json,.json"
+            className="hidden"
+            onChange={(e) => void onImport(e.target.files?.[0])}
+          />
+        </div>
+        {message && (
+          <p role="status" className="text-xs font-medium text-accent">
+            {message}
+          </p>
+        )}
+      </div>
+
+      <div className="space-y-3 rounded-2xl border border-line bg-card p-5 text-sm">
+        <h3 className="font-editorial text-lg font-medium text-ink">Study &amp; notes export</h3>
+        <p className="text-xs leading-relaxed text-muted">
+          Export your highlights and bookmarks as Markdown, or your saved vocabulary as an
+          Anki-ready CSV file.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <button
+            type="button"
+            onClick={() =>
+              downloadText(
+                'marginalia-notes.md',
+                exportNotesMarkdown(highlights, bookmarks),
+                'text/markdown;charset=utf-8',
+              )
+            }
+            className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-bg px-4 py-2.5 text-xs font-medium text-ink hover:bg-raised"
+          >
+            <Download size={14} strokeWidth={1.5} aria-hidden="true" />
+            Export notes (.md)
+          </button>
+          <button
+            type="button"
+            onClick={() =>
+              downloadText(
+                'marginalia-vocabulary.csv',
+                exportVocabCsv(vocab),
+                'text/csv;charset=utf-8',
+              )
+            }
+            className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-bg px-4 py-2.5 text-xs font-medium text-ink hover:bg-raised"
+          >
+            <Download size={14} strokeWidth={1.5} aria-hidden="true" />
+            Export vocabulary (.csv)
+          </button>
+        </div>
+      </div>
     </div>
   )
 }
@@ -282,6 +337,9 @@ export default function MyStuffView({
   vocab,
   bookmarks,
   highlights,
+  books = [],
+  completed = [],
+  totalMinutes = 0,
   onGrade,
   onRemoveWord,
   onRemoveBookmark,
@@ -298,6 +356,7 @@ export default function MyStuffView({
   const [editing, setEditing] = useState<Highlight | null>(null)
   const [editNote, setEditNote] = useState('')
   const [editColor, setEditColor] = useState<HighlightColor>('yellow')
+  const [quoteCardInput, setQuoteCardInput] = useState<QuoteCardInput | null>(null)
 
   const due = useMemo(() => vocab.filter((v) => isDue(v)), [vocab])
   const speechOk = isSpeechSupported()
@@ -320,8 +379,20 @@ export default function MyStuffView({
     { id: 'words', label: `Words (${vocab.length})` },
     { id: 'bookmarks', label: `Bookmarks (${bookmarks.length})` },
     { id: 'highlights', label: `Highlights (${highlights.length})` },
+    { id: 'ledger', label: 'Ledger' },
     { id: 'backup', label: 'Backup' },
   ]
+
+  const bookLedger = useMemo(() => {
+    return books
+      .map((b) => ({
+        book: b,
+        pct: bookProgressPct(b.id, b.chapters.length, completed),
+      }))
+      .filter((entry) => entry.pct > 0)
+      .sort((a, b) => b.pct - a.pct)
+  }, [books, completed])
+  const finishedCount = bookLedger.filter((x) => x.pct >= 100).length
 
   return (
     <main id="main-content" className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
@@ -577,9 +648,10 @@ export default function MyStuffView({
                   <button
                     type="button"
                     onClick={() =>
-                      downloadQuoteCard({
+                      setQuoteCardInput({
                         quote: h.quote,
                         bookTitle: h.bookTitle,
+                        bookId: h.bookId,
                       })
                     }
                     className="inline-flex items-center gap-1 text-muted hover:text-ink"
@@ -601,7 +673,86 @@ export default function MyStuffView({
         </>
       )}
 
-      {tab === 'backup' && <Backup />}
+      {tab === 'ledger' && (
+        <div className="space-y-5">
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div className="rounded-2xl border border-line bg-card p-4">
+              <p className="font-editorial text-2xl font-medium tabular-nums">{finishedCount}</p>
+              <p className="mt-0.5 text-xs text-muted">Books finished</p>
+            </div>
+            <div className="rounded-2xl border border-line bg-card p-4">
+              <p className="font-editorial text-2xl font-medium tabular-nums">{completed.length}</p>
+              <p className="mt-0.5 text-xs text-muted">Chapters finished</p>
+            </div>
+            <div className="rounded-2xl border border-line bg-card p-4">
+              <p className="font-editorial text-2xl font-medium tabular-nums">{totalMinutes}</p>
+              <p className="mt-0.5 text-xs text-muted">Minutes read</p>
+            </div>
+            <div className="rounded-2xl border border-line bg-card p-4">
+              <p className="font-editorial text-2xl font-medium tabular-nums">
+                {highlights.length + bookmarks.length}
+              </p>
+              <p className="mt-0.5 text-xs text-muted">Notes &amp; bookmarks</p>
+            </div>
+          </div>
+
+          {bookLedger.length === 0 ? (
+            <div className="rounded-2xl border border-line bg-card p-6 text-sm text-muted">
+              Your reading ledger fills in automatically as you finish chapters across books.
+            </div>
+          ) : (
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {bookLedger.map(({ book, pct }) => (
+                <li
+                  key={book.id}
+                  className="flex items-center gap-3.5 rounded-2xl border border-line bg-card p-4"
+                >
+                  <BookCover
+                    bookId={book.id}
+                    title={book.title}
+                    author={book.author}
+                    cover={book.cover}
+                    size="sm"
+                  />
+                  <div className="min-w-0 flex-1">
+                    <p className="font-editorial truncate text-base font-medium text-ink">
+                      {book.title}
+                    </p>
+                    <p className="truncate text-xs text-muted">{book.author}</p>
+                    <div className="mt-2 flex items-center justify-between gap-2 text-xs">
+                      {pct >= 100 ? (
+                        <span className="inline-flex items-center gap-1 font-medium text-accent">
+                          <Check size={12} strokeWidth={2} aria-hidden="true" />
+                          Finished edition
+                        </span>
+                      ) : (
+                        <span className="tabular-nums text-muted">{pct}% complete</span>
+                      )}
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onJump({ bookId: book.id, chapter: 0, paragraphId: '' })
+                        }
+                        className="font-medium text-accent hover:underline"
+                      >
+                        Open
+                      </button>
+                    </div>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
+
+      {tab === 'backup' && <Backup vocab={vocab} highlights={highlights} bookmarks={bookmarks} />}
+
+      <QuoteCardModal
+        open={quoteCardInput !== null}
+        input={quoteCardInput}
+        onClose={() => setQuoteCardInput(null)}
+      />
 
       <ModalDialog
         open={editing !== null}

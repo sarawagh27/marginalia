@@ -26,6 +26,11 @@ dist-ssr
 tests/out/
 __pycache__/
 .env
+.env.*
+!.env.example
+*service-account*.json
+*.pem
+*.key
 .vercel
 .hallmark/
 *.tsbuildinfo

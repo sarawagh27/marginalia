@@ -2,6 +2,7 @@ import type { BookMeta, Chapter } from '../types'
 import { fetchAllCustomChaptersCloud, fetchCustomChapterCloud } from './cloudSync'
 import { loadAllCustomChapters, loadCustomChapter } from './customBooks'
 import { auth } from './firebase'
+import { appBaseUrl } from './routes'
 
 export async function fetchBookChapter(book: BookMeta, chapterIndex: number): Promise<Chapter> {
   if (book.custom) {
@@ -16,7 +17,7 @@ export async function fetchBookChapter(book: BookMeta, chapterIndex: number): Pr
   }
   const file = book.chapters[chapterIndex]?.file
   if (!file) throw new Error('Chapter not found')
-  const res = await fetch(`${import.meta.env.BASE_URL}books/${book.id}/${file}`)
+  const res = await fetch(`${appBaseUrl()}books/${book.id}/${file}`)
   if (!res.ok) throw new Error(String(res.status))
   return res.json() as Promise<Chapter>
 }

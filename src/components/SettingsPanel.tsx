@@ -2,11 +2,13 @@ import { RotateCcw, Sparkles, Volume2, X } from 'lucide-react'
 import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react'
 import {
   DEFAULT_SETTINGS,
+  type AmbientSound,
   type FontFamily,
   type LetterSpacingMode,
   type LineSpacing,
   type ModernMode,
   type PageWidth,
+  type ReadingLayout,
   type Settings,
   type TextAlignMode,
   type Theme,
@@ -57,6 +59,19 @@ const WIDTHS: { id: PageWidth; label: string }[] = [
   { id: 'narrow', label: 'Narrow' },
   { id: 'standard', label: 'Standard' },
   { id: 'wide', label: 'Wide' },
+]
+
+const LAYOUTS: { id: ReadingLayout; label: string }[] = [
+  { id: 'scroll', label: 'Scroll' },
+  { id: 'paginated', label: 'Book pages' },
+]
+
+const AMBIENTS: { id: AmbientSound; label: string }[] = [
+  { id: 'off', label: 'Off' },
+  { id: 'rain', label: 'Rain' },
+  { id: 'hearth', label: 'Hearth' },
+  { id: 'library', label: 'Library' },
+  { id: 'sea', label: 'Sea' },
 ]
 
 const MODES: { id: ModernMode; label: string; hint: string }[] = [
@@ -613,6 +628,14 @@ export default function SettingsPanel({
                   onPick={(pageWidth) => onChange({ ...settings, pageWidth })}
                 />
               </div>
+              <div>
+                <span className="mb-1 block text-xs font-medium text-muted">Reading layout</span>
+                <Segment
+                  value={settings.readingLayout}
+                  options={LAYOUTS}
+                  onPick={(readingLayout) => onChange({ ...settings, readingLayout })}
+                />
+              </div>
             </div>
 
             <div className="grid grid-cols-2 gap-3">
@@ -704,6 +727,40 @@ export default function SettingsPanel({
                   options={RATES}
                   onPick={(id) => onChange({ ...settings, readAloudRate: Number(id) })}
                 />
+              </div>
+              <div>
+                <div className="mb-1 flex items-center justify-between text-[11px] text-muted">
+                  <span>Reading room ambience</span>
+                  {settings.ambientSound !== 'off' && (
+                    <span className="tabular-nums">{Math.round(settings.ambientVolume * 100)}%</span>
+                  )}
+                </div>
+                <Segment
+                  value={settings.ambientSound}
+                  options={AMBIENTS}
+                  onPick={(ambientSound) => onChange({ ...settings, ambientSound })}
+                />
+                {settings.ambientSound !== 'off' && (
+                  <input
+                    type="range"
+                    aria-label="Ambience volume"
+                    min={0.1}
+                    max={1}
+                    step={0.05}
+                    value={settings.ambientVolume}
+                    style={
+                      {
+                        '--attr-min': 0.1,
+                        '--attr-max': 1,
+                        '--control-value': settings.ambientVolume,
+                      } as CSSProperties
+                    }
+                    onChange={(e) =>
+                      onChange({ ...settings, ambientVolume: Number(e.target.value) })
+                    }
+                    className="cr-range mt-2"
+                  />
+                )}
               </div>
             </div>
 

@@ -8,15 +8,29 @@ import {
   type Firestore,
 } from 'firebase/firestore'
 
+const CUSTOM_AUTH_HOSTS = new Set(['read-marginalia.vercel.app'])
+
+function resolveAuthDomain(): string {
+  if (import.meta.env.VITE_FIREBASE_AUTH_DOMAIN) {
+    return import.meta.env.VITE_FIREBASE_AUTH_DOMAIN
+  }
+  if (typeof window !== 'undefined' && CUSTOM_AUTH_HOSTS.has(window.location.hostname)) {
+    return window.location.hostname
+  }
+  return 'marginalia-test.firebaseapp.com'
+}
+
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY || 'AIzaSyCtJbNFPKT43LDJn4cs9lYiem6hDYeEL4U',
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || 'marginalia-test.firebaseapp.com',
+  authDomain: resolveAuthDomain(),
   projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || 'marginalia-test',
   storageBucket:
     import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || 'marginalia-test.firebasestorage.app',
   messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || '885163357603',
   appId: import.meta.env.VITE_FIREBASE_APP_ID || '1:885163357603:web:c31eec0dbe9a35a0d69616',
 }
+
+export const EMAIL_LINK_STORAGE_KEY = 'marginalia.emailLinkPending'
 
 export const firebaseConfigured = Boolean(
   firebaseConfig.apiKey && firebaseConfig.projectId && firebaseConfig.appId,

@@ -4,13 +4,17 @@ import {
   BookOpen,
   Check,
   CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
   Copy,
   ImageDown,
   List,
+  Moon,
   SlidersHorizontal,
   Trash2,
   Users,
   Volume2,
+  VolumeX,
   X,
 } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
@@ -18,8 +22,15 @@ import type { BookMeta, Chapter } from '../types'
 import type { FontFamily, LineSpacing, PageWidth, Progress, Settings } from '../lib/storage'
 import { saveProgress } from '../lib/storage'
 import { fetchBookChapter } from '../lib/bookLoader'
+import { appBaseUrl } from '../lib/routes'
 import { cleanWord, loadOfflineDictionary, lookupWord, type Lookup } from '../lib/dictionary'
-import { analyzeChapter, extractChapterKeyWords } from '../lib/literaryGuide'
+import {
+  analyzeChapter,
+  extractChapterKeyWords,
+  findCharacterMatch,
+} from '../lib/literaryGuide'
+import { ambientAudio } from '../lib/ambientAudio'
+import { findPageForParagraph, paginateParagraphs } from '../lib/pagination'
 import {
   getEnglishVoices,
   getKokoroVoiceKey,
@@ -29,6 +40,7 @@ import {
   speakSingleWord,
 } from '../lib/speech'
 import {
+  fadeOutNeuralSpeech,
   isNeuralSpeechSupported,
   preloadNeuralVoice,
   speakWithKokoro,
@@ -38,12 +50,13 @@ import { isDue, sentenceAround, type VocabEntry } from '../lib/vocab'
 import type { CompletedChapter } from '../lib/stats'
 import { bookmarkId, makeSnippet, type Bookmark } from '../lib/bookmarks'
 import { HIGHLIGHT_COLORS, type Highlight, type HighlightColor } from '../lib/highlights'
-import { downloadQuoteCard } from '../lib/quoteCard'
+import AudioBars from './AudioBars'
 import ChapterDrawer from './ChapterDrawer'
 import MarginNotesRail from './MarginNotesRail'
 import ModalDialog from './ModalDialog'
 import ParagraphBlock from './ParagraphBlock'
-import ReadAloudBar from './ReadAloudBar'
+import QuoteCardModal from './QuoteCardModal'
+import ReadAloudBar, { type SleepTimerMode } from './ReadAloudBar'
 import WordDefinitionContent from './WordDefinitionContent'
 import WordSheet from './WordSheet'
 
@@ -74,6 +87,8 @@ interface Props {
   onOpenSettings: () => void
   onSettingsTriggerPointerDown: () => void
   onExitFocus: () => void
+  onUpdateSettings?: (updater: (prev: Settings) => Settings) => void
+  onNotify?: (message: string) => void
 }
 
 interface Loaded {
@@ -186,6 +201,8 @@ export default function Reader({
   onOpenSettings,
   onSettingsTriggerPointerDown,
   onExitFocus,
+  onUpdateSettings,
+  onNotify,
 }: Props) {
   const key = `${book.id}:${chapterIndex}`
   const [loaded, setLoaded] = useState<Loaded>({ key: '', chapter: null, error: false })
@@ -205,6 +222,25 @@ export default function Reader({
   const [editColor, setEditColor] = useState<HighlightColor>('yellow')
   const [rulerIdx, setRulerIdx] = useState(0)
   const [pct, setPct] = useState(0)
+  const [prevChapterInfo, setPrevChapterInfo] = useState<{
+    key: string
+    title: string
+    recap: string
+  } | null>(null)
+  const [quoteCardInput, setQuoteCardInput] = useState<{ quote: string } | null>(null)
+  const [pageState, setPageState] = useState<{ key: string; page: number }>({ key, page: 0 })
+  const [ambientMuted, setAmbientMuted] = useState(false)
+  const [sleepMode, setSleepMode] = useState<SleepTimerMode>('off')
+  const [sleepEndAt, setSleepEndAt] = useState<number | null>(null)
+  const [sleepSecondsLeft, setSleepSecondsLeft] = useState<number>(0)
+  const [eveningOn, setEveningOn] = useState(false)
+  const preEveningRef = useRef<{
+    theme: Settings['theme']
+    ambientSound: Settings['ambientSound']
+    ambientVolume: number
+    readAloudVoice: string
+  } | null>(null)
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null)
 
   // Read-aloud state keyed by chapter
   const speechAvailable = isSpeechSupported()
@@ -246,6 +282,153 @@ export default function Reader({
   const chapter = loaded.key === key ? loaded.chapter : null
   const error = loaded.key === key && loaded.error
 
+  useEffect(() => {
+    ambientAudio.set(ambientMuted ? 'off' : settings.ambientSound, settings.ambientVolume)
+  }, [settings.ambientSound, settings.ambientVolume, ambientMuted])
+
+  useEffect(() => {
+    ambientAudio.duck(speechPlaying)
+  }, [speechPlaying])
+
+  useEffect(() => {
+    return () => ambientAudio.stop()
+  }, [])
+
+  const selectSleepMode = useCallback((next: SleepTimerMode) => {
+    setSleepMode(next)
+    if (next === '15' || next === '30' || next === '45') {
+      const secs = Number(next) * 60
+      setSleepEndAt(Date.now() + secs * 1000)
+      setSleepSecondsLeft(secs)
+    } else {
+      setSleepEndAt(null)
+      setSleepSecondsLeft(0)
+    }
+  }, [])
+
+  const extendSleepTimer = useCallback(() => {
+    const base = Math.max(Date.now(), sleepEndAt ?? Date.now())
+    const nextEnd = base + 5 * 60_000
+    setSleepEndAt(nextEnd)
+    setSleepSecondsLeft(Math.ceil((nextEnd - Date.now()) / 1000))
+    onNotify?.('+5 min added to sleep timer')
+  }, [sleepEndAt, onNotify])
+
+  const toggleEveningRoutine = useCallback(() => {
+    if (!eveningOn) {
+      preEveningRef.current = {
+        theme: settings.theme,
+        ambientSound: settings.ambientSound,
+        ambientVolume: settings.ambientVolume,
+        readAloudVoice: settings.readAloudVoice,
+      }
+      onUpdateSettings?.((s) => ({
+        ...s,
+        theme: s.theme === 'dark' ? 'dark' : 'midnight',
+        ambientSound: 'rain',
+        ambientVolume: Math.min(s.ambientVolume || 0.3, 0.3),
+        readAloudVoice: s.readAloudVoice || 'preset:intimate',
+      }))
+      setAmbientMuted(false)
+      selectSleepMode('30')
+      setEveningOn(true)
+      onNotify?.('Evening routine on · 30m sleep timer')
+    } else {
+      const prev = preEveningRef.current
+      if (prev) {
+        onUpdateSettings?.((s) => ({
+          ...s,
+          theme: prev.theme,
+          ambientSound: prev.ambientSound,
+          ambientVolume: prev.ambientVolume,
+          readAloudVoice: prev.readAloudVoice,
+        }))
+        preEveningRef.current = null
+      }
+      selectSleepMode('off')
+      setEveningOn(false)
+      onNotify?.('Evening routine ended')
+    }
+  }, [
+    eveningOn,
+    settings.theme,
+    settings.ambientSound,
+    settings.ambientVolume,
+    settings.readAloudVoice,
+    onUpdateSettings,
+    selectSleepMode,
+    onNotify,
+  ])
+
+  useEffect(() => {
+    if (sleepEndAt === null) return
+    const id = window.setInterval(() => {
+      const secs = Math.max(0, Math.ceil((sleepEndAt - Date.now()) / 1000))
+      setSleepSecondsLeft(secs)
+      if (secs <= 0) {
+        window.clearInterval(id)
+        setSleepEndAt(null)
+        setSleepMode('off')
+        ambientAudio.fadeOut(4500, () => setAmbientMuted(true))
+        fadeOutNeuralSpeech(4500, () => {
+          speechToken.current += 1
+          if (speechAvailable) window.speechSynthesis.cancel()
+          setSpeechState((s) => ({ ...s, playing: false }))
+        })
+        if (speechAvailable && !getKokoroVoiceKey(voiceUri)) {
+          speechToken.current += 1
+          window.speechSynthesis.cancel()
+          setSpeechState((s) => ({ ...s, playing: false }))
+        }
+        onNotify?.('Sleep timer finished')
+      }
+    }, 1000)
+    return () => window.clearInterval(id)
+  }, [sleepEndAt, speechAvailable, voiceUri, onNotify])
+
+  useEffect(() => {
+    if (chapterIndex <= 0) return
+    let cancelled = false
+    void fetchBookChapter(book, chapterIndex - 1)
+      .then((prev) => {
+        if (!cancelled && prev.recap) {
+          setPrevChapterInfo({ key, title: prev.title, recap: prev.recap })
+        }
+      })
+      .catch(() => {
+        // Optional previous chapter recap
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [book, chapterIndex, key])
+
+  const prevRecap = prevChapterInfo?.key === key ? prevChapterInfo : null
+  const isPaginated = settings.readingLayout === 'paginated'
+  const pages = useMemo(
+    () => (chapter ? paginateParagraphs(chapter.paragraphs, 260) : []),
+    [chapter],
+  )
+  const currentPage =
+    pageState.key === key ? Math.min(pageState.page, Math.max(0, pages.length - 1)) : 0
+
+  const setPage = useCallback(
+    (nextPage: number) => {
+      const clamped = Math.max(0, Math.min(pages.length - 1, nextPage))
+      setPageState({ key, page: clamped })
+      window.scrollTo(0, 0)
+    },
+    [key, pages.length],
+  )
+
+  const visibleParagraphs = useMemo(() => {
+    if (!chapter) return []
+    if (!isPaginated) return chapter.paragraphs.map((p, idx) => ({ p, idx }))
+    const slice = pages[currentPage]
+    if (!slice) return []
+    return slice.paragraphs.map((p, offset) => ({ p, idx: slice.startIndex + offset }))
+  }, [chapter, isPaginated, pages, currentPage])
+
   const analysis = useMemo(() => (chapter ? analyzeChapter(chapter) : null), [chapter])
   const keyWords = useMemo(
     () => (chapter ? extractChapterKeyWords(chapter, offlineDict, 8) : []),
@@ -279,6 +462,10 @@ export default function Reader({
 
     const prefix = p.speaker ? `${p.speaker}. ` : ''
     const spokenText = `${prefix}${p.text}`
+    const nextPara = speechParaIdx + 1 < paras.length ? paras[speechParaIdx + 1] : null
+    const nextSpokenText = nextPara
+      ? `${nextPara.speaker ? `${nextPara.speaker}. ` : ''}${nextPara.text}`
+      : undefined
     const kokoroKey = getKokoroVoiceKey(voiceUri)
 
     if (kokoroKey) {
@@ -287,12 +474,18 @@ export default function Reader({
         text: spokenText,
         voice: kokoroKey,
         speed: settings.readAloudRate,
+        prefetchText: nextSpokenText,
         onEnd: () => {
           if (speechToken.current !== token) return
           if (speechParaIdx + 1 < paras.length) {
             setSpeechState((s) => ({ ...s, key, paraIdx: s.paraIdx + 1 }))
           } else {
             setSpeechState((s) => ({ ...s, key, playing: false }))
+            if (sleepMode === 'chapter') {
+              ambientAudio.fadeOut(4500, () => setAmbientMuted(true))
+              selectSleepMode('off')
+              onNotify?.('Chapter finished · sleep timer ended')
+            }
           }
         },
         onError: () => {
@@ -323,6 +516,11 @@ export default function Reader({
         setSpeechState((s) => ({ ...s, key, paraIdx: s.paraIdx + 1 }))
       } else {
         setSpeechState((s) => ({ ...s, key, playing: false }))
+        if (sleepMode === 'chapter') {
+          ambientAudio.fadeOut(4500, () => setAmbientMuted(true))
+          selectSleepMode('off')
+          onNotify?.('Chapter finished · sleep timer ended')
+        }
       }
     }
     utterance.onerror = () => {
@@ -349,14 +547,113 @@ export default function Reader({
     chapter,
     settings.readAloudRate,
     voiceUri,
+    sleepMode,
+    selectSleepMode,
+    onNotify,
   ])
 
-  // Keyboard arrow up/down navigation for Reading Ruler
+  // Hardware & lock-screen Media Session controls for read-aloud
   useEffect(() => {
-    if (!settings.readingRuler || !chapter) return
+    if (typeof navigator === 'undefined' || !('mediaSession' in navigator) || !speechOpen || !chapter) {
+      return
+    }
+    const ms = navigator.mediaSession
+    try {
+      ms.metadata = new MediaMetadata({
+        title: chapter.title,
+        artist: book.author,
+        album: book.title,
+        artwork: !book.custom
+          ? [
+              {
+                src: `${appBaseUrl()}covers/${book.id}.webp`,
+                sizes: '400x600',
+                type: 'image/webp',
+              },
+            ]
+          : undefined,
+      })
+      ms.playbackState = speechPlaying ? 'playing' : 'paused'
+      ms.setActionHandler('play', () =>
+        setSpeechState((s) => ({ ...s, key, open: true, playing: true })),
+      )
+      ms.setActionHandler('pause', () => stopSpeech())
+      ms.setActionHandler('stop', () => {
+        stopSpeech()
+        setSpeechState({ key, open: false, playing: false, paraIdx: 0 })
+      })
+      ms.setActionHandler('previoustrack', () =>
+        setSpeechState((s) => ({ ...s, key, paraIdx: Math.max(0, s.paraIdx - 1) })),
+      )
+      ms.setActionHandler('nexttrack', () =>
+        setSpeechState((s) => ({
+          ...s,
+          key,
+          paraIdx: Math.min(chapter.paragraphs.length - 1, s.paraIdx + 1),
+        })),
+      )
+    } catch {
+      // MediaSession partially unsupported
+    }
+    return () => {
+      try {
+        ms.setActionHandler('play', null)
+        ms.setActionHandler('pause', null)
+        ms.setActionHandler('stop', null)
+        ms.setActionHandler('previoustrack', null)
+        ms.setActionHandler('nexttrack', null)
+      } catch {
+        // ignore
+      }
+    }
+  }, [speechOpen, speechPlaying, chapter, book, key, stopSpeech])
+
+  // Keyboard arrow navigation for Reading Ruler and paginated book pages
+  useEffect(() => {
+    if (!chapter || (!settings.readingRuler && !isPaginated)) return
     const onKey = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return
       const t = e.target as HTMLElement | null
-      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT')) return
+      if (
+        t &&
+        (t.tagName === 'INPUT' ||
+          t.tagName === 'TEXTAREA' ||
+          t.tagName === 'SELECT' ||
+          t.isContentEditable)
+      ) {
+        return
+      }
+      if (isPaginated && e.key === 'ArrowRight') {
+        e.preventDefault()
+        if (currentPage < pages.length - 1) setPage(currentPage + 1)
+        else if (chapterIndex < book.chapters.length - 1) {
+          stopSpeech()
+          setSpeechState({ key, open: false, playing: false, paraIdx: 0 })
+          setActive(null)
+          setSelection(null)
+          setNoteOpen(false)
+          setRulerIdx(0)
+          onChapterChange(chapterIndex + 1)
+          window.scrollTo(0, 0)
+        }
+        return
+      }
+      if (isPaginated && e.key === 'ArrowLeft') {
+        e.preventDefault()
+        if (currentPage > 0) setPage(currentPage - 1)
+        else if (chapterIndex > 0) {
+          stopSpeech()
+          setSpeechState({ key, open: false, playing: false, paraIdx: 0 })
+          setActive(null)
+          setSelection(null)
+          setNoteOpen(false)
+          setRulerIdx(0)
+          onChapterChange(chapterIndex - 1)
+          window.scrollTo(0, 0)
+        }
+        return
+      }
+      if (!settings.readingRuler) return
       if (e.key === 'ArrowDown') {
         e.preventDefault()
         setRulerIdx((i) => {
@@ -377,7 +674,19 @@ export default function Reader({
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [settings.readingRuler, chapter])
+  }, [
+    settings.readingRuler,
+    isPaginated,
+    chapter,
+    currentPage,
+    pages.length,
+    setPage,
+    chapterIndex,
+    book.chapters.length,
+    key,
+    onChapterChange,
+    stopSpeech,
+  ])
 
   // Jump to paragraph or restore saved scroll position
   useEffect(() => {
@@ -387,11 +696,22 @@ export default function Reader({
     restoreScroll.current = 0
     restoreParagraph.current = undefined
     requestAnimationFrame(() => {
+      if (isPaginated && paragraphId) {
+        const targetPage = findPageForParagraph(pages, paragraphId)
+        setPageState({ key, page: targetPage })
+      }
       const el = paragraphId ? document.getElementById(`para-${paragraphId}`) : null
       if (el) el.scrollIntoView({ block: 'center' })
       else window.scrollTo(0, target)
     })
-  }, [chapter])
+  }, [chapter, isPaginated, pages, key])
+
+  useEffect(() => {
+    if (!isPaginated || pages.length === 0) return
+    if (currentPage >= pages.length - 1) {
+      onFinishChapter(chapterIndex)
+    }
+  }, [isPaginated, pages.length, currentPage, onFinishChapter, chapterIndex])
 
   // Save reading progress (debounced) and update progress bar
   useEffect(() => {
@@ -473,11 +793,16 @@ export default function Reader({
   const activeClean = active ? cleanWord(active.word) : ''
   const savedWordsSet = useMemo(() => new Set(vocab.map((v) => v.word)), [vocab])
   const activeSaved = savedWordsSet.has(activeClean)
+  const characterMatch = useMemo(
+    () => (active ? findCharacterMatch(active.word, active.sentence, analysis?.characters) : null),
+    [active, analysis?.characters],
+  )
 
   const toggleSave = () => {
     if (!active || !activeResult || !chapter) return
     if (activeSaved) {
       onRemoveWord(activeClean)
+      onNotify?.(`Removed "${activeClean}"`)
     } else {
       onSaveWord({
         word: activeClean,
@@ -487,6 +812,7 @@ export default function Reader({
         chapter: chapter.title,
         savedAt: Date.now(),
       })
+      onNotify?.(`Saved "${activeClean}"`)
     }
   }
 
@@ -528,6 +854,7 @@ export default function Reader({
     setSelection(null)
     setNoteOpen(false)
     setNoteText('')
+    onNotify?.('Highlight saved')
   }
 
   const bookmarkedIds = useMemo(() => new Set(bookmarks.map((b) => b.id)), [bookmarks])
@@ -576,6 +903,9 @@ export default function Reader({
 
   const widthClass =
     settings.modern === 'always' ? 'max-w-5xl' : WIDTH_CLASSES[settings.pageWidth]
+  const displayPct = isPaginated
+    ? Math.round(((currentPage + 1) / Math.max(1, pages.length)) * 100)
+    : pct
 
   return (
     <main id="main-content" className="mx-auto max-w-6xl px-4 pb-44 pt-6 sm:px-6">
@@ -584,13 +914,13 @@ export default function Reader({
           className="fixed inset-x-0 top-0 z-40 h-[2px] bg-transparent"
           role="progressbar"
           aria-label="Chapter progress"
-          aria-valuenow={Math.round(pct)}
+          aria-valuenow={Math.round(displayPct)}
           aria-valuemin={0}
           aria-valuemax={100}
         >
           <div
             className="h-full w-full origin-left bg-accent transition-transform duration-150"
-            style={{ transform: `scaleX(${pct / 100})` }}
+            style={{ transform: `scaleX(${displayPct / 100})` }}
           />
         </div>
       )}
@@ -656,9 +986,83 @@ export default function Reader({
                               : 'border-line bg-card text-ink hover:bg-raised'
                           }`}
                         >
-                          <Volume2 size={14} strokeWidth={1.5} aria-hidden="true" />
+                          {speechOpen ? (
+                            <AudioBars active={speechPlaying} />
+                          ) : (
+                            <Volume2 size={14} strokeWidth={1.5} aria-hidden="true" />
+                          )}
                           <span>{speechOpen ? 'Listening' : 'Listen'}</span>
                         </button>
+                      )}
+
+                      <button
+                        type="button"
+                        onClick={toggleEveningRoutine}
+                        aria-pressed={eveningOn}
+                        aria-label="Evening routine"
+                        className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                          eveningOn
+                            ? 'border-accent bg-accent text-bg'
+                            : 'border-line bg-card text-ink hover:border-accent hover:bg-raised'
+                        }`}
+                      >
+                        <Moon size={13} strokeWidth={1.5} aria-hidden="true" />
+                        <span className="hidden sm:inline">Evening</span>
+                      </button>
+
+                      {settings.ambientSound !== 'off' && (
+                        <>
+                          <button
+                            type="button"
+                            onClick={() => setAmbientMuted((v) => !v)}
+                            aria-pressed={!ambientMuted}
+                            aria-label={ambientMuted ? 'Unmute ambient sound' : 'Mute ambient sound'}
+                            className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-medium capitalize text-muted transition-colors hover:border-accent hover:text-ink"
+                          >
+                            {ambientMuted ? (
+                              <VolumeX size={13} strokeWidth={1.5} aria-hidden="true" />
+                            ) : (
+                              <AudioBars active className="text-accent" />
+                            )}
+                            <span>{ambientMuted ? 'Muted' : settings.ambientSound}</span>
+                          </button>
+
+                          {!speechOpen && !ambientMuted && (
+                            <div className="hidden items-center gap-1.5 rounded-lg border border-line bg-card px-2 py-1 text-xs text-muted sm:inline-flex">
+                              <Moon size={12} strokeWidth={1.5} aria-hidden="true" />
+                              <select
+                                aria-label="Sleep timer"
+                                value={sleepMode}
+                                onChange={(e) => {
+                                  const next = e.target.value as SleepTimerMode
+                                  selectSleepMode(next)
+                                  if (next !== 'off') onNotify?.(`Sleep timer: ${next} min`)
+                                }}
+                                className="bg-transparent text-xs text-ink focus:outline-none"
+                              >
+                                <option value="off">Timer</option>
+                                <option value="15">15m</option>
+                                <option value="30">30m</option>
+                                <option value="45">45m</option>
+                              </select>
+                              {sleepSecondsLeft > 0 && (
+                                <>
+                                  <span className="tabular-nums text-[11px] font-medium text-accent">
+                                    {Math.floor(sleepSecondsLeft / 60)}:
+                                    {String(sleepSecondsLeft % 60).padStart(2, '0')}
+                                  </span>
+                                  <button
+                                    type="button"
+                                    onClick={extendSleepTimer}
+                                    className="rounded px-1 text-[10px] font-medium text-ink hover:bg-raised"
+                                  >
+                                    +5m
+                                  </button>
+                                </>
+                              )}
+                            </div>
+                          )}
+                        </>
                       )}
                     </div>
 
@@ -714,8 +1118,17 @@ export default function Reader({
                 </div>
               </header>
 
-              {!settings.focusMode && (chapter.recap || keyWords.length > 0) && (
+              {!settings.focusMode && (prevRecap || chapter.recap || keyWords.length > 0) && (
                 <div className={`mx-auto mb-2 space-y-2.5 font-sans text-sm ${widthClass}`}>
+                  {prevRecap && (
+                    <details className="rounded-2xl border border-line bg-card p-4">
+                      <summary className="cursor-pointer font-medium text-ink">
+                        Previously in {prevRecap.title}
+                      </summary>
+                      <p className="mt-2 text-sm leading-relaxed text-ink/90">{prevRecap.recap}</p>
+                    </details>
+                  )}
+
                   {chapter.recap && (
                     <details className="rounded-2xl border border-line bg-card p-4">
                       <summary className="cursor-pointer font-medium text-accent">
@@ -796,6 +1209,7 @@ export default function Reader({
                       loading={lookupLoading}
                       result={activeResult}
                       saved={activeSaved}
+                      characterMatch={characterMatch}
                       compact
                       onToggleSave={toggleSave}
                       onClose={closeWordSheet}
@@ -821,7 +1235,8 @@ export default function Reader({
           </div>
 
           <article
-            className="reading w-full"
+            key={isPaginated ? `${key}:${currentPage}` : key}
+            className="reading w-full cr-page-enter"
             style={{
               fontSize: settings.fontSize,
               fontFamily: FONT_STACKS[settings.fontFamily],
@@ -829,8 +1244,22 @@ export default function Reader({
               letterSpacing: settings.letterSpacing === 'wide' ? '0.025em' : undefined,
               textAlign: settings.textAlign,
             }}
+            onTouchStart={(e) => {
+              if (!isPaginated || e.touches.length !== 1) return
+              touchStartRef.current = { x: e.touches[0].clientX, y: e.touches[0].clientY }
+            }}
+            onTouchEnd={(e) => {
+              if (!isPaginated || !touchStartRef.current || e.changedTouches.length !== 1) return
+              const dx = e.changedTouches[0].clientX - touchStartRef.current.x
+              const dy = e.changedTouches[0].clientY - touchStartRef.current.y
+              touchStartRef.current = null
+              if (Math.abs(dx) > 64 && Math.abs(dy) < 48) {
+                if (dx < 0 && currentPage < pages.length - 1) setPage(currentPage + 1)
+                else if (dx > 0 && currentPage > 0) setPage(currentPage - 1)
+              }
+            }}
           >
-            {chapter.paragraphs.map((p, idx) => {
+            {visibleParagraphs.map(({ p, idx }) => {
               const id = bookmarkId(book.id, chapterIndex, p.id)
               const isRulerActive = settings.readingRuler && rulerIdx === idx
               const isRulerDimmed = settings.readingRuler && rulerIdx !== idx
@@ -854,6 +1283,7 @@ export default function Reader({
                       bookmarked={bookmarkedIds.has(id)}
                       highlights={paraHighlights}
                       glossary={chapter.glossary}
+                      characters={analysis?.characters}
                       highlightGlossary={settings.highlightGlossary}
                       savedWords={savedWordsSet}
                       isSpeaking={speechOpen && speechParaIdx === idx}
@@ -875,7 +1305,8 @@ export default function Reader({
                       onSpeakFromHere={() => {
                         setSpeechState({ key, open: true, playing: true, paraIdx: idx })
                       }}
-                      onToggleBookmark={() =>
+                      onToggleBookmark={() => {
+                        const already = bookmarkedIds.has(id)
                         onToggleBookmark({
                           id,
                           bookId: book.id,
@@ -886,7 +1317,8 @@ export default function Reader({
                           snippet: makeSnippet(p.text),
                           savedAt: Date.now(),
                         })
-                      }
+                        onNotify?.(already ? 'Bookmark removed' : 'Bookmark saved')
+                      }}
                     />
                   </div>
 
@@ -900,20 +1332,14 @@ export default function Reader({
                       lookupLoading={lookupLoading}
                       activeResult={activeResult}
                       activeSaved={activeSaved}
+                      characterMatch={characterMatch}
                       onSelectGloss={onWord}
                       onEditHighlight={(h) => {
                         setEditingHighlight(h)
                         setEditNoteText(h.note ?? '')
                         setEditColor(h.color)
                       }}
-                      onDownloadCard={(quote) =>
-                        downloadQuoteCard({
-                          quote,
-                          bookTitle: book.title,
-                          author: book.author,
-                          cover: book.cover,
-                        })
-                      }
+                      onDownloadCard={(quote) => setQuoteCardInput({ quote })}
                       onToggleSaveWord={toggleSave}
                       onCloseWord={closeWordSheet}
                     />
@@ -921,6 +1347,42 @@ export default function Reader({
                 </div>
               )
             })}
+
+            {isPaginated && pages.length > 1 && (
+              <div
+                className={
+                  showSideRail
+                    ? 'xl:grid xl:grid-cols-[minmax(0,1fr)_19.5rem] xl:items-start xl:gap-10'
+                    : ''
+                }
+              >
+                <div
+                  className={`mx-auto mt-6 flex items-center justify-between gap-3 border-t border-line pt-4 font-sans text-xs ${widthClass}`}
+                >
+                  <button
+                    type="button"
+                    disabled={currentPage === 0}
+                    onClick={() => setPage(currentPage - 1)}
+                    className="inline-flex min-h-10 items-center gap-1 rounded-xl border border-line bg-card px-3.5 py-2 font-medium text-ink transition-colors hover:border-accent hover:bg-raised disabled:pointer-events-none disabled:opacity-40"
+                  >
+                    <ChevronLeft size={14} strokeWidth={1.5} aria-hidden="true" />
+                    Previous page
+                  </button>
+                  <span className="font-medium tabular-nums text-muted">
+                    Page {currentPage + 1} of {pages.length}
+                  </span>
+                  <button
+                    type="button"
+                    disabled={currentPage >= pages.length - 1}
+                    onClick={() => setPage(currentPage + 1)}
+                    className="inline-flex min-h-10 items-center gap-1 rounded-xl border border-line bg-card px-3.5 py-2 font-medium text-ink transition-colors hover:border-accent hover:bg-raised disabled:pointer-events-none disabled:opacity-40"
+                  >
+                    Next page
+                    <ChevronRight size={14} strokeWidth={1.5} aria-hidden="true" />
+                  </button>
+                </div>
+              </div>
+            )}
 
             <div
               className={
@@ -1066,6 +1528,14 @@ export default function Reader({
           total={chapter.paragraphs.length}
           rate={settings.readAloudRate}
           voiceUri={voiceUri}
+          sleepMode={sleepMode}
+          sleepSecondsLeft={sleepSecondsLeft}
+          onSleepChange={(next) => {
+            selectSleepMode(next)
+            if (next === 'chapter') onNotify?.('Sleep timer set: end of chapter')
+            else if (next !== 'off') onNotify?.(`Sleep timer set: ${next} min`)
+          }}
+          onExtendSleep={extendSleepTimer}
           onTogglePlay={() => {
             if (speechPlaying) {
               stopSpeech()
@@ -1148,6 +1618,7 @@ export default function Reader({
                   onClick={() => {
                     void navigator.clipboard?.writeText(selection.quote)
                     setCopiedQuote(true)
+                    onNotify?.('Quote copied')
                   }}
                   aria-label="Copy quote"
                   className="inline-flex items-center gap-1 rounded-lg border border-line bg-bg px-2.5 py-1.5 text-xs font-medium hover:bg-raised"
@@ -1161,15 +1632,8 @@ export default function Reader({
                 </button>
                 <button
                   type="button"
-                  onClick={() =>
-                    downloadQuoteCard({
-                      quote: selection.quote,
-                      bookTitle: book.title,
-                      author: book.author,
-                      cover: book.cover,
-                    })
-                  }
-                  aria-label="Download quote card image"
+                  onClick={() => setQuoteCardInput({ quote: selection.quote })}
+                  aria-label="Open quote card studio"
                   className="inline-flex items-center gap-1 rounded-lg border border-line bg-bg px-2.5 py-1.5 text-xs font-medium hover:bg-raised"
                 >
                   <ImageDown size={13} strokeWidth={1.5} aria-hidden="true" />
@@ -1259,8 +1723,24 @@ export default function Reader({
         loading={lookupLoading}
         result={activeResult}
         saved={activeSaved}
+        characterMatch={characterMatch}
         onToggleSave={toggleSave}
         onClose={closeWordSheet}
+      />
+
+      <QuoteCardModal
+        open={quoteCardInput !== null}
+        input={
+          quoteCardInput
+            ? {
+                quote: quoteCardInput.quote,
+                bookTitle: book.title,
+                author: book.author,
+                cover: book.cover,
+              }
+            : null
+        }
+        onClose={() => setQuoteCardInput(null)}
       />
 
       <ModalDialog

@@ -12,6 +12,7 @@ import type { BookMeta } from '../types'
 import type { FontFamily, Theme } from '../lib/storage'
 import BookCover from './BookCover'
 import BrandMark from './BrandMark'
+import IntroBookplate from './IntroBookplate'
 import IntroStudioShowcase from './IntroStudioShowcase'
 
 interface Props {
@@ -139,7 +140,7 @@ const PILLARS = [
   {
     icon: Cloud,
     title: 'Local-first & private',
-    body: 'Works completely offline, imports your own .pdf and .txt editions, saves vocabulary for spaced review, and syncs only if you sign in.',
+    body: 'Works completely offline, imports your own .epub, .pdf, and .txt editions, saves vocabulary for spaced review, and syncs only if you sign in.',
   },
 ]
 
@@ -232,6 +233,7 @@ export default function IntroView({
 
   return (
     <div className="min-h-dvh bg-bg text-ink transition-colors duration-200">
+      <IntroBookplate />
       {/* Quiet editorial header + scroll-driven reading progress line */}
       <header className="sticky top-0 z-20 border-b border-line bg-bg/92 backdrop-blur-md">
         <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
@@ -352,7 +354,7 @@ export default function IntroView({
               <div>
                 <dt className="text-xs text-muted">Your editions</dt>
                 <dd className="font-editorial mt-0.5 whitespace-nowrap text-base font-medium text-ink sm:text-lg">
-                  PDF &amp; text
+                  EPUB, PDF &amp; text
                 </dd>
               </div>
             </dl>
@@ -536,7 +538,7 @@ export default function IntroView({
 
         {/* Four calibrated reading rooms */}
         <Reveal>
-          <section id="rooms" className="mt-20 border-t border-line pt-14 sm:mt-24">
+          <section id="rooms" className="mt-16 border-t border-line pt-12 sm:mt-20">
             <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
               <div>
                 <h2 className="font-editorial text-2xl font-medium tracking-tight text-ink sm:text-3xl">
@@ -615,7 +617,7 @@ export default function IntroView({
 
         {/* Interactive Studio Showcase + Hairline Capabilities */}
         <Reveal>
-          <section id="features" className="mt-20 border-t border-line pt-14 sm:mt-24">
+          <section id="features" className="mt-16 border-t border-line pt-12 sm:mt-20">
             <div className="max-w-xl">
               <h2 className="font-editorial text-2xl font-medium tracking-tight text-ink sm:text-3xl">
                 Built for deep reading, not feeds
@@ -644,7 +646,7 @@ export default function IntroView({
               ))}
             </div>
 
-            <div className="mt-10 hidden flex-wrap items-center justify-between gap-4 border-t border-line pt-5 sm:flex">
+            <div className="mt-8 hidden flex-wrap items-center justify-between gap-4 border-t border-line pt-4 sm:flex">
               <span className="text-xs font-medium text-muted">Desktop keyboard shortcuts</span>
               <ul className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-muted">
                 {SHORTCUTS.map((item) => (
@@ -670,7 +672,7 @@ export default function IntroView({
         {/* Curated shelf strip */}
         {featured.length > 0 && (
           <Reveal>
-            <section id="shelf" className="mt-20 border-t border-line pt-14 sm:mt-24">
+            <section id="shelf" className="mt-16 border-t border-line pt-12 sm:mt-20">
               <div className="flex flex-wrap items-end justify-between gap-4">
                 <div>
                   <h2 className="font-editorial text-2xl font-medium tracking-tight text-ink sm:text-3xl">
@@ -690,7 +692,7 @@ export default function IntroView({
                 </button>
               </div>
 
-              <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 md:grid-cols-5">
+              <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-8 sm:grid-cols-3 md:grid-cols-5 md:gap-x-6">
                 {featured.map(({ book, edition }) => {
                   const mins = book.wordCount ? Math.max(1, Math.round(book.wordCount / 200)) : null
                   const hrs = mins && mins >= 60 ? Math.floor(mins / 60) : 0
@@ -708,22 +710,23 @@ export default function IntroView({
                       key={book.id}
                       type="button"
                       onClick={() => onStartBook(book.id)}
-                      className="group flex flex-col items-center rounded-2xl p-3 text-center transition-colors hover:bg-card last:col-span-2 sm:last:col-span-1 active:scale-[0.985]"
+                      className="group flex flex-col items-center rounded-2xl p-2 text-center last:col-span-2 sm:last:col-span-1 active:scale-[0.985]"
                     >
-                      <div className="transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-1.5">
+                      <div className="flex w-full justify-center transition-transform duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-2">
                         <BookCover
                           bookId={book.id}
                           title={book.title}
                           author={book.author}
                           cover={book.cover}
                           edition={edition}
+                          size="lg"
                         />
                       </div>
-                      <p className="font-editorial mt-3.5 line-clamp-2 min-h-[2.45rem] text-[15px] font-medium leading-snug text-ink transition-colors group-hover:text-accent">
+                      <p className="font-editorial mt-4 line-clamp-2 min-h-[2.45rem] text-[15px] font-medium leading-snug text-ink transition-colors group-hover:text-accent">
                         {book.title}
                       </p>
                       <p className="mt-0.5 line-clamp-1 text-xs text-muted">{book.author}</p>
-                      <p className="mt-1.5 text-[11px] tabular-nums text-muted">
+                      <p className="mt-1 text-[11px] tabular-nums text-muted">
                         {timeLabel ? `${timeLabel} · ` : ''}
                         {book.chapters.length} ch.
                       </p>

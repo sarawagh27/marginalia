@@ -12,6 +12,7 @@ import {
 import { useEffect, useMemo, useState } from 'react'
 import type { BookMeta, Difficulty } from '../types'
 import { loadProgress } from '../lib/storage'
+import { getDailyPassage } from '../lib/dailyPassage'
 import {
   bookProgressPct,
   chaptersThisWeek,
@@ -45,6 +46,7 @@ interface Props {
   goalMinutes: number
   preferredGenres?: string[]
   onOpen: (bookId: string) => void
+  onOpenChapter?: (bookId: string, chapterIndex: number) => void
   onUseFreeze: (dateKey: string) => void
   onOpenImport: () => void
   onDeleteCustomBook: (bookId: string) => void
@@ -54,6 +56,40 @@ interface Props {
 }
 
 type Filter = 'all' | 'for-you' | 'short' | 'guided' | 'plays' | 'custom'
+
+interface ReadingPath {
+  id: string
+  title: string
+  subtitle: string
+  bookIds: string[]
+}
+
+const READING_PATHS: ReadingPath[] = [
+  {
+    id: 'weekend',
+    title: 'Finish in a weekend',
+    subtitle: 'Compact novellas and plays you can finish across two or three evenings.',
+    bookIds: ['white-nights', 'alice-in-wonderland', 'romeo-and-juliet', 'the-awakening'],
+  },
+  {
+    id: 'russian',
+    title: 'Russian nights',
+    subtitle: 'Dostoevsky’s St. Petersburg from quiet canal dreams to feverish guilt.',
+    bookIds: ['white-nights', 'crime-and-punishment'],
+  },
+  {
+    id: 'gothic',
+    title: 'London & Gothic',
+    subtitle: 'Candlelit mystery, double lives, and Victorian unease.',
+    bookIds: ['frankenstein', 'dorian-gray', 'sherlock-holmes'],
+  },
+  {
+    id: 'society',
+    title: 'Society & longing',
+    subtitle: 'Manners, ambition, and quiet rebellion across parlors and summer shores.',
+    bookIds: ['pride-and-prejudice', 'the-great-gatsby', 'the-awakening'],
+  },
+]
 
 type OfflineState =
   | { status: 'idle' }
@@ -101,6 +137,7 @@ export default function Library({
   goalMinutes,
   preferredGenres = [],
   onOpen,
+  onOpenChapter,
   onUseFreeze,
   onOpenImport,
   onDeleteCustomBook,
@@ -112,8 +149,10 @@ export default function Library({
   const canCache = isOfflineCacheSupported()
   const [offline, setOffline] = useState<Record<string, OfflineState>>({})
   const [filter, setFilter] = useState<Filter>('all')
+  const [activePathId, setActivePathId] = useState<string | null>(null)
   const [query, setQuery] = useState('')
   const [openPreviews, setOpenPreviews] = useState<Record<string, boolean>>({})
+  const [hoveredDayKey, setHoveredDayKey] = useState<string | null>(null)
 
   useEffect(() => {
     if (!canCache) return
@@ -180,6 +219,10 @@ export default function Library({
   const activity = useMemo(() => dailyActivitySeries(stats, goalMinutes, 14), [stats, goalMinutes])
   const maxBarMins = Math.max(goalMinutes, ...activity.map((d) => d.minutes), 1)
 
+  const activeDays14 = activity.filter((d) => d.minutes > 0).length
+  const goalLineBottomPct = Math.min(100, Math.max(12, Math.round((goalMinutes / maxBarMins) * 100)))
+  const inspectedDay = hoveredDayKey ? activity.find((d) => d.key === hoveredDayKey) ?? null : null
+
   const recent = books
     .map((b) => ({ book: b, progress: loadProgress(b.id) }))
     .filter(
@@ -187,6 +230,12 @@ export default function Library({
         x.progress !== null,
     )
     .sort((a, b) => (b.progress.at ?? 0) - (a.progress.at ?? 0))[0]
+
+  const activePath = useMemo(
+    () => READING_PATHS.find((p) => p.id === activePathId) ?? null,
+    [activePathId],
+  )
+  const dailyPassage = useMemo(() => getDailyPassage(books), [books])
 
   const filteredBooks = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -196,13 +245,14 @@ export default function Library({
       if (filter === 'guided' && !(b.guidedChapters && b.guidedChapters > 0)) return false
       if (filter === 'plays' && b.format !== 'play') return false
       if (filter === 'custom' && !b.custom) return false
+      if (activePath && !activePath.bookIds.includes(b.id)) return false
       if (q) {
         const hay = `${b.title} ${b.author} ${b.genre ?? ''} ${b.translator ?? ''} ${b.themes?.join(' ') ?? ''}`.toLowerCase()
         if (!hay.includes(q)) return false
       }
       return true
     })
-  }, [books, filter, query, preferredGenres])
+  }, [books, filter, activePath, query, preferredGenres])
 
   const customCount = books.filter((b) => b.custom).length
 
@@ -301,7 +351,7 @@ export default function Library({
           className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-card px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-accent hover:bg-raised"
         >
           <Plus size={15} strokeWidth={1.5} aria-hidden="true" />
-          Import PDF / text
+          Import EPUB / PDF / text
         </button>
       </div>
 
@@ -358,6 +408,42 @@ export default function Library({
         </div>
       </div>
 
+      <section aria-label="Curated reading paths" className="mb-6">
+        <div className="flex flex-wrap items-center gap-1.5">
+          <span className="mr-1 text-xs font-medium text-muted">Reading paths:</span>
+          {READING_PATHS.map((path) => {
+            const active = activePathId === path.id
+            return (
+              <button
+                key={path.id}
+                type="button"
+                aria-pressed={active}
+                onClick={() => setActivePathId((cur) => (cur === path.id ? null : path.id))}
+                className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
+                  active
+                    ? 'border-accent bg-accent text-bg'
+                    : 'border-line bg-card text-muted hover:border-accent/50 hover:text-ink'
+                }`}
+              >
+                {path.title}
+              </button>
+            )
+          })}
+        </div>
+        {activePath && (
+          <p className="mt-2 text-xs text-muted">
+            {activePath.subtitle}{' '}
+            <button
+              type="button"
+              onClick={() => setActivePathId(null)}
+              className="ml-1 font-medium text-accent hover:underline"
+            >
+              Show full shelf
+            </button>
+          </p>
+        )}
+      </section>
+
       {filteredBooks.length === 0 ? (
         <div className="rounded-2xl border border-line bg-card p-8 text-center text-sm text-muted">
           No books match that filter.
@@ -381,20 +467,26 @@ export default function Library({
               >
                 <button type="button" onClick={() => onOpen(b.id)} className="group w-full text-left">
                   <div className="flex gap-4">
-                    <div className="transition-transform duration-200 group-hover:-translate-y-0.5">
-                      <BookCover
-                        bookId={b.id}
-                        title={b.title}
-                        author={b.author}
-                        cover={b.cover}
-                        edition={b.edition}
-                      />
-                    </div>
+                    <BookCover
+                      bookId={b.id}
+                      title={b.title}
+                      author={b.author}
+                      cover={b.cover}
+                      edition={b.edition}
+                      ribbon={hasStarted && bookPct < 100}
+                    />
                     <div className="min-w-0 flex-1">
                       <div className="flex items-start justify-between gap-2">
                         <h3 className="font-editorial text-xl font-medium leading-snug">{b.title}</h3>
-                        {hasStarted && (
-                          <span className="shrink-0 text-xs tabular-nums text-muted">{bookPct}%</span>
+                        {bookPct >= 100 ? (
+                          <span className="inline-flex shrink-0 items-center gap-1 rounded-md border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-[10px] font-medium text-accent">
+                            <Check size={10} strokeWidth={2.2} aria-hidden="true" />
+                            Finished
+                          </span>
+                        ) : (
+                          hasStarted && (
+                            <span className="shrink-0 text-xs tabular-nums text-muted">{bookPct}%</span>
+                          )
                         )}
                       </div>
                       <p className="mt-0.5 text-xs text-muted">
@@ -547,62 +639,165 @@ export default function Library({
         </ul>
       )}
 
+      {dailyPassage && (
+        <section
+          aria-label="Passage of the day"
+          className="mt-10 rounded-2xl border border-line bg-card p-5"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-[11px] font-medium uppercase tracking-wider text-accent">
+              Passage of the day
+            </span>
+            <span className="text-xs text-muted">
+              {dailyPassage.book.title} · {dailyPassage.book.author}
+            </span>
+          </div>
+          <blockquote className="font-editorial mt-2.5 text-lg italic leading-relaxed text-ink">
+            “{dailyPassage.quote}”
+          </blockquote>
+          <div className="mt-3 flex items-center justify-between gap-2">
+            <span className="text-xs text-muted">
+              {dailyPassage.book.chapters[dailyPassage.chapterIndex]?.title ?? 'Opening'}
+            </span>
+            <button
+              type="button"
+              onClick={() =>
+                onOpenChapter
+                  ? onOpenChapter(dailyPassage.book.id, dailyPassage.chapterIndex)
+                  : onOpen(dailyPassage.book.id)
+              }
+              className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
+            >
+              Read excerpt
+              <ArrowRight size={13} strokeWidth={1.5} aria-hidden="true" />
+            </button>
+          </div>
+        </section>
+      )}
+
       {/* Weekly reading insights below the catalog */}
       <section
-        className="mt-10 rounded-2xl border border-line bg-card p-5"
+        className="mt-10 rounded-2xl border border-line bg-card p-5 sm:p-6"
         aria-label="Weekly summary"
       >
-        <div className="flex items-baseline justify-between gap-3">
-          <h2 className="text-base font-semibold">Reading activity</h2>
-          <p className="text-xs text-muted tabular-nums">{allTimeMins} min all-time</p>
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-accent">
+              Reading ledger
+            </p>
+            <h2 className="font-editorial mt-0.5 text-xl font-medium tracking-tight text-ink">
+              Reading activity
+            </h2>
+          </div>
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-bg px-3 py-1 text-xs font-medium text-muted tabular-nums">
+            <BookOpenText size={12} strokeWidth={1.6} className="text-accent" aria-hidden="true" />
+            {allTimeMins} min all-time
+          </span>
         </div>
 
-        <div className="mt-3 grid grid-cols-3 gap-2">
-          <div className="rounded-xl bg-bg px-3 py-2.5">
-            <p className="text-xl font-medium tabular-nums">{weekMins}</p>
-            <p className="text-xs text-muted">Minutes this week</p>
+        <div className="mt-4 grid grid-cols-3 divide-x divide-line rounded-xl border border-line bg-bg/75">
+          <div className="px-3.5 py-3 sm:px-4 sm:py-3.5">
+            <p className="font-editorial text-2xl font-medium leading-none tracking-tight tabular-nums text-ink sm:text-[1.75rem]">
+              {weekMins}
+            </p>
+            <p className="mt-1.5 text-[11px] text-muted">Minutes this week</p>
           </div>
-          <div className="rounded-xl bg-bg px-3 py-2.5">
-            <p className="text-xl font-medium tabular-nums">{weekWords}</p>
-            <p className="text-xs text-muted">Words learned</p>
+          <div className="px-3.5 py-3 sm:px-4 sm:py-3.5">
+            <p className="font-editorial text-2xl font-medium leading-none tracking-tight tabular-nums text-ink sm:text-[1.75rem]">
+              {weekWords}
+            </p>
+            <p className="mt-1.5 text-[11px] text-muted">Words learned</p>
           </div>
-          <div className="rounded-xl bg-bg px-3 py-2.5">
-            <p className="text-xl font-medium tabular-nums">{weekChaps}</p>
-            <p className="text-xs text-muted">Chapters finished</p>
+          <div className="px-3.5 py-3 sm:px-4 sm:py-3.5">
+            <p className="font-editorial text-2xl font-medium leading-none tracking-tight tabular-nums text-ink sm:text-[1.75rem]">
+              {weekChaps}
+            </p>
+            <p className="mt-1.5 text-[11px] text-muted">Chapters finished</p>
           </div>
         </div>
 
-        <div className="mt-4">
-          <div className="mb-1.5 flex items-center justify-between text-[11px] text-muted">
-            <span>Last 14 days</span>
-            <span>Daily goal: {goalMinutes}m</span>
+        <div className="mt-4 rounded-xl border border-line/80 bg-bg/45 px-3.5 pb-3 pt-3.5 sm:px-4">
+          <div className="mb-3 flex items-center justify-between gap-2 text-[11px]">
+            <span className="font-medium text-ink">
+              {inspectedDay ? (
+                <>
+                  {inspectedDay.key === activity[activity.length - 1]?.key
+                    ? 'Today'
+                    : inspectedDay.label}{' '}
+                  ({inspectedDay.key}) ·{' '}
+                  <span className="text-accent tabular-nums">{inspectedDay.minutes} min</span>
+                </>
+              ) : (
+                <span className="text-muted">
+                  Last 14 days · {activeDays14} {activeDays14 === 1 ? 'day' : 'days'} read
+                </span>
+              )}
+            </span>
+            <span className="tabular-nums text-muted">Daily goal: {goalMinutes}m</span>
           </div>
+
           <div
-            className="flex h-12 items-end gap-1"
-            role="img"
-            aria-label="14-day reading activity chart"
+            className="relative grid grid-cols-14 items-end gap-1.5 pt-2"
+            role="group"
+            aria-label="14-day reading activity"
+            onMouseLeave={() => setHoveredDayKey(null)}
           >
+            {/* Dashed benchmark line indicating daily reading goal */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-0 bottom-[22px] h-14"
+            >
+              <div
+                className="absolute inset-x-0 border-t border-dashed border-accent/35"
+                style={{ bottom: `${goalLineBottomPct}%` }}
+              />
+            </div>
+
             {activity.map((day, idx) => {
-              const h =
-                day.minutes > 0 ? Math.max(18, Math.round((day.minutes / maxBarMins) * 100)) : 8
-              const barColor = day.metGoal
-                ? 'bg-accent'
-                : day.minutes > 0
-                  ? 'bg-ink/35'
-                  : 'bg-raised'
+              const isToday = idx === activity.length - 1
+              const barPct =
+                day.minutes > 0 ? Math.max(18, Math.round((day.minutes / maxBarMins) * 100)) : 0
+              const isHovered = hoveredDayKey === day.key
+
               return (
-                <div
+                <button
                   key={day.key}
-                  className="flex flex-1 flex-col items-center gap-1"
-                  title={`${day.key}: ${day.minutes} min`}
+                  type="button"
+                  onMouseEnter={() => setHoveredDayKey(day.key)}
+                  onFocus={() => setHoveredDayKey(day.key)}
+                  onBlur={() => setHoveredDayKey(null)}
+                  title={`${day.label} (${day.key}): ${day.minutes} min`}
+                  aria-label={`${isToday ? 'Today' : day.label} ${day.key}: ${day.minutes} minutes`}
+                  className="group flex flex-col items-center gap-1.5 rounded-md py-0.5 focus:outline-none"
                 >
-                  <div className="flex h-8 w-full items-end">
-                    <div className={`w-full rounded-sm ${barColor}`} style={{ height: `${h}%` }} />
+                  <div className="flex h-14 w-full items-end justify-center">
+                    {day.minutes > 0 ? (
+                      <span
+                        className={`w-2 rounded-full transition-opacity sm:w-2.5 ${
+                          day.metGoal ? 'bg-accent' : 'bg-accent/65'
+                        } ${isHovered ? 'opacity-100 ring-2 ring-accent/25' : 'opacity-90 group-hover:opacity-100'}`}
+                        style={{ height: `${barPct}%` }}
+                      />
+                    ) : (
+                      <span
+                        className={`mb-0.5 h-1.5 w-1.5 rounded-full transition-colors ${
+                          isHovered || isToday ? 'bg-ink/35' : 'bg-ink/15'
+                        }`}
+                      />
+                    )}
                   </div>
-                  <span className="min-h-[14px] text-[10px] leading-[14px] text-muted tabular-nums">
-                    {idx === 0 || idx === 6 || idx === 13 ? day.label.slice(0, 1) : '\u00A0'}
+                  <span
+                    className={`text-[10px] leading-none tabular-nums ${
+                      isToday
+                        ? 'font-semibold text-accent'
+                        : isHovered
+                          ? 'font-medium text-ink'
+                          : 'text-muted'
+                    }`}
+                  >
+                    {day.label.slice(0, 1)}
                   </span>
-                </div>
+                </button>
               )
             })}
           </div>

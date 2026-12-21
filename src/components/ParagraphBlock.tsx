@@ -1,10 +1,10 @@
 import { Bookmark, BookOpenText, Flag, Highlighter, Pencil, Split, Volume2 } from 'lucide-react'
 import { useState } from 'react'
-import type { Paragraph } from '../types'
+import type { Character, Paragraph } from '../types'
 import type { ModernMode } from '../lib/storage'
 import type { Highlight } from '../lib/highlights'
 import { cleanWord, variants } from '../lib/dictionary'
-import { breakIntoClauses } from '../lib/literaryGuide'
+import { breakIntoClauses, isCharacterToken } from '../lib/literaryGuide'
 import { reportUrl } from '../config'
 
 interface Props {
@@ -16,6 +16,7 @@ interface Props {
   bookmarked: boolean
   highlights?: Highlight[]
   glossary?: Record<string, string>
+  characters?: Character[]
   highlightGlossary?: boolean
   savedWords?: Set<string>
   isSpeaking?: boolean
@@ -54,6 +55,7 @@ export default function ParagraphBlock({
   bookmarked,
   highlights = [],
   glossary,
+  characters,
   highlightGlossary = true,
   savedWords,
   isSpeaking = false,
@@ -153,6 +155,7 @@ export default function ParagraphBlock({
             const key = `${paragraph.id}:${i}`
             const cleaned = cleanWord(part)
             const inGlossary = highlightGlossary && hasGlossaryEntry(part, glossary)
+            const isChar = highlightGlossary && isCharacterToken(part, characters)
             const isSavedWord = Boolean(savedWords?.has(cleaned))
             return (
               <span
@@ -164,6 +167,7 @@ export default function ParagraphBlock({
                 className={`word ${hlClass}`.trim()}
                 data-active={activeKey === key}
                 data-glossary={inGlossary ? 'true' : undefined}
+                data-character={!inGlossary && isChar ? 'true' : undefined}
                 data-saved={isSavedWord ? 'true' : undefined}
                 onClick={() => {
                   const sel = window.getSelection()

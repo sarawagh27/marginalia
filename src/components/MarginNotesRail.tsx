@@ -1,5 +1,6 @@
 import { Highlighter, ImageDown, Pencil } from 'lucide-react'
 import { useMemo } from 'react'
+import type { Character } from '../types'
 import { cleanWord, variants, type Lookup } from '../lib/dictionary'
 import { HIGHLIGHT_COLORS, type Highlight } from '../lib/highlights'
 import WordDefinitionContent from './WordDefinitionContent'
@@ -18,6 +19,7 @@ interface Props {
   active: ActiveWord | null
   lookupLoading: boolean
   activeResult: Lookup | null
+  characterMatch?: Character | null
   activeSaved: boolean
   onSelectGloss: (key: string, word: string, paragraphText: string) => void
   onEditHighlight: (highlight: Highlight) => void
@@ -71,6 +73,7 @@ export default function MarginNotesRail({
   active,
   lookupLoading,
   activeResult,
+  characterMatch,
   activeSaved,
   onSelectGloss,
   onEditHighlight,
@@ -111,6 +114,7 @@ export default function MarginNotesRail({
             sentence={active.sentence}
             loading={lookupLoading}
             result={activeResult}
+            characterMatch={characterMatch}
             saved={activeSaved}
             compact
             onToggleSave={onToggleSaveWord}

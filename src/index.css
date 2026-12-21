@@ -169,6 +169,12 @@ body::before {
   text-decoration-thickness: 1.5px;
 }
 
+.word[data-character='true'] {
+  text-decoration: underline solid color-mix(in srgb, var(--accent) 32%, transparent);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
 .word[data-saved='true'] {
   background: color-mix(in srgb, var(--accent) 11%, transparent);
 }
@@ -424,12 +430,79 @@ input[type='checkbox'].cr-switch:checked::before {
     animation: cr-wave 900ms cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
     animation-delay: var(--wave-delay, 0ms);
   }
+  .cr-eq-1 {
+    transform-origin: bottom;
+    animation: cr-wave 680ms ease-in-out infinite alternate;
+  }
+  .cr-eq-2 {
+    transform-origin: bottom;
+    animation: cr-wave 520ms ease-in-out 140ms infinite alternate;
+  }
+  .cr-eq-3 {
+    transform-origin: bottom;
+    animation: cr-wave 760ms ease-in-out 260ms infinite alternate;
+  }
   @keyframes cr-wave {
     from {
       transform: scaleY(0.32);
     }
     to {
       transform: scaleY(1);
+    }
+  }
+
+  .cr-page-enter {
+    animation: cr-page-fade 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  @keyframes cr-page-fade {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .cr-cover-lift {
+    transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .group:hover .cr-cover-lift {
+    transform: translateY(-2px);
+  }
+
+  /* Non-blocking ~650ms front-flyleaf bookplate reveal */
+  .cr-bookplate-veil {
+    animation: cr-veil-lift 680ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  @keyframes cr-veil-lift {
+    0%,
+    42% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(-14px);
+    }
+  }
+
+  .cr-bookplate-mark {
+    animation: cr-mark-stamp 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  @keyframes cr-mark-stamp {
+    0% {
+      opacity: 0;
+      transform: scale(0.95) translateY(6px);
+    }
+    45% {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(1.01) translateY(-4px);
     }
   }
 

@@ -1,8 +1,14 @@
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/react'
-import { onAuthStateChanged, type User } from 'firebase/auth'
-import { ArrowLeft, Bookmark, Search, SlidersHorizontal, User as UserIcon } from 'lucide-react'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import {
+  getRedirectResult,
+  isSignInWithEmailLink,
+  onAuthStateChanged,
+  signInWithEmailLink,
+  type User,
+} from 'firebase/auth'
+import { ArrowLeft, Bookmark, Command, Search, SlidersHorizontal, User as UserIcon } from 'lucide-react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { BookMeta, Chapter } from './types'
 import {
   clearAllReaderData,
@@ -14,6 +20,7 @@ import {
   saveAllProgress,
   saveOnboarded,
   saveSettings,
+  type AmbientSound,
   type ModernMode,
   type Progress,
   type Settings,
@@ -48,7 +55,7 @@ import {
   type CompletedChapter,
   type DayLog,
 } from './lib/stats'
-import { auth, firebaseConfigured } from './lib/firebase'
+import { auth, EMAIL_LINK_STORAGE_KEY, firebaseConfigured } from './lib/firebase'
 import {
   fetchRemoteSnapshot,
   mergeSnapshots,
@@ -66,20 +73,26 @@ import {
   subscribeUserCloud,
   uploadMergedDeltas,
 } from './lib/cloudSync'
+import { buildDocumentTitle, buildPath, parseRoute, appBaseUrl } from './lib/routes'
 import { useReadingTimer } from './lib/useReadingTimer'
-import AboutModal from './components/AboutModal'
-import AuthModal, { type SyncStatus } from './components/AuthModal'
+import type { SyncStatus } from './components/AuthModal'
 import BrandMark from './components/BrandMark'
-import ImportBookModal from './components/ImportBookModal'
-import IntroView from './components/IntroView'
+import type { CommandItem } from './components/CommandPalette'
 import Library from './components/Library'
 import { LibraryLoadError, LibrarySkeleton } from './components/LibrarySkeleton'
-import MyStuffView from './components/MyStuffView'
-import OnboardingView from './components/OnboardingView'
-import Reader from './components/Reader'
-import SearchView from './components/SearchView'
-import SettingsPanel from './components/SettingsPanel'
+import Toast from './components/Toast'
 import UserAvatar from './components/UserAvatar'
+
+const AboutModal = lazy(() => import('./components/AboutModal'))
+const AuthModal = lazy(() => import('./components/AuthModal'))
+const CommandPalette = lazy(() => import('./components/CommandPalette'))
+const ImportBookModal = lazy(() => import('./components/ImportBookModal'))
+const IntroView = lazy(() => import('./components/IntroView'))
+const MyStuffView = lazy(() => import('./components/MyStuffView'))
+const OnboardingView = lazy(() => import('./components/OnboardingView'))
+const Reader = lazy(() => import('./components/Reader'))
+const SearchView = lazy(() => import('./components/SearchView'))
+const SettingsPanel = lazy(() => import('./components/SettingsPanel'))
 
 interface Open {
   bookId: string
@@ -91,11 +104,6 @@ interface Open {
 
 type View = 'read' | 'saved' | 'search'
 
-function isAboutPath(): boolean {
-  if (typeof window === 'undefined') return false
-  return window.location.pathname.replace(/\/+$/, '') === '/about'
-}
-
 const THEME_BAR_COLORS: Record<Settings['theme'], string> = {
   light: '#f8f5ef',
   sepia: '#f3ebd9',
@@ -104,6 +112,10 @@ const THEME_BAR_COLORS: Record<Settings['theme'], string> = {
 }
 
 export default function App() {
+  const initialRoute = useMemo(
+    () => parseRoute(typeof window !== 'undefined' ? window.location.pathname : '/'),
+    [],
+  )
   const [builtInBooks, setBuiltInBooks] = useState<BookMeta[] | null>(null)
   const [customBooks, setCustomBooks] = useState<BookMeta[]>(loadCustomBooks)
   const [loadFailed, setLoadFailed] = useState(false)
@@ -112,8 +124,18 @@ export default function App() {
   const [showSettings, setShowSettings] = useState(false)
   const [showImport, setShowImport] = useState(false)
   const [showAbout, setShowAbout] = useState(false)
-  const [showIntro, setShowIntro] = useState<boolean>(isAboutPath)
-  const [showAuth, setShowAuth] = useState(false)
+  const [showPalette, setShowPalette] = useState(false)
+  const [toastMessage, setToastMessage] = useState<string | null>(null)
+  const toastTimerRef = useRef<number | undefined>(undefined)
+  const [showIntro, setShowIntro] = useState<boolean>(initialRoute.kind === 'about')
+  const [pendingEmailLink, setPendingEmailLink] = useState<boolean>(() => {
+    if (!firebaseConfigured || typeof window === 'undefined') return false
+    return (
+      isSignInWithEmailLink(auth, window.location.href) &&
+      !window.localStorage.getItem(EMAIL_LINK_STORAGE_KEY)
+    )
+  })
+  const [showAuth, setShowAuth] = useState<boolean>(pendingEmailLink)
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [open, setOpen] = useState<Open | null>(null)
   const [vocab, setVocab] = useState<VocabEntry[]>(loadVocab)
@@ -123,6 +145,10 @@ export default function App() {
   const [freezes, setFreezes] = useState<string[]>(loadFreezes)
   const [completed, setCompleted] = useState<CompletedChapter[]>(loadCompleted)
   const [showOnboarding, setShowOnboarding] = useState<boolean>(() => {
+    if (initialRoute.kind === 'read' || initialRoute.kind === 'saved') {
+      saveOnboarded(true)
+      return false
+    }
     if (loadOnboarded()) return false
     const hasActivity =
       Object.keys(loadStats()).length > 0 ||
@@ -142,9 +168,12 @@ export default function App() {
   const [syncError, setSyncError] = useState<string | null>(null)
   const [lastSyncedAt, setLastSyncedAt] = useState<number | null>(null)
   const [syncNonce, setSyncNonce] = useState(0)
-  const [view, setView] = useState<View>('read')
+  const [view, setView] = useState<View>(initialRoute.kind === 'saved' ? 'saved' : 'read')
   const savedScroll = useRef(0)
   const nonce = useRef(0)
+  const appliedInitialReadRef = useRef(false)
+  const lastRouteBookIdRef = useRef<string | null>(null)
+  const skippingUrlSyncRef = useRef(false)
   const pressedTriggerWhileOpenAt = useRef(0)
   const settingsUpdatedAtRef = useRef<number>(0)
   const dirtyActivityRef = useRef(false)
@@ -175,7 +204,7 @@ export default function App() {
 
   useEffect(() => {
     let cancelled = false
-    fetch(`${import.meta.env.BASE_URL}books/index.json`)
+    fetch(`${appBaseUrl()}books/index.json`)
       .then((r) => r.json() as Promise<{ books: BookMeta[] }>)
       .then((d) => {
         if (!cancelled) {
@@ -217,6 +246,41 @@ export default function App() {
     setStats((log) => addSeconds(log, s))
   }, [])
   useReadingTimer(view === 'read' && book !== null, onSeconds)
+
+  const notify = useCallback((message: string) => {
+    setToastMessage(message)
+    window.clearTimeout(toastTimerRef.current)
+    toastTimerRef.current = window.setTimeout(() => setToastMessage(null), 2200)
+  }, [])
+
+  // Complete Google redirect sign-in if a browser fell back to redirect mode
+  useEffect(() => {
+    if (!firebaseConfigured || typeof window === 'undefined') return
+    void getRedirectResult(auth).catch(() => {})
+  }, [])
+
+  // Complete passwordless email magic-link sign-in when returning with ?oobCode=...
+  useEffect(() => {
+    if (!firebaseConfigured || typeof window === 'undefined') return
+    if (!isSignInWithEmailLink(auth, window.location.href)) return
+    const savedEmail = window.localStorage.getItem(EMAIL_LINK_STORAGE_KEY)
+    if (!savedEmail) return
+    let cancelled = false
+    void signInWithEmailLink(auth, savedEmail, window.location.href)
+      .then(() => {
+        window.localStorage.removeItem(EMAIL_LINK_STORAGE_KEY)
+        window.history.replaceState({}, '', window.location.pathname || '/')
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setPendingEmailLink(true)
+          setShowAuth(true)
+        }
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   // Observe Firebase Auth and run initial merge + realtime cross-device sync
   useEffect(() => {
@@ -373,6 +437,11 @@ export default function App() {
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && !e.altKey && e.key.toLowerCase() === 'k') {
+        e.preventDefault()
+        setShowPalette((v) => !v)
+        return
+      }
       if (e.ctrlKey || e.metaKey || e.altKey) return
       const target = e.target as HTMLElement | null
       if (
@@ -389,14 +458,15 @@ export default function App() {
         return
       }
       if (view !== 'read' || !book || !open) return
-      if (e.key === 'j' || e.key === 'ArrowRight') {
+      const allowArrowChapters = settings.readingLayout !== 'paginated'
+      if (e.key === 'j' || (allowArrowChapters && e.key === 'ArrowRight')) {
         if (open.chapter < book.chapters.length - 1) {
           setOpen((o) =>
             o ? { ...o, chapter: o.chapter + 1, scroll: 0, paragraphId: undefined } : o,
           )
           window.scrollTo(0, 0)
         }
-      } else if (e.key === 'k' || e.key === 'ArrowLeft') {
+      } else if (e.key === 'k' || (allowArrowChapters && e.key === 'ArrowLeft')) {
         if (open.chapter > 0) {
           setOpen((o) =>
             o ? { ...o, chapter: o.chapter - 1, scroll: 0, paragraphId: undefined } : o,
@@ -419,7 +489,48 @@ export default function App() {
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [view, book, open, settings.focusMode, showSettings, goView, updateSettings])
+  }, [
+    view,
+    book,
+    open,
+    settings.focusMode,
+    settings.readingLayout,
+    showSettings,
+    goView,
+    updateSettings,
+  ])
+
+  const profileSummary = useMemo(() => {
+    if (!books) return { currentBook: null, goalMinutes: settings.goalMinutes }
+    const recent = books
+      .map((b) => ({ book: b, progress: loadProgress(b.id) }))
+      .filter(
+        (x): x is { book: BookMeta; progress: NonNullable<ReturnType<typeof loadProgress>> } =>
+          x.progress !== null,
+      )
+      .sort((a, b) => (b.progress.at ?? 0) - (a.progress.at ?? 0))[0]
+    if (!recent) return { currentBook: null, goalMinutes: settings.goalMinutes }
+    const doneSet = new Set(
+      completed.filter((c) => c.bookId === recent.book.id).map((c) => c.chapter),
+    )
+    const pct = Math.min(
+      100,
+      Math.round((doneSet.size / Math.max(1, recent.book.chapters.length)) * 100),
+    )
+    return {
+      currentBook: {
+        id: recent.book.id,
+        title: recent.book.title,
+        author: recent.book.author,
+        cover: recent.book.cover,
+        chapterTitle:
+          recent.book.chapters[recent.progress.chapter]?.title ??
+          `Chapter ${recent.progress.chapter + 1}`,
+        pct,
+      },
+      goalMinutes: settings.goalMinutes,
+    }
+  }, [books, completed, settings.goalMinutes])
 
   const markStudioTriggerPress = () => {
     pressedTriggerWhileOpenAt.current = showSettings ? Date.now() : 0
@@ -441,19 +552,155 @@ export default function App() {
     setShowSettings((v) => !v)
   }
 
-  const openBook = (bookId: string) => {
+  const openBook = useCallback((bookId: string) => {
     const p = loadProgress(bookId)
     nonce.current += 1
+    setView('read')
     setOpen({ bookId, chapter: p?.chapter ?? 0, scroll: p?.scroll ?? 0, nonce: nonce.current })
-  }
+  }, [])
 
-  const jumpTo = (bookId: string, chapter: number, paragraphId: string) => {
+  const jumpTo = (bookId: string, chapter: number, paragraphId?: string) => {
     if (!books?.some((b) => b.id === bookId)) return
     nonce.current += 1
     savedScroll.current = 0
     setOpen({ bookId, chapter, scroll: 0, paragraphId, nonce: nonce.current })
     setView('read')
   }
+
+  const commandItems = useMemo<CommandItem[]>(() => {
+    const items: CommandItem[] = [
+      ...(book
+        ? [
+            {
+              id: 'nav-library',
+              group: 'Navigate' as const,
+              label: 'Back to library',
+              keywords: 'home shelf books',
+              onSelect: () => {
+                setView('read')
+                setOpen(null)
+              },
+            },
+          ]
+        : []),
+      {
+        id: 'nav-saved',
+        group: 'Navigate',
+        label: 'Open saved notes & reading ledger',
+        keywords: 'bookmarks highlights ledger words',
+        onSelect: () => goView('saved'),
+      },
+      {
+        id: 'layout-toggle',
+        group: 'Reader',
+        label:
+          settings.readingLayout === 'paginated'
+            ? 'Switch to scrolling layout'
+            : 'Switch to book pages layout',
+        hint: settings.readingLayout === 'paginated' ? 'Currently Book pages' : 'Currently Scroll',
+        keywords: 'paginated scroll pages',
+        onSelect: () => {
+          const nextLayout = settings.readingLayout === 'paginated' ? 'scroll' : 'paginated'
+          updateSettings((s) => ({ ...s, readingLayout: nextLayout }))
+          notify(nextLayout === 'paginated' ? 'Book pages layout' : 'Scroll layout')
+        },
+      },
+      ...(book
+        ? [
+            {
+              id: 'reader-modern',
+              group: 'Reader' as const,
+              label: 'Cycle plain-English notes mode',
+              hint: settings.modern,
+              onSelect: () => {
+                const order: ModernMode[] = ['off', 'tap', 'always']
+                const next = order[(order.indexOf(settings.modern) + 1) % order.length]
+                updateSettings((s) => ({ ...s, modern: next }))
+                notify(`Plain English: ${next}`)
+              },
+            },
+            {
+              id: 'reader-focus',
+              group: 'Reader' as const,
+              label: settings.focusMode ? 'Exit focus mode' : 'Enter focus mode',
+              onSelect: () => updateSettings((s) => ({ ...s, focusMode: !s.focusMode })),
+            },
+          ]
+        : []),
+      ...(
+        [
+          ['light', 'Paper room (daylight)'],
+          ['sepia', 'Sepia room (aged folio)'],
+          ['dark', 'Dark room (evening lamp)'],
+          ['midnight', 'Midnight room (deep slate)'],
+        ] as const
+      ).map(([id, label]) => ({
+        id: `room-${id}`,
+        group: 'Reading room' as const,
+        label,
+        hint: settings.theme === id ? 'Active' : undefined,
+        onSelect: () => {
+          updateSettings((s) => ({ ...s, theme: id }))
+          notify(label)
+        },
+      })),
+      ...(
+        [
+          ['off', 'Turn off room ambience'],
+          ['rain', 'Ambience: Rain on glass'],
+          ['hearth', 'Ambience: Hearth crackle'],
+          ['library', 'Ambience: Quiet library'],
+          ['sea', 'Ambience: Night sea waves'],
+        ] as [AmbientSound, string][]
+      ).map(([sound, label]) => ({
+        id: `ambient-${sound}`,
+        group: 'Ambience' as const,
+        label,
+        hint: settings.ambientSound === sound ? 'Active' : undefined,
+        onSelect: () => {
+          updateSettings((s) => ({ ...s, ambientSound: sound }))
+          notify(sound === 'off' ? 'Ambience off' : `Ambience: ${sound}`)
+        },
+      })),
+      ...(book
+        ? book.chapters.map((ch, idx) => ({
+            id: `chap-${book.id}-${idx}`,
+            group: 'Chapters' as const,
+            label: `${idx + 1}. ${ch.title}`,
+            hint: open?.chapter === idx ? 'Current' : undefined,
+            keywords: book.title,
+            onSelect: () => {
+              setOpen((o) =>
+                o ? { ...o, chapter: idx, scroll: 0, paragraphId: undefined } : o,
+              )
+              window.scrollTo(0, 0)
+            },
+          }))
+        : []),
+      ...(books ?? []).map((b) => ({
+        id: `book-${b.id}`,
+        group: 'Library' as const,
+        label: b.title,
+        hint: b.author,
+        keywords: `${b.genre ?? ''} ${b.year}`,
+        onSelect: () => openBook(b.id),
+      })),
+    ]
+    return items
+  }, [
+    book,
+    books,
+    open?.chapter,
+    settings.theme,
+    settings.ambientSound,
+    settings.readingLayout,
+    settings.modern,
+    settings.focusMode,
+    goView,
+    updateSettings,
+    notify,
+    openBook,
+  ])
 
   const saveWord = (entry: VocabEntry) => {
     setVocab((list) => [entry, ...list.filter((v) => v.word !== entry.word)])
@@ -597,23 +844,54 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    const onPopState = () => setShowIntro(isAboutPath())
+    if (!books || appliedInitialReadRef.current) return
+    appliedInitialReadRef.current = true
+    if (initialRoute.kind !== 'read') return
+    const target = books.find((b) => b.id === initialRoute.bookId)
+    if (!target) return
+    const saved = loadProgress(target.id)
+    const maxChap = Math.max(0, target.chapters.length - 1)
+    const chap = Math.min(maxChap, initialRoute.chapterIndex ?? saved?.chapter ?? 0)
+    nonce.current += 1
+    setOpen({
+      bookId: target.id,
+      chapter: chap,
+      scroll: initialRoute.chapterIndex !== undefined ? 0 : (saved?.scroll ?? 0),
+      nonce: nonce.current,
+    })
+  }, [books, initialRoute])
+
+  useEffect(() => {
+    const onPopState = () => {
+      skippingUrlSyncRef.current = true
+      const next = parseRoute(window.location.pathname)
+      setShowIntro(next.kind === 'about')
+      setView(next.kind === 'saved' ? 'saved' : 'read')
+      if (next.kind === 'read' && books) {
+        const target = books.find((b) => b.id === next.bookId)
+        if (target) {
+          const saved = loadProgress(target.id)
+          const maxChap = Math.max(0, target.chapters.length - 1)
+          const chap = Math.min(maxChap, next.chapterIndex ?? saved?.chapter ?? 0)
+          nonce.current += 1
+          setOpen({ bookId: target.id, chapter: chap, scroll: 0, nonce: nonce.current })
+          return
+        }
+      }
+      if (next.kind === 'library' || next.kind === 'about') {
+        setOpen(null)
+      }
+    }
     window.addEventListener('popstate', onPopState)
     return () => window.removeEventListener('popstate', onPopState)
-  }, [])
+  }, [books])
 
   const openIntro = useCallback(() => {
-    if (typeof window !== 'undefined' && !isAboutPath()) {
-      window.history.pushState({}, '', '/about')
-    }
     setShowIntro(true)
     window.scrollTo(0, 0)
   }, [])
 
   const closeIntro = useCallback((openBookId?: string) => {
-    if (typeof window !== 'undefined' && isAboutPath()) {
-      window.history.pushState({}, '', '/')
-    }
     setShowIntro(false)
     saveOnboarded(true)
     setShowOnboarding(false)
@@ -631,6 +909,46 @@ export default function App() {
   const introActive = showIntro && books !== null && book === null && view === 'read'
   const onboardingActive = !introActive && showOnboarding && books !== null && book === null && view === 'read'
   const hideHeader = introActive || onboardingActive || (settings.focusMode && view === 'read' && book !== null)
+
+  // Keep browser URL & document title synchronized with the active route
+  useEffect(() => {
+    if (typeof window === 'undefined' || !books) return
+    const chapterTitle = book && open ? book.chapters[open.chapter]?.title : undefined
+    document.title = buildDocumentTitle({
+      introActive,
+      onboardingActive,
+      view,
+      bookTitle: book?.title,
+      chapterTitle,
+    })
+
+    const nextPath = introActive
+      ? buildPath({ kind: 'about' })
+      : view === 'saved'
+        ? buildPath({ kind: 'saved' })
+        : book && open
+          ? buildPath({ kind: 'read', bookId: book.id, chapterIndex: open.chapter })
+          : buildPath({ kind: 'library' })
+
+    const currentPath = window.location.pathname.replace(/\/+$/, '') || '/'
+    if (skippingUrlSyncRef.current) {
+      skippingUrlSyncRef.current = false
+      lastRouteBookIdRef.current = book?.id ?? null
+      return
+    }
+    if (currentPath !== nextPath) {
+      const sameBookChapterChange =
+        book !== null &&
+        lastRouteBookIdRef.current === book.id &&
+        currentPath.startsWith(`/read/${encodeURIComponent(book.id)}`)
+      if (sameBookChapterChange) {
+        window.history.replaceState({}, '', nextPath)
+      } else {
+        window.history.pushState({}, '', nextPath)
+      }
+    }
+    lastRouteBookIdRef.current = book?.id ?? null
+  }, [books, introActive, onboardingActive, view, book, open])
   const isLocalHost =
     typeof window !== 'undefined' &&
     (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
@@ -696,6 +1014,16 @@ export default function App() {
 
             <button
               type="button"
+              aria-label="Quick actions"
+              onClick={() => setShowPalette(true)}
+              className={`${headerButton} max-md:hidden`}
+            >
+              <Command size={13} strokeWidth={1.5} aria-hidden="true" />
+              <span className="text-[11px] text-muted">K</span>
+            </button>
+
+            <button
+              type="button"
               onClick={() => goView(view === 'saved' ? 'read' : 'saved')}
               aria-pressed={view === 'saved'}
               className={headerButton}
@@ -721,6 +1049,8 @@ export default function App() {
             <button
               type="button"
               aria-label="Account and cloud sync"
+              onPointerEnter={() => void import('./components/AuthModal')}
+              onFocus={() => void import('./components/AuthModal')}
               onClick={() => setShowAuth(true)}
               className={`${headerButton} whitespace-nowrap ${user ? 'border-accent/50' : ''}`}
             >
@@ -750,70 +1080,108 @@ export default function App() {
         </header>
       )}
 
-      <SettingsPanel
-        open={showSettings}
-        settings={settings}
-        todayMinutes={minutesToday(stats)}
-        inBook={book !== null && view === 'read'}
-        onChange={(next) => {
-          if (next.focusMode && !settings.focusMode) setShowSettings(false)
-          updateSettings(next)
-        }}
-        onClose={() => setShowSettings(false)}
-      />
+      <Suspense fallback={null}>
+        {showSettings && (
+          <SettingsPanel
+            open={showSettings}
+            settings={settings}
+            todayMinutes={minutesToday(stats)}
+            inBook={book !== null && view === 'read'}
+            onChange={(next) => {
+              if (next.focusMode && !settings.focusMode) setShowSettings(false)
+              updateSettings(next)
+            }}
+            onClose={() => setShowSettings(false)}
+          />
+        )}
 
-      <AuthModal
-        open={showAuth}
-        user={user}
-        syncStatus={syncStatus}
-        syncError={syncError}
-        lastSyncedAt={lastSyncedAt}
-        counts={{
-          words: vocab.length,
-          dueWords: vocab.filter((v) => isDue(v)).length,
-          highlights: highlights.length,
-          bookmarks: bookmarks.length,
-          books: customBooks.length,
-          chaptersFinished: completed.length,
-          todayMinutes: minutesToday(stats),
-          totalMinutes: totalMinutesRead(stats),
-          streakDays: streak(stats, settings.goalMinutes, freezes),
-        }}
-        onBeforeSignOut={handleBeforeSignOut}
-        onAfterSignOut={handleAfterSignOut}
-        onRetrySync={() => setSyncNonce((n) => n + 1)}
-        onClose={() => setShowAuth(false)}
-      />
+        {showAuth && (
+          <AuthModal
+            open={showAuth}
+            user={user}
+            syncStatus={syncStatus}
+            syncError={syncError}
+            lastSyncedAt={lastSyncedAt}
+            pendingEmailLink={pendingEmailLink}
+            onCompleteEmailLink={() => {
+              setPendingEmailLink(false)
+              window.history.replaceState({}, '', window.location.pathname || '/')
+            }}
+            counts={{
+              words: vocab.length,
+              dueWords: vocab.filter((v) => isDue(v)).length,
+              highlights: highlights.length,
+              bookmarks: bookmarks.length,
+              books: customBooks.length,
+              chaptersFinished: completed.length,
+              todayMinutes: minutesToday(stats),
+              totalMinutes: totalMinutesRead(stats),
+              streakDays: streak(stats, settings.goalMinutes, freezes),
+            }}
+            goalMinutes={profileSummary.goalMinutes}
+            currentBook={profileSummary.currentBook}
+            onResumeBook={(bookId) => {
+              setShowAuth(false)
+              openBook(bookId)
+            }}
+            onOpenSaved={() => {
+              setShowAuth(false)
+              goView('saved')
+            }}
+            onBeforeSignOut={handleBeforeSignOut}
+            onAfterSignOut={handleAfterSignOut}
+            onRetrySync={() => setSyncNonce((n) => n + 1)}
+            onClose={() => setShowAuth(false)}
+          />
+        )}
 
-      <ImportBookModal
-        open={showImport}
-        onClose={() => setShowImport(false)}
-        onImport={handleImportBook}
-      />
+        {showImport && (
+          <ImportBookModal
+            open={showImport}
+            onClose={() => setShowImport(false)}
+            onImport={handleImportBook}
+          />
+        )}
 
-      <AboutModal open={showAbout} onClose={() => setShowAbout(false)} />
+        {showAbout && <AboutModal open={showAbout} onClose={() => setShowAbout(false)} />}
+
+        {showPalette && (
+          <CommandPalette
+            open={showPalette}
+            items={commandItems}
+            onClose={() => setShowPalette(false)}
+          />
+        )}
+      </Suspense>
 
       {view === 'saved' && (
-        <MyStuffView
-          vocab={vocab}
-          bookmarks={bookmarks}
-          highlights={highlights}
-          onGrade={gradeWord}
-          onRemoveWord={removeWord}
-          onRemoveBookmark={removeBookmark}
-          onUpdateHighlight={updateHighlight}
-          onRemoveHighlight={removeHighlight}
-          onJump={(b) => jumpTo(b.bookId, b.chapter, b.paragraphId)}
-          onClose={() => goView('read')}
-        />
+        <Suspense fallback={<LibrarySkeleton />}>
+          <MyStuffView
+            vocab={vocab}
+            bookmarks={bookmarks}
+            highlights={highlights}
+            books={books ?? []}
+            completed={completed}
+            totalMinutes={totalMinutesRead(stats)}
+            onGrade={gradeWord}
+            onRemoveWord={removeWord}
+            onRemoveBookmark={removeBookmark}
+            onUpdateHighlight={updateHighlight}
+            onRemoveHighlight={removeHighlight}
+            onJump={(b) => jumpTo(b.bookId, b.chapter, b.paragraphId)}
+            onClose={() => goView('read')}
+          />
+        </Suspense>
       )}
 
       {view === 'search' && book && (
-        <SearchView
-          book={book}
-          onJump={(chapter, paragraphId) => jumpTo(book.id, chapter, paragraphId)}
-          onClose={() => goView('read')}
-        />
+        <Suspense fallback={<LibrarySkeleton />}>
+          <SearchView
+            book={book}
+            onJump={(chapter, paragraphId) => jumpTo(book.id, chapter, paragraphId)}
+            onClose={() => goView('read')}
+          />
+        </Suspense>
       )}
 
       {/* Keep the reader mounted (just hidden) so position and state survive a visit to Saved or Search. */}
@@ -829,26 +1197,30 @@ export default function App() {
         {!books && !loadFailed && <LibrarySkeleton />}
 
         {books && !book && introActive && (
-          <IntroView
-            books={books}
-            theme={settings.theme}
-            onChangeTheme={(theme) => updateSettings({ ...settings, theme })}
-            onOpenLibrary={() => closeIntro()}
-            onStartBook={(bookId) => closeIntro(bookId)}
-            onOpenAbout={() => setShowAbout(true)}
-          />
+          <Suspense fallback={<LibrarySkeleton />}>
+            <IntroView
+              books={books}
+              theme={settings.theme}
+              onChangeTheme={(theme) => updateSettings({ ...settings, theme })}
+              onOpenLibrary={() => closeIntro()}
+              onStartBook={(bookId) => closeIntro(bookId)}
+              onOpenAbout={() => setShowAbout(true)}
+            />
+          </Suspense>
         )}
 
         {books && !book && onboardingActive && (
-          <OnboardingView
-            books={books}
-            settings={settings}
-            user={user}
-            onChangeSettings={updateSettings}
-            onOpenAuth={() => setShowAuth(true)}
-            onStartBook={(bookId) => finishOnboarding(bookId)}
-            onFinish={() => finishOnboarding()}
-          />
+          <Suspense fallback={<LibrarySkeleton />}>
+            <OnboardingView
+              books={books}
+              settings={settings}
+              user={user}
+              onChangeSettings={updateSettings}
+              onOpenAuth={() => setShowAuth(true)}
+              onStartBook={(bookId) => finishOnboarding(bookId)}
+              onFinish={() => finishOnboarding()}
+            />
+          </Suspense>
         )}
 
         {books && !book && !introActive && !onboardingActive && (
@@ -861,6 +1233,7 @@ export default function App() {
             goalMinutes={settings.goalMinutes}
             preferredGenres={settings.preferredGenres}
             onOpen={openBook}
+            onOpenChapter={(bookId, chapterIndex) => jumpTo(bookId, chapterIndex)}
             onUseFreeze={useFreeze}
             onOpenImport={() => setShowImport(true)}
             onDeleteCustomBook={handleDeleteCustomBook}
@@ -871,39 +1244,44 @@ export default function App() {
         )}
 
         {books && book && open && (
-          <Reader
-            key={`${open.bookId}:${open.nonce}`}
-            book={book}
-            chapterIndex={open.chapter}
-            settings={settings}
-            initialScroll={open.scroll}
-            initialParagraph={open.paragraphId}
-            vocab={vocab}
-            bookmarks={bookmarks}
-            highlights={highlights}
-            completed={completed}
-            drawerOpen={drawerOpen}
-            onSetDrawerOpen={setDrawerOpen}
-            onSaveWord={saveWord}
-            onRemoveWord={removeWord}
-            onToggleBookmark={toggleBookmark}
-            onAddHighlight={addHighlight}
-            onUpdateHighlight={updateHighlight}
-            onRemoveHighlight={removeHighlight}
-            onFinishChapter={finishChapter}
-            onOpenSaved={() => goView('saved')}
-            onChapterChange={(i) =>
-              setOpen((o) => (o ? { ...o, chapter: i, scroll: 0, paragraphId: undefined } : o))
-            }
-            onRateChange={(readAloudRate) => updateSettings((s) => ({ ...s, readAloudRate }))}
-            onVoiceChange={(readAloudVoice) => updateSettings((s) => ({ ...s, readAloudVoice }))}
-            onSaveProgress={handleSaveProgress}
-            onOpenSettings={toggleStudio}
-            onSettingsTriggerPointerDown={markStudioTriggerPress}
-            onExitFocus={() => updateSettings((s) => ({ ...s, focusMode: false }))}
-          />
+          <Suspense fallback={<LibrarySkeleton />}>
+            <Reader
+              key={`${open.bookId}:${open.nonce}`}
+              book={book}
+              chapterIndex={open.chapter}
+              settings={settings}
+              initialScroll={open.scroll}
+              initialParagraph={open.paragraphId}
+              vocab={vocab}
+              bookmarks={bookmarks}
+              highlights={highlights}
+              completed={completed}
+              drawerOpen={drawerOpen}
+              onSetDrawerOpen={setDrawerOpen}
+              onSaveWord={saveWord}
+              onRemoveWord={removeWord}
+              onToggleBookmark={toggleBookmark}
+              onAddHighlight={addHighlight}
+              onUpdateHighlight={updateHighlight}
+              onRemoveHighlight={removeHighlight}
+              onFinishChapter={finishChapter}
+              onOpenSaved={() => goView('saved')}
+              onChapterChange={(i) =>
+                setOpen((o) => (o ? { ...o, chapter: i, scroll: 0, paragraphId: undefined } : o))
+              }
+              onRateChange={(readAloudRate) => updateSettings((s) => ({ ...s, readAloudRate }))}
+              onVoiceChange={(readAloudVoice) => updateSettings((s) => ({ ...s, readAloudVoice }))}
+              onSaveProgress={handleSaveProgress}
+              onOpenSettings={toggleStudio}
+              onSettingsTriggerPointerDown={markStudioTriggerPress}
+              onExitFocus={() => updateSettings((s) => ({ ...s, focusMode: false }))}
+              onUpdateSettings={updateSettings}
+              onNotify={notify}
+            />
+          </Suspense>
         )}
       </div>
+      <Toast message={toastMessage} />
       {!isLocalHost && <Analytics route={speedInsightsRoute} path={speedInsightsRoute} />}
       <SpeedInsights route={isLocalHost ? null : speedInsightsRoute} />
     </div>

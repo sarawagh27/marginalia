@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import type { Character } from '../types'
 import type { Lookup } from '../lib/dictionary'
 import ModalDialog from './ModalDialog'
 import WordDefinitionContent from './WordDefinitionContent'
@@ -9,6 +10,7 @@ interface Props {
   sentence?: string
   loading: boolean
   result: Lookup | null
+  characterMatch?: Character | null
   saved: boolean
   onToggleSave: () => void
   onClose: () => void
@@ -20,6 +22,7 @@ export default function WordSheet({
   sentence,
   loading,
   result,
+  characterMatch,
   saved,
   onToggleSave,
   onClose,
@@ -40,6 +43,7 @@ export default function WordSheet({
             sentence={sentence}
             loading={loading}
             result={result}
+            characterMatch={characterMatch}
             saved={saved}
             titleId={titleId}
             onToggleSave={onToggleSave}

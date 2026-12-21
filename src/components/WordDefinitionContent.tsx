@@ -1,5 +1,6 @@
-import { Bookmark, Check, Volume2, X } from 'lucide-react'
+import { Bookmark, Check, Users, Volume2, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
+import type { Character } from '../types'
 import { fetchOnlineDetails, type Lookup } from '../lib/dictionary'
 import { isSpeechSupported, speakSingleWord } from '../lib/speech'
 
@@ -8,6 +9,7 @@ export interface WordDefinitionProps {
   sentence?: string
   loading: boolean
   result: Lookup | null
+  characterMatch?: Character | null
   saved: boolean
   titleId?: string
   compact?: boolean
@@ -25,6 +27,7 @@ export default function WordDefinitionContent({
   sentence,
   loading,
   result,
+  characterMatch,
   saved,
   titleId,
   compact = false,
@@ -114,6 +117,16 @@ export default function WordDefinitionContent({
       </div>
 
       <div className="mt-2.5 text-sm leading-relaxed">
+        {characterMatch && (
+          <div className="mb-3 rounded-xl border border-accent/25 bg-bg p-3 text-xs">
+            <p className="inline-flex items-center gap-1.5 font-medium text-accent">
+              <Users size={13} strokeWidth={1.6} aria-hidden="true" />
+              {characterMatch.name}
+            </p>
+            <p className="mt-1 leading-relaxed text-ink">{characterMatch.note}</p>
+          </div>
+        )}
+
         {loading && <p className="text-muted">Looking up…</p>}
 
         {!loading && result && (
@@ -137,7 +150,7 @@ export default function WordDefinitionContent({
           </>
         )}
 
-        {!loading && !result && (
+        {!loading && !result && !characterMatch && (
           <p className="text-muted">
             No definition found. You may be offline, or this word isn&apos;t in the dictionary.
           </p>

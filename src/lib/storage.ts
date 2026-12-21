@@ -5,6 +5,8 @@ export type LineSpacing = 'compact' | 'normal' | 'relaxed'
 export type PageWidth = 'narrow' | 'standard' | 'wide'
 export type TextAlignMode = 'left' | 'justify'
 export type LetterSpacingMode = 'normal' | 'wide'
+export type ReadingLayout = 'scroll' | 'paginated'
+export type AmbientSound = 'off' | 'rain' | 'hearth' | 'library' | 'sea'
 
 export interface Settings {
   fontSize: number
@@ -16,11 +18,14 @@ export interface Settings {
   dropCap: boolean
   theme: Theme
   modern: ModernMode
+  readingLayout: ReadingLayout
   highlightGlossary: boolean
   readingRuler: boolean
   focusMode: boolean
   readAloudRate: number
   readAloudVoice: string
+  ambientSound: AmbientSound
+  ambientVolume: number
   /** Daily reading goal in minutes */
   goalMinutes: number
   /** Preferred literary genres picked during onboarding */
@@ -48,11 +53,14 @@ export const DEFAULT_SETTINGS: Settings = {
   dropCap: true,
   theme: 'light',
   modern: 'tap',
+  readingLayout: 'scroll',
   highlightGlossary: true,
   readingRuler: false,
   focusMode: false,
   readAloudRate: 1,
   readAloudVoice: '',
+  ambientSound: 'off',
+  ambientVolume: 0.35,
   goalMinutes: 10,
   preferredGenres: [],
 }

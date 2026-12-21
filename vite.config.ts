@@ -19,7 +19,21 @@ function excludeOnnxWasm(): Plugin {
 
 // Set base to '/your-repo-name/' if deploying to GitHub Pages.
 export default defineConfig({
-  base: './',
+  base: process.env.VITE_BASE ?? '/',
+  build: {
+    rolldownOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules/firebase') || id.includes('node_modules/@firebase')) {
+            return 'firebase'
+          }
+          if (id.includes('node_modules/react') || id.includes('node_modules/react-dom')) {
+            return 'react'
+          }
+        },
+      },
+    },
+  },
   worker: {
     format: 'es',
   },
@@ -37,15 +51,15 @@ export default defineConfig({
         theme_color: '#1b1412',
         background_color: '#f8f5ef',
         display: 'standalone',
-        start_url: '.',
+        start_url: '/',
         icons: [
-          { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
-          { src: 'icon-512.png', sizes: '512x512', type: 'image/png' },
-          { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
       workbox: {
-        navigateFallbackDenylist: [/^\/_vercel\//],
+        navigateFallbackDenylist: [/^\/_vercel\//, /^\/__\//],
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
         globIgnores: ['dictionary.json', 'books/*/*.json', 'assets/kokoro*', 'og-card.png', 'brand/**'],
         runtimeCaching: [
