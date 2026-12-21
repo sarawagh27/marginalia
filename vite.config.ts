@@ -59,10 +59,15 @@ export default defineConfig({
         ],
       },
       workbox: {
-        navigateFallbackDenylist: [/^\/_vercel\//, /^\/__\//],
+        navigateFallbackDenylist: [/^\/api\//, /^\/wasm\//, /^\/_vercel\//, /^\/__\//],
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
-        globIgnores: ['dictionary.json', 'books/*/*.json', 'assets/kokoro*', 'og-card.png', 'brand/**'],
+        globIgnores: ['dictionary.json', 'books/*/*.json', 'assets/kokoro*', 'og-card.png', 'brand/**', 'wasm/*.wasm'],
         runtimeCaching: [
+          {
+            urlPattern: /\/wasm\/[^/]+\.wasm$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'wasm-search-v1', expiration: { maxEntries: 5 } },
+          },
           {
             urlPattern: /\/assets\/kokoro[^/]*$/,
             handler: 'CacheFirst',

@@ -24,22 +24,22 @@ import {
   type ModernMode,
   type Progress,
   type Settings,
-} from './lib/storage'
-import { gradeEntry, isDue, loadVocab, saveVocab, type VocabEntry } from './lib/vocab'
-import { loadBookmarks, saveBookmarks, type Bookmark as BookmarkItem } from './lib/bookmarks'
+} from './lib/sync/storage'
+import { gradeEntry, isDue, loadVocab, saveVocab, type VocabEntry } from './lib/language/vocab'
+import { loadBookmarks, saveBookmarks, type Bookmark as BookmarkItem } from './lib/sync/bookmarks'
 import {
   loadHighlights,
   saveHighlights,
   updateHighlightEntry,
   type Highlight,
   type HighlightColor,
-} from './lib/highlights'
+} from './lib/sync/highlights'
 import {
   deleteCustomBook,
   loadAllCustomChapters,
   loadCustomBooks,
   saveCustomBook,
-} from './lib/customBooks'
+} from './lib/books/customBooks'
 import {
   addSeconds,
   loadCompleted,
@@ -54,8 +54,8 @@ import {
   totalMinutesRead,
   type CompletedChapter,
   type DayLog,
-} from './lib/stats'
-import { auth, EMAIL_LINK_STORAGE_KEY, firebaseConfigured } from './lib/firebase'
+} from './lib/sync/stats'
+import { auth, EMAIL_LINK_STORAGE_KEY, firebaseConfigured } from './lib/sync/firebase'
 import {
   fetchRemoteSnapshot,
   mergeSnapshots,
@@ -72,27 +72,28 @@ import {
   removeVocabEntryCloud,
   subscribeUserCloud,
   uploadMergedDeltas,
-} from './lib/cloudSync'
-import { buildDocumentTitle, buildPath, parseRoute, appBaseUrl } from './lib/routes'
-import { useReadingTimer } from './lib/useReadingTimer'
-import type { SyncStatus } from './components/AuthModal'
-import BrandMark from './components/BrandMark'
-import type { CommandItem } from './components/CommandPalette'
-import Library from './components/Library'
-import { LibraryLoadError, LibrarySkeleton } from './components/LibrarySkeleton'
-import Toast from './components/Toast'
-import UserAvatar from './components/UserAvatar'
+} from './lib/sync/cloudSync'
+import { buildDocumentTitle, buildPath, parseRoute, appBaseUrl } from './lib/app/routes'
+import { useReadingTimer } from './lib/app/useReadingTimer'
+import type { SyncStatus } from './components/modals/AuthModal'
+import BrandMark from './components/ui/BrandMark'
+import type { CommandItem } from './components/modals/CommandPalette'
+import Library from './components/library/Library'
+import { LibraryLoadError, LibrarySkeleton } from './components/library/LibrarySkeleton'
+import Toast from './components/ui/Toast'
+import UserAvatar from './components/ui/UserAvatar'
 
-const AboutModal = lazy(() => import('./components/AboutModal'))
-const AuthModal = lazy(() => import('./components/AuthModal'))
-const CommandPalette = lazy(() => import('./components/CommandPalette'))
-const ImportBookModal = lazy(() => import('./components/ImportBookModal'))
-const IntroView = lazy(() => import('./components/IntroView'))
-const MyStuffView = lazy(() => import('./components/MyStuffView'))
-const OnboardingView = lazy(() => import('./components/OnboardingView'))
-const Reader = lazy(() => import('./components/Reader'))
-const SearchView = lazy(() => import('./components/SearchView'))
-const SettingsPanel = lazy(() => import('./components/SettingsPanel'))
+const AboutModal = lazy(() => import('./components/modals/AboutModal'))
+const AuthModal = lazy(() => import('./components/modals/AuthModal'))
+const CommandPalette = lazy(() => import('./components/modals/CommandPalette'))
+const ImportBookModal = lazy(() => import('./components/library/ImportBookModal'))
+const IntroView = lazy(() => import('./components/intro/IntroView'))
+const MyStuffView = lazy(() => import('./components/views/MyStuffView'))
+const OnboardingView = lazy(() => import('./components/intro/OnboardingView'))
+const PassageView = lazy(() => import('./components/views/PassageView'))
+const Reader = lazy(() => import('./components/reader/Reader'))
+const SearchView = lazy(() => import('./components/reader/SearchView'))
+const SettingsPanel = lazy(() => import('./components/reader/SettingsPanel'))
 
 interface Open {
   bookId: string
@@ -128,6 +129,9 @@ export default function App() {
   const [toastMessage, setToastMessage] = useState<string | null>(null)
   const toastTimerRef = useRef<number | undefined>(undefined)
   const [showIntro, setShowIntro] = useState<boolean>(initialRoute.kind === 'about')
+  const [passageId, setPassageId] = useState<string | null>(
+    initialRoute.kind === 'passage' ? initialRoute.passageId : null,
+  )
   const [pendingEmailLink, setPendingEmailLink] = useState<boolean>(() => {
     if (!firebaseConfigured || typeof window === 'undefined') return false
     return (
@@ -145,7 +149,11 @@ export default function App() {
   const [freezes, setFreezes] = useState<string[]>(loadFreezes)
   const [completed, setCompleted] = useState<CompletedChapter[]>(loadCompleted)
   const [showOnboarding, setShowOnboarding] = useState<boolean>(() => {
-    if (initialRoute.kind === 'read' || initialRoute.kind === 'saved') {
+    if (
+      initialRoute.kind === 'read' ||
+      initialRoute.kind === 'saved' ||
+      initialRoute.kind === 'passage'
+    ) {
       saveOnboarded(true)
       return false
     }
@@ -866,6 +874,7 @@ export default function App() {
       skippingUrlSyncRef.current = true
       const next = parseRoute(window.location.pathname)
       setShowIntro(next.kind === 'about')
+      setPassageId(next.kind === 'passage' ? next.passageId : null)
       setView(next.kind === 'saved' ? 'saved' : 'read')
       if (next.kind === 'read' && books) {
         const target = books.find((b) => b.id === next.bookId)
@@ -878,7 +887,7 @@ export default function App() {
           return
         }
       }
-      if (next.kind === 'library' || next.kind === 'about') {
+      if (next.kind === 'library' || next.kind === 'about' || next.kind === 'passage') {
         setOpen(null)
       }
     }
@@ -906,9 +915,12 @@ export default function App() {
 
   const headerButton =
     'inline-flex items-center gap-1.5 rounded-xl border border-line bg-card px-2.5 py-1.5 text-xs font-medium text-ink transition-colors hover:bg-raised sm:px-3'
-  const introActive = showIntro && books !== null && book === null && view === 'read'
-  const onboardingActive = !introActive && showOnboarding && books !== null && book === null && view === 'read'
-  const hideHeader = introActive || onboardingActive || (settings.focusMode && view === 'read' && book !== null)
+  const passageActive = passageId !== null && books !== null && book === null && view === 'read'
+  const introActive = !passageActive && showIntro && books !== null && book === null && view === 'read'
+  const onboardingActive =
+    !passageActive && !introActive && showOnboarding && books !== null && book === null && view === 'read'
+  const hideHeader =
+    passageActive || introActive || onboardingActive || (settings.focusMode && view === 'read' && book !== null)
 
   // Keep browser URL & document title synchronized with the active route
   useEffect(() => {
@@ -917,18 +929,21 @@ export default function App() {
     document.title = buildDocumentTitle({
       introActive,
       onboardingActive,
+      passageActive,
       view,
       bookTitle: book?.title,
       chapterTitle,
     })
 
-    const nextPath = introActive
-      ? buildPath({ kind: 'about' })
-      : view === 'saved'
-        ? buildPath({ kind: 'saved' })
-        : book && open
-          ? buildPath({ kind: 'read', bookId: book.id, chapterIndex: open.chapter })
-          : buildPath({ kind: 'library' })
+    const nextPath = passageActive && passageId
+      ? buildPath({ kind: 'passage', passageId })
+      : introActive
+        ? buildPath({ kind: 'about' })
+        : view === 'saved'
+          ? buildPath({ kind: 'saved' })
+          : book && open
+            ? buildPath({ kind: 'read', bookId: book.id, chapterIndex: open.chapter })
+            : buildPath({ kind: 'library' })
 
     const currentPath = window.location.pathname.replace(/\/+$/, '') || '/'
     if (skippingUrlSyncRef.current) {
@@ -948,12 +963,14 @@ export default function App() {
       }
     }
     lastRouteBookIdRef.current = book?.id ?? null
-  }, [books, introActive, onboardingActive, view, book, open])
+  }, [books, introActive, onboardingActive, passageActive, passageId, view, book, open])
   const isLocalHost =
     typeof window !== 'undefined' &&
     (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
-  const speedInsightsRoute = introActive
-    ? '/about'
+  const speedInsightsRoute = passageActive
+    ? '/p'
+    : introActive
+      ? '/about'
     : onboardingActive
       ? '/welcome'
       : view === 'saved'
@@ -1049,8 +1066,8 @@ export default function App() {
             <button
               type="button"
               aria-label="Account and cloud sync"
-              onPointerEnter={() => void import('./components/AuthModal')}
-              onFocus={() => void import('./components/AuthModal')}
+              onPointerEnter={() => void import('./components/modals/AuthModal')}
+              onFocus={() => void import('./components/modals/AuthModal')}
               onClick={() => setShowAuth(true)}
               className={`${headerButton} whitespace-nowrap ${user ? 'border-accent/50' : ''}`}
             >
@@ -1195,6 +1212,28 @@ export default function App() {
           />
         )}
         {!books && !loadFailed && <LibrarySkeleton />}
+
+        {books && !book && passageActive && passageId && (
+          <Suspense fallback={<LibrarySkeleton />}>
+            <PassageView
+              passageId={passageId}
+              books={books}
+              onOpenPassage={(targetBookId, chapterIndex, paragraphId) => {
+                setPassageId(null)
+                saveOnboarded(true)
+                setShowOnboarding(false)
+                jumpTo(targetBookId, chapterIndex, paragraphId)
+              }}
+              onOpenLibrary={() => {
+                setPassageId(null)
+                saveOnboarded(true)
+                setShowOnboarding(false)
+                setShowIntro(false)
+                window.scrollTo(0, 0)
+              }}
+            />
+          </Suspense>
+        )}
 
         {books && !book && introActive && (
           <Suspense fallback={<LibrarySkeleton />}>

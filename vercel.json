@@ -13,7 +13,7 @@
       "destination": "https://marginalia-test.firebaseapp.com/__/firebase/:match*"
     },
     {
-      "source": "/((?!assets/|books/|brand/|covers/|__/|_vercel/|.*\\..*).*)",
+      "source": "/((?!api/|assets/|books/|brand/|covers/|wasm/|__/|_vercel/|.*\\..*).*)",
       "destination": "/index.html"
     }
   ],

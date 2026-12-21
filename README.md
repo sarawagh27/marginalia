@@ -61,24 +61,30 @@ Ten curated public-domain classics (~751,000 words total), plus client-side `.pd
 
 | Layer | Implementation |
 | --- | --- |
-| **Interface & Typography** | React 19, TypeScript, Vite 8, Tailwind CSS v4, Lucide icons, self-hosted `@fontsource` fonts |
-| **Offline & Audio** | `vite-plugin-pwa` (Workbox), `kokoro-js` in a dedicated Web Worker (ONNX WASM cached on demand), `pdfjs-dist` |
-| **Cloud & Telemetry** | Firebase Auth + Cloud Firestore (per-user security rules), Vercel Analytics & Speed Insights |
-| **Quality & Testing** | `oxlint`, Vitest (`jsdom`), Playwright end-to-end smoke suite |
+| **Interface & Graphics** | React 19, TypeScript, Vite 8, Tailwind CSS v4, custom WebGL / GLSL ambient paper shader (`src/shaders/`) |
+| **Systems Search & Tooling** | Rust → WebAssembly BM25 + Porter stemmer (`tools/wasm-search/`), Go concurrent corpus CLI (`tools/bookindex/`), Python pipeline (`tools/scripts/`) |
+| **Offline, Audio & Backend** | `vite-plugin-pwa` (Workbox), `kokoro-js` Web Worker TTS, `pdfjs-dist`, Firebase Auth + Firestore, Neon PostgreSQL + Vercel Serverless API (`api/`, `db/`) |
+| **Quality & Testing** | `oxlint`, Vitest (`jsdom`), Playwright end-to-end smoke suite (`tests/`) |
 
 ```text
+├── api/                   # Vercel Serverless API routes (/api/passages)
+├── db/                    # PostgreSQL migrations & parameterized queries
+├── docs/                  # Editorial brand guide (BRAND.md) & design tokens (tokens.json)
 ├── public/
 │   ├── books/             # Curated catalog (index.json + per-chapter JSONs)
 │   ├── brand/             # Light, dark, and monochrome SVG marks
+│   ├── covers/            # Edition cover artwork
 │   ├── dictionary.json    # Bundled WordNet 3.1 offline lexicon (42,120 headwords)
-│   └── og-card.png        # 1200×630 Open Graph bookplate
-├── scripts/               # Optional Python pipeline to ingest & verify public-domain texts
+│   └── wasm/              # Compiled Rust WebAssembly search engine
 ├── src/
-│   ├── components/        # Library, Reader, MarginNotesRail, ReadAloudBar, WordSheet, Modals
-│   └── lib/               # Book loader, dictionary, Kokoro TTS, PDF import, Leitner vocab, cloud sync
+│   ├── components/        # Organized by domain: audio, intro, library, modals, reader, ui, views
+│   ├── lib/               # Organized by domain: app, audio, books, language, sync
+│   └── shaders/           # GLSL fragment shader for reading room illumination
 ├── tests/                 # Playwright E2E smoke suite (e2e_smoke.py)
-├── BRAND.md               # Editorial brand, typography, and microcopy guidelines
-└── tokens.json            # Design tokens synced with src/index.css
+└── tools/
+    ├── bookindex/         # Go concurrent corpus validator & indexer
+    ├── wasm-search/       # Rust WASM crate (BM25 + Porter stemmer)
+    └── scripts/           # Python ingestion & glossary generation scripts
 ```
 
 ---
@@ -91,6 +97,10 @@ npm run dev        # Start local dev server at http://localhost:5173
 npm run lint       # Run oxlint across the codebase
 npm test           # Run Vitest unit suite
 npm run build      # TypeScript check + production PWA build
+
+# Optional Rust WASM & Go tooling checks
+cd tools/wasm-search && cargo test
+cd tools/bookindex && go test ./... && go run . check -dir ../../public/books
 ```
 
 ### End-to-End Smoke Suite
@@ -105,17 +115,17 @@ python tests/e2e_smoke.py
 ### Adding Public-Domain Books (Optional)
 
 ```bash
-python scripts/prepare_book.py --gutenberg-id 1342 --id pride-and-prejudice \
+python tools/scripts/prepare_book.py --gutenberg-id 1342 --id pride-and-prejudice \
   --title "Pride and Prejudice" --author "Jane Austen" --year 1813
 
-python scripts/generate_explanations.py --id pride-and-prejudice --chapters 1-5
-python scripts/check_book.py --id pride-and-prejudice
+python tools/scripts/generate_explanations.py --id pride-and-prejudice --chapters 1-5
+python tools/scripts/check_book.py --id pride-and-prejudice
 ```
 
 ---
 
 ## Brand & Licences
 
-- **Brand & Design Tokens**: [BRAND.md](BRAND.md), [tokens.json](tokens.json), and vector marks in [`public/brand/`](public/brand/).
+- **Brand & Design Tokens**: [BRAND.md](docs/BRAND.md), [tokens.json](docs/tokens.json), and vector marks in [`public/brand/`](public/brand/).
 - **WordNet 3.1**: Princeton WordNet is copyright 2006 by Princeton University and licensed for free use, modification, and distribution without fee, provided attribution is kept.
 - **Texts**: All bundled books are public-domain editions sourced via Project Gutenberg.

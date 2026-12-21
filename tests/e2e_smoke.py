@@ -287,6 +287,25 @@ with sync_playwright() as p:
     assert d.evaluate("document.documentElement.dataset.theme") == "midnight"
     expect(d.get_by_text(re.compile(r"^(29|30):\d{2}$"))).to_be_visible()
     d.get_by_role("button", name="Evening routine").click()
+
+    # Check /about GLSL ambient room shader showcase
+    d.goto(f"{URL.rstrip('/')}/about")
+    expect(d.get_by_role("heading", name="Four calibrated reading rooms")).to_be_visible()
+    expect(d.locator("#rooms canvas")).to_have_count(1)
+
+    # Check /p/<slug> shareable passage route (stateless fallback when Postgres env is unset)
+    import base64, json
+    payload = base64.urlsafe_b64encode(json.dumps({
+        "b": "white-nights",
+        "t": "White Nights",
+        "a": "Fyodor Dostoevsky",
+        "ci": 0,
+        "ct": "First Night",
+        "q": "A whole minute of bliss! Is that really so little even for a whole human lifetime?"
+    }).encode("utf-8")).decode("ascii").rstrip("=")
+    d.goto(f"{URL.rstrip('/')}/p/s-{payload}")
+    expect(d.get_by_text("A whole minute of bliss!")).to_be_visible()
+    expect(d.get_by_role("button", name="Read in White Nights")).to_be_visible()
     b.close()
 
 print("ERRORS:", errors if errors else "none")
