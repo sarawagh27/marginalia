@@ -1,0 +1,80 @@
+{
+  "title": "Act IV · Scene VI. Another room in the Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Horatio and a Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "What are they that would speak with me?",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Sailors, sir. They say they have letters for you.",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Let them come in.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Exit Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p6",
+      "text": "I do not know from what part of the world\nI should be greeted, if not from Lord Hamlet.",
+      "kind": "speech",
+      "speaker": "Horatio"
+    },
+    {
+      "id": "p7",
+      "text": "Enter Sailors.",
+      "kind": "stage"
+    },
+    {
+      "id": "p8",
+      "text": "God bless you, sir.",
+      "speaker": "First Sailor",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Let him bless thee too.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "He shall, sir, and’t please him. There’s a letter for you, sir. It\ncomes from th’ambassador that was bound for England; if your name be\nHoratio, as I am let to know it is.",
+      "speaker": "First Sailor",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "[Reads.] ‘Horatio, when thou shalt have overlooked this, give these\nfellows some means to the King. They have letters for him. Ere we were\ntwo days old at sea, a pirate of very warlike appointment gave us\nchase. Finding ourselves too slow of sail, we put on a compelled\nvalour, and in the grapple I boarded them. On the instant they got\nclear of our ship, so I alone became their prisoner. They have dealt\nwith me like thieves of mercy. But they knew what they did; I am to do\na good turn for them. Let the King have the letters I have sent, and\nrepair thou to me with as much haste as thou wouldst fly death. I have\nwords to speak in thine ear will make thee dumb; yet are they much too\nlight for the bore of the matter. These good fellows will bring thee\nwhere I am. Rosencrantz and Guildenstern hold their course for England:\nof them I have much to tell thee. Farewell.\nHe that thou knowest thine,\nHAMLET.’",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Come, I will give you way for these your letters,\nAnd do’t the speedier, that you may direct me\nTo him from whom you brought them.",
+      "kind": "speech",
+      "speaker": "Horatio"
+    },
+    {
+      "id": "p13",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

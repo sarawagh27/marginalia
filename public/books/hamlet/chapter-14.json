@@ -1,0 +1,215 @@
+{
+  "title": "Act IV · Scene III. Another room in the Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter King, attended.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "I have sent to seek him and to find the body.\nHow dangerous is it that this man goes loose!\nYet must not we put the strong law on him:\nHe’s lov’d of the distracted multitude,\nWho like not in their judgement, but their eyes;\nAnd where ’tis so, th’offender’s scourge is weigh’d,\nBut never the offence. To bear all smooth and even,\nThis sudden sending him away must seem\nDeliberate pause. Diseases desperate grown\nBy desperate appliance are reliev’d,\nOr not at all.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Enter Rosencrantz.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "How now? What hath befall’n?",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p5",
+      "text": "Where the dead body is bestow’d, my lord,\nWe cannot get from him.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "But where is he?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Without, my lord, guarded, to know your pleasure.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Bring him before us.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Ho, Guildenstern! Bring in my lord.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Enter Hamlet and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p11",
+      "text": "Now, Hamlet, where’s Polonius?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "At supper.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "At supper? Where?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Not where he eats, but where he is eaten. A certain convocation of\npolitic worms are e’en at him. Your worm is your only emperor for diet.\nWe fat all creatures else to fat us, and we fat ourselves for maggots.\nYour fat king and your lean beggar is but variable service,—two dishes,\nbut to one table. That’s the end.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Alas, alas!",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "A man may fish with the worm that hath eat of a king, and eat of the\nfish that hath fed of that worm.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "What dost thou mean by this?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Nothing but to show you how a king may go a progress through the guts\nof a beggar.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Where is Polonius?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "In heaven. Send thither to see. If your messenger find him not there,\nseek him i’ th’other place yourself. But indeed, if you find him not\nwithin this month, you shall nose him as you go up the stairs into the\nlobby.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "[To some Attendants.] Go seek him there.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "He will stay till you come.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Exeunt Attendants.",
+      "kind": "stage"
+    },
+    {
+      "id": "p24",
+      "text": "Hamlet, this deed, for thine especial safety,—\nWhich we do tender, as we dearly grieve\nFor that which thou hast done,—must send thee hence\nWith fiery quickness. Therefore prepare thyself;\nThe bark is ready, and the wind at help,\nTh’associates tend, and everything is bent\nFor England.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "For England?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Ay, Hamlet.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "Good.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "So is it, if thou knew’st our purposes.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "I see a cherub that sees them. But, come; for England! Farewell, dear\nmother.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "Thy loving father, Hamlet.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "My mother. Father and mother is man and wife; man and wife is one\nflesh; and so, my mother. Come, for England.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p33",
+      "text": "Follow him at foot. Tempt him with speed aboard;\nDelay it not; I’ll have him hence tonight.\nAway, for everything is seal’d and done\nThat else leans on th’affair. Pray you make haste.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "Exeunt Rosencrantz and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p35",
+      "text": "And England, if my love thou hold’st at aught,—\nAs my great power thereof may give thee sense,\nSince yet thy cicatrice looks raw and red\nAfter the Danish sword, and thy free awe\nPays homage to us,—thou mayst not coldly set\nOur sovereign process, which imports at full,\nBy letters conjuring to that effect,\nThe present death of Hamlet. Do it, England;\nFor like the hectic in my blood he rages,\nAnd thou must cure me. Till I know ’tis done,\nHowe’er my haps, my joys were ne’er begun.",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p36",
+      "text": "Exit.",
+      "kind": "stage"
+    }
+  ]
+}

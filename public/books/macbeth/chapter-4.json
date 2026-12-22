@@ -1,0 +1,97 @@
+{
+  "title": "Act I · Scene IV. Forres. A Room In The Palace",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Flourish. Enter Duncan, Malcolm, Donalbain, Lennox and Attendants.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Is execution done on Cawdor? Are not\nThose in commission yet return’d?",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "My liege,\nThey are not yet come back. But I have spoke\nWith one that saw him die, who did report,\nThat very frankly he confess’d his treasons,\nImplor’d your Highness’ pardon, and set forth\nA deep repentance. Nothing in his life\nBecame him like the leaving it; he died\nAs one that had been studied in his death,\nTo throw away the dearest thing he ow’d\nAs ’twere a careless trifle.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "There’s no art\nTo find the mind’s construction in the face:\nHe was a gentleman on whom I built\nAn absolute trust.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Enter Macbeth, Banquo, Ross and Angus.",
+      "kind": "stage"
+    },
+    {
+      "id": "p6",
+      "text": "O worthiest cousin!\nThe sin of my ingratitude even now\nWas heavy on me. Thou art so far before,\nThat swiftest wing of recompense is slow\nTo overtake thee. Would thou hadst less deserv’d;\nThat the proportion both of thanks and payment\nMight have been mine! only I have left to say,\nMore is thy due than more than all can pay.",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "The service and the loyalty I owe,\nIn doing it, pays itself. Your Highness’ part\nIs to receive our duties: and our duties\nAre to your throne and state, children and servants;\nWhich do but what they should, by doing everything\nSafe toward your love and honour.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Welcome hither:\nI have begun to plant thee, and will labour\nTo make thee full of growing.—Noble Banquo,\nThat hast no less deserv’d, nor must be known\nNo less to have done so, let me infold thee\nAnd hold thee to my heart.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "There if I grow,\nThe harvest is your own.",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "My plenteous joys,\nWanton in fulness, seek to hide themselves\nIn drops of sorrow.—Sons, kinsmen, thanes,\nAnd you whose places are the nearest, know,\nWe will establish our estate upon\nOur eldest, Malcolm; whom we name hereafter\nThe Prince of Cumberland: which honour must\nNot unaccompanied invest him only,\nBut signs of nobleness, like stars, shall shine\nOn all deservers.—From hence to Inverness,\nAnd bind us further to you.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "The rest is labour, which is not us’d for you:\nI’ll be myself the harbinger, and make joyful\nThe hearing of my wife with your approach;\nSo, humbly take my leave.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "My worthy Cawdor!",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "[Aside.] The Prince of Cumberland!—That is a step\nOn which I must fall down, or else o’erleap,\nFor in my way it lies. Stars, hide your fires!\nLet not light see my black and deep desires.\nThe eye wink at the hand, yet let that be,\nWhich the eye fears, when it is done, to see.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p15",
+      "text": "True, worthy Banquo! He is full so valiant;\nAnd in his commendations I am fed.\nIt is a banquet to me. Let’s after him,\nWhose care is gone before to bid us welcome:\nIt is a peerless kinsman.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Flourish. Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

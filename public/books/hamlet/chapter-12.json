@@ -1,0 +1,91 @@
+{
+  "title": "Act IV · Scene I. A room in the Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter King, Queen, Rosencrantz and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "There’s matter in these sighs. These profound heaves\nYou must translate; ’tis fit we understand them.\nWhere is your son?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Bestow this place on us a little while.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "To Rosencrantz and Guildenstern, who go out.",
+      "kind": "stage"
+    },
+    {
+      "id": "p5",
+      "text": "Ah, my good lord, what have I seen tonight!",
+      "kind": "speech",
+      "speaker": "Queen"
+    },
+    {
+      "id": "p6",
+      "text": "What, Gertrude? How does Hamlet?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Mad as the sea and wind, when both contend\nWhich is the mightier. In his lawless fit\nBehind the arras hearing something stir,\nWhips out his rapier, cries ‘A rat, a rat!’\nAnd in this brainish apprehension kills\nThe unseen good old man.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "O heavy deed!\nIt had been so with us, had we been there.\nHis liberty is full of threats to all;\nTo you yourself, to us, to everyone.\nAlas, how shall this bloody deed be answer’d?\nIt will be laid to us, whose providence\nShould have kept short, restrain’d, and out of haunt\nThis mad young man. But so much was our love\nWe would not understand what was most fit,\nBut like the owner of a foul disease,\nTo keep it from divulging, let it feed\nEven on the pith of life. Where is he gone?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "To draw apart the body he hath kill’d,\nO’er whom his very madness, like some ore\nAmong a mineral of metals base,\nShows itself pure. He weeps for what is done.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "O Gertrude, come away!\nThe sun no sooner shall the mountains touch\nBut we will ship him hence, and this vile deed\nWe must with all our majesty and skill\nBoth countenance and excuse.—Ho, Guildenstern!",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Re-enter Rosencrantz and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p12",
+      "text": "Friends both, go join you with some further aid:\nHamlet in madness hath Polonius slain,\nAnd from his mother’s closet hath he dragg’d him.\nGo seek him out, speak fair, and bring the body\nInto the chapel. I pray you haste in this.",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p13",
+      "text": "Exeunt Rosencrantz and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p14",
+      "text": "Come, Gertrude, we’ll call up our wisest friends,\nAnd let them know both what we mean to do\nAnd what’s untimely done, so haply slander,\nWhose whisper o’er the world’s diameter,\nAs level as the cannon to his blank,\nTransports his poison’d shot, may miss our name,\nAnd hit the woundless air. O, come away!\nMy soul is full of discord and dismay.",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p15",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

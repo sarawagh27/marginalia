@@ -1,0 +1,123 @@
+{
+  "title": "Act IV · Scene II. Another room in the Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Hamlet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Safely stowed.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "ROSENCRANTZ and GUILDENSTERN.\n[Within.] Hamlet! Lord Hamlet!",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p4",
+      "text": "What noise? Who calls on Hamlet? O, here they come.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Enter Rosencrantz and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p6",
+      "text": "What have you done, my lord, with the dead body?",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Compounded it with dust, whereto ’tis kin.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Tell us where ’tis, that we may take it thence,\nAnd bear it to the chapel.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Do not believe it.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Believe what?",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "That I can keep your counsel, and not mine own. Besides, to be demanded\nof a sponge—what replication should be made by the son of a king?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Take you me for a sponge, my lord?",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Ay, sir; that soaks up the King’s countenance, his rewards, his\nauthorities. But such officers do the King best service in the end: he\nkeeps them, like an ape, in the corner of his jaw; first mouthed, to be\nlast swallowed: when he needs what you have gleaned, it is but\nsqueezing you, and, sponge, you shall be dry again.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "I understand you not, my lord.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "I am glad of it. A knavish speech sleeps in a foolish ear.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "My lord, you must tell us where the body is and go with us to the King.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "The body is with the King, but the King is not with the body. The King\nis a thing—",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "A thing, my lord!",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Of nothing. Bring me to him. Hide fox, and all after.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

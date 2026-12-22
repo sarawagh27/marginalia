@@ -1,0 +1,204 @@
+{
+  "title": "Act II · Scene II. The Same",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Lady Macbeth.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "That which hath made them drunk hath made me bold:\nWhat hath quench’d them hath given me fire.—Hark!—Peace!\nIt was the owl that shriek’d, the fatal bellman,\nWhich gives the stern’st good night. He is about it.\nThe doors are open; and the surfeited grooms\nDo mock their charge with snores: I have drugg’d their possets,\nThat death and nature do contend about them,\nWhether they live or die.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "[Within.] Who’s there?—what, ho!",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Alack! I am afraid they have awak’d,\nAnd ’tis not done. Th’ attempt and not the deed\nConfounds us.—Hark!—I laid their daggers ready;\nHe could not miss ’em.—Had he not resembled\nMy father as he slept, I had done’t.—My husband!",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Enter Macbeth.",
+      "kind": "stage"
+    },
+    {
+      "id": "p6",
+      "text": "I have done the deed.—Didst thou not hear a noise?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "I heard the owl scream and the crickets cry.\nDid not you speak?",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "When?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Now.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "As I descended?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Ay.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Hark!—Who lies i’ th’ second chamber?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Donalbain.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "This is a sorry sight.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Looking on his hands.",
+      "kind": "stage"
+    },
+    {
+      "id": "p16",
+      "text": "A foolish thought, to say a sorry sight.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "There’s one did laugh in’s sleep, and one cried, “Murder!”\nThat they did wake each other: I stood and heard them.\nBut they did say their prayers, and address’d them\nAgain to sleep.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "There are two lodg’d together.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "One cried, “God bless us!” and, “Amen,” the other,\nAs they had seen me with these hangman’s hands.\nList’ning their fear, I could not say “Amen,”\nWhen they did say, “God bless us.”",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Consider it not so deeply.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "But wherefore could not I pronounce “Amen”?\nI had most need of blessing, and “Amen”\nStuck in my throat.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "These deeds must not be thought\nAfter these ways; so, it will make us mad.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Methought I heard a voice cry, “Sleep no more!\nMacbeth does murder sleep,”—the innocent sleep;\nSleep that knits up the ravell’d sleave of care,\nThe death of each day’s life, sore labour’s bath,\nBalm of hurt minds, great nature’s second course,\nChief nourisher in life’s feast.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "What do you mean?",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Still it cried, “Sleep no more!” to all the house:\n“Glamis hath murder’d sleep, and therefore Cawdor\nShall sleep no more. Macbeth shall sleep no more!”",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Who was it that thus cried? Why, worthy thane,\nYou do unbend your noble strength to think\nSo brainsickly of things. Go get some water,\nAnd wash this filthy witness from your hand.—\nWhy did you bring these daggers from the place?\nThey must lie there: go carry them, and smear\nThe sleepy grooms with blood.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "I’ll go no more:\nI am afraid to think what I have done;\nLook on’t again I dare not.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Infirm of purpose!\nGive me the daggers. The sleeping and the dead\nAre but as pictures. ’Tis the eye of childhood\nThat fears a painted devil. If he do bleed,\nI’ll gild the faces of the grooms withal,\nFor it must seem their guilt.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "Exit. Knocking within.",
+      "kind": "stage"
+    },
+    {
+      "id": "p30",
+      "text": "Whence is that knocking?\nHow is’t with me, when every noise appals me?\nWhat hands are here? Ha, they pluck out mine eyes!\nWill all great Neptune’s ocean wash this blood\nClean from my hand? No, this my hand will rather\nThe multitudinous seas incarnadine,\nMaking the green one red.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "Enter Lady Macbeth.",
+      "kind": "stage"
+    },
+    {
+      "id": "p32",
+      "text": "My hands are of your color, but I shame\nTo wear a heart so white. [Knocking within.] I hear knocking\nAt the south entry:—retire we to our chamber.\nA little water clears us of this deed:\nHow easy is it then! Your constancy\nHath left you unattended.—[Knocking within.] Hark, more knocking.\nGet on your nightgown, lest occasion call us\nAnd show us to be watchers. Be not lost\nSo poorly in your thoughts.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p33",
+      "text": "To know my deed, ’twere best not know myself. [Knocking within.]\nWake Duncan with thy knocking! I would thou couldst!",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

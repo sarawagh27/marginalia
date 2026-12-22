@@ -1,0 +1,112 @@
+{
+  "title": "Act III · Scene III. A room in the Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter King, Rosencrantz and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "I like him not, nor stands it safe with us\nTo let his madness range. Therefore prepare you,\nI your commission will forthwith dispatch,\nAnd he to England shall along with you.\nThe terms of our estate may not endure\nHazard so near us as doth hourly grow\nOut of his lunacies.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "We will ourselves provide.\nMost holy and religious fear it is\nTo keep those many many bodies safe\nThat live and feed upon your Majesty.",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "The single and peculiar life is bound\nWith all the strength and armour of the mind,\nTo keep itself from ’noyance; but much more\nThat spirit upon whose weal depend and rest\nThe lives of many. The cease of majesty\nDies not alone; but like a gulf doth draw\nWhat’s near it with it. It is a massy wheel\nFix’d on the summit of the highest mount,\nTo whose huge spokes ten thousand lesser things\nAre mortis’d and adjoin’d; which when it falls,\nEach small annexment, petty consequence,\nAttends the boist’rous ruin. Never alone\nDid the King sigh, but with a general groan.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Arm you, I pray you, to this speedy voyage;\nFor we will fetters put upon this fear,\nWhich now goes too free-footed.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "ROSENCRANTZ and GUILDENSTERN.\nWe will haste us.",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p7",
+      "text": "Exeunt Rosencrantz and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p8",
+      "text": "Enter Polonius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p9",
+      "text": "My lord, he’s going to his mother’s closet.\nBehind the arras I’ll convey myself\nTo hear the process. I’ll warrant she’ll tax him home,\nAnd as you said, and wisely was it said,\n’Tis meet that some more audience than a mother,\nSince nature makes them partial, should o’erhear\nThe speech of vantage. Fare you well, my liege,\nI’ll call upon you ere you go to bed,\nAnd tell you what I know.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Thanks, dear my lord.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Exit Polonius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p12",
+      "text": "O, my offence is rank, it smells to heaven;\nIt hath the primal eldest curse upon’t,—\nA brother’s murder! Pray can I not,\nThough inclination be as sharp as will:\nMy stronger guilt defeats my strong intent,\nAnd, like a man to double business bound,\nI stand in pause where I shall first begin,\nAnd both neglect. What if this cursed hand\nWere thicker than itself with brother’s blood,\nIs there not rain enough in the sweet heavens\nTo wash it white as snow? Whereto serves mercy\nBut to confront the visage of offence?\nAnd what’s in prayer but this twofold force,\nTo be forestalled ere we come to fall,\nOr pardon’d being down? Then I’ll look up.\nMy fault is past. But O, what form of prayer\nCan serve my turn? Forgive me my foul murder!\nThat cannot be; since I am still possess’d\nOf those effects for which I did the murder,—\nMy crown, mine own ambition, and my queen.\nMay one be pardon’d and retain th’offence?\nIn the corrupted currents of this world\nOffence’s gilded hand may shove by justice,\nAnd oft ’tis seen the wicked prize itself\nBuys out the law. But ’tis not so above;\nThere is no shuffling, there the action lies\nIn his true nature, and we ourselves compell’d\nEven to the teeth and forehead of our faults,\nTo give in evidence. What then? What rests?\nTry what repentance can. What can it not?\nYet what can it, when one cannot repent?\nO wretched state! O bosom black as death!\nO limed soul, that struggling to be free,\nArt more engag’d! Help, angels! Make assay:\nBow, stubborn knees; and heart with strings of steel,\nBe soft as sinews of the new-born babe.\nAll may be well.",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p13",
+      "text": "Retires and kneels.",
+      "kind": "stage"
+    },
+    {
+      "id": "p14",
+      "text": "Enter Hamlet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p15",
+      "text": "Now might I do it pat, now he is praying.\nAnd now I’ll do’t. And so he goes to heaven;\nAnd so am I reveng’d. That would be scann’d:\nA villain kills my father, and for that\nI, his sole son, do this same villain send\nTo heaven. O, this is hire and salary, not revenge.\nHe took my father grossly, full of bread,\nWith all his crimes broad blown, as flush as May;\nAnd how his audit stands, who knows save heaven?\nBut in our circumstance and course of thought,\n’Tis heavy with him. And am I then reveng’d,\nTo take him in the purging of his soul,\nWhen he is fit and season’d for his passage? No.\nUp, sword, and know thou a more horrid hent:\nWhen he is drunk asleep; or in his rage,\nOr in th’incestuous pleasure of his bed,\nAt gaming, swearing; or about some act\nThat has no relish of salvation in’t,\nThen trip him, that his heels may kick at heaven,\nAnd that his soul may be as damn’d and black\nAs hell, whereto it goes. My mother stays.\nThis physic but prolongs thy sickly days.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p17",
+      "text": "The King rises and advances.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p18",
+      "text": "My words fly up, my thoughts remain below.\nWords without thoughts never to heaven go.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Exit.",
+      "kind": "stage"
+    }
+  ]
+}

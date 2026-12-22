@@ -1,0 +1,2878 @@
+{
+  "books": [
+    {
+      "id": "pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "year": 1813,
+      "blurb": "A witty romance about marriage, money and first impressions in Regency England. A friendly first classic.",
+      "chapters": [
+        {
+          "title": "Chapter I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Chapter II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Chapter III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Chapter IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter IX",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Chapter X",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Chapter XI",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Chapter XII",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Chapter XIII",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Chapter XIV",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Chapter XV",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Chapter XVI",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Chapter XVII",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Chapter XVIII",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Chapter XIX",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Chapter XX",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Chapter XXI",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Chapter XXII",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Chapter XXIII",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Chapter XXIV",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Chapter XXV",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Chapter XXVI",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Chapter XXVII",
+          "file": "chapter-27.json"
+        },
+        {
+          "title": "Chapter XXVIII",
+          "file": "chapter-28.json"
+        },
+        {
+          "title": "Chapter XXIX",
+          "file": "chapter-29.json"
+        },
+        {
+          "title": "Chapter XXX",
+          "file": "chapter-30.json"
+        },
+        {
+          "title": "Chapter XXXI",
+          "file": "chapter-31.json"
+        },
+        {
+          "title": "Chapter XXXII",
+          "file": "chapter-32.json"
+        },
+        {
+          "title": "Chapter XXXIII",
+          "file": "chapter-33.json"
+        },
+        {
+          "title": "Chapter XXXIV",
+          "file": "chapter-34.json"
+        },
+        {
+          "title": "Chapter XXXV",
+          "file": "chapter-35.json"
+        },
+        {
+          "title": "Chapter XXXVI",
+          "file": "chapter-36.json"
+        },
+        {
+          "title": "Chapter XXXVII",
+          "file": "chapter-37.json"
+        },
+        {
+          "title": "Chapter XXXVIII",
+          "file": "chapter-38.json"
+        },
+        {
+          "title": "Chapter XXXIX",
+          "file": "chapter-39.json"
+        },
+        {
+          "title": "Chapter XL",
+          "file": "chapter-40.json"
+        },
+        {
+          "title": "Chapter XLI",
+          "file": "chapter-41.json"
+        },
+        {
+          "title": "Chapter XLII",
+          "file": "chapter-42.json"
+        },
+        {
+          "title": "Chapter XLIII",
+          "file": "chapter-43.json"
+        },
+        {
+          "title": "Chapter XLIV",
+          "file": "chapter-44.json"
+        },
+        {
+          "title": "Chapter XLV",
+          "file": "chapter-45.json"
+        },
+        {
+          "title": "Chapter XLVI",
+          "file": "chapter-46.json"
+        },
+        {
+          "title": "Chapter XLVII",
+          "file": "chapter-47.json"
+        },
+        {
+          "title": "Chapter XLVIII",
+          "file": "chapter-48.json"
+        },
+        {
+          "title": "Chapter XLIX",
+          "file": "chapter-49.json"
+        },
+        {
+          "title": "Chapter L",
+          "file": "chapter-50.json"
+        },
+        {
+          "title": "Chapter LI",
+          "file": "chapter-51.json"
+        },
+        {
+          "title": "Chapter LII",
+          "file": "chapter-52.json"
+        },
+        {
+          "title": "Chapter LIII",
+          "file": "chapter-53.json"
+        },
+        {
+          "title": "Chapter LIV",
+          "file": "chapter-54.json"
+        },
+        {
+          "title": "Chapter LV",
+          "file": "chapter-55.json"
+        },
+        {
+          "title": "Chapter LVI",
+          "file": "chapter-56.json"
+        },
+        {
+          "title": "Chapter LVII",
+          "file": "chapter-57.json"
+        },
+        {
+          "title": "Chapter LVIII",
+          "file": "chapter-58.json"
+        },
+        {
+          "title": "Chapter LIX",
+          "file": "chapter-59.json"
+        },
+        {
+          "title": "Chapter LX",
+          "file": "chapter-60.json"
+        },
+        {
+          "title": "Chapter LXI",
+          "file": "chapter-61.json"
+        }
+      ],
+      "genre": "Romance & Satire",
+      "cover": "oxblood",
+      "format": "prose",
+      "wordCount": 121581,
+      "guidedChapters": 5,
+      "edition": 1,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1813 English text",
+      "themes": [
+        "Regency England",
+        "Social wit",
+        "Romance"
+      ],
+      "openingLine": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife."
+    },
+    {
+      "id": "white-nights",
+      "title": "White Nights",
+      "author": "Fyodor Dostoevsky",
+      "year": 1848,
+      "genre": "Russian Classic",
+      "cover": "navy",
+      "format": "prose",
+      "wordCount": 20205,
+      "guidedChapters": 5,
+      "blurb": "A lonely dreamer meets a young woman waiting on a St. Petersburg bridge over four luminous summer nights.",
+      "chapters": [
+        {
+          "title": "First Night",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Second Night",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Third Night",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Fourth Night",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Morning",
+          "file": "chapter-5.json"
+        }
+      ],
+      "edition": 2,
+      "difficulty": "medium",
+      "translator": "Constance Garnett",
+      "editionNote": "1918 English translation from Russian",
+      "themes": [
+        "St. Petersburg",
+        "Solitude",
+        "Bittersweet"
+      ],
+      "openingLine": "It was a wonderful night, such a night as is only possible when we are young, dear reader."
+    },
+    {
+      "id": "crime-and-punishment",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "year": 1866,
+      "genre": "Psychological Thriller",
+      "cover": "oxblood",
+      "format": "prose",
+      "wordCount": 202622,
+      "guidedChapters": 1,
+      "difficulty": "medium",
+      "translator": "Constance Garnett",
+      "editionNote": "1914 English translation from Russian",
+      "themes": [
+        "St. Petersburg",
+        "Guilt & conscience",
+        "Moral tension"
+      ],
+      "openingLine": "On an exceptionally hot evening early in July a young man came out of the garret in which he lodged in S. Place and walked slowly, as though in hesitation, towards K. bridge.",
+      "blurb": "An impoverished former student convinces himself he stands above ordinary morality, only to face the crushing weight of conscience.",
+      "chapters": [
+        {
+          "title": "Part I · Chapter I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Part I · Chapter II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Part I · Chapter III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Part I · Chapter IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Part I · Chapter V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Part I · Chapter VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Part I · Chapter VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Part II · Chapter I",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Part II · Chapter II",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Part II · Chapter III",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Part II · Chapter IV",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Part II · Chapter V",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Part II · Chapter VI",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Part II · Chapter VII",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Part III · Chapter I",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Part III · Chapter II",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Part III · Chapter III",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Part III · Chapter IV",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Part III · Chapter V",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Part III · Chapter VI",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Part IV · Chapter I",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Part IV · Chapter II",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Part IV · Chapter III",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Part IV · Chapter IV",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Part IV · Chapter V",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Part IV · Chapter VI",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Part V · Chapter I",
+          "file": "chapter-27.json"
+        },
+        {
+          "title": "Part V · Chapter II",
+          "file": "chapter-28.json"
+        },
+        {
+          "title": "Part V · Chapter III",
+          "file": "chapter-29.json"
+        },
+        {
+          "title": "Part V · Chapter IV",
+          "file": "chapter-30.json"
+        },
+        {
+          "title": "Part V · Chapter V",
+          "file": "chapter-31.json"
+        },
+        {
+          "title": "Part VI · Chapter I",
+          "file": "chapter-32.json"
+        },
+        {
+          "title": "Part VI · Chapter II",
+          "file": "chapter-33.json"
+        },
+        {
+          "title": "Part VI · Chapter III",
+          "file": "chapter-34.json"
+        },
+        {
+          "title": "Part VI · Chapter IV",
+          "file": "chapter-35.json"
+        },
+        {
+          "title": "Part VI · Chapter V",
+          "file": "chapter-36.json"
+        },
+        {
+          "title": "Part VI · Chapter VI",
+          "file": "chapter-37.json"
+        },
+        {
+          "title": "Part VI · Chapter VII",
+          "file": "chapter-38.json"
+        },
+        {
+          "title": "Part VI · Chapter VIII",
+          "file": "chapter-39.json"
+        },
+        {
+          "title": "Epilogue",
+          "file": "chapter-40.json"
+        }
+      ],
+      "edition": 3
+    },
+    {
+      "id": "dorian-gray",
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "year": 1890,
+      "genre": "Philosophical Gothic",
+      "cover": "forest",
+      "format": "prose",
+      "wordCount": 78886,
+      "guidedChapters": 2,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1891 20-chapter edition",
+      "themes": [
+        "Victorian London",
+        "Beauty & vanity",
+        "Secret portrait"
+      ],
+      "openingLine": "The artist is the creator of beautiful things. To reveal art and conceal the artist is art’s aim.",
+      "blurb": "A handsome young Londoner stays forever youthful while a hidden painted portrait records every sin and scar of his soul.",
+      "chapters": [
+        {
+          "title": "The Preface",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Chapter I",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Chapter II",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Chapter III",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter IV",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter V",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter VI",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter VII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter VIII",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Chapter IX",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Chapter X",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Chapter XI",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Chapter XII",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Chapter XIII",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Chapter XIV",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Chapter XV",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Chapter XVI",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Chapter XVII",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Chapter XVIII",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Chapter XIX",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Chapter XX",
+          "file": "chapter-21.json"
+        }
+      ],
+      "edition": 4
+    },
+    {
+      "id": "frankenstein",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "year": 1818,
+      "genre": "Gothic Sci-Fi",
+      "cover": "slate",
+      "format": "prose",
+      "wordCount": 74919,
+      "guidedChapters": 4,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1831 text with Arctic letters",
+      "themes": [
+        "Ambition",
+        "Isolation",
+        "Creator & creation"
+      ],
+      "openingLine": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings.",
+      "blurb": "A brilliant scientist brings lifeless matter to life, triggering a haunting pursuit across Europe and the Arctic ice.",
+      "chapters": [
+        {
+          "title": "Letter 1",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Letter 2",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Letter 3",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Letter 4",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter 1",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter 2",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter 3",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter 4",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter 5",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Chapter 6",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Chapter 7",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Chapter 8",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Chapter 9",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Chapter 10",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Chapter 11",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Chapter 12",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Chapter 13",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Chapter 14",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Chapter 15",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Chapter 16",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Chapter 17",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Chapter 18",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Chapter 19",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Chapter 20",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Chapter 21",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Chapter 22",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Chapter 23",
+          "file": "chapter-27.json"
+        },
+        {
+          "title": "Chapter 24",
+          "file": "chapter-28.json"
+        }
+      ],
+      "edition": 5
+    },
+    {
+      "id": "alice-in-wonderland",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "year": 1865,
+      "genre": "Fantasy",
+      "cover": "forest",
+      "format": "prose",
+      "wordCount": 26357,
+      "guidedChapters": 1,
+      "blurb": "A young girl falls down a rabbit hole into a surreal world of riddles, tea parties, and royal trials.",
+      "chapters": [
+        {
+          "title": "Chapter I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Chapter II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Chapter III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Chapter IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter IX",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Chapter X",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Chapter XI",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Chapter XII",
+          "file": "chapter-12.json"
+        }
+      ],
+      "edition": 6,
+      "difficulty": "easy",
+      "editionNote": "Unabridged 1865 edition",
+      "themes": [
+        "Whimsical",
+        "Wordplay",
+        "Dreamlike"
+      ],
+      "openingLine": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do."
+    },
+    {
+      "id": "sherlock-holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "year": 1892,
+      "genre": "Detective Fiction",
+      "cover": "navy",
+      "format": "prose",
+      "wordCount": 104350,
+      "guidedChapters": 1,
+      "blurb": "Twelve classic mysteries solved by London's sharpest consulting detective and Dr. Watson.",
+      "chapters": [
+        {
+          "title": "I. A Scandal In Bohemia",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "II. The Red-Headed League",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "III. A Case Of Identity",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "IV. The Boscombe Valley Mystery",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "V. The Five Orange Pips",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "VI. The Man With The Twisted Lip",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "VII. The Adventure Of The Blue Carbuncle",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "VIII. The Adventure Of The Speckled Band",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "IX. The Adventure Of The Engineer’S Thumb",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "X. The Adventure Of The Noble Bachelor",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "XI. The Adventure Of The Beryl Coronet",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "XII. The Adventure Of The Copper Beeches",
+          "file": "chapter-12.json"
+        }
+      ],
+      "edition": 7,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1892 Strand stories",
+      "themes": [
+        "Baker Street",
+        "Deduction",
+        "Short mysteries"
+      ],
+      "openingLine": "To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name."
+    },
+    {
+      "id": "romeo-and-juliet",
+      "title": "Romeo and Juliet",
+      "author": "William Shakespeare",
+      "year": 1597,
+      "genre": "Tragedy · Play",
+      "cover": "ochre",
+      "format": "play",
+      "wordCount": 24500,
+      "guidedChapters": 1,
+      "blurb": "Two young lovers from rival Veronese families risk everything in Shakespeare's enduring tragedy.",
+      "chapters": [
+        {
+          "title": "The Prologue",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Act I · Scene I. A Public Place",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Act I · Scene II. A Street",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Act I · Scene III. Room In Capulet’S House",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Act I · Scene IV. A Street",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Act I · Scene V. A Hall In Capulet’S House",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Act II · Scene I. An Open Place Adjoining Capulet’S Garden",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Act II · Scene II. Capulet’S Garden",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Act II · Scene III. Friar Lawrence’S Cell",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Act II · Scene IV. A Street",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Act II · Scene V. Capulet’S Garden",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Act II · Scene VI. Friar Lawrence’S Cell",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Act III · Scene I. A Public Place",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Act III · Scene II. A Room In Capulet’S House",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Act III · Scene III. Friar Lawrence’S Cell",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Act III · Scene IV. A Room In Capulet’S House",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Act III · Scene V. An Open Gallery To Juliet’S Chamber, Overlooking The Garden",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Act IV · Scene I. Friar Lawrence’S Cell",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Act IV · Scene II. Hall In Capulet’S House",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Act IV · Scene III. Juliet’S Chamber",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Act IV · Scene IV. Hall In Capulet’S House",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Act IV · Scene V. Juliet’S Chamber; Juliet On The Bed",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Act V · Scene I. Mantua. A Street",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Act V · Scene II. Friar Lawrence’S Cell",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Act V · Scene III. A Churchyard; In It A Monument Belonging To The Capulets",
+          "file": "chapter-25.json"
+        }
+      ],
+      "edition": 8,
+      "difficulty": "hard",
+      "editionNote": "Early Modern English · First Folio text",
+      "themes": [
+        "Verona",
+        "Poetic verse",
+        "Fated love"
+      ],
+      "openingLine": "Two households, both alike in dignity, in fair Verona, where we lay our scene."
+    },
+    {
+      "id": "the-great-gatsby",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "year": 1925,
+      "genre": "American Classic",
+      "cover": "forest",
+      "format": "prose",
+      "wordCount": 48143,
+      "guidedChapters": 1,
+      "blurb": "Nick Carraway watches the glittering parties and quiet heartbreak of millionaire Jay Gatsby across the bay of West Egg.",
+      "chapters": [
+        {
+          "title": "Chapter I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Chapter II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Chapter III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Chapter IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter IX",
+          "file": "chapter-9.json"
+        }
+      ],
+      "edition": 9,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1925 American edition",
+      "themes": [
+        "Jazz Age",
+        "West Egg",
+        "American dream"
+      ],
+      "openingLine": "In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since."
+    },
+    {
+      "id": "the-awakening",
+      "title": "The Awakening",
+      "author": "Kate Chopin",
+      "year": 1899,
+      "genre": "American Classic",
+      "cover": "ochre",
+      "format": "prose",
+      "wordCount": 49661,
+      "guidedChapters": 1,
+      "blurb": "In late-nineteenth-century Louisiana, Edna Pontellier begins questioning convention, marriage, and what it means to belong to herself.",
+      "chapters": [
+        {
+          "title": "Chapter I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Chapter II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Chapter III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Chapter IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter IX",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Chapter X",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Chapter XI",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Chapter XII",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Chapter XIII",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Chapter XIV",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Chapter XV",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Chapter XVI",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Chapter XVII",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Chapter XVIII",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Chapter XIX",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Chapter XX",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Chapter XXI",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Chapter XXII",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Chapter XXIII",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Chapter XXIV",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Chapter XXV",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Chapter XXVI",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Chapter XXVII",
+          "file": "chapter-27.json"
+        },
+        {
+          "title": "Chapter XXVIII",
+          "file": "chapter-28.json"
+        },
+        {
+          "title": "Chapter XXIX",
+          "file": "chapter-29.json"
+        },
+        {
+          "title": "Chapter XXX",
+          "file": "chapter-30.json"
+        },
+        {
+          "title": "Chapter XXXI",
+          "file": "chapter-31.json"
+        },
+        {
+          "title": "Chapter XXXII",
+          "file": "chapter-32.json"
+        },
+        {
+          "title": "Chapter XXXIII",
+          "file": "chapter-33.json"
+        },
+        {
+          "title": "Chapter XXXIV",
+          "file": "chapter-34.json"
+        },
+        {
+          "title": "Chapter XXXV",
+          "file": "chapter-35.json"
+        },
+        {
+          "title": "Chapter XXXVI",
+          "file": "chapter-36.json"
+        },
+        {
+          "title": "Chapter XXXVII",
+          "file": "chapter-37.json"
+        },
+        {
+          "title": "Chapter XXXVIII",
+          "file": "chapter-38.json"
+        },
+        {
+          "title": "Chapter XXXIX",
+          "file": "chapter-39.json"
+        }
+      ],
+      "edition": 10,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1899 American edition",
+      "themes": [
+        "Louisiana",
+        "Independence",
+        "Identity"
+      ],
+      "openingLine": "A green and yellow parrot, which hung in a cage outside the door, kept repeating over and over:"
+    },
+    {
+      "id": "jane-eyre",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "year": 1847,
+      "blurb": "An orphaned governess confronts class, conscience, and dark secrets inside Thornfield Hall.",
+      "genre": "Gothic Romance",
+      "cover": "oxblood",
+      "format": "prose",
+      "wordCount": 184376,
+      "guidedChapters": 1,
+      "edition": 11,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1847 Victorian edition",
+      "themes": [
+        "Yorkshire",
+        "Independence",
+        "Mystery"
+      ],
+      "openingLine": "There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but sin",
+      "chapters": [
+        {
+          "title": "Chapter I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Chapter II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Chapter III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Chapter IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter IX",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Chapter X",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Chapter XI",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Chapter XII",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Chapter XIII",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Chapter XIV",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Chapter XV",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Chapter XVI",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Chapter XVII",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Chapter XVIII",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Chapter XIX",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Chapter XX",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Chapter XXI",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Chapter XXII",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Chapter XXIII",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Chapter XXIV",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Chapter XXV",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Chapter XXVI",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Chapter XXVII",
+          "file": "chapter-27.json"
+        },
+        {
+          "title": "Chapter XXVIII",
+          "file": "chapter-28.json"
+        },
+        {
+          "title": "Chapter XXIX",
+          "file": "chapter-29.json"
+        },
+        {
+          "title": "Chapter XXX",
+          "file": "chapter-30.json"
+        },
+        {
+          "title": "Chapter XXXI",
+          "file": "chapter-31.json"
+        },
+        {
+          "title": "Chapter XXXII",
+          "file": "chapter-32.json"
+        },
+        {
+          "title": "Chapter XXXIII",
+          "file": "chapter-33.json"
+        },
+        {
+          "title": "Chapter XXXIV",
+          "file": "chapter-34.json"
+        },
+        {
+          "title": "Chapter XXXV",
+          "file": "chapter-35.json"
+        },
+        {
+          "title": "Chapter XXXVI",
+          "file": "chapter-36.json"
+        },
+        {
+          "title": "Chapter XXXVII",
+          "file": "chapter-37.json"
+        },
+        {
+          "title": "Chapter Xxxviii—Conclusion",
+          "file": "chapter-38.json"
+        }
+      ]
+    },
+    {
+      "id": "the-metamorphosis",
+      "title": "The Metamorphosis",
+      "author": "Franz Kafka",
+      "year": 1915,
+      "blurb": "Travelling salesman Gregor Samsa wakes to find himself transformed—forcing his family and conscience to crack.",
+      "genre": "Modernist Fiction",
+      "cover": "slate",
+      "format": "prose",
+      "wordCount": 21932,
+      "guidedChapters": 1,
+      "edition": 12,
+      "difficulty": "medium",
+      "translator": "David Wyllie",
+      "editionNote": "Translated by David Wyllie",
+      "themes": [
+        "Alienation",
+        "Family",
+        "Absurdism"
+      ],
+      "openingLine": "One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armo",
+      "chapters": [
+        {
+          "title": "Part I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Part II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Part III",
+          "file": "chapter-3.json"
+        }
+      ]
+    },
+    {
+      "id": "macbeth",
+      "title": "Macbeth",
+      "author": "William Shakespeare",
+      "year": 1623,
+      "blurb": "Prophecy, unchecked ambition, and bloody guilt unravel a Scottish thane and his queen.",
+      "genre": "Tragedy",
+      "cover": "forest",
+      "format": "play",
+      "wordCount": 16986,
+      "guidedChapters": 1,
+      "edition": 13,
+      "difficulty": "hard",
+      "editionNote": "First Folio 1623 edition",
+      "themes": [
+        "Ambition",
+        "Fate",
+        "Guilt"
+      ],
+      "openingLine": "Thunder and Lightning. Enter three Witches.",
+      "chapters": [
+        {
+          "title": "Act I · Scene I. An Open Place",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Act I · Scene II. A Camp Near Forres",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Act I · Scene III. A Heath",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Act I · Scene IV. Forres. A Room In The Palace",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Act I · Scene V. Inverness. A Room In Macbeth’S Castle",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Act I · Scene VI. The Same. Before The Castle",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Act I · Scene VII. The Same. A Lobby In The Castle",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Act II · Scene I. Inverness. Court Within The Castle",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Act II · Scene II. The Same",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Act II · Scene III. The Same",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Act II · Scene IV. The Same. Without The Castle",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Act III · Scene I. Forres. A Room In The Palace",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Act III · Scene II. The Same. Another Room In The Palace",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Act III · Scene III. The Same. A Park Or Lawn, With A Gate Leading To The Palace",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Act III · Scene IV. The Same. A Room Of State In The Palace",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Act III · Scene V. The Heath",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Act III · Scene VI. Forres. A Room In The Palace",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Act IV · Scene I. A Dark Cave. In The Middle, A Cauldron Boiling",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Act IV · Scene II. Fife. A Room In Macduff’S Castle",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Act IV · Scene III. England. Before The King’S Palace",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Act V · Scene I. Dunsinane. A Room In The Castle",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Act V · Scene II. The Country Near Dunsinane",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Act V · Scene III. Dunsinane. A Room In The Castle",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Act V · Scene IV. Country Near Dunsinane: A Wood In View",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Act V · Scene V. Dunsinane. Within The Castle",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Act V · Scene VI. The Same. A Plain Before The Castle",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Act V · Scene VII. The Same. Another Part Of The Plain",
+          "file": "chapter-27.json"
+        },
+        {
+          "title": "Act V · Scene VIII. The Same. Another Part Of The Field",
+          "file": "chapter-28.json"
+        }
+      ]
+    },
+    {
+      "id": "dracula",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "year": 1897,
+      "blurb": "Told through journals, letters, and ship logs as Count Dracula sails from Transylvania to London.",
+      "genre": "Gothic Horror",
+      "cover": "oxblood",
+      "format": "prose",
+      "wordCount": 160346,
+      "guidedChapters": 1,
+      "edition": 14,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1897 London edition",
+      "themes": [
+        "Epistolary",
+        "Gothic",
+        "Suspense"
+      ],
+      "openingLine": "JONATHAN HARKER’S JOURNAL",
+      "chapters": [
+        {
+          "title": "Chapter I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Chapter II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Chapter III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Chapter IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter IX",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Chapter X",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Chapter XI",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Chapter XII",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Chapter XIII",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Chapter XIV",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Chapter XV",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Chapter XVI",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Chapter XVII",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Chapter XVIII",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Chapter XIX",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Chapter XX",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Chapter XXI",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Chapter XXII",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Chapter XXIII",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Chapter XXIV",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Chapter XXV",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Chapter XXVI",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Chapter XXVII",
+          "file": "chapter-27.json"
+        }
+      ]
+    },
+    {
+      "id": "wuthering-heights",
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë",
+      "year": 1847,
+      "blurb": "Passionate, haunting tragedy spanning two generations on the bleak Yorkshire moors.",
+      "genre": "Gothic Romance",
+      "cover": "slate",
+      "format": "prose",
+      "wordCount": 115946,
+      "guidedChapters": 1,
+      "edition": 15,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1847 edition",
+      "themes": [
+        "Moors",
+        "Gothic",
+        "Obsession"
+      ],
+      "openingLine": "1801—I have just returned from a visit to my landlord—the solitary neighbour that I shall be troubled with. This is certainly a...",
+      "chapters": [
+        {
+          "title": "Chapter I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Chapter II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Chapter III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Chapter IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter IX",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Chapter X",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Chapter XI",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Chapter XII",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Chapter XIII",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Chapter XIV",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Chapter XV",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Chapter XVI",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Chapter XVII",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Chapter XVIII",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Chapter XIX",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Chapter XX",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Chapter XXI",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Chapter XXII",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Chapter XXIII",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Chapter XXIV",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Chapter XXV",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Chapter XXVI",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Chapter XXVII",
+          "file": "chapter-27.json"
+        },
+        {
+          "title": "Chapter XXVIII",
+          "file": "chapter-28.json"
+        },
+        {
+          "title": "Chapter XXIX",
+          "file": "chapter-29.json"
+        },
+        {
+          "title": "Chapter XXX",
+          "file": "chapter-30.json"
+        },
+        {
+          "title": "Chapter XXXI",
+          "file": "chapter-31.json"
+        },
+        {
+          "title": "Chapter XXXII",
+          "file": "chapter-32.json"
+        },
+        {
+          "title": "Chapter XXXIII",
+          "file": "chapter-33.json"
+        },
+        {
+          "title": "Chapter XXXIV",
+          "file": "chapter-34.json"
+        }
+      ]
+    },
+    {
+      "id": "notes-from-underground",
+      "title": "Notes from Underground",
+      "author": "Fyodor Dostoevsky",
+      "year": 1864,
+      "blurb": "A bitter, fiercely honest confession from an isolated clerk in 19th-century Petersburg.",
+      "genre": "Psychological Fiction",
+      "cover": "slate",
+      "format": "prose",
+      "wordCount": 43969,
+      "guidedChapters": 1,
+      "edition": 16,
+      "difficulty": "medium",
+      "translator": "Constance Garnett",
+      "editionNote": "Complete 1864 novella",
+      "themes": [
+        "Existential",
+        "Confession",
+        "Petersburg"
+      ],
+      "openingLine": "I am a sick man.... I am a spiteful man. I am an unattractive man. I believe my liver is diseased. However, I know nothing at all about...",
+      "chapters": [
+        {
+          "title": "Part I · I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Part I · II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Part I · III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Part I · IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Part I · V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Part I · VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Part I · VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Part I · VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Part I · IX",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Part I · X",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Part I · XI",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Part II · I",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Part II · II",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Part II · III",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Part II · IV",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Part II · V",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Part II · VI",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Part II · VII",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Part II · VIII",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Part II · IX",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Part II · X",
+          "file": "chapter-21.json"
+        }
+      ]
+    },
+    {
+      "id": "the-brothers-karamazov",
+      "title": "The Brothers Karamazov",
+      "author": "Fyodor Dostoevsky",
+      "year": 1880,
+      "blurb": "A sweeping philosophical drama of faith, doubt, inheritance, and murder among three brothers.",
+      "genre": "Philosophical Fiction",
+      "cover": "navy",
+      "format": "prose",
+      "wordCount": 349504,
+      "guidedChapters": 1,
+      "edition": 17,
+      "difficulty": "hard",
+      "translator": "Constance Garnett",
+      "editionNote": "Unabridged 1880 translation",
+      "themes": [
+        "Faith & Doubt",
+        "Family",
+        "Russia"
+      ],
+      "openingLine": "Alexey Fyodorovitch Karamazov was the third son of Fyodor Pavlovitch Karamazov, a land owner well known in our district in his own day,...",
+      "chapters": [
+        {
+          "title": "Book I · Chapter I: Fyodor Pavlovitch Karamazov",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Book I · Chapter II: He Gets Rid Of His Eldest Son",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Book I · Chapter III: The Second Marriage And The Second Family",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Book I · Chapter IV: The Third Son, Alyosha",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Book I · Chapter V: Elders",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Book II · Chapter I: They Arrive At The Monastery",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Book II · Chapter II: The Old Buffoon",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Book II · Chapter III: Peasant Women Who Have Faith",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Book II · Chapter IV: A Lady Of Little Faith",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Book II · Chapter V: So Be It! So Be It!",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Book II · Chapter VI: Why Is Such A Man Alive?",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Book II · Chapter VII: A Young Man Bent On A Career",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Book II · Chapter VIII: The Scandalous Scene",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Book III · Chapter I: In The Servants’ Quarters",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Book III · Chapter II: Lizaveta",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Book III · Chapter III: The Confession Of A Passionate Heart—In Verse",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Book III · Chapter IV: The Confession Of A Passionate Heart—In Anecdote",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Book III · Chapter V: The Confession Of A Passionate Heart—“Heels Up”",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Book III · Chapter VI: Smerdyakov",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Book III · Chapter VII: The Controversy",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Book III · Chapter VIII: Over The Brandy",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Book III · Chapter IX: The Sensualists",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Book III · Chapter X: Both Together",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Book III · Chapter XI: Another Reputation Ruined",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Book IV · Chapter I: Father Ferapont",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Book IV · Chapter II: At His Father’s",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Book IV · Chapter III: A Meeting With The Schoolboys",
+          "file": "chapter-27.json"
+        },
+        {
+          "title": "Book IV · Chapter IV: At The Hohlakovs’",
+          "file": "chapter-28.json"
+        },
+        {
+          "title": "Book IV · Chapter V: A Laceration In The Drawing-Room",
+          "file": "chapter-29.json"
+        },
+        {
+          "title": "Book IV · Chapter VI: A Laceration In The Cottage",
+          "file": "chapter-30.json"
+        },
+        {
+          "title": "Book IV · Chapter VII: And In The Open Air",
+          "file": "chapter-31.json"
+        },
+        {
+          "title": "Book V · Chapter I: The Engagement",
+          "file": "chapter-32.json"
+        },
+        {
+          "title": "Book V · Chapter II: Smerdyakov With A Guitar",
+          "file": "chapter-33.json"
+        },
+        {
+          "title": "Book V · Chapter III: The Brothers Make Friends",
+          "file": "chapter-34.json"
+        },
+        {
+          "title": "Book V · Chapter IV: Rebellion",
+          "file": "chapter-35.json"
+        },
+        {
+          "title": "Book V · Chapter V: The Grand Inquisitor",
+          "file": "chapter-36.json"
+        },
+        {
+          "title": "Book V · Chapter VI: For Awhile A Very Obscure One",
+          "file": "chapter-37.json"
+        },
+        {
+          "title": "Book V · Chapter VII: “It’s Always Worth While Speaking To A Clever Man”",
+          "file": "chapter-38.json"
+        },
+        {
+          "title": "Book VI · Chapter I: Father Zossima And His Visitors",
+          "file": "chapter-39.json"
+        },
+        {
+          "title": "Book VI · Chapter II: The Duel",
+          "file": "chapter-40.json"
+        },
+        {
+          "title": "Book VI · Chapter III: Conversations And Exhortations Of Father Zossima",
+          "file": "chapter-41.json"
+        },
+        {
+          "title": "Book VII · Chapter I: The Breath Of Corruption",
+          "file": "chapter-42.json"
+        },
+        {
+          "title": "Book VII · Chapter II: A Critical Moment",
+          "file": "chapter-43.json"
+        },
+        {
+          "title": "Book VII · Chapter III: An Onion",
+          "file": "chapter-44.json"
+        },
+        {
+          "title": "Book VII · Chapter IV: Cana Of Galilee",
+          "file": "chapter-45.json"
+        },
+        {
+          "title": "Book VIII · Chapter I: Kuzma Samsonov",
+          "file": "chapter-46.json"
+        },
+        {
+          "title": "Book VIII · Chapter II: Lyagavy",
+          "file": "chapter-47.json"
+        },
+        {
+          "title": "Book VIII · Chapter III: Gold-Mines",
+          "file": "chapter-48.json"
+        },
+        {
+          "title": "Book VIII · Chapter IV: In The Dark",
+          "file": "chapter-49.json"
+        },
+        {
+          "title": "Book VIII · Chapter V: A Sudden Resolution",
+          "file": "chapter-50.json"
+        },
+        {
+          "title": "Book VIII · Chapter VI: “I Am Coming, Too!”",
+          "file": "chapter-51.json"
+        },
+        {
+          "title": "Book VIII · Chapter VII: The First And Rightful Lover",
+          "file": "chapter-52.json"
+        },
+        {
+          "title": "Book VIII · Chapter VIII: Delirium",
+          "file": "chapter-53.json"
+        },
+        {
+          "title": "Book IX · Chapter I: The Beginning Of Perhotin’s Official Career",
+          "file": "chapter-54.json"
+        },
+        {
+          "title": "Book IX · Chapter II: The Alarm",
+          "file": "chapter-55.json"
+        },
+        {
+          "title": "Book IX · Chapter III: The Sufferings Of A Soul, The First Ordeal",
+          "file": "chapter-56.json"
+        },
+        {
+          "title": "Book IX · Chapter IV: The Second Ordeal",
+          "file": "chapter-57.json"
+        },
+        {
+          "title": "Book IX · Chapter V: The Third Ordeal",
+          "file": "chapter-58.json"
+        },
+        {
+          "title": "Book IX · Chapter VI: The Prosecutor Catches Mitya",
+          "file": "chapter-59.json"
+        },
+        {
+          "title": "Book IX · Chapter VII: Mitya’s Great Secret. Received With Hisses",
+          "file": "chapter-60.json"
+        },
+        {
+          "title": "Book IX · Chapter VIII: The Evidence Of The Witnesses. The Babe",
+          "file": "chapter-61.json"
+        },
+        {
+          "title": "Book IX · Chapter IX: They Carry Mitya Away",
+          "file": "chapter-62.json"
+        },
+        {
+          "title": "Book X · Chapter I: Kolya Krassotkin",
+          "file": "chapter-63.json"
+        },
+        {
+          "title": "Book X · Chapter II: Children",
+          "file": "chapter-64.json"
+        },
+        {
+          "title": "Book X · Chapter III: The Schoolboy",
+          "file": "chapter-65.json"
+        },
+        {
+          "title": "Book X · Chapter IV: The Lost Dog",
+          "file": "chapter-66.json"
+        },
+        {
+          "title": "Book X · Chapter V: By Ilusha’s Bedside",
+          "file": "chapter-67.json"
+        },
+        {
+          "title": "Book X · Chapter VI: Precocity",
+          "file": "chapter-68.json"
+        },
+        {
+          "title": "Book X · Chapter VII: Ilusha",
+          "file": "chapter-69.json"
+        },
+        {
+          "title": "Book XI · Chapter I: At Grushenka’s",
+          "file": "chapter-70.json"
+        },
+        {
+          "title": "Book XI · Chapter II: The Injured Foot",
+          "file": "chapter-71.json"
+        },
+        {
+          "title": "Book XI · Chapter III: A Little Demon",
+          "file": "chapter-72.json"
+        },
+        {
+          "title": "Book XI · Chapter IV: A Hymn And A Secret",
+          "file": "chapter-73.json"
+        },
+        {
+          "title": "Book XI · Chapter V: Not You, Not You!",
+          "file": "chapter-74.json"
+        },
+        {
+          "title": "Book XI · Chapter VI: The First Interview With Smerdyakov",
+          "file": "chapter-75.json"
+        },
+        {
+          "title": "Book XI · Chapter VII: The Second Visit To Smerdyakov",
+          "file": "chapter-76.json"
+        },
+        {
+          "title": "Book XI · Chapter VIII: The Third And Last Interview With Smerdyakov",
+          "file": "chapter-77.json"
+        },
+        {
+          "title": "Book XI · Chapter IX: The Devil. Ivan’s Nightmare",
+          "file": "chapter-78.json"
+        },
+        {
+          "title": "Book XI · Chapter X: “It Was He Who Said That”",
+          "file": "chapter-79.json"
+        },
+        {
+          "title": "Book XII · Chapter I: The Fatal Day",
+          "file": "chapter-80.json"
+        },
+        {
+          "title": "Book XII · Chapter II: Dangerous Witnesses",
+          "file": "chapter-81.json"
+        },
+        {
+          "title": "Book XII · Chapter III: The Medical Experts And A Pound Of Nuts",
+          "file": "chapter-82.json"
+        },
+        {
+          "title": "Book XII · Chapter IV: Fortune Smiles On Mitya",
+          "file": "chapter-83.json"
+        },
+        {
+          "title": "Book XII · Chapter V: A Sudden Catastrophe",
+          "file": "chapter-84.json"
+        },
+        {
+          "title": "Book XII · Chapter VI: The Prosecutor’s Speech. Sketches Of Character",
+          "file": "chapter-85.json"
+        },
+        {
+          "title": "Book XII · Chapter VII: An Historical Survey",
+          "file": "chapter-86.json"
+        },
+        {
+          "title": "Book XII · Chapter VIII: A Treatise On Smerdyakov",
+          "file": "chapter-87.json"
+        },
+        {
+          "title": "Book XII · Chapter IX: The Galloping Troika. The End Of The Prosecutor’s Speech.",
+          "file": "chapter-88.json"
+        },
+        {
+          "title": "Book XII · Chapter X: The Speech For The Defense. An Argument That Cuts Both Ways",
+          "file": "chapter-89.json"
+        },
+        {
+          "title": "Book XII · Chapter XI: There Was No Money. There Was No Robbery",
+          "file": "chapter-90.json"
+        },
+        {
+          "title": "Book XII · Chapter XII: And There Was No Murder Either",
+          "file": "chapter-91.json"
+        },
+        {
+          "title": "Book XII · Chapter XIII: A Corrupter Of Thought",
+          "file": "chapter-92.json"
+        },
+        {
+          "title": "Book XII · Chapter XIV: The Peasants Stand Firm",
+          "file": "chapter-93.json"
+        },
+        {
+          "title": "Book XII · Chapter I: Plans For Mitya’s Escape",
+          "file": "chapter-94.json"
+        },
+        {
+          "title": "Book XII · Chapter II: For A Moment The Lie Becomes Truth",
+          "file": "chapter-95.json"
+        },
+        {
+          "title": "Book XII · Chapter III: Ilusha’s Funeral. The Speech At The Stone",
+          "file": "chapter-96.json"
+        }
+      ]
+    },
+    {
+      "id": "the-odyssey",
+      "title": "The Odyssey",
+      "author": "Homer",
+      "year": "c. 800 BCE",
+      "blurb": "Ten years after the fall of Troy, resourceful Odysseus braves gods, monsters, and treacherous seas to reclaim his home in Ithaca.",
+      "genre": "Classical Epic",
+      "cover": "navy",
+      "format": "prose",
+      "wordCount": 117032,
+      "guidedChapters": 1,
+      "edition": 18,
+      "difficulty": "medium",
+      "translator": "Samuel Butler",
+      "editionNote": "Unabridged Samuel Butler prose translation",
+      "themes": [
+        "Voyage",
+        "Mythology",
+        "Homecoming"
+      ],
+      "openingLine": "Tell me, O Muse, of that ingenious hero who travelled far and wide after he had sacked the famous town of Troy. Many cities did he visit, and man",
+      "chapters": [
+        {
+          "title": "Book I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Book II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Book III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Book IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Book V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Book VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Book VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Book VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Book IX",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Book X",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Book XI",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Book XII",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Book XIII",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Book XIV",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Book XV",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Book XVI",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Book XVII",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Book XVIII",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Book XIX",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Book XX",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Book XXI",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Book XXII",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Book XXIII",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Book XXIV",
+          "file": "chapter-24.json"
+        }
+      ]
+    },
+    {
+      "id": "great-expectations",
+      "title": "Great Expectations",
+      "author": "Charles Dickens",
+      "year": 1861,
+      "blurb": "An orphan blacksmith's apprentice comes into an unexpected fortune and learns what ambition, gratitude, and gentility truly cost.",
+      "genre": "Victorian Bildungsroman",
+      "cover": "ochre",
+      "format": "prose",
+      "wordCount": 184218,
+      "guidedChapters": 1,
+      "edition": 19,
+      "difficulty": "medium",
+      "editionNote": "Unabridged 1861/1867 London edition",
+      "themes": [
+        "Ambition",
+        "Victorian London",
+        "Identity"
+      ],
+      "openingLine": "My father’s family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit tha",
+      "chapters": [
+        {
+          "title": "Chapter I",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Chapter II",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Chapter III",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Chapter IV",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Chapter V",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Chapter VI",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Chapter VII",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Chapter VIII",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Chapter IX",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Chapter X",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Chapter XI",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Chapter XII",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Chapter XIII",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Chapter XIV",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Chapter XV",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Chapter XVI",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Chapter XVII",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Chapter XVIII",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Chapter XIX",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Chapter XX",
+          "file": "chapter-20.json"
+        },
+        {
+          "title": "Chapter XXI",
+          "file": "chapter-21.json"
+        },
+        {
+          "title": "Chapter XXII",
+          "file": "chapter-22.json"
+        },
+        {
+          "title": "Chapter XXIII",
+          "file": "chapter-23.json"
+        },
+        {
+          "title": "Chapter XXIV",
+          "file": "chapter-24.json"
+        },
+        {
+          "title": "Chapter XXV",
+          "file": "chapter-25.json"
+        },
+        {
+          "title": "Chapter XXVI",
+          "file": "chapter-26.json"
+        },
+        {
+          "title": "Chapter XXVII",
+          "file": "chapter-27.json"
+        },
+        {
+          "title": "Chapter XXVIII",
+          "file": "chapter-28.json"
+        },
+        {
+          "title": "Chapter XXIX",
+          "file": "chapter-29.json"
+        },
+        {
+          "title": "Chapter XXX",
+          "file": "chapter-30.json"
+        },
+        {
+          "title": "Chapter XXXI",
+          "file": "chapter-31.json"
+        },
+        {
+          "title": "Chapter XXXII",
+          "file": "chapter-32.json"
+        },
+        {
+          "title": "Chapter XXXIII",
+          "file": "chapter-33.json"
+        },
+        {
+          "title": "Chapter XXXIV",
+          "file": "chapter-34.json"
+        },
+        {
+          "title": "Chapter XXXV",
+          "file": "chapter-35.json"
+        },
+        {
+          "title": "Chapter XXXVI",
+          "file": "chapter-36.json"
+        },
+        {
+          "title": "Chapter XXXVII",
+          "file": "chapter-37.json"
+        },
+        {
+          "title": "Chapter XXXVIII",
+          "file": "chapter-38.json"
+        },
+        {
+          "title": "Chapter XXXIX",
+          "file": "chapter-39.json"
+        },
+        {
+          "title": "Chapter XL",
+          "file": "chapter-40.json"
+        },
+        {
+          "title": "Chapter XLI",
+          "file": "chapter-41.json"
+        },
+        {
+          "title": "Chapter XLII",
+          "file": "chapter-42.json"
+        },
+        {
+          "title": "Chapter XLIII",
+          "file": "chapter-43.json"
+        },
+        {
+          "title": "Chapter XLIV",
+          "file": "chapter-44.json"
+        },
+        {
+          "title": "Chapter XLV",
+          "file": "chapter-45.json"
+        },
+        {
+          "title": "Chapter XLVI",
+          "file": "chapter-46.json"
+        },
+        {
+          "title": "Chapter XLVII",
+          "file": "chapter-47.json"
+        },
+        {
+          "title": "Chapter XLVIII",
+          "file": "chapter-48.json"
+        },
+        {
+          "title": "Chapter XLIX",
+          "file": "chapter-49.json"
+        },
+        {
+          "title": "Chapter L",
+          "file": "chapter-50.json"
+        },
+        {
+          "title": "Chapter LI",
+          "file": "chapter-51.json"
+        },
+        {
+          "title": "Chapter LII",
+          "file": "chapter-52.json"
+        },
+        {
+          "title": "Chapter LIII",
+          "file": "chapter-53.json"
+        },
+        {
+          "title": "Chapter LIV",
+          "file": "chapter-54.json"
+        },
+        {
+          "title": "Chapter LV",
+          "file": "chapter-55.json"
+        },
+        {
+          "title": "Chapter LVI",
+          "file": "chapter-56.json"
+        },
+        {
+          "title": "Chapter LVII",
+          "file": "chapter-57.json"
+        },
+        {
+          "title": "Chapter LVIII",
+          "file": "chapter-58.json"
+        },
+        {
+          "title": "Chapter LIX",
+          "file": "chapter-59.json"
+        }
+      ]
+    },
+    {
+      "id": "hamlet",
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "year": 1603,
+      "blurb": "A murdered king's ghost commands his brooding son to avenge a corrupted throne in Elsinore.",
+      "genre": "Tragedy",
+      "cover": "slate",
+      "format": "play",
+      "wordCount": 30370,
+      "guidedChapters": 1,
+      "edition": 20,
+      "difficulty": "hard",
+      "editionNote": "Unabridged five-act Elsinore tragedy",
+      "themes": [
+        "Revenge",
+        "Madness",
+        "Betrayal"
+      ],
+      "openingLine": "Enter Francisco and Barnardo, two sentinels.",
+      "chapters": [
+        {
+          "title": "Act I · Scene I. Elsinore. A platform before the Castle",
+          "file": "chapter-1.json"
+        },
+        {
+          "title": "Act I · Scene II. Elsinore. A room of state in the Castle",
+          "file": "chapter-2.json"
+        },
+        {
+          "title": "Act I · Scene III. A room in Polonius’s house",
+          "file": "chapter-3.json"
+        },
+        {
+          "title": "Act I · Scene IV. The platform",
+          "file": "chapter-4.json"
+        },
+        {
+          "title": "Act I · Scene V. A more remote part of the Castle",
+          "file": "chapter-5.json"
+        },
+        {
+          "title": "Act II · Scene I. A room in Polonius’s house",
+          "file": "chapter-6.json"
+        },
+        {
+          "title": "Act II · Scene II. A room in the Castle",
+          "file": "chapter-7.json"
+        },
+        {
+          "title": "Act III · Scene I. A room in the Castle",
+          "file": "chapter-8.json"
+        },
+        {
+          "title": "Act III · Scene II. A hall in the Castle",
+          "file": "chapter-9.json"
+        },
+        {
+          "title": "Act III · Scene III. A room in the Castle",
+          "file": "chapter-10.json"
+        },
+        {
+          "title": "Act III · Scene IV. Another room in the Castle",
+          "file": "chapter-11.json"
+        },
+        {
+          "title": "Act IV · Scene I. A room in the Castle",
+          "file": "chapter-12.json"
+        },
+        {
+          "title": "Act IV · Scene II. Another room in the Castle",
+          "file": "chapter-13.json"
+        },
+        {
+          "title": "Act IV · Scene III. Another room in the Castle",
+          "file": "chapter-14.json"
+        },
+        {
+          "title": "Act IV · Scene IV. A plain in Denmark",
+          "file": "chapter-15.json"
+        },
+        {
+          "title": "Act IV · Scene V. Elsinore. A room in the Castle",
+          "file": "chapter-16.json"
+        },
+        {
+          "title": "Act IV · Scene VI. Another room in the Castle",
+          "file": "chapter-17.json"
+        },
+        {
+          "title": "Act IV · Scene VII. Another room in the Castle",
+          "file": "chapter-18.json"
+        },
+        {
+          "title": "Act V · Scene I. A churchyard",
+          "file": "chapter-19.json"
+        },
+        {
+          "title": "Act V · Scene II. A hall in the Castle",
+          "file": "chapter-20.json"
+        }
+      ]
+    }
+  ]
+}

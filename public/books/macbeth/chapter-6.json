@@ -1,0 +1,68 @@
+{
+  "title": "Act I · Scene VI. The Same. Before The Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Hautboys. Servants of Macbeth attending.",
+      "kind": "speech"
+    },
+    {
+      "id": "p2",
+      "text": "Enter Duncan, Malcolm, Donalbain, Banquo, Lennox, Macduff, Ross, Angus and Attendants.",
+      "kind": "stage"
+    },
+    {
+      "id": "p3",
+      "text": "This castle hath a pleasant seat. The air\nNimbly and sweetly recommends itself\nUnto our gentle senses.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "This guest of summer,\nThe temple-haunting martlet, does approve,\nBy his loved mansionry, that the heaven’s breath\nSmells wooingly here: no jutty, frieze,\nButtress, nor coign of vantage, but this bird\nhath made his pendant bed and procreant cradle.\nWhere they most breed and haunt, I have observ’d\nThe air is delicate.",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Enter Lady Macbeth.",
+      "kind": "stage"
+    },
+    {
+      "id": "p6",
+      "text": "See, see, our honour’d hostess!—\nThe love that follows us sometime is our trouble,\nWhich still we thank as love. Herein I teach you\nHow you shall bid God ’ild us for your pains,\nAnd thank us for your trouble.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "All our service,\nIn every point twice done, and then done double,\nWere poor and single business to contend\nAgainst those honours deep and broad wherewith\nYour Majesty loads our house: for those of old,\nAnd the late dignities heap’d up to them,\nWe rest your hermits.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Where’s the Thane of Cawdor?\nWe cours’d him at the heels, and had a purpose\nTo be his purveyor: but he rides well;\nAnd his great love, sharp as his spur, hath holp him\nTo his home before us. Fair and noble hostess,\nWe are your guest tonight.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Your servants ever\nHave theirs, themselves, and what is theirs, in compt,\nTo make their audit at your Highness’ pleasure,\nStill to return your own.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Give me your hand;\nConduct me to mine host: we love him highly,\nAnd shall continue our graces towards him.\nBy your leave, hostess.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

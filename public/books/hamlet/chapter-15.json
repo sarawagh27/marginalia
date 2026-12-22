@@ -1,0 +1,144 @@
+{
+  "title": "Act IV · Scene IV. A plain in Denmark",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Fortinbras and Forces marching.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Go, Captain, from me greet the Danish king.\nTell him that by his license, Fortinbras\nCraves the conveyance of a promis’d march\nOver his kingdom. You know the rendezvous.\nIf that his Majesty would aught with us,\nWe shall express our duty in his eye;\nAnd let him know so.",
+      "speaker": "Fortinbras",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "I will do’t, my lord.",
+      "speaker": "Captain",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Go softly on.",
+      "speaker": "Fortinbras",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Exeunt all but the Captain.",
+      "kind": "stage"
+    },
+    {
+      "id": "p6",
+      "text": "Enter Hamlet, Rosencrantz, Guildenstern &c.",
+      "kind": "stage"
+    },
+    {
+      "id": "p7",
+      "text": "Good sir, whose powers are these?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "They are of Norway, sir.",
+      "speaker": "Captain",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "How purpos’d, sir, I pray you?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Against some part of Poland.",
+      "speaker": "Captain",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Who commands them, sir?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "The nephew to old Norway, Fortinbras.",
+      "speaker": "Captain",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Goes it against the main of Poland, sir,\nOr for some frontier?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Truly to speak, and with no addition,\nWe go to gain a little patch of ground\nThat hath in it no profit but the name.\nTo pay five ducats, five, I would not farm it;\nNor will it yield to Norway or the Pole\nA ranker rate, should it be sold in fee.",
+      "speaker": "Captain",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Why, then the Polack never will defend it.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Yes, it is already garrison’d.",
+      "speaker": "Captain",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Two thousand souls and twenty thousand ducats\nWill not debate the question of this straw!\nThis is th’imposthume of much wealth and peace,\nThat inward breaks, and shows no cause without\nWhy the man dies. I humbly thank you, sir.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "God b’ wi’ you, sir.",
+      "speaker": "Captain",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p20",
+      "text": "Will’t please you go, my lord?",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "I’ll be with you straight. Go a little before.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Exeunt all but Hamlet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p23",
+      "text": "How all occasions do inform against me,\nAnd spur my dull revenge. What is a man\nIf his chief good and market of his time\nBe but to sleep and feed? A beast, no more.\nSure he that made us with such large discourse,\nLooking before and after, gave us not\nThat capability and godlike reason\nTo fust in us unus’d. Now whether it be\nBestial oblivion, or some craven scruple\nOf thinking too precisely on th’event,—\nA thought which, quarter’d, hath but one part wisdom\nAnd ever three parts coward,—I do not know\nWhy yet I live to say this thing’s to do,\nSith I have cause, and will, and strength, and means\nTo do’t. Examples gross as earth exhort me,\nWitness this army of such mass and charge,\nLed by a delicate and tender prince,\nWhose spirit, with divine ambition puff’d,\nMakes mouths at the invisible event,\nExposing what is mortal and unsure\nTo all that fortune, death, and danger dare,\nEven for an eggshell. Rightly to be great\nIs not to stir without great argument,\nBut greatly to find quarrel in a straw\nWhen honour’s at the stake. How stand I then,\nThat have a father kill’d, a mother stain’d,\nExcitements of my reason and my blood,\nAnd let all sleep, while to my shame I see\nThe imminent death of twenty thousand men\nThat, for a fantasy and trick of fame,\nGo to their graves like beds, fight for a plot\nWhereon the numbers cannot try the cause,\nWhich is not tomb enough and continent\nTo hide the slain? O, from this time forth,\nMy thoughts be bloody or be nothing worth.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p24",
+      "text": "Exit.",
+      "kind": "stage"
+    }
+  ]
+}

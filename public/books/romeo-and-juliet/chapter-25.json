@@ -1,0 +1,596 @@
+{
+  "title": "Act V · Scene III. A Churchyard; In It A Monument Belonging To The Capulets",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Paris, and his Page bearing flowers and a torch.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Give me thy torch, boy. Hence and stand aloof.\nYet put it out, for I would not be seen.\nUnder yond yew tree lay thee all along,\nHolding thy ear close to the hollow ground;\nSo shall no foot upon the churchyard tread,\nBeing loose, unfirm, with digging up of graves,\nBut thou shalt hear it. Whistle then to me,\nAs signal that thou hear’st something approach.\nGive me those flowers. Do as I bid thee, go.",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "[Aside.] I am almost afraid to stand alone\nHere in the churchyard; yet I will adventure.",
+      "speaker": "Page",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Retires.",
+      "kind": "stage"
+    },
+    {
+      "id": "p5",
+      "text": "Sweet flower, with flowers thy bridal bed I strew.\nO woe, thy canopy is dust and stones,\nWhich with sweet water nightly I will dew,\nOr wanting that, with tears distill’d by moans.\nThe obsequies that I for thee will keep,\nNightly shall be to strew thy grave and weep.",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "The Page whistles.",
+      "kind": "stage"
+    },
+    {
+      "id": "p7",
+      "text": "The boy gives warning something doth approach.\nWhat cursed foot wanders this way tonight,\nTo cross my obsequies and true love’s rite?\nWhat, with a torch! Muffle me, night, awhile.",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Retires.",
+      "kind": "stage"
+    },
+    {
+      "id": "p9",
+      "text": "Enter Romeo and Balthasar with a torch, mattock, &c.",
+      "kind": "stage"
+    },
+    {
+      "id": "p10",
+      "text": "Give me that mattock and the wrenching iron.\nHold, take this letter; early in the morning\nSee thou deliver it to my lord and father.\nGive me the light; upon thy life I charge thee,\nWhate’er thou hear’st or seest, stand all aloof\nAnd do not interrupt me in my course.\nWhy I descend into this bed of death\nIs partly to behold my lady’s face,\nBut chiefly to take thence from her dead finger\nA precious ring, a ring that I must use\nIn dear employment. Therefore hence, be gone.\nBut if thou jealous dost return to pry\nIn what I further shall intend to do,\nBy heaven I will tear thee joint by joint,\nAnd strew this hungry churchyard with thy limbs.\nThe time and my intents are savage-wild;\nMore fierce and more inexorable far\nThan empty tigers or the roaring sea.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "I will be gone, sir, and not trouble you.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "So shalt thou show me friendship. Take thou that.\nLive, and be prosperous, and farewell, good fellow.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "For all this same, I’ll hide me hereabout.\nHis looks I fear, and his intents I doubt.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Retires",
+      "kind": "stage"
+    },
+    {
+      "id": "p15",
+      "text": "Thou detestable maw, thou womb of death,\nGorg’d with the dearest morsel of the earth,\nThus I enforce thy rotten jaws to open,",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Breaking open the door of the monument.",
+      "kind": "stage"
+    },
+    {
+      "id": "p17",
+      "text": "And in despite, I’ll cram thee with more food.",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "This is that banish’d haughty Montague\nThat murder’d my love’s cousin,—with which grief,\nIt is supposed, the fair creature died,—\nAnd here is come to do some villainous shame\nTo the dead bodies. I will apprehend him.",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Advances.",
+      "kind": "stage"
+    },
+    {
+      "id": "p20",
+      "text": "Stop thy unhallow’d toil, vile Montague.\nCan vengeance be pursu’d further than death?\nCondemned villain, I do apprehend thee.\nObey, and go with me, for thou must die.",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "I must indeed; and therefore came I hither.\nGood gentle youth, tempt not a desperate man.\nFly hence and leave me. Think upon these gone;\nLet them affright thee. I beseech thee, youth,\nPut not another sin upon my head\nBy urging me to fury. O be gone.\nBy heaven I love thee better than myself;\nFor I come hither arm’d against myself.\nStay not, be gone, live, and hereafter say,\nA madman’s mercy bid thee run away.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "I do defy thy conjuration,\nAnd apprehend thee for a felon here.",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Wilt thou provoke me? Then have at thee, boy!",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "They fight.",
+      "kind": "stage"
+    },
+    {
+      "id": "p25",
+      "text": "O lord, they fight! I will go call the watch.",
+      "speaker": "Page",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p27",
+      "text": "O, I am slain! [Falls.] If thou be merciful,\nOpen the tomb, lay me with Juliet.",
+      "speaker": "Paris",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Dies.",
+      "kind": "stage"
+    },
+    {
+      "id": "p29",
+      "text": "In faith, I will. Let me peruse this face.\nMercutio’s kinsman, noble County Paris!\nWhat said my man, when my betossed soul\nDid not attend him as we rode? I think\nHe told me Paris should have married Juliet.\nSaid he not so? Or did I dream it so?\nOr am I mad, hearing him talk of Juliet,\nTo think it was so? O, give me thy hand,\nOne writ with me in sour misfortune’s book.\nI’ll bury thee in a triumphant grave.\nA grave? O no, a lantern, slaught’red youth,\nFor here lies Juliet, and her beauty makes\nThis vault a feasting presence full of light.\nDeath, lie thou there, by a dead man interr’d.",
+      "speaker": "Romeo",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "Laying Paris in the monument.",
+      "kind": "stage"
+    },
+    {
+      "id": "p31",
+      "text": "How oft when men are at the point of death\nHave they been merry! Which their keepers call\nA lightning before death. O, how may I\nCall this a lightning? O my love, my wife,\nDeath that hath suck’d the honey of thy breath,\nHath had no power yet upon thy beauty.\nThou art not conquer’d. Beauty’s ensign yet\nIs crimson in thy lips and in thy cheeks,\nAnd death’s pale flag is not advanced there.\nTybalt, liest thou there in thy bloody sheet?\nO, what more favour can I do to thee\nThan with that hand that cut thy youth in twain\nTo sunder his that was thine enemy?\nForgive me, cousin. Ah, dear Juliet,\nWhy art thou yet so fair? Shall I believe\nThat unsubstantial death is amorous;\nAnd that the lean abhorred monster keeps\nThee here in dark to be his paramour?\nFor fear of that I still will stay with thee,\nAnd never from this palace of dim night\nDepart again. Here, here will I remain\nWith worms that are thy chambermaids. O, here\nWill I set up my everlasting rest;\nAnd shake the yoke of inauspicious stars\nFrom this world-wearied flesh. Eyes, look your last.\nArms, take your last embrace! And, lips, O you\nThe doors of breath, seal with a righteous kiss\nA dateless bargain to engrossing death.\nCome, bitter conduct, come, unsavoury guide.\nThou desperate pilot, now at once run on\nThe dashing rocks thy sea-sick weary bark.\nHere’s to my love! [Drinks.] O true apothecary!\nThy drugs are quick. Thus with a kiss I die.",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Dies.",
+      "kind": "stage"
+    },
+    {
+      "id": "p33",
+      "text": "Enter, at the other end of the Churchyard, Friar Lawrence, with a lantern, crow, and spade.",
+      "kind": "stage"
+    },
+    {
+      "id": "p34",
+      "text": "Saint Francis be my speed. How oft tonight\nHave my old feet stumbled at graves? Who’s there?\nWho is it that consorts, so late, the dead?",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "Here’s one, a friend, and one that knows you well.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Bliss be upon you. Tell me, good my friend,\nWhat torch is yond that vainly lends his light\nTo grubs and eyeless skulls? As I discern,\nIt burneth in the Capels’ monument.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "It doth so, holy sir, and there’s my master,\nOne that you love.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "Who is it?",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "Romeo.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "How long hath he been there?",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "Full half an hour.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p42",
+      "text": "Go with me to the vault.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p43",
+      "text": "I dare not, sir;\nMy master knows not but I am gone hence,\nAnd fearfully did menace me with death\nIf I did stay to look on his intents.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p44",
+      "text": "Stay then, I’ll go alone. Fear comes upon me.\nO, much I fear some ill unlucky thing.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "As I did sleep under this yew tree here,\nI dreamt my master and another fought,\nAnd that my master slew him.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p46",
+      "text": "Romeo! [Advances.]\nAlack, alack, what blood is this which stains\nThe stony entrance of this sepulchre?\nWhat mean these masterless and gory swords\nTo lie discolour’d by this place of peace?",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p47",
+      "text": "Enters the monument.",
+      "kind": "stage"
+    },
+    {
+      "id": "p48",
+      "text": "Romeo! O, pale! Who else? What, Paris too?\nAnd steep’d in blood? Ah what an unkind hour\nIs guilty of this lamentable chance?\nThe lady stirs.",
+      "kind": "speech"
+    },
+    {
+      "id": "p49",
+      "text": "Juliet wakes and stirs.",
+      "kind": "stage"
+    },
+    {
+      "id": "p50",
+      "text": "O comfortable Friar, where is my lord?\nI do remember well where I should be,\nAnd there I am. Where is my Romeo?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p51",
+      "text": "Noise within.",
+      "kind": "stage"
+    },
+    {
+      "id": "p52",
+      "text": "I hear some noise. Lady, come from that nest\nOf death, contagion, and unnatural sleep.\nA greater power than we can contradict\nHath thwarted our intents. Come, come away.\nThy husband in thy bosom there lies dead;\nAnd Paris too. Come, I’ll dispose of thee\nAmong a sisterhood of holy nuns.\nStay not to question, for the watch is coming.\nCome, go, good Juliet. I dare no longer stay.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p53",
+      "text": "Go, get thee hence, for I will not away.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p54",
+      "text": "Exit Friar Lawrence.",
+      "kind": "stage"
+    },
+    {
+      "id": "p55",
+      "text": "What’s here? A cup clos’d in my true love’s hand?\nPoison, I see, hath been his timeless end.\nO churl. Drink all, and left no friendly drop\nTo help me after? I will kiss thy lips.\nHaply some poison yet doth hang on them,\nTo make me die with a restorative.",
+      "kind": "speech"
+    },
+    {
+      "id": "p56",
+      "text": "Kisses him.",
+      "kind": "stage"
+    },
+    {
+      "id": "p57",
+      "text": "Thy lips are warm!",
+      "kind": "speech"
+    },
+    {
+      "id": "p58",
+      "text": "[Within.] Lead, boy. Which way?",
+      "speaker": "First Watch",
+      "kind": "speech"
+    },
+    {
+      "id": "p59",
+      "text": "Yea, noise? Then I’ll be brief. O happy dagger.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p60",
+      "text": "Snatching Romeo’s dagger.",
+      "kind": "stage"
+    },
+    {
+      "id": "p61",
+      "text": "This is thy sheath. [stabs herself] There rest, and let me die.",
+      "kind": "speech"
+    },
+    {
+      "id": "p62",
+      "text": "Falls on Romeo’s body and dies.",
+      "kind": "stage"
+    },
+    {
+      "id": "p63",
+      "text": "Enter Watch with the Page of Paris.",
+      "kind": "stage"
+    },
+    {
+      "id": "p64",
+      "text": "This is the place. There, where the torch doth burn.",
+      "speaker": "Page",
+      "kind": "speech"
+    },
+    {
+      "id": "p65",
+      "text": "The ground is bloody. Search about the churchyard.\nGo, some of you, whoe’er you find attach.",
+      "speaker": "First Watch",
+      "kind": "speech"
+    },
+    {
+      "id": "p66",
+      "text": "Exeunt some of the Watch.",
+      "kind": "stage"
+    },
+    {
+      "id": "p67",
+      "text": "Pitiful sight! Here lies the County slain,\nAnd Juliet bleeding, warm, and newly dead,\nWho here hath lain this two days buried.\nGo tell the Prince; run to the Capulets.\nRaise up the Montagues, some others search.",
+      "kind": "speech"
+    },
+    {
+      "id": "p68",
+      "text": "Exeunt others of the Watch.",
+      "kind": "stage"
+    },
+    {
+      "id": "p69",
+      "text": "We see the ground whereon these woes do lie,\nBut the true ground of all these piteous woes\nWe cannot without circumstance descry.",
+      "kind": "speech"
+    },
+    {
+      "id": "p70",
+      "text": "Re-enter some of the Watch with Balthasar.",
+      "kind": "stage"
+    },
+    {
+      "id": "p71",
+      "text": "Here’s Romeo’s man. We found him in the churchyard.",
+      "speaker": "Second Watch",
+      "kind": "speech"
+    },
+    {
+      "id": "p72",
+      "text": "Hold him in safety till the Prince come hither.",
+      "speaker": "First Watch",
+      "kind": "speech"
+    },
+    {
+      "id": "p73",
+      "text": "Re-enter others of the Watch with Friar Lawrence.",
+      "kind": "stage"
+    },
+    {
+      "id": "p74",
+      "text": "Here is a Friar that trembles, sighs, and weeps.\nWe took this mattock and this spade from him\nAs he was coming from this churchyard side.",
+      "speaker": "Third Watch",
+      "kind": "speech"
+    },
+    {
+      "id": "p75",
+      "text": "A great suspicion. Stay the Friar too.",
+      "speaker": "First Watch",
+      "kind": "speech"
+    },
+    {
+      "id": "p76",
+      "text": "Enter the Prince and Attendants.",
+      "kind": "stage"
+    },
+    {
+      "id": "p77",
+      "text": "What misadventure is so early up,\nThat calls our person from our morning’s rest?",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p78",
+      "text": "Enter Capulet, Lady Capulet and others.",
+      "kind": "stage"
+    },
+    {
+      "id": "p79",
+      "text": "What should it be that they so shriek abroad?",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p80",
+      "text": "O the people in the street cry Romeo,\nSome Juliet, and some Paris, and all run\nWith open outcry toward our monument.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p81",
+      "text": "What fear is this which startles in our ears?",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p82",
+      "text": "Sovereign, here lies the County Paris slain,\nAnd Romeo dead, and Juliet, dead before,\nWarm and new kill’d.",
+      "speaker": "First Watch",
+      "kind": "speech"
+    },
+    {
+      "id": "p83",
+      "text": "Search, seek, and know how this foul murder comes.",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p84",
+      "text": "Here is a Friar, and slaughter’d Romeo’s man,\nWith instruments upon them fit to open\nThese dead men’s tombs.",
+      "speaker": "First Watch",
+      "kind": "speech"
+    },
+    {
+      "id": "p85",
+      "text": "O heaven! O wife, look how our daughter bleeds!\nThis dagger hath mista’en, for lo, his house\nIs empty on the back of Montague,\nAnd it mis-sheathed in my daughter’s bosom.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p86",
+      "text": "O me! This sight of death is as a bell\nThat warns my old age to a sepulchre.",
+      "speaker": "Lady Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p87",
+      "text": "Enter Montague and others.",
+      "kind": "stage"
+    },
+    {
+      "id": "p88",
+      "text": "Come, Montague, for thou art early up,\nTo see thy son and heir more early down.",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p89",
+      "text": "Alas, my liege, my wife is dead tonight.\nGrief of my son’s exile hath stopp’d her breath.\nWhat further woe conspires against mine age?",
+      "speaker": "Montague",
+      "kind": "speech"
+    },
+    {
+      "id": "p90",
+      "text": "Look, and thou shalt see.",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p91",
+      "text": "O thou untaught! What manners is in this,\nTo press before thy father to a grave?",
+      "speaker": "Montague",
+      "kind": "speech"
+    },
+    {
+      "id": "p92",
+      "text": "Seal up the mouth of outrage for a while,\nTill we can clear these ambiguities,\nAnd know their spring, their head, their true descent,\nAnd then will I be general of your woes,\nAnd lead you even to death. Meantime forbear,\nAnd let mischance be slave to patience.\nBring forth the parties of suspicion.",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p93",
+      "text": "I am the greatest, able to do least,\nYet most suspected, as the time and place\nDoth make against me, of this direful murder.\nAnd here I stand, both to impeach and purge\nMyself condemned and myself excus’d.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p94",
+      "text": "Then say at once what thou dost know in this.",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p95",
+      "text": "I will be brief, for my short date of breath\nIs not so long as is a tedious tale.\nRomeo, there dead, was husband to that Juliet,\nAnd she, there dead, that Romeo’s faithful wife.\nI married them; and their stol’n marriage day\nWas Tybalt’s doomsday, whose untimely death\nBanish’d the new-made bridegroom from this city;\nFor whom, and not for Tybalt, Juliet pin’d.\nYou, to remove that siege of grief from her,\nBetroth’d, and would have married her perforce\nTo County Paris. Then comes she to me,\nAnd with wild looks, bid me devise some means\nTo rid her from this second marriage,\nOr in my cell there would she kill herself.\nThen gave I her, so tutored by my art,\nA sleeping potion, which so took effect\nAs I intended, for it wrought on her\nThe form of death. Meantime I writ to Romeo\nThat he should hither come as this dire night\nTo help to take her from her borrow’d grave,\nBeing the time the potion’s force should cease.\nBut he which bore my letter, Friar John,\nWas stay’d by accident; and yesternight\nReturn’d my letter back. Then all alone\nAt the prefixed hour of her waking\nCame I to take her from her kindred’s vault,\nMeaning to keep her closely at my cell\nTill I conveniently could send to Romeo.\nBut when I came, some minute ere the time\nOf her awaking, here untimely lay\nThe noble Paris and true Romeo dead.\nShe wakes; and I entreated her come forth\nAnd bear this work of heaven with patience.\nBut then a noise did scare me from the tomb;\nAnd she, too desperate, would not go with me,\nBut, as it seems, did violence on herself.\nAll this I know; and to the marriage\nHer Nurse is privy. And if ought in this\nMiscarried by my fault, let my old life\nBe sacrific’d, some hour before his time,\nUnto the rigour of severest law.",
+      "speaker": "Friar Lawrence",
+      "kind": "speech"
+    },
+    {
+      "id": "p96",
+      "text": "We still have known thee for a holy man.\nWhere’s Romeo’s man? What can he say to this?",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p97",
+      "text": "I brought my master news of Juliet’s death,\nAnd then in post he came from Mantua\nTo this same place, to this same monument.\nThis letter he early bid me give his father,\nAnd threaten’d me with death, going in the vault,\nIf I departed not, and left him there.",
+      "speaker": "Balthasar",
+      "kind": "speech"
+    },
+    {
+      "id": "p98",
+      "text": "Give me the letter, I will look on it.\nWhere is the County’s Page that rais’d the watch?\nSirrah, what made your master in this place?",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p99",
+      "text": "He came with flowers to strew his lady’s grave,\nAnd bid me stand aloof, and so I did.\nAnon comes one with light to ope the tomb,\nAnd by and by my master drew on him,\nAnd then I ran away to call the watch.",
+      "speaker": "Page",
+      "kind": "speech"
+    },
+    {
+      "id": "p100",
+      "text": "This letter doth make good the Friar’s words,\nTheir course of love, the tidings of her death.\nAnd here he writes that he did buy a poison\nOf a poor ’pothecary, and therewithal\nCame to this vault to die, and lie with Juliet.\nWhere be these enemies? Capulet, Montague,\nSee what a scourge is laid upon your hate,\nThat heaven finds means to kill your joys with love!\nAnd I, for winking at your discords too,\nHave lost a brace of kinsmen. All are punish’d.",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p101",
+      "text": "O brother Montague, give me thy hand.\nThis is my daughter’s jointure, for no more\nCan I demand.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p102",
+      "text": "But I can give thee more,\nFor I will raise her statue in pure gold,\nThat whiles Verona by that name is known,\nThere shall no figure at such rate be set\nAs that of true and faithful Juliet.",
+      "speaker": "Montague",
+      "kind": "speech"
+    },
+    {
+      "id": "p103",
+      "text": "As rich shall Romeo’s by his lady’s lie,\nPoor sacrifices of our enmity.",
+      "speaker": "Capulet",
+      "kind": "speech"
+    },
+    {
+      "id": "p104",
+      "text": "A glooming peace this morning with it brings;\nThe sun for sorrow will not show his head.\nGo hence, to have more talk of these sad things.\nSome shall be pardon’d, and some punished,\nFor never was a story of more woe\nThan this of Juliet and her Romeo.",
+      "speaker": "Prince",
+      "kind": "speech"
+    },
+    {
+      "id": "p105",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

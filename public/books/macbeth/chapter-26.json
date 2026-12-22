@@ -1,0 +1,34 @@
+{
+  "title": "Act V · Scene VI. The Same. A Plain Before The Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter, with drum and colours, Malcolm, old Siward, Macduff and their Army, with boughs.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Now near enough. Your leafy screens throw down,\nAnd show like those you are.—You, worthy uncle,\nShall with my cousin, your right noble son,\nLead our first battle: worthy Macduff and we\nShall take upon’s what else remains to do,\nAccording to our order.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Fare you well.—\nDo we but find the tyrant’s power tonight,\nLet us be beaten, if we cannot fight.",
+      "speaker": "Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Make all our trumpets speak; give them all breath,\nThose clamorous harbingers of blood and death.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

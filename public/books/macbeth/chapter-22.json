@@ -1,0 +1,76 @@
+{
+  "title": "Act V · Scene II. The Country Near Dunsinane",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter, with drum and colours Menteith, Caithness, Angus, Lennox and Soldiers.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "The English power is near, led on by Malcolm,\nHis uncle Siward, and the good Macduff.\nRevenges burn in them; for their dear causes\nWould to the bleeding and the grim alarm\nExcite the mortified man.",
+      "speaker": "Menteith",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Near Birnam wood\nShall we well meet them. That way are they coming.",
+      "speaker": "Angus",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Who knows if Donalbain be with his brother?",
+      "speaker": "Caithness",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "For certain, sir, he is not. I have a file\nOf all the gentry: there is Siward’s son\nAnd many unrough youths, that even now\nProtest their first of manhood.",
+      "speaker": "Lennox",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "What does the tyrant?",
+      "speaker": "Menteith",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Great Dunsinane he strongly fortifies.\nSome say he’s mad; others, that lesser hate him,\nDo call it valiant fury: but, for certain,\nHe cannot buckle his distemper’d cause\nWithin the belt of rule.",
+      "speaker": "Caithness",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Now does he feel\nHis secret murders sticking on his hands;\nNow minutely revolts upbraid his faith-breach;\nThose he commands move only in command,\nNothing in love: now does he feel his title\nHang loose about him, like a giant’s robe\nUpon a dwarfish thief.",
+      "speaker": "Angus",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Who, then, shall blame\nHis pester’d senses to recoil and start,\nWhen all that is within him does condemn\nItself for being there?",
+      "speaker": "Menteith",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Well, march we on,\nTo give obedience where ’tis truly ow’d:\nMeet we the med’cine of the sickly weal;\nAnd with him pour we, in our country’s purge,\nEach drop of us.",
+      "speaker": "Caithness",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Or so much as it needs\nTo dew the sovereign flower, and drown the weeds.\nMake we our march towards Birnam.",
+      "speaker": "Lennox",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Exeunt, marching.",
+      "kind": "stage"
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "title": "Act III · Scene IV. Another room in the Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Queen and Polonius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "He will come straight. Look you lay home to him,\nTell him his pranks have been too broad to bear with,\nAnd that your Grace hath screen’d and stood between\nMuch heat and him. I’ll silence me e’en here.\nPray you be round with him.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "[Within.] Mother, mother, mother.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "I’ll warrant you, Fear me not.\nWithdraw, I hear him coming.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Polonius goes behind the arras.",
+      "kind": "stage"
+    },
+    {
+      "id": "p6",
+      "text": "Enter Hamlet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p7",
+      "text": "Now, mother, what’s the matter?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Hamlet, thou hast thy father much offended.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Mother, you have my father much offended.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Come, come, you answer with an idle tongue.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Go, go, you question with a wicked tongue.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Why, how now, Hamlet?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "What’s the matter now?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Have you forgot me?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "No, by the rood, not so.\nYou are the Queen, your husband’s brother’s wife,\nAnd, would it were not so. You are my mother.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Nay, then I’ll set those to you that can speak.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Come, come, and sit you down, you shall not budge.\nYou go not till I set you up a glass\nWhere you may see the inmost part of you.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "What wilt thou do? Thou wilt not murder me?\nHelp, help, ho!",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "[Behind.] What, ho! help, help, help!",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "How now? A rat? [Draws.]\nDead for a ducat, dead!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Makes a pass through the arras.",
+      "kind": "stage"
+    },
+    {
+      "id": "p22",
+      "text": "[Behind.] O, I am slain!",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Falls and dies.",
+      "kind": "stage"
+    },
+    {
+      "id": "p24",
+      "text": "O me, what hast thou done?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Nay, I know not. Is it the King?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Draws forth Polonius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p27",
+      "text": "O what a rash and bloody deed is this!",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "A bloody deed. Almost as bad, good mother,\nAs kill a king and marry with his brother.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "As kill a king?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "Ay, lady, ’twas my word.—\n[To Polonius.] Thou wretched, rash, intruding fool, farewell!\nI took thee for thy better. Take thy fortune,\nThou find’st to be too busy is some danger.—\nLeave wringing of your hands. Peace, sit you down,\nAnd let me wring your heart, for so I shall,\nIf it be made of penetrable stuff;\nIf damned custom have not braz’d it so,\nThat it is proof and bulwark against sense.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "What have I done, that thou dar’st wag thy tongue\nIn noise so rude against me?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Such an act\nThat blurs the grace and blush of modesty,\nCalls virtue hypocrite, takes off the rose\nFrom the fair forehead of an innocent love,\nAnd sets a blister there. Makes marriage vows\nAs false as dicers’ oaths. O such a deed\nAs from the body of contraction plucks\nThe very soul, and sweet religion makes\nA rhapsody of words. Heaven’s face doth glow,\nYea this solidity and compound mass,\nWith tristful visage, as against the doom,\nIs thought-sick at the act.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p33",
+      "text": "Ay me, what act,\nThat roars so loud, and thunders in the index?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "Look here upon this picture, and on this,\nThe counterfeit presentment of two brothers.\nSee what a grace was seated on this brow,\nHyperion’s curls, the front of Jove himself,\nAn eye like Mars, to threaten and command,\nA station like the herald Mercury\nNew lighted on a heaven-kissing hill:\nA combination and a form indeed,\nWhere every god did seem to set his seal,\nTo give the world assurance of a man.\nThis was your husband. Look you now what follows.\nHere is your husband, like a mildew’d ear\nBlasting his wholesome brother. Have you eyes?\nCould you on this fair mountain leave to feed,\nAnd batten on this moor? Ha! have you eyes?\nYou cannot call it love; for at your age\nThe hey-day in the blood is tame, it’s humble,\nAnd waits upon the judgement: and what judgement\nWould step from this to this? Sense sure you have,\nElse could you not have motion; but sure that sense\nIs apoplex’d, for madness would not err\nNor sense to ecstacy was ne’er so thrall’d\nBut it reserv’d some quantity of choice\nTo serve in such a difference. What devil was’t\nThat thus hath cozen’d you at hoodman-blind?\nEyes without feeling, feeling without sight,\nEars without hands or eyes, smelling sans all,\nOr but a sickly part of one true sense\nCould not so mope. O shame! where is thy blush?\nRebellious hell,\nIf thou canst mutine in a matron’s bones,\nTo flaming youth let virtue be as wax,\nAnd melt in her own fire. Proclaim no shame\nWhen the compulsive ardour gives the charge,\nSince frost itself as actively doth burn,\nAnd reason panders will.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "O Hamlet, speak no more.\nThou turn’st mine eyes into my very soul,\nAnd there I see such black and grained spots\nAs will not leave their tinct.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Nay, but to live\nIn the rank sweat of an enseamed bed,\nStew’d in corruption, honeying and making love\nOver the nasty sty.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "O speak to me no more;\nThese words like daggers enter in mine ears;\nNo more, sweet Hamlet.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "A murderer and a villain;\nA slave that is not twentieth part the tithe\nOf your precedent lord. A vice of kings,\nA cutpurse of the empire and the rule,\nThat from a shelf the precious diadem stole\nAnd put it in his pocket!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "No more.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "A king of shreds and patches!—",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "Enter Ghost.",
+      "kind": "stage"
+    },
+    {
+      "id": "p42",
+      "text": "Save me and hover o’er me with your wings,\nYou heavenly guards! What would your gracious figure?",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p43",
+      "text": "Alas, he’s mad.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p44",
+      "text": "Do you not come your tardy son to chide,\nThat, laps’d in time and passion, lets go by\nThe important acting of your dread command?\nO say!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "Do not forget. This visitation\nIs but to whet thy almost blunted purpose.\nBut look, amazement on thy mother sits.\nO step between her and her fighting soul.\nConceit in weakest bodies strongest works.\nSpeak to her, Hamlet.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p46",
+      "text": "How is it with you, lady?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p47",
+      "text": "Alas, how is’t with you,\nThat you do bend your eye on vacancy,\nAnd with the incorporal air do hold discourse?\nForth at your eyes your spirits wildly peep,\nAnd, as the sleeping soldiers in the alarm,\nYour bedded hairs, like life in excrements,\nStart up and stand an end. O gentle son,\nUpon the heat and flame of thy distemper\nSprinkle cool patience. Whereon do you look?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p48",
+      "text": "On him, on him! Look you how pale he glares,\nHis form and cause conjoin’d, preaching to stones,\nWould make them capable.—Do not look upon me,\nLest with this piteous action you convert\nMy stern effects. Then what I have to do\nWill want true colour; tears perchance for blood.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p49",
+      "text": "To whom do you speak this?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p50",
+      "text": "Do you see nothing there?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p51",
+      "text": "Nothing at all; yet all that is I see.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p52",
+      "text": "Nor did you nothing hear?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p53",
+      "text": "No, nothing but ourselves.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p54",
+      "text": "Why, look you there! look how it steals away!\nMy father, in his habit as he liv’d!\nLook where he goes even now out at the portal.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p55",
+      "text": "Exit Ghost.",
+      "kind": "stage"
+    },
+    {
+      "id": "p56",
+      "text": "This is the very coinage of your brain.\nThis bodiless creation ecstasy\nIs very cunning in.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p57",
+      "text": "Ecstasy!\nMy pulse as yours doth temperately keep time,\nAnd makes as healthful music. It is not madness\nThat I have utter’d. Bring me to the test,\nAnd I the matter will re-word; which madness\nWould gambol from. Mother, for love of grace,\nLay not that flattering unction to your soul\nThat not your trespass, but my madness speaks.\nIt will but skin and film the ulcerous place,\nWhilst rank corruption, mining all within,\nInfects unseen. Confess yourself to heaven,\nRepent what’s past, avoid what is to come;\nAnd do not spread the compost on the weeds,\nTo make them ranker. Forgive me this my virtue;\nFor in the fatness of these pursy times\nVirtue itself of vice must pardon beg,\nYea, curb and woo for leave to do him good.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p58",
+      "text": "O Hamlet, thou hast cleft my heart in twain.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p59",
+      "text": "O throw away the worser part of it,\nAnd live the purer with the other half.\nGood night. But go not to mine uncle’s bed.\nAssume a virtue, if you have it not.\nThat monster custom, who all sense doth eat,\nOf habits evil, is angel yet in this,\nThat to the use of actions fair and good\nHe likewise gives a frock or livery\nThat aptly is put on. Refrain tonight,\nAnd that shall lend a kind of easiness\nTo the next abstinence. The next more easy;\nFor use almost can change the stamp of nature,\nAnd either curb the devil, or throw him out\nWith wondrous potency. Once more, good night,\nAnd when you are desirous to be bles’d,\nI’ll blessing beg of you. For this same lord\n[Pointing to Polonius.]\nI do repent; but heaven hath pleas’d it so,\nTo punish me with this, and this with me,\nThat I must be their scourge and minister.\nI will bestow him, and will answer well\nThe death I gave him. So again, good night.\nI must be cruel, only to be kind:\nThus bad begins, and worse remains behind.\nOne word more, good lady.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p60",
+      "text": "What shall I do?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p61",
+      "text": "Not this, by no means, that I bid you do:\nLet the bloat King tempt you again to bed,\nPinch wanton on your cheek, call you his mouse,\nAnd let him, for a pair of reechy kisses,\nOr paddling in your neck with his damn’d fingers,\nMake you to ravel all this matter out,\nThat I essentially am not in madness,\nBut mad in craft. ’Twere good you let him know,\nFor who that’s but a queen, fair, sober, wise,\nWould from a paddock, from a bat, a gib,\nSuch dear concernings hide? Who would do so?\nNo, in despite of sense and secrecy,\nUnpeg the basket on the house’s top,\nLet the birds fly, and like the famous ape,\nTo try conclusions, in the basket creep\nAnd break your own neck down.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p62",
+      "text": "Be thou assur’d, if words be made of breath,\nAnd breath of life, I have no life to breathe\nWhat thou hast said to me.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p63",
+      "text": "I must to England, you know that?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p64",
+      "text": "Alack,\nI had forgot. ’Tis so concluded on.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p65",
+      "text": "There’s letters seal’d: and my two schoolfellows,\nWhom I will trust as I will adders fang’d,—\nThey bear the mandate, they must sweep my way\nAnd marshal me to knavery. Let it work;\nFor ’tis the sport to have the enginer\nHoist with his own petard, and ’t shall go hard\nBut I will delve one yard below their mines\nAnd blow them at the moon. O, ’tis most sweet,\nWhen in one line two crafts directly meet.\nThis man shall set me packing.\nI’ll lug the guts into the neighbour room.\nMother, good night. Indeed, this counsellor\nIs now most still, most secret, and most grave,\nWho was in life a foolish prating knave.\nCome, sir, to draw toward an end with you.\nGood night, mother.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p66",
+      "text": "Exit Hamlet dragging out Polonius.",
+      "kind": "stage"
+    }
+  ]
+}

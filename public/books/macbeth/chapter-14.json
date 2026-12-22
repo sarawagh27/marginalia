@@ -1,0 +1,151 @@
+{
+  "title": "Act III · Scene III. The Same. A Park Or Lawn, With A Gate Leading To The Palace",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter three Murderers.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "But who did bid thee join with us?",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Macbeth.",
+      "speaker": "Third Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "He needs not our mistrust; since he delivers\nOur offices and what we have to do\nTo the direction just.",
+      "speaker": "Second Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Then stand with us.\nThe west yet glimmers with some streaks of day.\nNow spurs the lated traveller apace,\nTo gain the timely inn; and near approaches\nThe subject of our watch.",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Hark! I hear horses.",
+      "speaker": "Third Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "[Within.] Give us a light there, ho!",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Then ’tis he; the rest\nThat are within the note of expectation\nAlready are i’ th’ court.",
+      "speaker": "Second Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "His horses go about.",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Almost a mile; but he does usually,\nSo all men do, from hence to the palace gate\nMake it their walk.",
+      "speaker": "Third Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Enter Banquo and Fleance with a torch.",
+      "kind": "stage"
+    },
+    {
+      "id": "p12",
+      "text": "A light, a light!",
+      "speaker": "Second Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "’Tis he.",
+      "speaker": "Third Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Stand to’t.",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "It will be rain tonight.",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Let it come down.",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Assaults Banquo.",
+      "kind": "stage"
+    },
+    {
+      "id": "p18",
+      "text": "O, treachery! Fly, good Fleance, fly, fly, fly!\nThou mayst revenge—O slave!",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Dies. Fleance escapes.",
+      "kind": "stage"
+    },
+    {
+      "id": "p20",
+      "text": "Who did strike out the light?",
+      "speaker": "Third Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Was’t not the way?",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "There’s but one down: the son is fled.",
+      "speaker": "Third Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "We have lost best half of our affair.",
+      "speaker": "Second Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Well, let’s away, and say how much is done.",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

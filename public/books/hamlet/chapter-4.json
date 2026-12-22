@@ -1,0 +1,238 @@
+{
+  "title": "Act I · Scene IV. The platform",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Hamlet, Horatio and Marcellus.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "The air bites shrewdly; it is very cold.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "It is a nipping and an eager air.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "What hour now?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "I think it lacks of twelve.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "No, it is struck.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Indeed? I heard it not. It then draws near the season\nWherein the spirit held his wont to walk.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "A flourish of trumpets, and ordnance shot off within.",
+      "kind": "stage"
+    },
+    {
+      "id": "p9",
+      "text": "What does this mean, my lord?",
+      "kind": "speech",
+      "speaker": "Horatio"
+    },
+    {
+      "id": "p10",
+      "text": "The King doth wake tonight and takes his rouse,\nKeeps wassail, and the swaggering upspring reels;\nAnd as he drains his draughts of Rhenish down,\nThe kettle-drum and trumpet thus bray out\nThe triumph of his pledge.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Is it a custom?",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Ay marry is’t;\nAnd to my mind, though I am native here,\nAnd to the manner born, it is a custom\nMore honour’d in the breach than the observance.\nThis heavy-headed revel east and west\nMakes us traduc’d and tax’d of other nations:\nThey clepe us drunkards, and with swinish phrase\nSoil our addition; and indeed it takes\nFrom our achievements, though perform’d at height,\nThe pith and marrow of our attribute.\nSo oft it chances in particular men\nThat for some vicious mole of nature in them,\nAs in their birth, wherein they are not guilty,\nSince nature cannot choose his origin,\nBy their o’ergrowth of some complexion,\nOft breaking down the pales and forts of reason;\nOr by some habit, that too much o’erleavens\nThe form of plausive manners;—that these men,\nCarrying, I say, the stamp of one defect,\nBeing Nature’s livery or Fortune’s star,—\nHis virtues else,—be they as pure as grace,\nAs infinite as man may undergo,\nShall in the general censure take corruption\nFrom that particular fault. The dram of evil\nDoth all the noble substance of a doubt\nTo his own scandal.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Look, my lord, it comes!",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Enter Ghost.",
+      "kind": "stage"
+    },
+    {
+      "id": "p15",
+      "text": "Angels and ministers of grace defend us!\nBe thou a spirit of health or goblin damn’d,\nBring with thee airs from heaven or blasts from hell,\nBe thy intents wicked or charitable,\nThou com’st in such a questionable shape\nThat I will speak to thee. I’ll call thee Hamlet,\nKing, father, royal Dane. O, answer me!\nLet me not burst in ignorance; but tell\nWhy thy canoniz’d bones, hearsed in death,\nHave burst their cerements; why the sepulchre,\nWherein we saw thee quietly inurn’d,\nHath op’d his ponderous and marble jaws\nTo cast thee up again! What may this mean,\nThat thou, dead corse, again in complete steel,\nRevisit’st thus the glimpses of the moon,\nMaking night hideous, and we fools of nature\nSo horridly to shake our disposition\nWith thoughts beyond the reaches of our souls?\nSay, why is this? Wherefore? What should we do?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Ghost beckons Hamlet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p17",
+      "text": "It beckons you to go away with it,\nAs if it some impartment did desire\nTo you alone.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Look with what courteous action\nIt waves you to a more removed ground.\nBut do not go with it.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "No, by no means.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "It will not speak; then will I follow it.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Do not, my lord.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Why, what should be the fear?\nI do not set my life at a pin’s fee;\nAnd for my soul, what can it do to that,\nBeing a thing immortal as itself?\nIt waves me forth again. I’ll follow it.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "What if it tempt you toward the flood, my lord,\nOr to the dreadful summit of the cliff\nThat beetles o’er his base into the sea,\nAnd there assume some other horrible form\nWhich might deprive your sovereignty of reason,\nAnd draw you into madness? Think of it.\nThe very place puts toys of desperation,\nWithout more motive, into every brain\nThat looks so many fathoms to the sea\nAnd hears it roar beneath.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "It waves me still.\nGo on, I’ll follow thee.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "You shall not go, my lord.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Hold off your hands.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "Be rul’d; you shall not go.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "My fate cries out,\nAnd makes each petty artery in this body\nAs hardy as the Nemean lion’s nerve.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "Ghost beckons.",
+      "kind": "stage"
+    },
+    {
+      "id": "p30",
+      "text": "Still am I call’d. Unhand me, gentlemen.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p31",
+      "text": "Breaking free from them.",
+      "kind": "stage"
+    },
+    {
+      "id": "p32",
+      "text": "By heaven, I’ll make a ghost of him that lets me.\nI say, away!—Go on, I’ll follow thee.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p33",
+      "text": "Exeunt Ghost and Hamlet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p34",
+      "text": "He waxes desperate with imagination.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "Let’s follow; ’tis not fit thus to obey him.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Have after. To what issue will this come?",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "Something is rotten in the state of Denmark.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "Heaven will direct it.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "Nay, let’s follow him.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

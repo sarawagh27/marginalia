@@ -1,0 +1,409 @@
+{
+  "title": "Act I · Scene V. A more remote part of the Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Ghost and Hamlet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Whither wilt thou lead me? Speak, I’ll go no further.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Mark me.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "I will.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "My hour is almost come,\nWhen I to sulph’rous and tormenting flames\nMust render up myself.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Alas, poor ghost!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Pity me not, but lend thy serious hearing\nTo what I shall unfold.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Speak, I am bound to hear.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "So art thou to revenge, when thou shalt hear.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "What?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "I am thy father’s spirit,\nDoom’d for a certain term to walk the night,\nAnd for the day confin’d to fast in fires,\nTill the foul crimes done in my days of nature\nAre burnt and purg’d away. But that I am forbid\nTo tell the secrets of my prison-house,\nI could a tale unfold whose lightest word\nWould harrow up thy soul; freeze thy young blood,\nMake thy two eyes like stars start from their spheres,\nThy knotted and combined locks to part,\nAnd each particular hair to stand on end\nLike quills upon the fretful porpentine.\nBut this eternal blazon must not be\nTo ears of flesh and blood. List, list, O, list!\nIf thou didst ever thy dear father love—",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "O God!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Revenge his foul and most unnatural murder.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Murder!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Murder most foul, as in the best it is;\nBut this most foul, strange, and unnatural.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Haste me to know’t, that I, with wings as swift\nAs meditation or the thoughts of love\nMay sweep to my revenge.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "I find thee apt;\nAnd duller shouldst thou be than the fat weed\nThat rots itself in ease on Lethe wharf,\nWouldst thou not stir in this. Now, Hamlet, hear.\n’Tis given out that, sleeping in my orchard,\nA serpent stung me; so the whole ear of Denmark\nIs by a forged process of my death\nRankly abus’d; but know, thou noble youth,\nThe serpent that did sting thy father’s life\nNow wears his crown.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "O my prophetic soul!\nMine uncle!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Ay, that incestuous, that adulterate beast,\nWith witchcraft of his wit, with traitorous gifts,—\nO wicked wit, and gifts, that have the power\nSo to seduce!—won to his shameful lust\nThe will of my most seeming-virtuous queen.\nO Hamlet, what a falling off was there,\nFrom me, whose love was of that dignity\nThat it went hand in hand even with the vow\nI made to her in marriage; and to decline\nUpon a wretch whose natural gifts were poor\nTo those of mine. But virtue, as it never will be mov’d,\nThough lewdness court it in a shape of heaven;\nSo lust, though to a radiant angel link’d,\nWill sate itself in a celestial bed\nAnd prey on garbage.\nBut soft! methinks I scent the morning air;\nBrief let me be. Sleeping within my orchard,\nMy custom always of the afternoon,\nUpon my secure hour thy uncle stole\nWith juice of cursed hebenon in a vial,\nAnd in the porches of my ears did pour\nThe leperous distilment, whose effect\nHolds such an enmity with blood of man\nThat swift as quicksilver it courses through\nThe natural gates and alleys of the body;\nAnd with a sudden vigour it doth posset\nAnd curd, like eager droppings into milk,\nThe thin and wholesome blood. So did it mine;\nAnd a most instant tetter bark’d about,\nMost lazar-like, with vile and loathsome crust\nAll my smooth body.\nThus was I, sleeping, by a brother’s hand,\nOf life, of crown, of queen at once dispatch’d:\nCut off even in the blossoms of my sin,\nUnhous’led, disappointed, unanel’d;\nNo reckoning made, but sent to my account\nWith all my imperfections on my head.\nO horrible! O horrible! most horrible!\nIf thou hast nature in thee, bear it not;\nLet not the royal bed of Denmark be\nA couch for luxury and damned incest.\nBut howsoever thou pursu’st this act,\nTaint not thy mind, nor let thy soul contrive\nAgainst thy mother aught; leave her to heaven,\nAnd to those thorns that in her bosom lodge,\nTo prick and sting her. Fare thee well at once!\nThe glow-worm shows the matin to be near,\nAnd ’gins to pale his uneffectual fire.\nAdieu, adieu, adieu. Remember me.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p21",
+      "text": "O all you host of heaven! O earth! What else?\nAnd shall I couple hell? O, fie! Hold, my heart;\nAnd you, my sinews, grow not instant old,\nBut bear me stiffly up. Remember thee?\nAy, thou poor ghost, while memory holds a seat\nIn this distracted globe. Remember thee?\nYea, from the table of my memory\nI’ll wipe away all trivial fond records,\nAll saws of books, all forms, all pressures past,\nThat youth and observation copied there;\nAnd thy commandment all alone shall live\nWithin the book and volume of my brain,\nUnmix’d with baser matter. Yes, by heaven!\nO most pernicious woman!\nO villain, villain, smiling damned villain!\nMy tables. Meet it is I set it down,\nThat one may smile, and smile, and be a villain!\nAt least I am sure it may be so in Denmark.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Writing.",
+      "kind": "stage"
+    },
+    {
+      "id": "p23",
+      "text": "So, uncle, there you are. Now to my word;\nIt is ‘Adieu, adieu, remember me.’\nI have sworn’t.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p24",
+      "text": "HORATIO and MARCELLUS.\n[Within.] My lord, my lord.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p25",
+      "text": "[Within.] Lord Hamlet.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "[Within.] Heaven secure him.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "So be it!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "[Within.] Illo, ho, ho, my lord!",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "Hillo, ho, ho, boy! Come, bird, come.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "Enter Horatio and Marcellus.",
+      "kind": "stage"
+    },
+    {
+      "id": "p31",
+      "text": "How is’t, my noble lord?",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "What news, my lord?",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p33",
+      "text": "O, wonderful!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "Good my lord, tell it.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "No, you’ll reveal it.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Not I, my lord, by heaven.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "Nor I, my lord.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "How say you then, would heart of man once think it?—\nBut you’ll be secret?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "HORATIO and MARCELLUS.\nAy, by heaven, my lord.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p40",
+      "text": "There’s ne’er a villain dwelling in all Denmark\nBut he’s an arrant knave.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "There needs no ghost, my lord, come from the grave\nTo tell us this.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p42",
+      "text": "Why, right; you are i’ the right;\nAnd so, without more circumstance at all,\nI hold it fit that we shake hands and part:\nYou, as your business and desire shall point you,—\nFor every man hath business and desire,\nSuch as it is;—and for my own poor part,\nLook you, I’ll go pray.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p43",
+      "text": "These are but wild and whirling words, my lord.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p44",
+      "text": "I’m sorry they offend you, heartily;\nYes faith, heartily.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "There’s no offence, my lord.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p46",
+      "text": "Yes, by Saint Patrick, but there is, Horatio,\nAnd much offence too. Touching this vision here,\nIt is an honest ghost, that let me tell you.\nFor your desire to know what is between us,\nO’ermaster’t as you may. And now, good friends,\nAs you are friends, scholars, and soldiers,\nGive me one poor request.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p47",
+      "text": "What is’t, my lord? We will.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p48",
+      "text": "Never make known what you have seen tonight.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p49",
+      "text": "HORATIO and MARCELLUS.\nMy lord, we will not.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p50",
+      "text": "Nay, but swear’t.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p51",
+      "text": "In faith, my lord, not I.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p52",
+      "text": "Nor I, my lord, in faith.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p53",
+      "text": "Upon my sword.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p54",
+      "text": "We have sworn, my lord, already.",
+      "speaker": "Marcellus",
+      "kind": "speech"
+    },
+    {
+      "id": "p55",
+      "text": "Indeed, upon my sword, indeed.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p56",
+      "text": "[Cries under the stage.] Swear.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p57",
+      "text": "Ha, ha boy, sayst thou so? Art thou there, truepenny?\nCome on, you hear this fellow in the cellarage.\nConsent to swear.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p58",
+      "text": "Propose the oath, my lord.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p59",
+      "text": "Never to speak of this that you have seen.\nSwear by my sword.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p60",
+      "text": "[Beneath.] Swear.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p61",
+      "text": "Hic et ubique? Then we’ll shift our ground.\nCome hither, gentlemen,\nAnd lay your hands again upon my sword.\nNever to speak of this that you have heard.\nSwear by my sword.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p62",
+      "text": "[Beneath.] Swear.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p63",
+      "text": "Well said, old mole! Canst work i’ th’earth so fast?\nA worthy pioner! Once more remove, good friends.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p64",
+      "text": "O day and night, but this is wondrous strange.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p65",
+      "text": "And therefore as a stranger give it welcome.\nThere are more things in heaven and earth, Horatio,\nThan are dreamt of in your philosophy. But come,\nHere, as before, never, so help you mercy,\nHow strange or odd soe’er I bear myself,—\nAs I perchance hereafter shall think meet\nTo put an antic disposition on—\nThat you, at such times seeing me, never shall,\nWith arms encumber’d thus, or this head-shake,\nOr by pronouncing of some doubtful phrase,\nAs ‘Well, we know’, or ‘We could and if we would’,\nOr ‘If we list to speak’; or ‘There be and if they might’,\nOr such ambiguous giving out, to note\nThat you know aught of me:—this not to do.\nSo grace and mercy at your most need help you,\nSwear.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p66",
+      "text": "[Beneath.] Swear.",
+      "speaker": "Ghost",
+      "kind": "speech"
+    },
+    {
+      "id": "p67",
+      "text": "Rest, rest, perturbed spirit. So, gentlemen,\nWith all my love I do commend me to you;\nAnd what so poor a man as Hamlet is\nMay do t’express his love and friending to you,\nGod willing, shall not lack. Let us go in together,\nAnd still your fingers on your lips, I pray.\nThe time is out of joint. O cursed spite,\nThat ever I was born to set it right.\nNay, come, let’s go together.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p68",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

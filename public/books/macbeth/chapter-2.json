@@ -1,0 +1,139 @@
+{
+  "title": "Act I · Scene II. A Camp Near Forres",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Alarum within. Enter King Duncan, Malcolm, Donalbain, Lennox, with Attendants, meeting a bleeding Captain.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "What bloody man is that? He can report,\nAs seemeth by his plight, of the revolt\nThe newest state.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "This is the sergeant\nWho, like a good and hardy soldier, fought\n’Gainst my captivity.—Hail, brave friend!\nSay to the King the knowledge of the broil\nAs thou didst leave it.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Doubtful it stood;\nAs two spent swimmers that do cling together\nAnd choke their art. The merciless Macdonwald\n(Worthy to be a rebel, for to that\nThe multiplying villainies of nature\nDo swarm upon him) from the Western Isles\nOf kerns and gallowglasses is supplied;\nAnd Fortune, on his damned quarrel smiling,\nShow’d like a rebel’s whore. But all’s too weak;\nFor brave Macbeth (well he deserves that name),\nDisdaining Fortune, with his brandish’d steel,\nWhich smok’d with bloody execution,\nLike Valour’s minion, carv’d out his passage,\nTill he fac’d the slave;\nWhich ne’er shook hands, nor bade farewell to him,\nTill he unseam’d him from the nave to the chops,\nAnd fix’d his head upon our battlements.",
+      "speaker": "Soldier",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "O valiant cousin! worthy gentleman!",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "As whence the sun ’gins his reflection\nShipwracking storms and direful thunders break,\nSo from that spring, whence comfort seem’d to come\nDiscomfort swells. Mark, King of Scotland, mark:\nNo sooner justice had, with valour arm’d,\nCompell’d these skipping kerns to trust their heels,\nBut the Norweyan lord, surveying vantage,\nWith furbish’d arms and new supplies of men,\nBegan a fresh assault.",
+      "speaker": "Soldier",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Dismay’d not this\nOur captains, Macbeth and Banquo?",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Yes;\nAs sparrows eagles, or the hare the lion.\nIf I say sooth, I must report they were\nAs cannons overcharg’d with double cracks;\nSo they\nDoubly redoubled strokes upon the foe:\nExcept they meant to bathe in reeking wounds,\nOr memorize another Golgotha,\nI cannot tell—\nBut I am faint, my gashes cry for help.",
+      "speaker": "Soldier",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "So well thy words become thee as thy wounds:\nThey smack of honour both.—Go, get him surgeons.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Exit Captain, attended.",
+      "kind": "stage"
+    },
+    {
+      "id": "p11",
+      "text": "Enter Ross and Angus.",
+      "kind": "stage"
+    },
+    {
+      "id": "p12",
+      "text": "Who comes here?",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "The worthy Thane of Ross.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "What a haste looks through his eyes! So should he look\nThat seems to speak things strange.",
+      "speaker": "Lennox",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "God save the King!",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Whence cam’st thou, worthy thane?",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "From Fife, great King,\nWhere the Norweyan banners flout the sky\nAnd fan our people cold.\nNorway himself, with terrible numbers,\nAssisted by that most disloyal traitor,\nThe Thane of Cawdor, began a dismal conflict;\nTill that Bellona’s bridegroom, lapp’d in proof,\nConfronted him with self-comparisons,\nPoint against point, rebellious arm ’gainst arm,\nCurbing his lavish spirit: and, to conclude,\nThe victory fell on us.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Great happiness!",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "That now\nSweno, the Norways’ king, craves composition;\nNor would we deign him burial of his men\nTill he disbursed at Saint Colme’s Inch\nTen thousand dollars to our general use.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "No more that Thane of Cawdor shall deceive\nOur bosom interest. Go pronounce his present death,\nAnd with his former title greet Macbeth.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "I’ll see it done.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "What he hath lost, noble Macbeth hath won.",
+      "speaker": "Duncan",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

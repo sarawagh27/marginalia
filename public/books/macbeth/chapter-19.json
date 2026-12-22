@@ -1,0 +1,292 @@
+{
+  "title": "Act IV · Scene II. Fife. A Room In Macduff’S Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Lady Macduff her Son and Ross.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "What had he done, to make him fly the land?",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "You must have patience, madam.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "He had none:\nHis flight was madness: when our actions do not,\nOur fears do make us traitors.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "You know not\nWhether it was his wisdom or his fear.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Wisdom! to leave his wife, to leave his babes,\nHis mansion, and his titles, in a place\nFrom whence himself does fly? He loves us not:\nHe wants the natural touch; for the poor wren,\nThe most diminutive of birds, will fight,\nHer young ones in her nest, against the owl.\nAll is the fear, and nothing is the love;\nAs little is the wisdom, where the flight\nSo runs against all reason.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "My dearest coz,\nI pray you, school yourself: but, for your husband,\nHe is noble, wise, judicious, and best knows\nThe fits o’ th’ season. I dare not speak much further:\nBut cruel are the times, when we are traitors,\nAnd do not know ourselves; when we hold rumour\nFrom what we fear, yet know not what we fear,\nBut float upon a wild and violent sea\nEach way and move—I take my leave of you:\nShall not be long but I’ll be here again.\nThings at the worst will cease, or else climb upward\nTo what they were before.—My pretty cousin,\nBlessing upon you!",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Father’d he is, and yet he’s fatherless.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "I am so much a fool, should I stay longer,\nIt would be my disgrace and your discomfort:\nI take my leave at once.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p11",
+      "text": "Sirrah, your father’s dead.\nAnd what will you do now? How will you live?",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "As birds do, mother.",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "What, with worms and flies?",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "With what I get, I mean; and so do they.",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Poor bird! thou’dst never fear the net nor lime,\nThe pit-fall nor the gin.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Why should I, mother? Poor birds they are not set for.\nMy father is not dead, for all your saying.",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Yes, he is dead: how wilt thou do for a father?",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Nay, how will you do for a husband?",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Why, I can buy me twenty at any market.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Then you’ll buy ’em to sell again.",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Thou speak’st with all thy wit;\nAnd yet, i’ faith, with wit enough for thee.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Was my father a traitor, mother?",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Ay, that he was.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "What is a traitor?",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Why, one that swears and lies.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "And be all traitors that do so?",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "Every one that does so is a traitor, and must be hanged.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "And must they all be hanged that swear and lie?",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "Every one.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "Who must hang them?",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "Why, the honest men.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Then the liars and swearers are fools: for there are liars and swearers\nenow to beat the honest men and hang up them.",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p33",
+      "text": "Now, God help thee, poor monkey! But how wilt thou do for a father?",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "If he were dead, you’ld weep for him: if you would not, it were a good\nsign that I should quickly have a new father.",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "Poor prattler, how thou talk’st!",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Enter a Messenger.",
+      "kind": "stage"
+    },
+    {
+      "id": "p37",
+      "text": "Bless you, fair dame! I am not to you known,\nThough in your state of honour I am perfect.\nI doubt some danger does approach you nearly:\nIf you will take a homely man’s advice,\nBe not found here; hence, with your little ones.\nTo fright you thus, methinks, I am too savage;\nTo do worse to you were fell cruelty,\nWhich is too nigh your person. Heaven preserve you!\nI dare abide no longer.",
+      "speaker": "Messenger",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p39",
+      "text": "Whither should I fly?\nI have done no harm. But I remember now\nI am in this earthly world, where to do harm\nIs often laudable; to do good sometime\nAccounted dangerous folly:  why then, alas,\nDo I put up that womanly defence,\nTo say I have done no harm? What are these faces?",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "Enter Murderers.",
+      "kind": "stage"
+    },
+    {
+      "id": "p41",
+      "text": "Where is your husband?",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p42",
+      "text": "I hope, in no place so unsanctified\nWhere such as thou mayst find him.",
+      "speaker": "Lady Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p43",
+      "text": "He’s a traitor.",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p44",
+      "text": "Thou liest, thou shag-ear’d villain!",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "What, you egg!",
+      "speaker": "First Murderer",
+      "kind": "speech"
+    },
+    {
+      "id": "p46",
+      "text": "Stabbing him.",
+      "kind": "stage"
+    },
+    {
+      "id": "p47",
+      "text": "Young fry of treachery!",
+      "kind": "speech"
+    },
+    {
+      "id": "p48",
+      "text": "He has kill’d me, mother:\nRun away, I pray you!",
+      "speaker": "Son",
+      "kind": "speech"
+    },
+    {
+      "id": "p49",
+      "text": "Dies. Exit Lady Macduff, crying “Murder!” and pursued by the Murderers.",
+      "kind": "stage"
+    }
+  ]
+}

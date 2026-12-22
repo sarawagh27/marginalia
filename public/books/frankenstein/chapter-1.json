@@ -1,0 +1,93 @@
+{
+  "title": "Letter 1",
+  "difficulty": "medium",
+  "recap": "From St. Petersburg in winter, explorer Robert Walton writes to his sister Margaret Saville in England as he prepares an ambitious Arctic expedition to find a northern sea passage and unlock the mysteries of magnetism.",
+  "characters": [
+    {
+      "name": "Robert Walton",
+      "note": "An ardent, self-educated English explorer determined to reach the North Pole and achieve lasting fame."
+    },
+    {
+      "name": "Margaret Saville",
+      "note": "Walton's beloved sister in England, to whom his letters are addressed."
+    }
+  ],
+  "glossary": {
+    "commencement": "The beginning or start of something.",
+    "forebodings": "Anxious feelings that something bad or dangerous is going to happen.",
+    "wafted": "Carried gently and smoothly through the air or over water.",
+    "eccentricities": "Strange or unconventional habits, movements, or variations.",
+    "satiate": "Satisfy an appetite or desire completely.",
+    "tranquillise": "Calm or soothe an anxious mind.",
+    "inuring": "Accustoming oneself gradually to hardship, cold, or pain.",
+    "fortitude": "Courage and endurance in facing pain, danger, or hardship.",
+    "archangel": "Arkhangelsk, a northern Russian port city on the White Sea where ships departed for Arctic voyages."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "To Mrs. Saville, England.",
+      "modern": "To Mrs. Saville, England."
+    },
+    {
+      "id": "p2",
+      "text": "St. Petersburgh, Dec. 11th, 17—.",
+      "modern": "St. Petersburg, December 11, 17—."
+    },
+    {
+      "id": "p3",
+      "text": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday, and my first task is to assure my dear sister of my welfare and increasing confidence in the success of my undertaking.",
+      "modern": "You will be glad to hear that the start of my expedition—which you feared would bring disaster—has gone smoothly. I reached St. Petersburg yesterday, and my first priority is writing to assure you that I am safe and growing ever more confident of success."
+    },
+    {
+      "id": "p4",
+      "text": "I am already far north of London, and as I walk in the streets of Petersburgh, I feel a cold northern breeze play upon my cheeks, which braces my nerves and fills me with delight. Do you understand this feeling? This breeze, which has travelled from the regions towards which I am advancing, gives me a foretaste of those icy climes. Inspirited by this wind of promise, my daydreams become more fervent and vivid. I try in vain to be persuaded that the pole is the seat of frost and desolation; it ever presents itself to my imagination as the region of beauty and delight. There, Margaret, the sun is for ever visible, its broad disk just skirting the horizon and diffusing a perpetual splendour. There—for with your leave, my sister, I will put some trust in preceding navigators—there snow and frost are banished; and, sailing over a calm sea, we may be wafted to a land surpassing in wonders and in beauty every region hitherto discovered on the habitable globe. Its productions and features may be without example, as the phenomena of the heavenly bodies undoubtedly are in those undiscovered solitudes. What may not be expected in a country of eternal light? I may there discover the wondrous power which attracts the needle and may regulate a thousand celestial observations that require only this voyage to render their seeming eccentricities consistent for ever. I shall satiate my ardent curiosity with the sight of a part of the world never before visited, and may tread a land never before imprinted by the foot of man. These are my enticements, and they are sufficient to conquer all fear of danger or death and to induce me to commence this laborious voyage with the joy a child feels when he embarks in a little boat, with his holiday mates, on an expedition of discovery up his native river. But supposing all these conjectures to be false, you cannot contest the inestimable benefit which I shall confer on all mankind, to the last generation, by discovering a passage near the pole to those countries, to reach which at present so many months are requisite; or by ascertaining the secret of the magnet, which, if at all possible, can only be effected by an undertaking such as mine.",
+      "modern": "I am already far north of London, and walking the streets of St. Petersburg, the crisp northern wind on my cheeks energizes and thrills me. Coming down from the Arctic regions I'm heading toward, that breeze feels like an encouraging taste of icy lands ahead. Even though people warn me the Pole is a frozen wasteland, I can only picture it as wondrous and sunlit—a place where the sun circles the horizon in endless daylight and calm seas might carry us to marvels unlike anywhere else on Earth. In a land of eternal light, I might uncover why compass needles point north, solve astronomical puzzles, and step onto soil untouched by human feet. Those dreams easily outweigh fear of danger or death, making me start this grueling voyage with a child's excitement. Even if my rosy predictions fail, nobody can deny how valuable it would be for all future generations if I find a faster northern sea route or unlock the secret of magnetism."
+    },
+    {
+      "id": "p5",
+      "text": "These reflections have dispelled the agitation with which I began my letter, and I feel my heart glow with an enthusiasm which elevates me to heaven, for nothing contributes so much to tranquillise the mind as a steady purpose—a point on which the soul may fix its intellectual eye. This expedition has been the favourite dream of my early years. I have read with ardour the accounts of the various voyages which have been made in the prospect of arriving at the North Pacific Ocean through the seas which surround the pole. You may remember that a history of all the voyages made for purposes of discovery composed the whole of our good Uncle Thomas’ library. My education was neglected, yet I was passionately fond of reading. These volumes were my study day and night, and my familiarity with them increased that regret which I had felt, as a child, on learning that my father’s dying injunction had forbidden my uncle to allow me to embark in a seafaring life.",
+      "modern": "Writing this down has calmed my nerves and filled me with pride, because nothing steadies the mind like a clear purpose. This expedition has been my dearest dream since boyhood. I devoured every account of sailors trying to reach the Pacific across Arctic waters—as you know, explorer books made up Uncle Thomas's entire library. Though I lacked formal schooling, I loved reading passionately, studying those volumes day and night, which made it even harder as a boy when my dying father forbade my uncle from letting me go to sea."
+    },
+    {
+      "id": "p6",
+      "text": "These visions faded when I perused, for the first time, those poets whose effusions entranced my soul and lifted it to heaven. I also became a poet and for one year lived in a paradise of my own creation; I imagined that I also might obtain a niche in the temple where the names of Homer and Shakespeare are consecrated. You are well acquainted with my failure and how heavily I bore the disappointment. But just at that time I inherited the fortune of my cousin, and my thoughts were turned into the channel of their earlier bent.",
+      "modern": "Those sea dreams faded for a while when I discovered poetry and spent a year writing verse, hoping to stand alongside Homer and Shakespeare. You remember how badly I failed and how crushed I felt. Soon afterward, however, I inherited my cousin's fortune, and my ambitions returned to my childhood dream of exploration."
+    },
+    {
+      "id": "p7",
+      "text": "Six years have passed since I resolved on my present undertaking. I can, even now, remember the hour from which I dedicated myself to this great enterprise. I commenced by inuring my body to hardship. I accompanied the whale-fishers on several expeditions to the North Sea; I voluntarily endured cold, famine, thirst, and want of sleep; I often worked harder than the common sailors during the day and devoted my nights to the study of mathematics, the theory of medicine, and those branches of physical science from which a naval adventurer might derive the greatest practical advantage. Twice I actually hired myself as an under-mate in a Greenland whaler, and acquitted myself to admiration. I must own I felt a little proud when my captain offered me the second dignity in the vessel and entreated me to remain with the greatest earnestness, so valuable did he consider my services.",
+      "modern": "It has been six years since I committed myself to this voyage. I toughened my body by sailing with North Sea whalers—braving bitter cold, hunger, thirst, and sleepless nights, working harder than ordinary sailors by day and studying math, medicine, and science by night. Twice I served as second-in-command on Greenland whaling ships and earned such respect that my captain begged me to stay on as first mate."
+    },
+    {
+      "id": "p8",
+      "text": "And now, dear Margaret, do I not deserve to accomplish some great purpose? My life might have been passed in ease and luxury, but I preferred glory to every enticement that wealth placed in my path. Oh, that some encouraging voice would answer in the affirmative! My courage and my resolution is firm; but my hopes fluctuate, and my spirits are often depressed. I am about to proceed on a long and difficult voyage, the emergencies of which will demand all my fortitude: I am required not only to raise the spirits of others, but sometimes to sustain my own, when theirs are failing.",
+      "modern": "So tell me, Margaret—haven't I earned the right to achieve something great? I could have lived comfortably on my inheritance, yet I chose daring achievement over luxury. I only wish someone were here to cheer me on. My resolve is strong, even if my confidence rises and falls, because this grueling journey will require me to keep up not only my crew's courage, but my own when everyone else loses heart."
+    },
+    {
+      "id": "p9",
+      "text": "This is the most favourable period for travelling in Russia. They fly quickly over the snow in their sledges; the motion is pleasant, and, in my opinion, far more agreeable than that of an English stagecoach. The cold is not excessive, if you are wrapped in furs—a dress which I have already adopted, for there is a great difference between walking the deck and remaining seated motionless for hours, when no exercise prevents the blood from actually freezing in your veins. I have no ambition to lose my life on the post-road between St. Petersburgh and Archangel.",
+      "modern": "Winter is the best season to travel in Russia: sledges glide smoothly over packed snow, much more comfortably than English stagecoaches. With heavy furs—which I have already bought—the cold stays bearable, which matters when sitting still for hours on the road between St. Petersburg and Archangel."
+    },
+    {
+      "id": "p10",
+      "text": "I shall depart for the latter town in a fortnight or three weeks; and my intention is to hire a ship there, which can easily be done by paying the insurance for the owner, and to engage as many sailors as I think necessary among those who are accustomed to the whale-fishing. I do not intend to sail until the month of June; and when shall I return? Ah, dear sister, how can I answer this question? If I succeed, many, many months, perhaps years, will pass before you and I may meet. If I fail, you will see me again soon, or never.",
+      "modern": "In two or three weeks I will leave for Archangel to hire a ship and recruit seasoned whaling sailors, planning to set sail in June. When will I return? If the expedition succeeds, months or even years may pass before I see you again; if it fails, you will either see me soon—or never."
+    },
+    {
+      "id": "p11",
+      "text": "Farewell, my dear, excellent Margaret. Heaven shower down blessings on you, and save me, that I may again and again testify my gratitude for all your love and kindness.",
+      "modern": "Goodbye, my dear, wonderful Margaret. May Heaven bless you and keep me safe so I can return and thank you for all your love and kindness."
+    },
+    {
+      "id": "p12",
+      "text": "Your affectionate brother,",
+      "modern": "Your loving brother,"
+    },
+    {
+      "id": "p13",
+      "text": "R. Walton",
+      "modern": "R. Walton"
+    }
+  ]
+}

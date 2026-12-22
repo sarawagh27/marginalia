@@ -1,0 +1,124 @@
+{
+  "title": "Act V · Scene VII. The Same. Another Part Of The Plain",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Alarums. Enter Macbeth.",
+      "kind": "speech"
+    },
+    {
+      "id": "p2",
+      "text": "They have tied me to a stake. I cannot fly,\nBut, bear-like I must fight the course.—What’s he\nThat was not born of woman? Such a one\nAm I to fear, or none.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Enter young Siward.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "What is thy name?",
+      "speaker": "Young Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Thou’lt be afraid to hear it.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "No; though thou call’st thyself a hotter name\nThan any is in hell.",
+      "speaker": "Young Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "My name’s Macbeth.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "The devil himself could not pronounce a title\nMore hateful to mine ear.",
+      "speaker": "Young Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "No, nor more fearful.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Thou liest, abhorred tyrant. With my sword\nI’ll prove the lie thou speak’st.",
+      "speaker": "Young Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "They fight, and young Siward is slain.",
+      "kind": "stage"
+    },
+    {
+      "id": "p12",
+      "text": "Thou wast born of woman.\nBut swords I smile at, weapons laugh to scorn,\nBrandish’d by man that’s of a woman born.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p14",
+      "text": "Alarums. Enter Macduff.",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "That way the noise is.—Tyrant, show thy face!\nIf thou be’st slain and with no stroke of mine,\nMy wife and children’s ghosts will haunt me still.\nI cannot strike at wretched kerns, whose arms\nAre hired to bear their staves. Either thou, Macbeth,\nOr else my sword, with an unbatter’d edge,\nI sheathe again undeeded. There thou shouldst be;\nBy this great clatter, one of greatest note\nSeems bruited. Let me find him, Fortune!\nAnd more I beg not.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Exit. Alarums.",
+      "kind": "stage"
+    },
+    {
+      "id": "p17",
+      "text": "Enter Malcolm and old Siward.",
+      "kind": "stage"
+    },
+    {
+      "id": "p18",
+      "text": "This way, my lord;—the castle’s gently render’d:\nThe tyrant’s people on both sides do fight;\nThe noble thanes do bravely in the war,\nThe day almost itself professes yours,\nAnd little is to do.",
+      "speaker": "Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "We have met with foes\nThat strike beside us.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Enter, sir, the castle.",
+      "speaker": "Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Exeunt. Alarums.",
+      "kind": "stage"
+    }
+  ]
+}

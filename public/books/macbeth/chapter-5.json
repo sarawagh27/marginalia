@@ -1,0 +1,117 @@
+{
+  "title": "Act I · Scene V. Inverness. A Room In Macbeth’S Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Lady Macbeth, reading a letter.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "“They met me in the day of success; and I have learned by the\nperfect’st report they have more in them than mortal knowledge. When I\nburned in desire to question them further, they made themselves air,\ninto which they vanished. Whiles I stood rapt in the wonder of it, came\nmissives from the King, who all-hailed me, ‘Thane of Cawdor’; by which\ntitle, before, these Weird Sisters saluted me, and referred me to the\ncoming on of time, with ‘Hail, king that shalt be!’ This have I thought\ngood to deliver thee (my dearest partner of greatness) that thou\nmight’st not lose the dues of rejoicing, by being ignorant of what\ngreatness is promis’d thee. Lay it to thy heart, and farewell.”",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Glamis thou art, and Cawdor; and shalt be\nWhat thou art promis’d. Yet do I fear thy nature;\nIt is too full o’ th’ milk of human kindness\nTo catch the nearest way. Thou wouldst be great;\nArt not without ambition, but without\nThe illness should attend it. What thou wouldst highly,\nThat wouldst thou holily; wouldst not play false,\nAnd yet wouldst wrongly win. Thou’dst have, great Glamis,\nThat which cries, “Thus thou must do,” if thou have it;\nAnd that which rather thou dost fear to do,\nThan wishest should be undone. Hie thee hither,\nThat I may pour my spirits in thine ear,\nAnd chastise with the valour of my tongue\nAll that impedes thee from the golden round,\nWhich fate and metaphysical aid doth seem\nTo have thee crown’d withal.",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Enter a Messenger.",
+      "kind": "stage"
+    },
+    {
+      "id": "p5",
+      "text": "What is your tidings?",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "The King comes here tonight.",
+      "speaker": "Messenger",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Thou’rt mad to say it.\nIs not thy master with him? who, were’t so,\nWould have inform’d for preparation.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "So please you, it is true. Our thane is coming.\nOne of my fellows had the speed of him,\nWho, almost dead for breath, had scarcely more\nThan would make up his message.",
+      "speaker": "Messenger",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Give him tending.\nHe brings great news.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Exit Messenger.",
+      "kind": "stage"
+    },
+    {
+      "id": "p11",
+      "text": "The raven himself is hoarse\nThat croaks the fatal entrance of Duncan\nUnder my battlements. Come, you spirits\nThat tend on mortal thoughts, unsex me here,\nAnd fill me, from the crown to the toe, top-full\nOf direst cruelty! make thick my blood,\nStop up th’ access and passage to remorse,\nThat no compunctious visitings of nature\nShake my fell purpose, nor keep peace between\nTh’ effect and it! Come to my woman’s breasts,\nAnd take my milk for gall, your murd’ring ministers,\nWherever in your sightless substances\nYou wait on nature’s mischief! Come, thick night,\nAnd pall thee in the dunnest smoke of hell\nThat my keen knife see not the wound it makes,\nNor heaven peep through the blanket of the dark\nTo cry, “Hold, hold!”",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Enter Macbeth.",
+      "kind": "stage"
+    },
+    {
+      "id": "p13",
+      "text": "Great Glamis, worthy Cawdor!\nGreater than both, by the all-hail hereafter!\nThy letters have transported me beyond\nThis ignorant present, and I feel now\nThe future in the instant.",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "My dearest love,\nDuncan comes here tonight.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "And when goes hence?",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Tomorrow, as he purposes.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "O, never\nShall sun that morrow see!\nYour face, my thane, is as a book where men\nMay read strange matters. To beguile the time,\nLook like the time; bear welcome in your eye,\nYour hand, your tongue: look like the innocent flower,\nBut be the serpent under’t. He that’s coming\nMust be provided for; and you shall put\nThis night’s great business into my dispatch;\nWhich shall to all our nights and days to come\nGive solely sovereign sway and masterdom.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "We will speak further.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Only look up clear;\nTo alter favour ever is to fear.\nLeave all the rest to me.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

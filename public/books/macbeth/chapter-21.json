@@ -1,0 +1,223 @@
+{
+  "title": "Act V · Scene I. Dunsinane. A Room In The Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter a Doctor of Physic and a Waiting-Gentlewoman.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "I have two nights watched with you, but can perceive no truth in your\nreport. When was it she last walked?",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Since his Majesty went into the field, I have seen her rise from her\nbed, throw her nightgown upon her, unlock her closet, take forth paper,\nfold it, write upon’t, read it, afterwards seal it, and again return to\nbed; yet all this while in a most fast sleep.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "A great perturbation in nature, to receive at once the benefit of\nsleep, and do the effects of watching. In this slumbery agitation,\nbesides her walking and other actual performances, what, at any time,\nhave you heard her say?",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "That, sir, which I will not report after her.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "You may to me; and ’tis most meet you should.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Neither to you nor anyone; having no witness to confirm my speech.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Enter Lady Macbeth with a taper.",
+      "kind": "stage"
+    },
+    {
+      "id": "p9",
+      "text": "Lo you, here she comes! This is her very guise; and, upon my life, fast\nasleep. Observe her; stand close.",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "How came she by that light?",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Why, it stood by her: she has light by her continually; ’tis her\ncommand.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "You see, her eyes are open.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Ay, but their sense are shut.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "What is it she does now? Look how she rubs her hands.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "It is an accustomed action with her, to seem thus washing her hands. I\nhave known her continue in this a quarter of an hour.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Yet here’s a spot.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Hark, she speaks. I will set down what comes from her, to satisfy my\nremembrance the more strongly.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Out, damned spot! out, I say! One; two. Why, then ’tis time to do’t.\nHell is murky! Fie, my lord, fie! a soldier, and afeard? What need we\nfear who knows it, when none can call our power to account? Yet who\nwould have thought the old man to have had so much blood in him?",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Do you mark that?",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "The Thane of Fife had a wife. Where is she now?—What, will these hands\nne’er be clean? No more o’ that, my lord, no more o’ that: you mar all\nwith this starting.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Go to, go to. You have known what you should not.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "She has spoke what she should not, I am sure of that: heaven knows what\nshe has known.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Here’s the smell of the blood still: all the perfumes of Arabia will\nnot sweeten this little hand. Oh, oh, oh!",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "What a sigh is there! The heart is sorely charged.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "I would not have such a heart in my bosom for the dignity of the whole\nbody.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Well, well, well.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "Pray God it be, sir.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "This disease is beyond my practice: yet I have known those which have\nwalked in their sleep, who have died holily in their beds.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "Wash your hands, put on your nightgown; look not so pale. I tell you\nyet again, Banquo’s buried; he cannot come out on’s grave.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "Even so?",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "To bed, to bed. There’s knocking at the gate. Come, come, come, come,\ngive me your hand. What’s done cannot be undone. To bed, to bed, to\nbed.",
+      "speaker": "Lady Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p33",
+      "text": "Will she go now to bed?",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "Directly.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "Foul whisp’rings are abroad. Unnatural deeds\nDo breed unnatural troubles: infected minds\nTo their deaf pillows will discharge their secrets.\nMore needs she the divine than the physician.—\nGod, God, forgive us all! Look after her;\nRemove from her the means of all annoyance,\nAnd still keep eyes upon her. So, good night:\nMy mind she has mated, and amaz’d my sight.\nI think, but dare not speak.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Good night, good doctor.",
+      "speaker": "Gentlewoman",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

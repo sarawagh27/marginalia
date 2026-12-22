@@ -1,0 +1,152 @@
+{
+  "title": "Act II · Scene IV. The Same. Without The Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Ross and an Old Man.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Threescore and ten I can remember well,\nWithin the volume of which time I have seen\nHours dreadful and things strange, but this sore night\nHath trifled former knowings.",
+      "speaker": "Old Man",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Ha, good father,\nThou seest the heavens, as troubled with man’s act,\nThreatens his bloody stage: by the clock ’tis day,\nAnd yet dark night strangles the travelling lamp.\nIs’t night’s predominance, or the day’s shame,\nThat darkness does the face of earth entomb,\nWhen living light should kiss it?",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "’Tis unnatural,\nEven like the deed that’s done. On Tuesday last,\nA falcon, towering in her pride of place,\nWas by a mousing owl hawk’d at and kill’d.",
+      "speaker": "Old Man",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "And Duncan’s horses (a thing most strange and certain)\nBeauteous and swift, the minions of their race,\nTurn’d wild in nature, broke their stalls, flung out,\nContending ’gainst obedience, as they would make\nWar with mankind.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "’Tis said they eat each other.",
+      "speaker": "Old Man",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "They did so; to the amazement of mine eyes,\nThat look’d upon’t.\nHere comes the good Macduff.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Enter Macduff.",
+      "kind": "stage"
+    },
+    {
+      "id": "p9",
+      "text": "How goes the world, sir, now?",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Why, see you not?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Is’t known who did this more than bloody deed?",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Those that Macbeth hath slain.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Alas, the day!\nWhat good could they pretend?",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "They were suborn’d.\nMalcolm and Donalbain, the King’s two sons,\nAre stol’n away and fled; which puts upon them\nSuspicion of the deed.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "’Gainst nature still:\nThriftless ambition, that will ravin up\nThine own life’s means!—Then ’tis most like\nThe sovereignty will fall upon Macbeth.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "He is already nam’d; and gone to Scone\nTo be invested.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Where is Duncan’s body?",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Carried to Colmekill,\nThe sacred storehouse of his predecessors,\nAnd guardian of their bones.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Will you to Scone?",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "No, cousin, I’ll to Fife.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Well, I will thither.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Well, may you see things well done there. Adieu!\nLest our old robes sit easier than our new!",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Farewell, father.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "God’s benison go with you; and with those\nThat would make good of bad, and friends of foes!",
+      "speaker": "Old Man",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

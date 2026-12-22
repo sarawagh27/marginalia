@@ -1,0 +1,421 @@
+{
+  "title": "Act IV · Scene III. England. Before The King’S Palace",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Malcolm and Macduff.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Let us seek out some desolate shade and there\nWeep our sad bosoms empty.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Let us rather\nHold fast the mortal sword, and, like good men,\nBestride our down-fall’n birthdom. Each new morn\nNew widows howl, new orphans cry; new sorrows\nStrike heaven on the face, that it resounds\nAs if it felt with Scotland, and yell’d out\nLike syllable of dolour.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "What I believe, I’ll wail;\nWhat know, believe; and what I can redress,\nAs I shall find the time to friend, I will.\nWhat you have spoke, it may be so, perchance.\nThis tyrant, whose sole name blisters our tongues,\nWas once thought honest: you have loved him well;\nHe hath not touch’d you yet. I am young; but something\nYou may deserve of him through me; and wisdom\nTo offer up a weak, poor, innocent lamb\nTo appease an angry god.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "I am not treacherous.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "But Macbeth is.\nA good and virtuous nature may recoil\nIn an imperial charge. But I shall crave your pardon.\nThat which you are, my thoughts cannot transpose.\nAngels are bright still, though the brightest fell:\nThough all things foul would wear the brows of grace,\nYet grace must still look so.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "I have lost my hopes.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Perchance even there where I did find my doubts.\nWhy in that rawness left you wife and child,\nThose precious motives, those strong knots of love,\nWithout leave-taking?—I pray you,\nLet not my jealousies be your dishonours,\nBut mine own safeties. You may be rightly just,\nWhatever I shall think.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Bleed, bleed, poor country!\nGreat tyranny, lay thou thy basis sure,\nFor goodness dare not check thee! wear thou thy wrongs;\nThe title is affeer’d.—Fare thee well, lord:\nI would not be the villain that thou think’st\nFor the whole space that’s in the tyrant’s grasp\nAnd the rich East to boot.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Be not offended:\nI speak not as in absolute fear of you.\nI think our country sinks beneath the yoke;\nIt weeps, it bleeds; and each new day a gash\nIs added to her wounds. I think, withal,\nThere would be hands uplifted in my right;\nAnd here, from gracious England, have I offer\nOf goodly thousands: but, for all this,\nWhen I shall tread upon the tyrant’s head,\nOr wear it on my sword, yet my poor country\nShall have more vices than it had before,\nMore suffer, and more sundry ways than ever,\nBy him that shall succeed.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "What should he be?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "It is myself I mean; in whom I know\nAll the particulars of vice so grafted\nThat, when they shall be open’d, black Macbeth\nWill seem as pure as snow; and the poor state\nEsteem him as a lamb, being compar’d\nWith my confineless harms.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Not in the legions\nOf horrid hell can come a devil more damn’d\nIn evils to top Macbeth.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "I grant him bloody,\nLuxurious, avaricious, false, deceitful,\nSudden, malicious, smacking of every sin\nThat has a name: but there’s no bottom, none,\nIn my voluptuousness: your wives, your daughters,\nYour matrons, and your maids, could not fill up\nThe cistern of my lust; and my desire\nAll continent impediments would o’erbear,\nThat did oppose my will: better Macbeth\nThan such an one to reign.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Boundless intemperance\nIn nature is a tyranny; it hath been\nTh’ untimely emptying of the happy throne,\nAnd fall of many kings. But fear not yet\nTo take upon you what is yours: you may\nConvey your pleasures in a spacious plenty,\nAnd yet seem cold—the time you may so hoodwink.\nWe have willing dames enough; there cannot be\nThat vulture in you, to devour so many\nAs will to greatness dedicate themselves,\nFinding it so inclin’d.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "With this there grows\nIn my most ill-compos’d affection such\nA staunchless avarice, that, were I king,\nI should cut off the nobles for their lands;\nDesire his jewels, and this other’s house:\nAnd my more-having would be as a sauce\nTo make me hunger more; that I should forge\nQuarrels unjust against the good and loyal,\nDestroying them for wealth.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "This avarice\nSticks deeper; grows with more pernicious root\nThan summer-seeming lust; and it hath been\nThe sword of our slain kings: yet do not fear;\nScotland hath foisons to fill up your will,\nOf your mere own. All these are portable,\nWith other graces weigh’d.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "But I have none: the king-becoming graces,\nAs justice, verity, temp’rance, stableness,\nBounty, perseverance, mercy, lowliness,\nDevotion, patience, courage, fortitude,\nI have no relish of them; but abound\nIn the division of each several crime,\nActing it many ways. Nay, had I power, I should\nPour the sweet milk of concord into hell,\nUproar the universal peace, confound\nAll unity on earth.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "O Scotland, Scotland!",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "If such a one be fit to govern, speak:\nI am as I have spoken.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Fit to govern?\nNo, not to live.—O nation miserable,\nWith an untitled tyrant bloody-scepter’d,\nWhen shalt thou see thy wholesome days again,\nSince that the truest issue of thy throne\nBy his own interdiction stands accus’d,\nAnd does blaspheme his breed? Thy royal father\nWas a most sainted king. The queen that bore thee,\nOft’ner upon her knees than on her feet,\nDied every day she lived. Fare thee well!\nThese evils thou repeat’st upon thyself\nHave banish’d me from Scotland.—O my breast,\nThy hope ends here!",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Macduff, this noble passion,\nChild of integrity, hath from my soul\nWiped the black scruples, reconcil’d my thoughts\nTo thy good truth and honour. Devilish Macbeth\nBy many of these trains hath sought to win me\nInto his power, and modest wisdom plucks me\nFrom over-credulous haste: but God above\nDeal between thee and me! for even now\nI put myself to thy direction, and\nUnspeak mine own detraction; here abjure\nThe taints and blames I laid upon myself,\nFor strangers to my nature. I am yet\nUnknown to woman; never was forsworn;\nScarcely have coveted what was mine own;\nAt no time broke my faith; would not betray\nThe devil to his fellow; and delight\nNo less in truth than life: my first false speaking\nWas this upon myself. What I am truly,\nIs thine and my poor country’s to command:\nWhither, indeed, before thy here-approach,\nOld Siward, with ten thousand warlike men,\nAlready at a point, was setting forth.\nNow we’ll together, and the chance of goodness\nBe like our warranted quarrel. Why are you silent?",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Such welcome and unwelcome things at once\n’Tis hard to reconcile.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Enter a Doctor.",
+      "kind": "stage"
+    },
+    {
+      "id": "p25",
+      "text": "Well; more anon.—Comes the King forth, I pray you?",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Ay, sir. There are a crew of wretched souls\nThat stay his cure: their malady convinces\nThe great assay of art; but at his touch,\nSuch sanctity hath heaven given his hand,\nThey presently amend.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "I thank you, doctor.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Exit Doctor.",
+      "kind": "stage"
+    },
+    {
+      "id": "p29",
+      "text": "What’s the disease he means?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "’Tis call’d the evil:\nA most miraculous work in this good king;\nWhich often, since my here-remain in England,\nI have seen him do. How he solicits heaven,\nHimself best knows, but strangely-visited people,\nAll swoln and ulcerous, pitiful to the eye,\nThe mere despair of surgery, he cures;\nHanging a golden stamp about their necks,\nPut on with holy prayers: and ’tis spoken,\nTo the succeeding royalty he leaves\nThe healing benediction. With this strange virtue,\nHe hath a heavenly gift of prophecy;\nAnd sundry blessings hang about his throne,\nThat speak him full of grace.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "Enter Ross.",
+      "kind": "stage"
+    },
+    {
+      "id": "p32",
+      "text": "See, who comes here?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p33",
+      "text": "My countryman; but yet I know him not.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "My ever-gentle cousin, welcome hither.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "I know him now. Good God, betimes remove\nThe means that makes us strangers!",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Sir, amen.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "Stands Scotland where it did?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "Alas, poor country,\nAlmost afraid to know itself! It cannot\nBe call’d our mother, but our grave, where nothing,\nBut who knows nothing, is once seen to smile;\nWhere sighs, and groans, and shrieks, that rent the air,\nAre made, not mark’d; where violent sorrow seems\nA modern ecstasy. The dead man’s knell\nIs there scarce ask’d for who; and good men’s lives\nExpire before the flowers in their caps,\nDying or ere they sicken.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "O, relation\nToo nice, and yet too true!",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "What’s the newest grief?",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "That of an hour’s age doth hiss the speaker;\nEach minute teems a new one.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p42",
+      "text": "How does my wife?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p43",
+      "text": "Why, well.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p44",
+      "text": "And all my children?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "Well too.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p46",
+      "text": "The tyrant has not batter’d at their peace?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p47",
+      "text": "No; they were well at peace when I did leave ’em.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p48",
+      "text": "Be not a niggard of your speech: how goes’t?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p49",
+      "text": "When I came hither to transport the tidings,\nWhich I have heavily borne, there ran a rumour\nOf many worthy fellows that were out;\nWhich was to my belief witness’d the rather,\nFor that I saw the tyrant’s power afoot.\nNow is the time of help. Your eye in Scotland\nWould create soldiers, make our women fight,\nTo doff their dire distresses.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p50",
+      "text": "Be’t their comfort\nWe are coming thither. Gracious England hath\nLent us good Siward and ten thousand men;\nAn older and a better soldier none\nThat Christendom gives out.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p51",
+      "text": "Would I could answer\nThis comfort with the like! But I have words\nThat would be howl’d out in the desert air,\nWhere hearing should not latch them.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p52",
+      "text": "What concern they?\nThe general cause? or is it a fee-grief\nDue to some single breast?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p53",
+      "text": "No mind that’s honest\nBut in it shares some woe, though the main part\nPertains to you alone.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p54",
+      "text": "If it be mine,\nKeep it not from me, quickly let me have it.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p55",
+      "text": "Let not your ears despise my tongue for ever,\nWhich shall possess them with the heaviest sound\nThat ever yet they heard.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p56",
+      "text": "Humh! I guess at it.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p57",
+      "text": "Your castle is surpris’d; your wife and babes\nSavagely slaughter’d. To relate the manner\nWere, on the quarry of these murder’d deer,\nTo add the death of you.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p58",
+      "text": "Merciful heaven!—\nWhat, man! ne’er pull your hat upon your brows.\nGive sorrow words. The grief that does not speak\nWhispers the o’er-fraught heart, and bids it break.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p59",
+      "text": "My children too?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p60",
+      "text": "Wife, children, servants, all\nThat could be found.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p61",
+      "text": "And I must be from thence!\nMy wife kill’d too?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p62",
+      "text": "I have said.",
+      "speaker": "Ross",
+      "kind": "speech"
+    },
+    {
+      "id": "p63",
+      "text": "Be comforted:\nLet’s make us med’cines of our great revenge,\nTo cure this deadly grief.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p64",
+      "text": "He has no children.—All my pretty ones?\nDid you say all?—O hell-kite!—All?\nWhat, all my pretty chickens and their dam\nAt one fell swoop?",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p65",
+      "text": "Dispute it like a man.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p66",
+      "text": "I shall do so;\nBut I must also feel it as a man:\nI cannot but remember such things were,\nThat were most precious to me.—Did heaven look on,\nAnd would not take their part? Sinful Macduff,\nThey were all struck for thee! Naught that I am,\nNot for their own demerits, but for mine,\nFell slaughter on their souls: heaven rest them now!",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p67",
+      "text": "Be this the whetstone of your sword. Let grief\nConvert to anger; blunt not the heart, enrage it.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p68",
+      "text": "O, I could play the woman with mine eyes,\nAnd braggart with my tongue!—But, gentle heavens,\nCut short all intermission; front to front,\nBring thou this fiend of Scotland and myself;\nWithin my sword’s length set him; if he ’scape,\nHeaven forgive him too!",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p69",
+      "text": "This tune goes manly.\nCome, go we to the King. Our power is ready;\nOur lack is nothing but our leave. Macbeth\nIs ripe for shaking, and the powers above\nPut on their instruments. Receive what cheer you may;\nThe night is long that never finds the day.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p70",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

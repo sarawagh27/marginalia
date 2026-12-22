@@ -1,0 +1,749 @@
+{
+  "title": "Act V · Scene I. A churchyard",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter two Clowns with spades, &c.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Is she to be buried in Christian burial, when she wilfully seeks her\nown salvation?",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "I tell thee she is, and therefore make her grave straight. The crowner\nhath sat on her, and finds it Christian burial.",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "How can that be, unless she drowned herself in her own defence?",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Why, ’tis found so.",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "It must be se offendendo, it cannot be else. For here lies the point:\nif I drown myself wittingly, it argues an act: and an act hath three\nbranches. It is to act, to do, and to perform: argal, she drowned\nherself wittingly.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Nay, but hear you, goodman delver,—",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Give me leave. Here lies the water; good. Here stands the man; good. If\nthe man go to this water and drown himself, it is, will he nill he, he\ngoes,—mark you that. But if the water come to him and drown him, he\ndrowns not himself. Argal, he that is not guilty of his own death\nshortens not his own life.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "But is this law?",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Ay, marry, is’t, crowner’s quest law.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Will you ha’ the truth on’t? If this had not been a gentlewoman, she\nshould have been buried out o’ Christian burial.",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Why, there thou say’st. And the more pity that great folk should have\ncountenance in this world to drown or hang themselves more than their\neven Christian. Come, my spade. There is no ancient gentlemen but\ngardeners, ditchers, and grave-makers: they hold up Adam’s profession.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Was he a gentleman?",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "He was the first that ever bore arms.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Why, he had none.",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "What, art a heathen? How dost thou understand the Scripture? The\nScripture says Adam digg’d. Could he dig without arms? I’ll put another\nquestion to thee. If thou answerest me not to the purpose, confess\nthyself—",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Go to.",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "What is he that builds stronger than either the mason, the shipwright,\nor the carpenter?",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "The gallows-maker; for that frame outlives a thousand tenants.",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "I like thy wit well in good faith, the gallows does well. But how does\nit well? It does well to those that do ill. Now, thou dost ill to say\nthe gallows is built stronger than the church; argal, the gallows may\ndo well to thee. To’t again, come.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Who builds stronger than a mason, a shipwright, or a carpenter?",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Ay, tell me that, and unyoke.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Marry, now I can tell.",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "To’t.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Mass, I cannot tell.",
+      "speaker": "Second Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Enter Hamlet and Horatio, at a distance.",
+      "kind": "stage"
+    },
+    {
+      "id": "p27",
+      "text": "Cudgel thy brains no more about it, for your dull ass will not mend his\npace with beating; and when you are asked this question next, say ‘a\ngrave-maker’. The houses he makes last till doomsday. Go, get thee to\nYaughan; fetch me a stoup of liquor.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Exit Second Clown.",
+      "kind": "stage"
+    },
+    {
+      "id": "p29",
+      "text": "Digs and sings.",
+      "kind": "stage"
+    },
+    {
+      "id": "p30",
+      "text": "In youth when I did love, did love,\nMethought it was very sweet;\nTo contract, O, the time for, a, my behove,\nO methought there was nothing meet.",
+      "kind": "speech",
+      "speaker": "First Clown"
+    },
+    {
+      "id": "p31",
+      "text": "Has this fellow no feeling of his business, that he sings at\ngrave-making?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Custom hath made it in him a property of easiness.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p33",
+      "text": "’Tis e’en so; the hand of little employment hath the daintier sense.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "[Sings.]\nBut age with his stealing steps\nHath claw’d me in his clutch,\nAnd hath shipp’d me into the land,\nAs if I had never been such.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "Throws up a skull.",
+      "kind": "stage"
+    },
+    {
+      "id": "p36",
+      "text": "That skull had a tongue in it, and could sing once. How the knave jowls\nit to th’ ground, as if ’twere Cain’s jawbone, that did the first\nmurder! This might be the pate of a politician which this ass now\no’er-offices, one that would circumvent God, might it not?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "It might, my lord.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "Or of a courtier, which could say ‘Good morrow, sweet lord! How dost\nthou, good lord?’ This might be my lord such-a-one, that praised my\nlord such-a-one’s horse when he meant to beg it, might it not?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "Ay, my lord.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "Why, e’en so: and now my Lady Worm’s; chapless, and knocked about the\nmazard with a sexton’s spade. Here’s fine revolution, an we had the\ntrick to see’t. Did these bones cost no more the breeding but to play\nat loggets with ’em? Mine ache to think on’t.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "[Sings.]\nA pickaxe and a spade, a spade,\nFor and a shrouding-sheet;\nO, a pit of clay for to be made\nFor such a guest is meet.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p42",
+      "text": "Throws up another skull.",
+      "kind": "stage"
+    },
+    {
+      "id": "p43",
+      "text": "There’s another. Why may not that be the skull of a lawyer? Where be\nhis quiddits now, his quillets, his cases, his tenures, and his tricks?\nWhy does he suffer this rude knave now to knock him about the sconce\nwith a dirty shovel, and will not tell him of his action of battery?\nHum. This fellow might be in’s time a great buyer of land, with his\nstatutes, his recognizances, his fines, his double vouchers, his\nrecoveries. Is this the fine of his fines, and the recovery of his\nrecoveries, to have his fine pate full of fine dirt? Will his vouchers\nvouch him no more of his purchases, and double ones too, than the\nlength and breadth of a pair of indentures? The very conveyances of his\nlands will scarcely lie in this box; and must the inheritor himself\nhave no more, ha?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p44",
+      "text": "Not a jot more, my lord.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "Is not parchment made of sheep-skins?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p46",
+      "text": "Ay, my lord, and of calf-skins too.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p47",
+      "text": "They are sheep and calves which seek out assurance in that. I will\nspeak to this fellow.—Whose grave’s this, sir?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p48",
+      "text": "Mine, sir.\n[Sings.]\nO, a pit of clay for to be made\nFor such a guest is meet.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p49",
+      "text": "I think it be thine indeed, for thou liest in’t.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p50",
+      "text": "You lie out on’t, sir, and therefore ’tis not yours.\nFor my part, I do not lie in’t, yet it is mine.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p51",
+      "text": "Thou dost lie in’t, to be in’t and say it is thine. ’Tis for the dead,\nnot for the quick; therefore thou liest.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p52",
+      "text": "’Tis a quick lie, sir; ’t will away again from me to you.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p53",
+      "text": "What man dost thou dig it for?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p54",
+      "text": "For no man, sir.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p55",
+      "text": "What woman then?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p56",
+      "text": "For none neither.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p57",
+      "text": "Who is to be buried in’t?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p58",
+      "text": "One that was a woman, sir; but, rest her soul, she’s dead.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p59",
+      "text": "How absolute the knave is! We must speak by the card, or equivocation\nwill undo us. By the Lord, Horatio, these three years I have taken note\nof it, the age is grown so picked that the toe of the peasant comes so\nnear the heel of the courtier he galls his kibe.—How long hast thou\nbeen a grave-maker?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p60",
+      "text": "Of all the days i’ th’ year, I came to’t that day that our last King\nHamlet o’ercame Fortinbras.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p61",
+      "text": "How long is that since?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p62",
+      "text": "Cannot you tell that? Every fool can tell that. It was the very day\nthat young Hamlet was born,—he that is mad, and sent into England.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p63",
+      "text": "Ay, marry, why was he sent into England?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p64",
+      "text": "Why, because he was mad; he shall recover his wits there; or if he do\nnot, it’s no great matter there.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p65",
+      "text": "Why?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p66",
+      "text": "’Twill not be seen in him there; there the men are as mad as he.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p67",
+      "text": "How came he mad?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p68",
+      "text": "Very strangely, they say.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p69",
+      "text": "How strangely?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p70",
+      "text": "Faith, e’en with losing his wits.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p71",
+      "text": "Upon what ground?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p72",
+      "text": "Why, here in Denmark. I have been sexton here, man and boy, thirty\nyears.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p73",
+      "text": "How long will a man lie i’ th’earth ere he rot?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p74",
+      "text": "Faith, if he be not rotten before he die,—as we have many pocky corses\nnowadays that will scarce hold the laying in,—he will last you some\neight year or nine year. A tanner will last you nine year.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p75",
+      "text": "Why he more than another?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p76",
+      "text": "Why, sir, his hide is so tann’d with his trade that he will keep out\nwater a great while. And your water is a sore decayer of your whoreson\ndead body. Here’s a skull now; this skull hath lain in the earth\nthree-and-twenty years.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p77",
+      "text": "Whose was it?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p78",
+      "text": "A whoreson, mad fellow’s it was. Whose do you think it was?",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p79",
+      "text": "Nay, I know not.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p80",
+      "text": "A pestilence on him for a mad rogue! A pour’d a flagon of Rhenish on my\nhead once. This same skull, sir, was Yorick’s skull, the King’s jester.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p81",
+      "text": "This?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p82",
+      "text": "E’en that.",
+      "speaker": "First Clown",
+      "kind": "speech"
+    },
+    {
+      "id": "p83",
+      "text": "Let me see. [Takes the skull.] Alas, poor Yorick. I knew him,\nHoratio, a fellow of infinite jest, of most excellent fancy. He hath\nborne me on his back a thousand times; and now, how abhorred in my\nimagination it is! My gorge rises at it. Here hung those lips that I\nhave kiss’d I know not how oft. Where be your gibes now? your gambols?\nyour songs? your flashes of merriment, that were wont to set the table\non a roar? Not one now, to mock your own grinning? Quite chop-fallen?\nNow get you to my lady’s chamber, and tell her, let her paint an inch\nthick, to this favour she must come. Make her laugh at that.—Prithee,\nHoratio, tell me one thing.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p84",
+      "text": "What’s that, my lord?",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p85",
+      "text": "Dost thou think Alexander looked o’ this fashion i’ th’earth?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p86",
+      "text": "E’en so.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p87",
+      "text": "And smelt so? Pah!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p88",
+      "text": "Throws down the skull.",
+      "kind": "stage"
+    },
+    {
+      "id": "p89",
+      "text": "E’en so, my lord.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p90",
+      "text": "To what base uses we may return, Horatio! Why may not imagination trace\nthe noble dust of Alexander till he find it stopping a bung-hole?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p91",
+      "text": "’Twere to consider too curiously to consider so.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p92",
+      "text": "No, faith, not a jot. But to follow him thither with modesty enough,\nand likelihood to lead it; as thus. Alexander died, Alexander was\nburied, Alexander returneth into dust; the dust is earth; of earth we\nmake loam; and why of that loam whereto he was converted might they not\nstop a beer-barrel?\nImperious Caesar, dead and turn’d to clay,\nMight stop a hole to keep the wind away.\nO, that that earth which kept the world in awe\nShould patch a wall t’expel the winter’s flaw.\nBut soft! but soft! aside! Here comes the King.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p93",
+      "text": "Enter priests, &c, in procession; the corpse of Ophelia, Laertes and Mourners following; King, Queen, their Trains, &c.",
+      "kind": "stage"
+    },
+    {
+      "id": "p94",
+      "text": "The Queen, the courtiers. Who is that they follow?\nAnd with such maimed rites? This doth betoken\nThe corse they follow did with desperate hand\nFordo it own life. ’Twas of some estate.\nCouch we awhile and mark.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p95",
+      "text": "Retiring with Horatio.",
+      "kind": "stage"
+    },
+    {
+      "id": "p96",
+      "text": "What ceremony else?",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p97",
+      "text": "That is Laertes, a very noble youth. Mark.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p98",
+      "text": "What ceremony else?",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p99",
+      "text": "Her obsequies have been as far enlarg’d\nAs we have warranties. Her death was doubtful;\nAnd but that great command o’ersways the order,\nShe should in ground unsanctified have lodg’d\nTill the last trumpet. For charitable prayers,\nShards, flints, and pebbles should be thrown on her.\nYet here she is allowed her virgin rites,\nHer maiden strewments, and the bringing home\nOf bell and burial.",
+      "speaker": "Priest",
+      "kind": "speech"
+    },
+    {
+      "id": "p100",
+      "text": "Must there no more be done?",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p101",
+      "text": "No more be done.\nWe should profane the service of the dead\nTo sing sage requiem and such rest to her\nAs to peace-parted souls.",
+      "speaker": "Priest",
+      "kind": "speech"
+    },
+    {
+      "id": "p102",
+      "text": "Lay her i’ th’earth,\nAnd from her fair and unpolluted flesh\nMay violets spring. I tell thee, churlish priest,\nA minist’ring angel shall my sister be\nWhen thou liest howling.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p103",
+      "text": "What, the fair Ophelia?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p104",
+      "text": "[Scattering flowers.] Sweets to the sweet. Farewell.\nI hop’d thou shouldst have been my Hamlet’s wife;\nI thought thy bride-bed to have deck’d, sweet maid,\nAnd not have strew’d thy grave.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p105",
+      "text": "O, treble woe\nFall ten times treble on that cursed head\nWhose wicked deed thy most ingenious sense\nDepriv’d thee of. Hold off the earth a while,\nTill I have caught her once more in mine arms.\n[Leaps into the grave.]\nNow pile your dust upon the quick and dead,\nTill of this flat a mountain you have made,\nTo o’ertop old Pelion or the skyish head\nOf blue Olympus.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p106",
+      "text": "[Advancing.]\nWhat is he whose grief\nBears such an emphasis? whose phrase of sorrow\nConjures the wand’ring stars, and makes them stand\nLike wonder-wounded hearers? This is I,\nHamlet the Dane.\n[Leaps into the grave.]",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p107",
+      "text": "[Grappling with him.] The devil take thy soul!",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p108",
+      "text": "Thou pray’st not well.\nI prithee take thy fingers from my throat;\nFor though I am not splenative and rash,\nYet have I in me something dangerous,\nWhich let thy wiseness fear. Away thy hand!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p109",
+      "text": "Pluck them asunder.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p110",
+      "text": "Hamlet! Hamlet!",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p111",
+      "text": "All.\nGentlemen!",
+      "kind": "speech",
+      "speaker": "Queen"
+    },
+    {
+      "id": "p112",
+      "text": "Good my lord, be quiet.",
+      "speaker": "Horatio",
+      "kind": "speech"
+    },
+    {
+      "id": "p113",
+      "text": "The Attendants part them, and they come out of the grave.",
+      "kind": "stage"
+    },
+    {
+      "id": "p114",
+      "text": "Why, I will fight with him upon this theme\nUntil my eyelids will no longer wag.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p115",
+      "text": "O my son, what theme?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p116",
+      "text": "I lov’d Ophelia; forty thousand brothers\nCould not, with all their quantity of love,\nMake up my sum. What wilt thou do for her?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p117",
+      "text": "O, he is mad, Laertes.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p118",
+      "text": "For love of God forbear him!",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p119",
+      "text": "’Swounds, show me what thou’lt do:\nWoul’t weep? woul’t fight? woul’t fast? woul’t tear thyself?\nWoul’t drink up eisel? eat a crocodile?\nI’ll do’t. Dost thou come here to whine?\nTo outface me with leaping in her grave?\nBe buried quick with her, and so will I.\nAnd if thou prate of mountains, let them throw\nMillions of acres on us, till our ground,\nSingeing his pate against the burning zone,\nMake Ossa like a wart. Nay, an thou’lt mouth,\nI’ll rant as well as thou.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p120",
+      "text": "This is mere madness:\nAnd thus awhile the fit will work on him;\nAnon, as patient as the female dove,\nWhen that her golden couplets are disclos’d,\nHis silence will sit drooping.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p121",
+      "text": "Hear you, sir;\nWhat is the reason that you use me thus?\nI lov’d you ever. But it is no matter.\nLet Hercules himself do what he may,\nThe cat will mew, and dog will have his day.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p122",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p123",
+      "text": "I pray thee, good Horatio, wait upon him.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p124",
+      "text": "Exit Horatio.",
+      "kind": "stage"
+    },
+    {
+      "id": "p125",
+      "text": "[To Laertes]\nStrengthen your patience in our last night’s speech;\nWe’ll put the matter to the present push.—\nGood Gertrude, set some watch over your son.\nThis grave shall have a living monument.\nAn hour of quiet shortly shall we see;\nTill then in patience our proceeding be.",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p126",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

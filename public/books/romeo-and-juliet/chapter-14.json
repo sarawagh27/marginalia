@@ -1,0 +1,169 @@
+{
+  "title": "Act III · Scene II. A Room In Capulet’S House",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Juliet.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Gallop apace, you fiery-footed steeds,\nTowards Phoebus’ lodging. Such a waggoner\nAs Phaeton would whip you to the west\nAnd bring in cloudy night immediately.\nSpread thy close curtain, love-performing night,\nThat runaway’s eyes may wink, and Romeo\nLeap to these arms, untalk’d of and unseen.\nLovers can see to do their amorous rites\nBy their own beauties: or, if love be blind,\nIt best agrees with night. Come, civil night,\nThou sober-suited matron, all in black,\nAnd learn me how to lose a winning match,\nPlay’d for a pair of stainless maidenhoods.\nHood my unmann’d blood, bating in my cheeks,\nWith thy black mantle, till strange love, grow bold,\nThink true love acted simple modesty.\nCome, night, come Romeo; come, thou day in night;\nFor thou wilt lie upon the wings of night\nWhiter than new snow upon a raven’s back.\nCome gentle night, come loving black-brow’d night,\nGive me my Romeo, and when I shall die,\nTake him and cut him out in little stars,\nAnd he will make the face of heaven so fine\nThat all the world will be in love with night,\nAnd pay no worship to the garish sun.\nO, I have bought the mansion of a love,\nBut not possess’d it; and though I am sold,\nNot yet enjoy’d. So tedious is this day\nAs is the night before some festival\nTo an impatient child that hath new robes\nAnd may not wear them. O, here comes my Nurse,\nAnd she brings news, and every tongue that speaks\nBut Romeo’s name speaks heavenly eloquence.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Enter Nurse, with cords.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "Now, Nurse, what news? What hast thou there?\nThe cords that Romeo bid thee fetch?",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Ay, ay, the cords.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Throws them down.",
+      "kind": "stage"
+    },
+    {
+      "id": "p7",
+      "text": "Ay me, what news? Why dost thou wring thy hands?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Ah, well-a-day, he’s dead, he’s dead, he’s dead!\nWe are undone, lady, we are undone.\nAlack the day, he’s gone, he’s kill’d, he’s dead.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Can heaven be so envious?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Romeo can,\nThough heaven cannot. O Romeo, Romeo.\nWho ever would have thought it? Romeo!",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "What devil art thou, that dost torment me thus?\nThis torture should be roar’d in dismal hell.\nHath Romeo slain himself? Say thou but Ay,\nAnd that bare vowel I shall poison more\nThan the death-darting eye of cockatrice.\nI am not I if there be such an I;\nOr those eyes shut that make thee answer Ay.\nIf he be slain, say Ay; or if not, No.\nBrief sounds determine of my weal or woe.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "I saw the wound, I saw it with mine eyes,\nGod save the mark!—here on his manly breast.\nA piteous corse, a bloody piteous corse;\nPale, pale as ashes, all bedaub’d in blood,\nAll in gore-blood. I swounded at the sight.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "O, break, my heart. Poor bankrout, break at once.\nTo prison, eyes; ne’er look on liberty.\nVile earth to earth resign; end motion here,\nAnd thou and Romeo press one heavy bier.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "O Tybalt, Tybalt, the best friend I had.\nO courteous Tybalt, honest gentleman!\nThat ever I should live to see thee dead.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "What storm is this that blows so contrary?\nIs Romeo slaughter’d and is Tybalt dead?\nMy dearest cousin, and my dearer lord?\nThen dreadful trumpet sound the general doom,\nFor who is living, if those two are gone?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Tybalt is gone, and Romeo banished,\nRomeo that kill’d him, he is banished.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "O God! Did Romeo’s hand shed Tybalt’s blood?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "It did, it did; alas the day, it did.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "O serpent heart, hid with a flowering face!\nDid ever dragon keep so fair a cave?\nBeautiful tyrant, fiend angelical,\nDove-feather’d raven, wolvish-ravening lamb!\nDespised substance of divinest show!\nJust opposite to what thou justly seem’st,\nA damned saint, an honourable villain!\nO nature, what hadst thou to do in hell\nWhen thou didst bower the spirit of a fiend\nIn mortal paradise of such sweet flesh?\nWas ever book containing such vile matter\nSo fairly bound? O, that deceit should dwell\nIn such a gorgeous palace.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "There’s no trust,\nNo faith, no honesty in men. All perjur’d,\nAll forsworn, all naught, all dissemblers.\nAh, where’s my man? Give me some aqua vitae.\nThese griefs, these woes, these sorrows make me old.\nShame come to Romeo.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Blister’d be thy tongue\nFor such a wish! He was not born to shame.\nUpon his brow shame is asham’d to sit;\nFor ’tis a throne where honour may be crown’d\nSole monarch of the universal earth.\nO, what a beast was I to chide at him!",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Will you speak well of him that kill’d your cousin?",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Shall I speak ill of him that is my husband?\nAh, poor my lord, what tongue shall smooth thy name,\nWhen I thy three-hours’ wife have mangled it?\nBut wherefore, villain, didst thou kill my cousin?\nThat villain cousin would have kill’d my husband.\nBack, foolish tears, back to your native spring,\nYour tributary drops belong to woe,\nWhich you mistaking offer up to joy.\nMy husband lives, that Tybalt would have slain,\nAnd Tybalt’s dead, that would have slain my husband.\nAll this is comfort; wherefore weep I then?\nSome word there was, worser than Tybalt’s death,\nThat murder’d me. I would forget it fain,\nBut O, it presses to my memory\nLike damned guilty deeds to sinners’ minds.\nTybalt is dead, and Romeo banished.\nThat ‘banished,’ that one word ‘banished,’\nHath slain ten thousand Tybalts. Tybalt’s death\nWas woe enough, if it had ended there.\nOr if sour woe delights in fellowship,\nAnd needly will be rank’d with other griefs,\nWhy follow’d not, when she said Tybalt’s dead,\nThy father or thy mother, nay or both,\nWhich modern lamentation might have mov’d?\nBut with a rear-ward following Tybalt’s death,\n‘Romeo is banished’—to speak that word\nIs father, mother, Tybalt, Romeo, Juliet,\nAll slain, all dead. Romeo is banished,\nThere is no end, no limit, measure, bound,\nIn that word’s death, no words can that woe sound.\nWhere is my father and my mother, Nurse?",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Weeping and wailing over Tybalt’s corse.\nWill you go to them? I will bring you thither.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Wash they his wounds with tears. Mine shall be spent,\nWhen theirs are dry, for Romeo’s banishment.\nTake up those cords. Poor ropes, you are beguil’d,\nBoth you and I; for Romeo is exil’d.\nHe made you for a highway to my bed,\nBut I, a maid, die maiden-widowed.\nCome cords, come Nurse, I’ll to my wedding bed,\nAnd death, not Romeo, take my maidenhead.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Hie to your chamber. I’ll find Romeo\nTo comfort you. I wot well where he is.\nHark ye, your Romeo will be here at night.\nI’ll to him, he is hid at Lawrence’ cell.",
+      "speaker": "Nurse",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "O find him, give this ring to my true knight,\nAnd bid him come to take his last farewell.",
+      "speaker": "Juliet",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

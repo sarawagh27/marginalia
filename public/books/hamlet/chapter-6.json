@@ -1,0 +1,254 @@
+{
+  "title": "Act II · Scene I. A room in Polonius’s house",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Polonius and Reynaldo.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Give him this money and these notes, Reynaldo.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "I will, my lord.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "You shall do marvellous wisely, good Reynaldo,\nBefore you visit him, to make inquiry\nOf his behaviour.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "My lord, I did intend it.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Marry, well said; very well said. Look you, sir,\nEnquire me first what Danskers are in Paris;\nAnd how, and who, what means, and where they keep,\nWhat company, at what expense; and finding\nBy this encompassment and drift of question,\nThat they do know my son, come you more nearer\nThan your particular demands will touch it.\nTake you as ’twere some distant knowledge of him,\nAs thus, ‘I know his father and his friends,\nAnd in part him’—do you mark this, Reynaldo?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Ay, very well, my lord.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "‘And in part him, but,’ you may say, ‘not well;\nBut if’t be he I mean, he’s very wild;\nAddicted so and so;’ and there put on him\nWhat forgeries you please; marry, none so rank\nAs may dishonour him; take heed of that;\nBut, sir, such wanton, wild, and usual slips\nAs are companions noted and most known\nTo youth and liberty.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "As gaming, my lord?",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Ay, or drinking, fencing, swearing,\nQuarrelling, drabbing. You may go so far.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "My lord, that would dishonour him.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Faith no, as you may season it in the charge.\nYou must not put another scandal on him,\nThat he is open to incontinency;\nThat’s not my meaning: but breathe his faults so quaintly\nThat they may seem the taints of liberty;\nThe flash and outbreak of a fiery mind,\nA savageness in unreclaimed blood,\nOf general assault.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "But my good lord—",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Wherefore should you do this?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Ay, my lord, I would know that.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Marry, sir, here’s my drift,\nAnd I believe it is a fetch of warrant.\nYou laying these slight sullies on my son,\nAs ’twere a thing a little soil’d i’ th’ working,\nMark you,\nYour party in converse, him you would sound,\nHaving ever seen in the prenominate crimes\nThe youth you breathe of guilty, be assur’d\nHe closes with you in this consequence;\n‘Good sir,’ or so; or ‘friend,’ or ‘gentleman’—\nAccording to the phrase or the addition\nOf man and country.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Very good, my lord.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "And then, sir, does he this,—\nHe does—What was I about to say?\nBy the mass, I was about to say something. Where did I leave?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "At ‘closes in the consequence.’\nAt ‘friend or so,’ and ‘gentleman.’",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "At ‘closes in the consequence’ ay, marry!\nHe closes with you thus: ‘I know the gentleman,\nI saw him yesterday, or t’other day,\nOr then, or then, with such and such; and, as you say,\nThere was he gaming, there o’ertook in’s rouse,\nThere falling out at tennis’: or perchance,\n‘I saw him enter such a house of sale’—\nVidelicet, a brothel, or so forth. See you now;\nYour bait of falsehood takes this carp of truth;\nAnd thus do we of wisdom and of reach,\nWith windlasses, and with assays of bias,\nBy indirections find directions out.\nSo by my former lecture and advice\nShall you my son. You have me, have you not?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "My lord, I have.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "God b’ wi’ you, fare you well.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Good my lord.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Observe his inclination in yourself.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "I shall, my lord.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "And let him ply his music.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "Well, my lord.",
+      "speaker": "Reynaldo",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Farewell.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "Exit Reynaldo.",
+      "kind": "stage"
+    },
+    {
+      "id": "p30",
+      "text": "Enter Ophelia.",
+      "kind": "stage"
+    },
+    {
+      "id": "p31",
+      "text": "How now, Ophelia, what’s the matter?",
+      "kind": "speech",
+      "speaker": "Polonius"
+    },
+    {
+      "id": "p32",
+      "text": "Alas, my lord, I have been so affrighted.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p33",
+      "text": "With what, in the name of God?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "My lord, as I was sewing in my chamber,\nLord Hamlet, with his doublet all unbrac’d,\nNo hat upon his head, his stockings foul’d,\nUngart’red, and down-gyved to his ankle,\nPale as his shirt, his knees knocking each other,\nAnd with a look so piteous in purport\nAs if he had been loosed out of hell\nTo speak of horrors, he comes before me.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "Mad for thy love?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "My lord, I do not know, but truly I do fear it.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "What said he?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "He took me by the wrist and held me hard;\nThen goes he to the length of all his arm;\nAnd with his other hand thus o’er his brow,\nHe falls to such perusal of my face\nAs he would draw it. Long stay’d he so,\nAt last,—a little shaking of mine arm,\nAnd thrice his head thus waving up and down,\nHe rais’d a sigh so piteous and profound\nAs it did seem to shatter all his bulk\nAnd end his being. That done, he lets me go,\nAnd with his head over his shoulder turn’d\nHe seem’d to find his way without his eyes,\nFor out o’ doors he went without their help,\nAnd to the last bended their light on me.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "Come, go with me. I will go seek the King.\nThis is the very ecstasy of love,\nWhose violent property fordoes itself,\nAnd leads the will to desperate undertakings,\nAs oft as any passion under heaven\nThat does afflict our natures. I am sorry,—\nWhat, have you given him any hard words of late?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "No, my good lord; but as you did command,\nI did repel his letters and denied\nHis access to me.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "That hath made him mad.\nI am sorry that with better heed and judgement\nI had not quoted him. I fear’d he did but trifle,\nAnd meant to wreck thee. But beshrew my jealousy!\nIt seems it is as proper to our age\nTo cast beyond ourselves in our opinions\nAs it is common for the younger sort\nTo lack discretion. Come, go we to the King.\nThis must be known, which, being kept close, might move\nMore grief to hide than hate to utter love.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p42",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

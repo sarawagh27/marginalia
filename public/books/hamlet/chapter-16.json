@@ -1,0 +1,502 @@
+{
+  "title": "Act IV · Scene V. Elsinore. A room in the Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Queen, Horatio and a Gentleman.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "I will not speak with her.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "She is importunate, indeed distract.\nHer mood will needs be pitied.",
+      "speaker": "Gentleman",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "What would she have?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "She speaks much of her father; says she hears\nThere’s tricks i’ th’ world, and hems, and beats her heart,\nSpurns enviously at straws, speaks things in doubt,\nThat carry but half sense. Her speech is nothing,\nYet the unshaped use of it doth move\nThe hearers to collection; they aim at it,\nAnd botch the words up fit to their own thoughts,\nWhich, as her winks, and nods, and gestures yield them,\nIndeed would make one think there might be thought,\nThough nothing sure, yet much unhappily.\n’Twere good she were spoken with, for she may strew\nDangerous conjectures in ill-breeding minds.",
+      "speaker": "Gentleman",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Let her come in.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Exit Gentleman.",
+      "kind": "stage"
+    },
+    {
+      "id": "p8",
+      "text": "To my sick soul, as sin’s true nature is,\nEach toy seems prologue to some great amiss.\nSo full of artless jealousy is guilt,\nIt spills itself in fearing to be spilt.",
+      "kind": "speech",
+      "speaker": "Queen"
+    },
+    {
+      "id": "p9",
+      "text": "Enter Ophelia.",
+      "kind": "stage"
+    },
+    {
+      "id": "p10",
+      "text": "Where is the beauteous Majesty of Denmark?",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "How now, Ophelia?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "[Sings.]\nHow should I your true love know\nFrom another one?\nBy his cockle hat and staff\nAnd his sandal shoon.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Alas, sweet lady, what imports this song?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Say you? Nay, pray you mark.\n[Sings.]\nHe is dead and gone, lady,\nHe is dead and gone,\nAt his head a grass green turf,\nAt his heels a stone.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Nay, but Ophelia—",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Pray you mark.\n[Sings.]\nWhite his shroud as the mountain snow.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Enter King.",
+      "kind": "stage"
+    },
+    {
+      "id": "p18",
+      "text": "Alas, look here, my lord!",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "[Sings.]\nLarded all with sweet flowers;\nWhich bewept to the grave did not go\nWith true-love showers.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "How do you, pretty lady?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Well, God dild you! They say the owl was a baker’s daughter. Lord, we\nknow what we are, but know not what we may be. God be at your table!",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Conceit upon her father.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Pray you, let’s have no words of this; but when they ask you what it\nmeans, say you this:\n[Sings.]\nTomorrow is Saint Valentine’s day,\nAll in the morning betime,\nAnd I a maid at your window,\nTo be your Valentine.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Then up he rose and donn’d his clothes,\nAnd dupp’d the chamber door,\nLet in the maid, that out a maid\nNever departed more.",
+      "kind": "speech",
+      "speaker": "Ophelia"
+    },
+    {
+      "id": "p25",
+      "text": "Pretty Ophelia!",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Indeed la, without an oath, I’ll make an end on’t.\n[Sings.]\nBy Gis and by Saint Charity,\nAlack, and fie for shame!\nYoung men will do’t if they come to’t;\nBy Cock, they are to blame.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "Quoth she, before you tumbled me,\nYou promis’d me to wed.\nSo would I ha’ done, by yonder sun,\nAn thou hadst not come to my bed.",
+      "kind": "speech",
+      "speaker": "Ophelia"
+    },
+    {
+      "id": "p28",
+      "text": "How long hath she been thus?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "I hope all will be well. We must be patient. But I cannot choose but\nweep, to think they would lay him i’ th’ cold ground. My brother shall\nknow of it. And so I thank you for your good counsel. Come, my coach!\nGood night, ladies; good night, sweet ladies; good night, good night.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p31",
+      "text": "Follow her close; give her good watch, I pray you.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Exit Horatio.",
+      "kind": "stage"
+    },
+    {
+      "id": "p33",
+      "text": "O, this is the poison of deep grief; it springs\nAll from her father’s death. O Gertrude, Gertrude,\nWhen sorrows come, they come not single spies,\nBut in battalions. First, her father slain;\nNext, your son gone; and he most violent author\nOf his own just remove; the people muddied,\nThick, and unwholesome in their thoughts and whispers\nFor good Polonius’ death; and we have done but greenly\nIn hugger-mugger to inter him. Poor Ophelia\nDivided from herself and her fair judgement,\nWithout the which we are pictures or mere beasts.\nLast, and as much containing as all these,\nHer brother is in secret come from France,\nFeeds on his wonder, keeps himself in clouds,\nAnd wants not buzzers to infect his ear\nWith pestilent speeches of his father’s death,\nWherein necessity, of matter beggar’d,\nWill nothing stick our person to arraign\nIn ear and ear. O my dear Gertrude, this,\nLike to a murdering piece, in many places\nGives me superfluous death.",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p34",
+      "text": "A noise within.",
+      "kind": "stage"
+    },
+    {
+      "id": "p35",
+      "text": "Alack, what noise is this?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Where are my Switzers? Let them guard the door.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "Enter a Gentleman.",
+      "kind": "stage"
+    },
+    {
+      "id": "p38",
+      "text": "What is the matter?",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p39",
+      "text": "Save yourself, my lord.\nThe ocean, overpeering of his list,\nEats not the flats with more impetuous haste\nThan young Laertes, in a riotous head,\nO’erbears your offices. The rabble call him lord,\nAnd, as the world were now but to begin,\nAntiquity forgot, custom not known,\nThe ratifiers and props of every word,\nThey cry ‘Choose we! Laertes shall be king!’\nCaps, hands, and tongues applaud it to the clouds,\n‘Laertes shall be king, Laertes king.’",
+      "speaker": "Gentleman",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "How cheerfully on the false trail they cry.\nO, this is counter, you false Danish dogs.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "A noise within.",
+      "kind": "stage"
+    },
+    {
+      "id": "p42",
+      "text": "The doors are broke.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p43",
+      "text": "Enter Laertes, armed; Danes following.",
+      "kind": "stage"
+    },
+    {
+      "id": "p44",
+      "text": "Where is this king?—Sirs, stand you all without.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "Danes.\nNo, let’s come in.",
+      "kind": "speech",
+      "speaker": "Laertes"
+    },
+    {
+      "id": "p46",
+      "text": "I pray you, give me leave.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p47",
+      "text": "We will, we will.",
+      "speaker": "Danes",
+      "kind": "speech"
+    },
+    {
+      "id": "p48",
+      "text": "They retire without the door.",
+      "kind": "stage"
+    },
+    {
+      "id": "p49",
+      "text": "I thank you. Keep the door. O thou vile king,\nGive me my father.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p50",
+      "text": "Calmly, good Laertes.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p51",
+      "text": "That drop of blood that’s calm proclaims me bastard;\nCries cuckold to my father, brands the harlot\nEven here between the chaste unsmirched brow\nOf my true mother.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p52",
+      "text": "What is the cause, Laertes,\nThat thy rebellion looks so giant-like?—\nLet him go, Gertrude. Do not fear our person.\nThere’s such divinity doth hedge a king,\nThat treason can but peep to what it would,\nActs little of his will.—Tell me, Laertes,\nWhy thou art thus incens’d.—Let him go, Gertrude:—\nSpeak, man.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p53",
+      "text": "Where is my father?",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p54",
+      "text": "Dead.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p55",
+      "text": "But not by him.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p56",
+      "text": "Let him demand his fill.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p57",
+      "text": "How came he dead? I’ll not be juggled with.\nTo hell, allegiance! Vows, to the blackest devil!\nConscience and grace, to the profoundest pit!\nI dare damnation. To this point I stand,\nThat both the worlds, I give to negligence,\nLet come what comes; only I’ll be reveng’d\nMost throughly for my father.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p58",
+      "text": "Who shall stay you?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p59",
+      "text": "My will, not all the world.\nAnd for my means, I’ll husband them so well,\nThey shall go far with little.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p60",
+      "text": "Good Laertes,\nIf you desire to know the certainty\nOf your dear father’s death, is’t writ in your revenge\nThat, sweepstake, you will draw both friend and foe,\nWinner and loser?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p61",
+      "text": "None but his enemies.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p62",
+      "text": "Will you know them then?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p63",
+      "text": "To his good friends thus wide I’ll ope my arms;\nAnd, like the kind life-rendering pelican,\nRepast them with my blood.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p64",
+      "text": "Why, now you speak\nLike a good child and a true gentleman.\nThat I am guiltless of your father’s death,\nAnd am most sensibly in grief for it,\nIt shall as level to your judgement ’pear\nAs day does to your eye.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p65",
+      "text": "[Within.] Let her come in.",
+      "speaker": "Danes",
+      "kind": "speech"
+    },
+    {
+      "id": "p66",
+      "text": "How now! What noise is that?",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p67",
+      "text": "Re-enter Ophelia, fantastically dressed with straws and flowers.",
+      "kind": "stage"
+    },
+    {
+      "id": "p68",
+      "text": "O heat, dry up my brains. Tears seven times salt,\nBurn out the sense and virtue of mine eye.\nBy heaven, thy madness shall be paid by weight,\nTill our scale turn the beam. O rose of May!\nDear maid, kind sister, sweet Ophelia!\nO heavens, is’t possible a young maid’s wits\nShould be as mortal as an old man’s life?\nNature is fine in love, and where ’tis fine,\nIt sends some precious instance of itself\nAfter the thing it loves.",
+      "kind": "speech",
+      "speaker": "Laertes"
+    },
+    {
+      "id": "p69",
+      "text": "[Sings.]\nThey bore him barefac’d on the bier,\nHey non nonny, nonny, hey nonny\nAnd on his grave rain’d many a tear.—\nFare you well, my dove!",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p70",
+      "text": "Hadst thou thy wits, and didst persuade revenge,\nIt could not move thus.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p71",
+      "text": "You must sing ‘Down a-down, and you call him a-down-a.’ O, how the\nwheel becomes it! It is the false steward that stole his master’s\ndaughter.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p72",
+      "text": "This nothing’s more than matter.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p73",
+      "text": "There’s rosemary, that’s for remembrance; pray love, remember. And\nthere is pansies, that’s for thoughts.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p74",
+      "text": "A document in madness, thoughts and remembrance fitted.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p75",
+      "text": "There’s fennel for you, and columbines. There’s rue for you; and here’s\nsome for me. We may call it herb of grace o’ Sundays. O you must wear\nyour rue with a difference. There’s a daisy. I would give you some\nviolets, but they wither’d all when my father died. They say he made a\ngood end.\n[Sings.]\nFor bonny sweet Robin is all my joy.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p76",
+      "text": "Thought and affliction, passion, hell itself\nShe turns to favour and to prettiness.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p77",
+      "text": "[Sings.]\nAnd will he not come again?\nAnd will he not come again?\nNo, no, he is dead,\nGo to thy death-bed,\nHe never will come again.",
+      "speaker": "Ophelia",
+      "kind": "speech"
+    },
+    {
+      "id": "p78",
+      "text": "His beard was as white as snow,\nAll flaxen was his poll.\nHe is gone, he is gone,\nAnd we cast away moan.\nGod ha’ mercy on his soul.",
+      "kind": "speech",
+      "speaker": "Ophelia"
+    },
+    {
+      "id": "p79",
+      "text": "And of all Christian souls, I pray God. God b’ wi’ ye.",
+      "kind": "speech",
+      "speaker": "Ophelia"
+    },
+    {
+      "id": "p80",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p81",
+      "text": "Do you see this, O God?",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p82",
+      "text": "Laertes, I must commune with your grief,\nOr you deny me right. Go but apart,\nMake choice of whom your wisest friends you will,\nAnd they shall hear and judge ’twixt you and me.\nIf by direct or by collateral hand\nThey find us touch’d, we will our kingdom give,\nOur crown, our life, and all that we call ours\nTo you in satisfaction; but if not,\nBe you content to lend your patience to us,\nAnd we shall jointly labour with your soul\nTo give it due content.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p83",
+      "text": "Let this be so;\nHis means of death, his obscure burial,—\nNo trophy, sword, nor hatchment o’er his bones,\nNo noble rite, nor formal ostentation,—\nCry to be heard, as ’twere from heaven to earth,\nThat I must call’t in question.",
+      "speaker": "Laertes",
+      "kind": "speech"
+    },
+    {
+      "id": "p84",
+      "text": "So you shall.\nAnd where th’offence is let the great axe fall.\nI pray you go with me.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p85",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

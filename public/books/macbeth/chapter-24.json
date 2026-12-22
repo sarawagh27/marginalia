@@ -1,0 +1,76 @@
+{
+  "title": "Act V · Scene IV. Country Near Dunsinane: A Wood In View",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter, with drum and colours Malcolm, old Siward and his Son, Macduff, Menteith, Caithness, Angus, Lennox, Ross and Soldiers, marching.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Cousins, I hope the days are near at hand\nThat chambers will be safe.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "We doubt it nothing.",
+      "speaker": "Menteith",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "What wood is this before us?",
+      "speaker": "Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "The wood of Birnam.",
+      "speaker": "Menteith",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Let every soldier hew him down a bough,\nAnd bear’t before him. Thereby shall we shadow\nThe numbers of our host, and make discovery\nErr in report of us.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "It shall be done.",
+      "speaker": "Soldiers",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "We learn no other but the confident tyrant\nKeeps still in Dunsinane, and will endure\nOur setting down before’t.",
+      "speaker": "Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "’Tis his main hope;\nFor where there is advantage to be given,\nBoth more and less have given him the revolt,\nAnd none serve with him but constrained things,\nWhose hearts are absent too.",
+      "speaker": "Malcolm",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Let our just censures\nAttend the true event, and put we on\nIndustrious soldiership.",
+      "speaker": "Macduff",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "The time approaches,\nThat will with due decision make us know\nWhat we shall say we have, and what we owe.\nThoughts speculative their unsure hopes relate,\nBut certain issue strokes must arbitrate;\nTowards which advance the war.",
+      "speaker": "Siward",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Exeunt, marching.",
+      "kind": "stage"
+    }
+  ]
+}

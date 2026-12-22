@@ -1,0 +1,147 @@
+{
+  "title": "Act II · Scene I. Inverness. Court Within The Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Banquo and Fleance with a torch before him.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "How goes the night, boy?",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "The moon is down; I have not heard the clock.",
+      "speaker": "Fleance",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "And she goes down at twelve.",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "I take’t, ’tis later, sir.",
+      "speaker": "Fleance",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Hold, take my sword.—There’s husbandry in heaven;\nTheir candles are all out. Take thee that too.\nA heavy summons lies like lead upon me,\nAnd yet I would not sleep. Merciful powers,\nRestrain in me the cursed thoughts that nature\nGives way to in repose!",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Enter Macbeth and a Servant with a torch.",
+      "kind": "stage"
+    },
+    {
+      "id": "p8",
+      "text": "Give me my sword.—Who’s there?",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "A friend.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "What, sir, not yet at rest? The King’s abed:\nHe hath been in unusual pleasure and\nSent forth great largess to your offices.\nThis diamond he greets your wife withal,\nBy the name of most kind hostess, and shut up\nIn measureless content.",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Being unprepar’d,\nOur will became the servant to defect,\nWhich else should free have wrought.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "All’s well.\nI dreamt last night of the three Weird Sisters:\nTo you they have show’d some truth.",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "I think not of them:\nYet, when we can entreat an hour to serve,\nWe would spend it in some words upon that business,\nIf you would grant the time.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "At your kind’st leisure.",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "If you shall cleave to my consent, when ’tis,\nIt shall make honour for you.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "So I lose none\nIn seeking to augment it, but still keep\nMy bosom franchis’d, and allegiance clear,\nI shall be counsell’d.",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Good repose the while!",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Thanks, sir: the like to you.",
+      "speaker": "Banquo",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "Exeunt Banquo and Fleance.",
+      "kind": "stage"
+    },
+    {
+      "id": "p20",
+      "text": "Go bid thy mistress, when my drink is ready,\nShe strike upon the bell. Get thee to bed.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Exit Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p22",
+      "text": "Is this a dagger which I see before me,\nThe handle toward my hand? Come, let me clutch thee:—\nI have thee not, and yet I see thee still.\nArt thou not, fatal vision, sensible\nTo feeling as to sight? or art thou but\nA dagger of the mind, a false creation,\nProceeding from the heat-oppressed brain?\nI see thee yet, in form as palpable\nAs this which now I draw.\nThou marshall’st me the way that I was going;\nAnd such an instrument I was to use.\nMine eyes are made the fools o’ the other senses,\nOr else worth all the rest: I see thee still;\nAnd on thy blade and dudgeon, gouts of blood,\nWhich was not so before.—There’s no such thing.\nIt is the bloody business which informs\nThus to mine eyes.—Now o’er the one half-world\nNature seems dead, and wicked dreams abuse\nThe curtain’d sleep. Witchcraft celebrates\nPale Hecate’s off’rings; and wither’d murder,\nAlarum’d by his sentinel, the wolf,\nWhose howl’s his watch, thus with his stealthy pace,\nWith Tarquin’s ravishing strides, towards his design\nMoves like a ghost.—Thou sure and firm-set earth,\nHear not my steps, which way they walk, for fear\nThy very stones prate of my whereabout,\nAnd take the present horror from the time,\nWhich now suits with it.—Whiles I threat, he lives.\nWords to the heat of deeds too cold breath gives.",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "A bell rings.",
+      "kind": "stage"
+    },
+    {
+      "id": "p24",
+      "text": "I go, and it is done. The bell invites me.\nHear it not, Duncan, for it is a knell\nThat summons thee to heaven or to hell.",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Exit.",
+      "kind": "stage"
+    }
+  ]
+}

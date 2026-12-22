@@ -1,0 +1,49 @@
+{
+  "title": "Act III · Scene V. The Heath",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Thunder. Enter the three Witches meeting Hecate.",
+      "kind": "speech"
+    },
+    {
+      "id": "p2",
+      "text": "Why, how now, Hecate? you look angerly.",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Have I not reason, beldams as you are,\nSaucy and overbold? How did you dare\nTo trade and traffic with Macbeth\nIn riddles and affairs of death;\nAnd I, the mistress of your charms,\nThe close contriver of all harms,\nWas never call’d to bear my part,\nOr show the glory of our art?\nAnd, which is worse, all you have done\nHath been but for a wayward son,\nSpiteful and wrathful; who, as others do,\nLoves for his own ends, not for you.\nBut make amends now: get you gone,\nAnd at the pit of Acheron\nMeet me i’ th’ morning: thither he\nWill come to know his destiny.\nYour vessels and your spells provide,\nYour charms, and everything beside.\nI am for th’ air; this night I’ll spend\nUnto a dismal and a fatal end.\nGreat business must be wrought ere noon.\nUpon the corner of the moon\nThere hangs a vap’rous drop profound;\nI’ll catch it ere it come to ground:\nAnd that, distill’d by magic sleights,\nShall raise such artificial sprites,\nAs, by the strength of their illusion,\nShall draw him on to his confusion.\nHe shall spurn fate, scorn death, and bear\nHis hopes ’bove wisdom, grace, and fear.\nAnd you all know, security\nIs mortals’ chiefest enemy.",
+      "speaker": "Hecate",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Music and song within, “Come away, come away” &c.",
+      "kind": "stage"
+    },
+    {
+      "id": "p5",
+      "text": "Hark! I am call’d; my little spirit, see,\nSits in a foggy cloud and stays for me.",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p7",
+      "text": "Come, let’s make haste; she’ll soon be back again.",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

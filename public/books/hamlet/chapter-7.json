@@ -1,0 +1,1111 @@
+{
+  "title": "Act II · Scene II. A room in the Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter King, Queen, Rosencrantz, Guildenstern and Attendants.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Welcome, dear Rosencrantz and Guildenstern.\nMoreover that we much did long to see you,\nThe need we have to use you did provoke\nOur hasty sending. Something have you heard\nOf Hamlet’s transformation; so I call it,\nSince nor th’exterior nor the inward man\nResembles that it was. What it should be,\nMore than his father’s death, that thus hath put him\nSo much from th’understanding of himself,\nI cannot dream of. I entreat you both\nThat, being of so young days brought up with him,\nAnd since so neighbour’d to his youth and humour,\nThat you vouchsafe your rest here in our court\nSome little time, so by your companies\nTo draw him on to pleasures and to gather,\nSo much as from occasion you may glean,\nWhether aught to us unknown afflicts him thus\nThat, open’d, lies within our remedy.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Good gentlemen, he hath much talk’d of you,\nAnd sure I am, two men there are not living\nTo whom he more adheres. If it will please you\nTo show us so much gentry and good will\nAs to expend your time with us awhile,\nFor the supply and profit of our hope,\nYour visitation shall receive such thanks\nAs fits a king’s remembrance.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Both your majesties\nMight, by the sovereign power you have of us,\nPut your dread pleasures more into command\nThan to entreaty.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "We both obey,\nAnd here give up ourselves, in the full bent,\nTo lay our service freely at your feet\nTo be commanded.",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Thanks, Rosencrantz and gentle Guildenstern.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Thanks, Guildenstern and gentle Rosencrantz.\nAnd I beseech you instantly to visit\nMy too much changed son. Go, some of you,\nAnd bring these gentlemen where Hamlet is.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Heavens make our presence and our practices\nPleasant and helpful to him.",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Ay, amen.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Exeunt Rosencrantz, Guildenstern and some Attendants.",
+      "kind": "stage"
+    },
+    {
+      "id": "p11",
+      "text": "Enter Polonius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p12",
+      "text": "Th’ambassadors from Norway, my good lord,\nAre joyfully return’d.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Thou still hast been the father of good news.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Have I, my lord? Assure you, my good liege,\nI hold my duty, as I hold my soul,\nBoth to my God and to my gracious King:\nAnd I do think,—or else this brain of mine\nHunts not the trail of policy so sure\nAs it hath us’d to do—that I have found\nThe very cause of Hamlet’s lunacy.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "O speak of that, that do I long to hear.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "Give first admittance to th’ambassadors;\nMy news shall be the fruit to that great feast.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Thyself do grace to them, and bring them in.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Exit Polonius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p19",
+      "text": "He tells me, my sweet queen, that he hath found\nThe head and source of all your son’s distemper.",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p20",
+      "text": "I doubt it is no other but the main,\nHis father’s death and our o’erhasty marriage.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Well, we shall sift him.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Enter Polonius with Voltemand and Cornelius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p23",
+      "text": "Welcome, my good friends!\nSay, Voltemand, what from our brother Norway?",
+      "kind": "speech",
+      "speaker": "King"
+    },
+    {
+      "id": "p24",
+      "text": "Most fair return of greetings and desires.\nUpon our first, he sent out to suppress\nHis nephew’s levies, which to him appear’d\nTo be a preparation ’gainst the Polack;\nBut better look’d into, he truly found\nIt was against your Highness; whereat griev’d,\nThat so his sickness, age, and impotence\nWas falsely borne in hand, sends out arrests\nOn Fortinbras; which he, in brief, obeys,\nReceives rebuke from Norway; and in fine,\nMakes vow before his uncle never more\nTo give th’assay of arms against your Majesty.\nWhereon old Norway, overcome with joy,\nGives him three thousand crowns in annual fee,\nAnd his commission to employ those soldiers\nSo levied as before, against the Polack:\nWith an entreaty, herein further shown,\n[Gives a paper.]\nThat it might please you to give quiet pass\nThrough your dominions for this enterprise,\nOn such regards of safety and allowance\nAs therein are set down.",
+      "speaker": "Voltemand",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "It likes us well;\nAnd at our more consider’d time we’ll read,\nAnswer, and think upon this business.\nMeantime we thank you for your well-took labour.\nGo to your rest, at night we’ll feast together:.\nMost welcome home.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Exeunt Voltemand and Cornelius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p27",
+      "text": "This business is well ended.\nMy liege and madam, to expostulate\nWhat majesty should be, what duty is,\nWhy day is day, night night, and time is time\nWere nothing but to waste night, day and time.\nTherefore, since brevity is the soul of wit,\nAnd tediousness the limbs and outward flourishes,\nI will be brief. Your noble son is mad.\nMad call I it; for to define true madness,\nWhat is’t but to be nothing else but mad?\nBut let that go.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "More matter, with less art.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p29",
+      "text": "Madam, I swear I use no art at all.\nThat he is mad, ’tis true: ’tis true ’tis pity;\nAnd pity ’tis ’tis true. A foolish figure,\nBut farewell it, for I will use no art.\nMad let us grant him then. And now remains\nThat we find out the cause of this effect,\nOr rather say, the cause of this defect,\nFor this effect defective comes by cause.\nThus it remains, and the remainder thus. Perpend,\nI have a daughter—have whilst she is mine—\nWho in her duty and obedience, mark,\nHath given me this. Now gather, and surmise.\n[Reads.]\nTo the celestial, and my soul’s idol, the most beautified Ophelia—\nThat’s an ill phrase, a vile phrase; ‘beautified’ is a vile\nphrase: but you shall hear.\n[Reads.]\nthese; in her excellent white bosom, these, &c.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "Came this from Hamlet to her?",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "Good madam, stay awhile; I will be faithful.\n[Reads.]\n_Doubt thou the stars are fire,\nDoubt that the sun doth move,\nDoubt truth to be a liar,\nBut never doubt I love.\nO dear Ophelia, I am ill at these numbers. I have not art to reckon my\ngroans. But that I love thee best, O most best, believe it. Adieu.\nThine evermore, most dear lady, whilst this machine is to him,\nHAMLET._\nThis in obedience hath my daughter show’d me;\nAnd more above, hath his solicitings,\nAs they fell out by time, by means, and place,\nAll given to mine ear.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "But how hath she receiv’d his love?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p33",
+      "text": "What do you think of me?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "As of a man faithful and honourable.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "I would fain prove so. But what might you think,\nWhen I had seen this hot love on the wing,\nAs I perceiv’d it, I must tell you that,\nBefore my daughter told me, what might you,\nOr my dear Majesty your queen here, think,\nIf I had play’d the desk or table-book,\nOr given my heart a winking, mute and dumb,\nOr look’d upon this love with idle sight,\nWhat might you think? No, I went round to work,\nAnd my young mistress thus I did bespeak:\n‘Lord Hamlet is a prince, out of thy star.\nThis must not be.’ And then I precepts gave her,\nThat she should lock herself from his resort,\nAdmit no messengers, receive no tokens.\nWhich done, she took the fruits of my advice,\nAnd he, repulsed,—a short tale to make—\nFell into a sadness, then into a fast,\nThence to a watch, thence into a weakness,\nThence to a lightness, and, by this declension,\nInto the madness wherein now he raves,\nAnd all we wail for.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p36",
+      "text": "Do you think ’tis this?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "It may be, very likely.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "Hath there been such a time, I’d fain know that,\nThat I have positively said ‘’Tis so,’\nWhen it prov’d otherwise?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "Not that I know.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p40",
+      "text": "Take this from this, if this be otherwise.\n[Points to his head and shoulder.]\nIf circumstances lead me, I will find\nWhere truth is hid, though it were hid indeed\nWithin the centre.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "How may we try it further?",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p42",
+      "text": "You know sometimes he walks four hours together\nHere in the lobby.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p43",
+      "text": "So he does indeed.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p44",
+      "text": "At such a time I’ll loose my daughter to him.\nBe you and I behind an arras then,\nMark the encounter. If he love her not,\nAnd be not from his reason fall’n thereon,\nLet me be no assistant for a state,\nBut keep a farm and carters.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "We will try it.",
+      "speaker": "King",
+      "kind": "speech"
+    },
+    {
+      "id": "p46",
+      "text": "Enter Hamlet, reading.",
+      "kind": "stage"
+    },
+    {
+      "id": "p47",
+      "text": "But look where sadly the poor wretch comes reading.",
+      "speaker": "Queen",
+      "kind": "speech"
+    },
+    {
+      "id": "p48",
+      "text": "Away, I do beseech you, both away\nI’ll board him presently. O, give me leave.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p49",
+      "text": "Exeunt King, Queen and Attendants.",
+      "kind": "stage"
+    },
+    {
+      "id": "p50",
+      "text": "How does my good Lord Hamlet?",
+      "kind": "speech",
+      "speaker": "Polonius"
+    },
+    {
+      "id": "p51",
+      "text": "Well, God-a-mercy.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p52",
+      "text": "Do you know me, my lord?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p53",
+      "text": "Excellent well. You are a fishmonger.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p54",
+      "text": "Not I, my lord.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p55",
+      "text": "Then I would you were so honest a man.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p56",
+      "text": "Honest, my lord?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p57",
+      "text": "Ay sir, to be honest, as this world goes, is to be one man picked out\nof ten thousand.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p58",
+      "text": "That’s very true, my lord.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p59",
+      "text": "For if the sun breed maggots in a dead dog, being a good kissing\ncarrion,—\nHave you a daughter?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p60",
+      "text": "I have, my lord.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p61",
+      "text": "Let her not walk i’ th’ sun. Conception is a blessing, but not as your\ndaughter may conceive. Friend, look to’t.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p62",
+      "text": "How say you by that? [Aside.] Still harping on my daughter. Yet he\nknew me not at first; he said I was a fishmonger. He is far gone, far\ngone. And truly in my youth I suffered much extremity for love; very\nnear this. I’ll speak to him again.—What do you read, my lord?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p63",
+      "text": "Words, words, words.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p64",
+      "text": "What is the matter, my lord?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p65",
+      "text": "Between who?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p66",
+      "text": "I mean the matter that you read, my lord.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p67",
+      "text": "Slanders, sir. For the satirical slave says here that old men have grey\nbeards; that their faces are wrinkled; their eyes purging thick amber\nand plum-tree gum; and that they have a plentiful lack of wit, together\nwith most weak hams. All which, sir, though I most powerfully and\npotently believe, yet I hold it not honesty to have it thus set down.\nFor you yourself, sir, should be old as I am, if like a crab you could\ngo backward.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p68",
+      "text": "[Aside.] Though this be madness, yet there is method in’t.—\nWill you walk out of the air, my lord?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p69",
+      "text": "Into my grave?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p70",
+      "text": "Indeed, that is out o’ the air. [Aside.] How pregnant sometimes his\nreplies are! A happiness that often madness hits on, which reason and\nsanity could not so prosperously be delivered of. I will leave him and\nsuddenly contrive the means of meeting between him and my daughter.\nMy honourable lord, I will most humbly take my leave of you.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p71",
+      "text": "You cannot, sir, take from me anything that I will more willingly part\nwithal, except my life, except my life, except my life.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p72",
+      "text": "Fare you well, my lord.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p73",
+      "text": "These tedious old fools.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p74",
+      "text": "Enter Rosencrantz and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p75",
+      "text": "You go to seek the Lord Hamlet; there he is.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p76",
+      "text": "[To Polonius.] God save you, sir.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p77",
+      "text": "Exit Polonius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p78",
+      "text": "My honoured lord!",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p79",
+      "text": "My most dear lord!",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p80",
+      "text": "My excellent good friends! How dost thou, Guildenstern? Ah,\nRosencrantz. Good lads, how do ye both?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p81",
+      "text": "As the indifferent children of the earth.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p82",
+      "text": "Happy in that we are not over-happy;\nOn Fortune’s cap we are not the very button.",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p83",
+      "text": "Nor the soles of her shoe?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p84",
+      "text": "Neither, my lord.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p85",
+      "text": "Then you live about her waist, or in the middle of her favours?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p86",
+      "text": "Faith, her privates we.",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p87",
+      "text": "In the secret parts of Fortune? O, most true; she is a strumpet. What’s\nthe news?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p88",
+      "text": "None, my lord, but that the world’s grown honest.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p89",
+      "text": "Then is doomsday near. But your news is not true. Let me question more\nin particular. What have you, my good friends, deserved at the hands of\nFortune, that she sends you to prison hither?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p90",
+      "text": "Prison, my lord?",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p91",
+      "text": "Denmark’s a prison.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p92",
+      "text": "Then is the world one.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p93",
+      "text": "A goodly one; in which there are many confines, wards, and dungeons,\nDenmark being one o’ th’ worst.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p94",
+      "text": "We think not so, my lord.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p95",
+      "text": "Why, then ’tis none to you; for there is nothing either good or bad but\nthinking makes it so. To me it is a prison.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p96",
+      "text": "Why, then your ambition makes it one; ’tis too narrow for your mind.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p97",
+      "text": "O God, I could be bounded in a nutshell, and count myself a king of\ninfinite space, were it not that I have bad dreams.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p98",
+      "text": "Which dreams, indeed, are ambition; for the very substance of the\nambitious is merely the shadow of a dream.",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p99",
+      "text": "A dream itself is but a shadow.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p100",
+      "text": "Truly, and I hold ambition of so airy and light a quality that it is\nbut a shadow’s shadow.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p101",
+      "text": "Then are our beggars bodies, and our monarchs and outstretch’d heroes\nthe beggars’ shadows. Shall we to th’ court? For, by my fay, I cannot\nreason.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p102",
+      "text": "ROSENCRANTZ and GUILDENSTERN.\nWe’ll wait upon you.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p103",
+      "text": "No such matter. I will not sort you with the rest of my servants; for,\nto speak to you like an honest man, I am most dreadfully attended. But,\nin the beaten way of friendship, what make you at Elsinore?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p104",
+      "text": "To visit you, my lord, no other occasion.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p105",
+      "text": "Beggar that I am, I am even poor in thanks; but I thank you. And sure,\ndear friends, my thanks are too dear a halfpenny. Were you not sent\nfor? Is it your own inclining? Is it a free visitation? Come, deal\njustly with me. Come, come; nay, speak.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p106",
+      "text": "What should we say, my lord?",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p107",
+      "text": "Why, anything. But to the purpose. You were sent for; and there is a\nkind of confession in your looks, which your modesties have not craft\nenough to colour. I know the good King and Queen have sent for you.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p108",
+      "text": "To what end, my lord?",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p109",
+      "text": "That you must teach me. But let me conjure you, by the rights of our\nfellowship, by the consonancy of our youth, by the obligation of our\never-preserved love, and by what more dear a better proposer could\ncharge you withal, be even and direct with me, whether you were sent\nfor or no.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p110",
+      "text": "[To Guildenstern.] What say you?",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p111",
+      "text": "[Aside.] Nay, then I have an eye of you. If you love me, hold not\noff.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p112",
+      "text": "My lord, we were sent for.",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p113",
+      "text": "I will tell you why; so shall my anticipation prevent your discovery,\nand your secrecy to the King and Queen moult no feather. I have of\nlate, but wherefore I know not, lost all my mirth, forgone all custom\nof exercises; and indeed, it goes so heavily with my disposition that\nthis goodly frame the earth, seems to me a sterile promontory; this\nmost excellent canopy the air, look you, this brave o’erhanging\nfirmament, this majestical roof fretted with golden fire, why, it\nappears no other thing to me than a foul and pestilent congregation of\nvapours. What a piece of work is man, how noble in reason, how infinite\nin faculties, in form and moving, how express and admirable; in action\nhow like an angel, in apprehension, how like a god: the beauty of the\nworld, the paragon of animals. And yet, to me, what is this\nquintessence of dust? Man delights not me; no, nor woman neither,\nthough by your smiling you seem to say so.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p114",
+      "text": "My lord, there was no such stuff in my thoughts.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p115",
+      "text": "Why did you laugh then, when I said ‘Man delights not me’?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p116",
+      "text": "To think, my lord, if you delight not in man, what Lenten entertainment\nthe players shall receive from you. We coted them on the way, and\nhither are they coming to offer you service.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p117",
+      "text": "He that plays the king shall be welcome,—his Majesty shall have tribute\nof me; the adventurous knight shall use his foil and target; the lover\nshall not sigh gratis, the humorous man shall end his part in peace;\nthe clown shall make those laugh whose lungs are tickle o’ th’ sere;\nand the lady shall say her mind freely, or the blank verse shall halt\nfor’t. What players are they?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p118",
+      "text": "Even those you were wont to take such delight in—the tragedians of the\ncity.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p119",
+      "text": "How chances it they travel? Their residence, both in reputation and\nprofit, was better both ways.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p120",
+      "text": "I think their inhibition comes by the means of the late innovation.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p121",
+      "text": "Do they hold the same estimation they did when I was in the city? Are\nthey so followed?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p122",
+      "text": "No, indeed, they are not.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p123",
+      "text": "How comes it? Do they grow rusty?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p124",
+      "text": "Nay, their endeavour keeps in the wonted pace; but there is, sir, an\naerie of children, little eyases, that cry out on the top of question,\nand are most tyrannically clapped for’t. These are now the fashion, and\nso berattle the common stages—so they call them—that many wearing\nrapiers are afraid of goose-quills and dare scarce come thither.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p125",
+      "text": "What, are they children? Who maintains ’em? How are they escoted? Will\nthey pursue the quality no longer than they can sing? Will they not say\nafterwards, if they should grow themselves to common players—as it is\nmost like, if their means are no better—their writers do them wrong to\nmake them exclaim against their own succession?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p126",
+      "text": "Faith, there has been much to do on both sides; and the nation holds it\nno sin to tarre them to controversy. There was for a while, no money\nbid for argument unless the poet and the player went to cuffs in the\nquestion.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p127",
+      "text": "Is’t possible?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p128",
+      "text": "O, there has been much throwing about of brains.",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p129",
+      "text": "Do the boys carry it away?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p130",
+      "text": "Ay, that they do, my lord. Hercules and his load too.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p131",
+      "text": "It is not very strange; for my uncle is King of Denmark, and those that\nwould make mouths at him while my father lived, give twenty, forty,\nfifty, a hundred ducats apiece for his picture in little. ’Sblood,\nthere is something in this more than natural, if philosophy could find\nit out.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p132",
+      "text": "Flourish of trumpets within.",
+      "kind": "stage"
+    },
+    {
+      "id": "p133",
+      "text": "There are the players.",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p134",
+      "text": "Gentlemen, you are welcome to Elsinore. Your hands, come. The\nappurtenance of welcome is fashion and ceremony. Let me comply with you\nin this garb, lest my extent to the players, which I tell you must show\nfairly outward, should more appear like entertainment than yours. You\nare welcome. But my uncle-father and aunt-mother are deceived.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p135",
+      "text": "In what, my dear lord?",
+      "speaker": "Guildenstern",
+      "kind": "speech"
+    },
+    {
+      "id": "p136",
+      "text": "I am but mad north-north-west. When the wind is southerly, I know a\nhawk from a handsaw.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p137",
+      "text": "Enter Polonius.",
+      "kind": "stage"
+    },
+    {
+      "id": "p138",
+      "text": "Well be with you, gentlemen.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p139",
+      "text": "Hark you, Guildenstern, and you too, at each ear a hearer. That great\nbaby you see there is not yet out of his swaddling clouts.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p140",
+      "text": "Happily he’s the second time come to them; for they say an old man is\ntwice a child.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p141",
+      "text": "I will prophesy he comes to tell me of the players. Mark it.—You say\nright, sir: for a Monday morning ’twas so indeed.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p142",
+      "text": "My lord, I have news to tell you.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p143",
+      "text": "My lord, I have news to tell you. When Roscius was an actor in Rome—",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p144",
+      "text": "The actors are come hither, my lord.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p145",
+      "text": "Buzz, buzz.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p146",
+      "text": "Upon my honour.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p147",
+      "text": "Then came each actor on his ass—",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p148",
+      "text": "The best actors in the world, either for tragedy, comedy, history,\npastoral, pastoral-comical, historical-pastoral, tragical-historical,\ntragical-comical-historical-pastoral, scene individable, or poem\nunlimited. Seneca cannot be too heavy, nor Plautus too light, for the\nlaw of writ and the liberty. These are the only men.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p149",
+      "text": "O Jephthah, judge of Israel, what a treasure hadst thou!",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p150",
+      "text": "What treasure had he, my lord?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p151",
+      "text": "Why—\n’One fair daughter, and no more,\nThe which he loved passing well.’",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p152",
+      "text": "[Aside.] Still on my daughter.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p153",
+      "text": "Am I not i’ th’ right, old Jephthah?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p154",
+      "text": "If you call me Jephthah, my lord, I have a daughter that I love passing\nwell.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p155",
+      "text": "Nay, that follows not.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p156",
+      "text": "What follows then, my lord?",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p157",
+      "text": "Why,\nAs by lot, God wot,\nand then, you know,\nIt came to pass, as most like it was.\nThe first row of the pious chanson will show you more. For look where\nmy abridgement comes.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p158",
+      "text": "Enter four or five Players.",
+      "kind": "stage"
+    },
+    {
+      "id": "p159",
+      "text": "You are welcome, masters, welcome all. I am glad to see thee well.\nWelcome, good friends. O, my old friend! Thy face is valanc’d since I\nsaw thee last. Com’st thou to beard me in Denmark? What, my young lady\nand mistress! By’r lady, your ladyship is nearer to heaven than when I\nsaw you last, by the altitude of a chopine. Pray God your voice, like a\npiece of uncurrent gold, be not cracked within the ring. Masters, you\nare all welcome. We’ll e’en to’t like French falconers, fly at anything\nwe see. We’ll have a speech straight. Come, give us a taste of your\nquality. Come, a passionate speech.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p160",
+      "text": "What speech, my lord?",
+      "speaker": "First Player",
+      "kind": "speech"
+    },
+    {
+      "id": "p161",
+      "text": "I heard thee speak me a speech once, but it was never acted, or if it\nwas, not above once, for the play, I remember, pleased not the million,\n’twas caviare to the general. But it was—as I received it, and others,\nwhose judgements in such matters cried in the top of mine—an excellent\nplay, well digested in the scenes, set down with as much modesty as\ncunning. I remember one said there were no sallets in the lines to make\nthe matter savoury, nor no matter in the phrase that might indite the\nauthor of affectation, but called it an honest method, as wholesome as\nsweet, and by very much more handsome than fine. One speech in it, I\nchiefly loved. ’Twas Aeneas’ tale to Dido, and thereabout of it\nespecially where he speaks of Priam’s slaughter. If it live in your\nmemory, begin at this line, let me see, let me see:\nThe rugged Pyrrhus, like th’ Hyrcanian beast,—\nIt is not so: it begins with Pyrrhus—\n_The rugged Pyrrhus, he whose sable arms,\nBlack as his purpose, did the night resemble\nWhen he lay couched in the ominous horse,\nHath now this dread and black complexion smear’d\nWith heraldry more dismal. Head to foot\nNow is he total gules, horridly trick’d\nWith blood of fathers, mothers, daughters, sons,\nBak’d and impasted with the parching streets,\nThat lend a tyrannous and a damned light\nTo their vile murders. Roasted in wrath and fire,\nAnd thus o’ersized with coagulate gore,\nWith eyes like carbuncles, the hellish Pyrrhus\nOld grandsire Priam seeks._\nSo, proceed you.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p162",
+      "text": "’Fore God, my lord, well spoken, with good accent and good discretion.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p163",
+      "text": "_Anon he finds him,\nStriking too short at Greeks. His antique sword,\nRebellious to his arm, lies where it falls,\nRepugnant to command. Unequal match’d,\nPyrrhus at Priam drives, in rage strikes wide;\nBut with the whiff and wind of his fell sword\nTh’unnerved father falls. Then senseless Ilium,\nSeeming to feel this blow, with flaming top\nStoops to his base, and with a hideous crash\nTakes prisoner Pyrrhus’ ear. For lo, his sword,\nWhich was declining on the milky head\nOf reverend Priam, seem’d i’ th’air to stick.\nSo, as a painted tyrant, Pyrrhus stood,\nAnd like a neutral to his will and matter,\nDid nothing.\nBut as we often see against some storm,\nA silence in the heavens, the rack stand still,\nThe bold winds speechless, and the orb below\nAs hush as death, anon the dreadful thunder\nDoth rend the region; so after Pyrrhus’ pause,\nAroused vengeance sets him new a-work,\nAnd never did the Cyclops’ hammers fall\nOn Mars’s armour, forg’d for proof eterne,\nWith less remorse than Pyrrhus’ bleeding sword\nNow falls on Priam.\nOut, out, thou strumpet Fortune! All you gods,\nIn general synod, take away her power;\nBreak all the spokes and fellies from her wheel,\nAnd bowl the round nave down the hill of heaven,\nAs low as to the fiends._",
+      "speaker": "First Player",
+      "kind": "speech"
+    },
+    {
+      "id": "p164",
+      "text": "This is too long.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p165",
+      "text": "It shall to the barber’s, with your beard.—Prithee say on.\nHe’s for a jig or a tale of bawdry, or he sleeps.\nSay on; come to Hecuba.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p166",
+      "text": "But who, O who, had seen the mobled queen,—",
+      "speaker": "First Player",
+      "kind": "speech"
+    },
+    {
+      "id": "p167",
+      "text": "‘The mobled queen’?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p168",
+      "text": "That’s good! ‘Mobled queen’ is good.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p169",
+      "text": "_Run barefoot up and down, threat’ning the flames\nWith bisson rheum. A clout upon that head\nWhere late the diadem stood, and for a robe,\nAbout her lank and all o’erteemed loins,\nA blanket, in th’alarm of fear caught up—\nWho this had seen, with tongue in venom steep’d,\n’Gainst Fortune’s state would treason have pronounc’d.\nBut if the gods themselves did see her then,\nWhen she saw Pyrrhus make malicious sport\nIn mincing with his sword her husband’s limbs,\nThe instant burst of clamour that she made,—\nUnless things mortal move them not at all,—\nWould have made milch the burning eyes of heaven,\nAnd passion in the gods._",
+      "speaker": "First Player",
+      "kind": "speech"
+    },
+    {
+      "id": "p170",
+      "text": "Look, where he has not turn’d his colour, and has tears in’s eyes. Pray\nyou, no more.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p171",
+      "text": "’Tis well. I’ll have thee speak out the rest of this soon.—Good my\nlord, will you see the players well bestowed? Do you hear, let them be\nwell used; for they are the abstracts and brief chronicles of the time.\nAfter your death you were better have a bad epitaph than their ill\nreport while you live.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p172",
+      "text": "My lord, I will use them according to their desert.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p173",
+      "text": "God’s bodikin, man, much better. Use every man after his desert, and who\nshould ’scape whipping? Use them after your own honour and dignity. The\nless they deserve, the more merit is in your bounty. Take them in.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p174",
+      "text": "Come, sirs.",
+      "speaker": "Polonius",
+      "kind": "speech"
+    },
+    {
+      "id": "p175",
+      "text": "Follow him, friends. We’ll hear a play tomorrow.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p176",
+      "text": "Exeunt Polonius with all the Players but the First.",
+      "kind": "stage"
+    },
+    {
+      "id": "p177",
+      "text": "Dost thou hear me, old friend? Can you play The Murder of Gonzago?",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p178",
+      "text": "Ay, my lord.",
+      "speaker": "First Player",
+      "kind": "speech"
+    },
+    {
+      "id": "p179",
+      "text": "We’ll ha’t tomorrow night. You could for a need study a speech of some\ndozen or sixteen lines, which I would set down and insert in’t, could\nyou not?",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p180",
+      "text": "Ay, my lord.",
+      "speaker": "First Player",
+      "kind": "speech"
+    },
+    {
+      "id": "p181",
+      "text": "Very well. Follow that lord, and look you mock him not.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p182",
+      "text": "Exit First Player.",
+      "kind": "stage"
+    },
+    {
+      "id": "p183",
+      "text": "[To Rosencrantz and Guildenstern] My good friends, I’ll leave you\ntill night. You are welcome to Elsinore.",
+      "kind": "speech",
+      "speaker": "Hamlet"
+    },
+    {
+      "id": "p184",
+      "text": "Good my lord.",
+      "speaker": "Rosencrantz",
+      "kind": "speech"
+    },
+    {
+      "id": "p185",
+      "text": "Exeunt Rosencrantz and Guildenstern.",
+      "kind": "stage"
+    },
+    {
+      "id": "p186",
+      "text": "Ay, so, God b’ wi’ ye. Now I am alone.\nO what a rogue and peasant slave am I!\nIs it not monstrous that this player here,\nBut in a fiction, in a dream of passion,\nCould force his soul so to his own conceit\nThat from her working all his visage wan’d;\nTears in his eyes, distraction in’s aspect,\nA broken voice, and his whole function suiting\nWith forms to his conceit? And all for nothing!\nFor Hecuba?\nWhat’s Hecuba to him, or he to Hecuba,\nThat he should weep for her? What would he do,\nHad he the motive and the cue for passion\nThat I have? He would drown the stage with tears\nAnd cleave the general ear with horrid speech;\nMake mad the guilty, and appal the free,\nConfound the ignorant, and amaze indeed,\nThe very faculties of eyes and ears. Yet I,\nA dull and muddy-mettled rascal, peak\nLike John-a-dreams, unpregnant of my cause,\nAnd can say nothing. No, not for a king\nUpon whose property and most dear life\nA damn’d defeat was made. Am I a coward?\nWho calls me villain, breaks my pate across?\nPlucks off my beard and blows it in my face?\nTweaks me by the nose, gives me the lie i’ th’ throat\nAs deep as to the lungs? Who does me this?\nHa! ’Swounds, I should take it: for it cannot be\nBut I am pigeon-liver’d, and lack gall\nTo make oppression bitter, or ere this\nI should have fatted all the region kites\nWith this slave’s offal. Bloody, bawdy villain!\nRemorseless, treacherous, lecherous, kindless villain!\nOh vengeance!\nWhy, what an ass am I! This is most brave,\nThat I, the son of a dear father murder’d,\nPrompted to my revenge by heaven and hell,\nMust, like a whore, unpack my heart with words\nAnd fall a-cursing like a very drab,\nA scullion! Fie upon’t! Foh!\nAbout, my brain! I have heard\nThat guilty creatures sitting at a play,\nHave by the very cunning of the scene,\nBeen struck so to the soul that presently\nThey have proclaim’d their malefactions.\nFor murder, though it have no tongue, will speak\nWith most miraculous organ. I’ll have these players\nPlay something like the murder of my father\nBefore mine uncle. I’ll observe his looks;\nI’ll tent him to the quick. If he but blench,\nI know my course. The spirit that I have seen\nMay be the devil, and the devil hath power\nT’assume a pleasing shape, yea, and perhaps\nOut of my weakness and my melancholy,\nAs he is very potent with such spirits,\nAbuses me to damn me. I’ll have grounds\nMore relative than this. The play’s the thing\nWherein I’ll catch the conscience of the King.",
+      "speaker": "Hamlet",
+      "kind": "speech"
+    },
+    {
+      "id": "p187",
+      "text": "Exit.",
+      "kind": "stage"
+    }
+  ]
+}

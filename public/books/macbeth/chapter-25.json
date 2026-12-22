@@ -1,0 +1,117 @@
+{
+  "title": "Act V · Scene V. Dunsinane. Within The Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter with drum and colours, Macbeth, Seyton and Soldiers.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Hang out our banners on the outward walls;\nThe cry is still, “They come!” Our castle’s strength\nWill laugh a siege to scorn: here let them lie\nTill famine and the ague eat them up.\nWere they not forc’d with those that should be ours,\nWe might have met them dareful, beard to beard,\nAnd beat them backward home.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "A cry of women within.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "What is that noise?",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "It is the cry of women, my good lord.",
+      "speaker": "Seyton",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Exit.",
+      "kind": "stage"
+    },
+    {
+      "id": "p7",
+      "text": "I have almost forgot the taste of fears.\nThe time has been, my senses would have cool’d\nTo hear a night-shriek; and my fell of hair\nWould at a dismal treatise rouse and stir\nAs life were in’t. I have supp’d full with horrors;\nDireness, familiar to my slaughterous thoughts,\nCannot once start me.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Enter Seyton.",
+      "kind": "stage"
+    },
+    {
+      "id": "p9",
+      "text": "Wherefore was that cry?",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "The Queen, my lord, is dead.",
+      "speaker": "Seyton",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "She should have died hereafter.\nThere would have been a time for such a word.\nTomorrow, and tomorrow, and tomorrow,\nCreeps in this petty pace from day to day,\nTo the last syllable of recorded time;\nAnd all our yesterdays have lighted fools\nThe way to dusty death. Out, out, brief candle!\nLife’s but a walking shadow; a poor player,\nThat struts and frets his hour upon the stage,\nAnd then is heard no more: it is a tale\nTold by an idiot, full of sound and fury,\nSignifying nothing.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Enter a Messenger.",
+      "kind": "stage"
+    },
+    {
+      "id": "p13",
+      "text": "Thou com’st to use thy tongue; thy story quickly.",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Gracious my lord,\nI should report that which I say I saw,\nBut know not how to do’t.",
+      "speaker": "Messenger",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "Well, say, sir.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "As I did stand my watch upon the hill,\nI look’d toward Birnam, and anon, methought,\nThe wood began to move.",
+      "speaker": "Messenger",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Liar, and slave!",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "Let me endure your wrath, if’t be not so.\nWithin this three mile may you see it coming;\nI say, a moving grove.",
+      "speaker": "Messenger",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "If thou speak’st false,\nUpon the next tree shalt thou hang alive,\nTill famine cling thee: if thy speech be sooth,\nI care not if thou dost for me as much.—\nI pull in resolution; and begin\nTo doubt th’ equivocation of the fiend,\nThat lies like truth. “Fear not, till Birnam wood\nDo come to Dunsinane;” and now a wood\nComes toward Dunsinane.—Arm, arm, and out!—\nIf this which he avouches does appear,\nThere is nor flying hence nor tarrying here.\nI ’gin to be aweary of the sun,\nAnd wish th’ estate o’ th’ world were now undone.—\nRing the alarum bell!—Blow, wind! come, wrack!\nAt least we’ll die with harness on our back.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

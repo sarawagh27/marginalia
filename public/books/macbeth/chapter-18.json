@@ -1,0 +1,409 @@
+{
+  "title": "Act IV · Scene I. A Dark Cave. In The Middle, A Cauldron Boiling",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Thunder. Enter the three Witches.",
+      "kind": "speech"
+    },
+    {
+      "id": "p2",
+      "text": "Thrice the brinded cat hath mew’d.",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Thrice, and once the hedge-pig whin’d.",
+      "speaker": "Second Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p4",
+      "text": "Harpier cries:—’Tis time, ’tis time.",
+      "speaker": "Third Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "Round about the cauldron go;\nIn the poison’d entrails throw.—\nToad, that under cold stone\nDays and nights has thirty-one\nSwelter’d venom sleeping got,\nBoil thou first i’ th’ charmed pot!",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Double, double, toil and trouble;\nFire, burn; and cauldron, bubble.",
+      "speaker": "All",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Fillet of a fenny snake,\nIn the cauldron boil and bake;\nEye of newt, and toe of frog,\nWool of bat, and tongue of dog,\nAdder’s fork, and blind-worm’s sting,\nLizard’s leg, and howlet’s wing,\nFor a charm of powerful trouble,\nLike a hell-broth boil and bubble.",
+      "speaker": "Second Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Double, double, toil and trouble;\nFire, burn; and cauldron, bubble.",
+      "speaker": "All",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "Scale of dragon, tooth of wolf,\nWitch’s mummy, maw and gulf\nOf the ravin’d salt-sea shark,\nRoot of hemlock digg’d i’ th’ dark,\nLiver of blaspheming Jew,\nGall of goat, and slips of yew\nSliver’d in the moon’s eclipse,\nNose of Turk, and Tartar’s lips,\nFinger of birth-strangled babe\nDitch-deliver’d by a drab,\nMake the gruel thick and slab:\nAdd thereto a tiger’s chaudron,\nFor th’ ingredients of our cauldron.",
+      "speaker": "Third Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Double, double, toil and trouble;\nFire, burn; and cauldron, bubble.",
+      "speaker": "All",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Cool it with a baboon’s blood.\nThen the charm is firm and good.",
+      "speaker": "Second Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p12",
+      "text": "Enter Hecate.",
+      "kind": "stage"
+    },
+    {
+      "id": "p13",
+      "text": "O, well done! I commend your pains,\nAnd everyone shall share i’ th’ gains.\nAnd now about the cauldron sing,\nLike elves and fairies in a ring,\nEnchanting all that you put in.",
+      "speaker": "Hecate",
+      "kind": "speech"
+    },
+    {
+      "id": "p14",
+      "text": "Music and a song: “Black Spirits,” &c.",
+      "kind": "stage"
+    },
+    {
+      "id": "p15",
+      "text": "Exit Hecate.",
+      "kind": "stage"
+    },
+    {
+      "id": "p16",
+      "text": "By the pricking of my thumbs,\nSomething wicked this way comes.\nOpen, locks,\nWhoever knocks!",
+      "speaker": "Second Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "Enter Macbeth.",
+      "kind": "stage"
+    },
+    {
+      "id": "p18",
+      "text": "How now, you secret, black, and midnight hags!\nWhat is’t you do?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "A deed without a name.",
+      "speaker": "All",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "I conjure you, by that which you profess,\n(Howe’er you come to know it) answer me:\nThough you untie the winds, and let them fight\nAgainst the churches; though the yesty waves\nConfound and swallow navigation up;\nThough bladed corn be lodg’d, and trees blown down;\nThough castles topple on their warders’ heads;\nThough palaces and pyramids do slope\nTheir heads to their foundations; though the treasure\nOf nature’s germens tumble all together,\nEven till destruction sicken, answer me\nTo what I ask you.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Speak.",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Demand.",
+      "speaker": "Second Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "We’ll answer.",
+      "speaker": "Third Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Say, if thou’dst rather hear it from our mouths,\nOr from our masters?",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Call ’em, let me see ’em.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Pour in sow’s blood, that hath eaten\nHer nine farrow; grease that’s sweaten\nFrom the murderer’s gibbet throw\nInto the flame.",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p27",
+      "text": "Come, high or low;\nThyself and office deftly show!",
+      "speaker": "All",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Thunder. An Apparition of an armed Head rises.",
+      "kind": "stage"
+    },
+    {
+      "id": "p29",
+      "text": "Tell me, thou unknown power,—",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p30",
+      "text": "He knows thy thought:\nHear his speech, but say thou naught.",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p31",
+      "text": "Macbeth! Macbeth! Macbeth! Beware Macduff;\nBeware the Thane of Fife.—Dismiss me.—Enough.",
+      "speaker": "Apparition",
+      "kind": "speech"
+    },
+    {
+      "id": "p32",
+      "text": "Descends.",
+      "kind": "stage"
+    },
+    {
+      "id": "p33",
+      "text": "Whate’er thou art, for thy good caution, thanks;\nThou hast harp’d my fear aright.—But one word more.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p34",
+      "text": "He will not be commanded. Here’s another,\nMore potent than the first.",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p35",
+      "text": "Thunder. An Apparition of a bloody Child rises.",
+      "kind": "stage"
+    },
+    {
+      "id": "p36",
+      "text": "Macbeth! Macbeth! Macbeth!",
+      "speaker": "Apparition",
+      "kind": "speech"
+    },
+    {
+      "id": "p37",
+      "text": "Had I three ears, I’d hear thee.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p38",
+      "text": "Be bloody, bold, and resolute. Laugh to scorn\nThe power of man, for none of woman born\nShall harm Macbeth.",
+      "speaker": "Apparition",
+      "kind": "speech"
+    },
+    {
+      "id": "p39",
+      "text": "Descends.",
+      "kind": "stage"
+    },
+    {
+      "id": "p40",
+      "text": "Then live, Macduff: what need I fear of thee?\nBut yet I’ll make assurance double sure,\nAnd take a bond of fate. Thou shalt not live;\nThat I may tell pale-hearted fear it lies,\nAnd sleep in spite of thunder.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p41",
+      "text": "Thunder. An Apparition of a Child crowned, with a tree in his hand, rises.",
+      "kind": "stage"
+    },
+    {
+      "id": "p42",
+      "text": "What is this,\nThat rises like the issue of a king,\nAnd wears upon his baby brow the round\nAnd top of sovereignty?",
+      "kind": "speech"
+    },
+    {
+      "id": "p43",
+      "text": "Listen, but speak not to’t.",
+      "speaker": "All",
+      "kind": "speech"
+    },
+    {
+      "id": "p44",
+      "text": "Be lion-mettled, proud, and take no care\nWho chafes, who frets, or where conspirers are:\nMacbeth shall never vanquish’d be, until\nGreat Birnam wood to high Dunsinane hill\nShall come against him.",
+      "speaker": "Apparition",
+      "kind": "speech"
+    },
+    {
+      "id": "p45",
+      "text": "Descends.",
+      "kind": "stage"
+    },
+    {
+      "id": "p46",
+      "text": "That will never be:\nWho can impress the forest; bid the tree\nUnfix his earth-bound root? Sweet bodements, good!\nRebellious head, rise never till the wood\nOf Birnam rise, and our high-plac’d Macbeth\nShall live the lease of nature, pay his breath\nTo time and mortal custom.—Yet my heart\nThrobs to know one thing: tell me, if your art\nCan tell so much, shall Banquo’s issue ever\nReign in this kingdom?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p47",
+      "text": "Seek to know no more.",
+      "speaker": "All",
+      "kind": "speech"
+    },
+    {
+      "id": "p48",
+      "text": "I will be satisfied: deny me this,\nAnd an eternal curse fall on you! Let me know.\nWhy sinks that cauldron? and what noise is this?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p49",
+      "text": "Hautboys.",
+      "kind": "stage"
+    },
+    {
+      "id": "p50",
+      "text": "Show!",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p51",
+      "text": "Show!",
+      "speaker": "Second Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p52",
+      "text": "Show!",
+      "speaker": "Third Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p53",
+      "text": "Show his eyes, and grieve his heart;\nCome like shadows, so depart!",
+      "speaker": "All",
+      "kind": "speech"
+    },
+    {
+      "id": "p54",
+      "text": "A show of eight kings appear, and pass over in order, the last with a glass in his hand; Banquo following.",
+      "kind": "stage"
+    },
+    {
+      "id": "p55",
+      "text": "Thou are too like the spirit of Banquo. Down!\nThy crown does sear mine eyeballs:—and thy hair,\nThou other gold-bound brow, is like the first.\nA third is like the former.—Filthy hags!\nWhy do you show me this?—A fourth!—Start, eyes!\nWhat, will the line stretch out to th’ crack of doom?\nAnother yet!—A seventh!—I’ll see no more:—\nAnd yet the eighth appears, who bears a glass\nWhich shows me many more; and some I see\nThat twofold balls and treble sceptres carry.\nHorrible sight!—Now I see ’tis true;\nFor the blood-bolter’d Banquo smiles upon me,\nAnd points at them for his.—What! is this so?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p56",
+      "text": "Ay, sir, all this is so:—but why\nStands Macbeth thus amazedly?—\nCome, sisters, cheer we up his sprites,\nAnd show the best of our delights.\nI’ll charm the air to give a sound,\nWhile you perform your antic round;\nThat this great king may kindly say,\nOur duties did his welcome pay.",
+      "speaker": "First Witch",
+      "kind": "speech"
+    },
+    {
+      "id": "p57",
+      "text": "Music. The Witches dance, and vanish.",
+      "kind": "stage"
+    },
+    {
+      "id": "p58",
+      "text": "Where are they? Gone?—Let this pernicious hour\nStand aye accursed in the calendar!—\nCome in, without there!",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p59",
+      "text": "Enter Lennox.",
+      "kind": "stage"
+    },
+    {
+      "id": "p60",
+      "text": "What’s your Grace’s will?",
+      "speaker": "Lennox",
+      "kind": "speech"
+    },
+    {
+      "id": "p61",
+      "text": "Saw you the Weird Sisters?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p62",
+      "text": "No, my lord.",
+      "speaker": "Lennox",
+      "kind": "speech"
+    },
+    {
+      "id": "p63",
+      "text": "Came they not by you?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p64",
+      "text": "No, indeed, my lord.",
+      "speaker": "Lennox",
+      "kind": "speech"
+    },
+    {
+      "id": "p65",
+      "text": "Infected be the air whereon they ride;\nAnd damn’d all those that trust them!—I did hear\nThe galloping of horse: who was’t came by?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p66",
+      "text": "’Tis two or three, my lord, that bring you word\nMacduff is fled to England.",
+      "speaker": "Lennox",
+      "kind": "speech"
+    },
+    {
+      "id": "p67",
+      "text": "Fled to England!",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p68",
+      "text": "Ay, my good lord.",
+      "speaker": "Lennox",
+      "kind": "speech"
+    },
+    {
+      "id": "p69",
+      "text": "Time, thou anticipat’st my dread exploits:\nThe flighty purpose never is o’ertook\nUnless the deed go with it. From this moment\nThe very firstlings of my heart shall be\nThe firstlings of my hand. And even now,\nTo crown my thoughts with acts, be it thought and done:\nThe castle of Macduff I will surprise;\nSeize upon Fife; give to th’ edge o’ th’ sword\nHis wife, his babes, and all unfortunate souls\nThat trace him in his line. No boasting like a fool;\nThis deed I’ll do before this purpose cool:\nBut no more sights!—Where are these gentlemen?\nCome, bring me where they are.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p70",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ]
+}

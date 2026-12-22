@@ -1,0 +1,166 @@
+{
+  "title": "Act V · Scene III. Dunsinane. A Room In The Castle",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Enter Macbeth, Doctor and Attendants.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "Bring me no more reports; let them fly all:\nTill Birnam wood remove to Dunsinane\nI cannot taint with fear. What’s the boy Malcolm?\nWas he not born of woman? The spirits that know\nAll mortal consequences have pronounc’d me thus:\n“Fear not, Macbeth; no man that’s born of woman\nShall e’er have power upon thee.”—Then fly, false thanes,\nAnd mingle with the English epicures:\nThe mind I sway by, and the heart I bear,\nShall never sag with doubt nor shake with fear.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p3",
+      "text": "Enter a Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p4",
+      "text": "The devil damn thee black, thou cream-fac’d loon!\nWhere gott’st thou that goose look?",
+      "kind": "speech"
+    },
+    {
+      "id": "p5",
+      "text": "There is ten thousand—",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p6",
+      "text": "Geese, villain?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p7",
+      "text": "Soldiers, sir.",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p8",
+      "text": "Go prick thy face and over-red thy fear,\nThou lily-liver’d boy. What soldiers, patch?\nDeath of thy soul! those linen cheeks of thine\nAre counsellors to fear. What soldiers, whey-face?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p9",
+      "text": "The English force, so please you.",
+      "speaker": "Servant",
+      "kind": "speech"
+    },
+    {
+      "id": "p10",
+      "text": "Take thy face hence.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p11",
+      "text": "Exit Servant.",
+      "kind": "stage"
+    },
+    {
+      "id": "p12",
+      "text": "Seyton!—I am sick at heart,\nWhen I behold—Seyton, I say!—This push\nWill cheer me ever or disseat me now.\nI have liv’d long enough: my way of life\nIs fall’n into the sere, the yellow leaf;\nAnd that which should accompany old age,\nAs honour, love, obedience, troops of friends,\nI must not look to have; but, in their stead,\nCurses, not loud but deep, mouth-honour, breath,\nWhich the poor heart would fain deny, and dare not.\nSeyton!—",
+      "kind": "speech"
+    },
+    {
+      "id": "p13",
+      "text": "Enter Seyton.",
+      "kind": "stage"
+    },
+    {
+      "id": "p14",
+      "text": "What’s your gracious pleasure?",
+      "speaker": "Seyton",
+      "kind": "speech"
+    },
+    {
+      "id": "p15",
+      "text": "What news more?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p16",
+      "text": "All is confirm’d, my lord, which was reported.",
+      "speaker": "Seyton",
+      "kind": "speech"
+    },
+    {
+      "id": "p17",
+      "text": "I’ll fight till from my bones my flesh be hack’d.\nGive me my armour.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p18",
+      "text": "’Tis not needed yet.",
+      "speaker": "Seyton",
+      "kind": "speech"
+    },
+    {
+      "id": "p19",
+      "text": "I’ll put it on.\nSend out more horses, skirr the country round;\nHang those that talk of fear. Give me mine armour.—\nHow does your patient, doctor?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p20",
+      "text": "Not so sick, my lord,\nAs she is troubled with thick-coming fancies,\nThat keep her from her rest.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p21",
+      "text": "Cure her of that:\nCanst thou not minister to a mind diseas’d,\nPluck from the memory a rooted sorrow,\nRaze out the written troubles of the brain,\nAnd with some sweet oblivious antidote\nCleanse the stuff’d bosom of that perilous stuff\nWhich weighs upon the heart?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p22",
+      "text": "Therein the patient\nMust minister to himself.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p23",
+      "text": "Throw physic to the dogs, I’ll none of it.\nCome, put mine armour on; give me my staff:\nSeyton, send out.—Doctor, the Thanes fly from me.—\nCome, sir, despatch.—If thou couldst, doctor, cast\nThe water of my land, find her disease,\nAnd purge it to a sound and pristine health,\nI would applaud thee to the very echo,\nThat should applaud again.—Pull’t off, I say.—\nWhat rhubarb, senna, or what purgative drug,\nWould scour these English hence? Hear’st thou of them?",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p24",
+      "text": "Ay, my good lord. Your royal preparation\nMakes us hear something.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p25",
+      "text": "Bring it after me.—\nI will not be afraid of death and bane,\nTill Birnam forest come to Dunsinane.",
+      "speaker": "Macbeth",
+      "kind": "speech"
+    },
+    {
+      "id": "p26",
+      "text": "Exeunt all except Doctor.",
+      "kind": "stage"
+    },
+    {
+      "id": "p27",
+      "text": "Were I from Dunsinane away and clear,\nProfit again should hardly draw me here.",
+      "speaker": "Doctor",
+      "kind": "speech"
+    },
+    {
+      "id": "p28",
+      "text": "Exit.",
+      "kind": "stage"
+    }
+  ]
+}
