@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://read-marginalia.vercel.app/sitemap.xml

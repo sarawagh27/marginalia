@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Go corpus integrity check & tests
+        working-directory: tools/bookindex
+        run: |
+          go test -v ./...
+          go run . check -dir ../../public/books
+
+      - name: Rust WASM unit tests
+        working-directory: tools/wasm-search
+        run: cargo test
+
+      - name: Build & type-check
+        run: npm run build
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Install Playwright Chromium
+        run: |
+          pip install playwright
+          playwright install chromium --with-deps
+
+      - name: E2E smoke test
+        run: |
+          npx vite preview --port 4173 &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID 2>/dev/null || true" EXIT
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:4173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          python tools/e2e_smoke.py

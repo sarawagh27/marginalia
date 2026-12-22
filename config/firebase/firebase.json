@@ -1,0 +1,23 @@
+{
+  "auth": {
+    "providers": {
+      "anonymous": true,
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Marginalia",
+        "supportEmail": "sarawagh9@gmail.com",
+        "authorizedRedirectUris": [
+          "https://read-marginalia.vercel.app/__/auth/handler",
+          "https://marginalia-test.firebaseapp.com/__/auth/handler",
+          "https://read-marginalia.vercel.app",
+          "http://localhost:5173",
+          "http://localhost:4173"
+        ]
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
