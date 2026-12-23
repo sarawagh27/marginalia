@@ -291,7 +291,8 @@ export async function fetchRemoteSnapshot(uid: string): Promise<RemoteUserSnapsh
 export async function pushSettingsCloud(uid: string, settings: Settings): Promise<void> {
   await setDoc(
     doc(db, 'users', uid, 'state', 'settings'),
-    stripUndefined({ settings, updatedAt: Date.now() }),
+    // The room sound belongs to the device: rain on the laptop, quiet on the phone
+    stripUndefined({ settings: { ...settings, ambientSound: undefined }, updatedAt: Date.now() }),
   )
 }
 

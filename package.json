@@ -2,6 +2,16 @@
   "name": "marginalia",
   "private": true,
   "version": "0.0.0",
+  "description": "Classic literature, with quiet help in the margins.",
+  "license": "MIT",
+  "homepage": "https://read-marginalia.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sarawagh27/marginalia.git"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -38,5 +48,11 @@
     "vite": "^8.4.3",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "glob": "^15.0.10",
+    "minimatch": "^11.0.22",
+    "sharp": "^0.35.6",
+    "onnxruntime-node": "^1.31.1"
   }
 }

@@ -271,7 +271,7 @@ export default function ParagraphBlock({
             <button
               type="button"
               onClick={() => setOpen((v) => !v)}
-              className="inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 font-medium text-accent hover:bg-raised"
+              className="cr-tap inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 font-medium text-accent hover:bg-raised"
             >
               <BookOpenText size={12} strokeWidth={1.5} aria-hidden="true" />
               {open ? 'Hide modern English' : 'Show modern English'}
@@ -281,7 +281,7 @@ export default function ParagraphBlock({
             <button
               type="button"
               onClick={() => setShowClauses((v) => !v)}
-              className="inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 font-medium text-accent hover:bg-raised"
+              className="cr-tap inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 font-medium text-accent hover:bg-raised"
             >
               <Split size={12} strokeWidth={1.5} aria-hidden="true" />
               {showClauses ? 'Hide breakdown' : 'Break into clauses'}
@@ -292,7 +292,7 @@ export default function ParagraphBlock({
             onClick={onToggleBookmark}
             aria-pressed={bookmarked}
             aria-label={bookmarked ? 'Remove bookmark' : 'Bookmark paragraph'}
-            className={`inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 hover:bg-raised hover:text-ink ${
+            className={`cr-tap inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 hover:bg-raised hover:text-ink ${
               bookmarked ? 'font-medium text-accent' : ''
             }`}
           >
@@ -309,7 +309,7 @@ export default function ParagraphBlock({
               type="button"
               onClick={onSpeakFromHere}
               aria-label="Read aloud from this paragraph"
-              className="inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 hover:bg-raised hover:text-ink"
+              className="cr-tap inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 hover:bg-raised hover:text-ink"
             >
               <Volume2 size={12} strokeWidth={1.5} aria-hidden="true" />
             </button>
@@ -320,7 +320,7 @@ export default function ParagraphBlock({
               target="_blank"
               rel="noreferrer"
               aria-label="Report a problem"
-              className="inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 hover:bg-raised hover:text-ink"
+              className="cr-tap inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 hover:bg-raised hover:text-ink"
             >
               <Flag size={11} strokeWidth={1.5} aria-hidden="true" />
               Report

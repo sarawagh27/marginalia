@@ -1,4 +1,15 @@
-import { Check, RotateCcw, X } from 'lucide-react'
+import {
+  Check,
+  Clock,
+  CloudLightning,
+  CloudRain,
+  Flame,
+  RotateCcw,
+  VolumeX,
+  Waves,
+  X,
+  type LucideIcon,
+} from 'lucide-react'
 import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react'
 import {
   DEFAULT_SETTINGS,
@@ -13,6 +24,7 @@ import {
   type TextAlignMode,
   type Theme,
 } from '../../lib/sync/storage'
+import { BOOK_SOUNDS, ROOM_SOUNDS } from '../../lib/reader/roomSounds'
 import VoiceSelect from './VoiceSelect'
 
 interface Props {
@@ -20,6 +32,7 @@ interface Props {
   settings: Settings
   todayMinutes?: number
   inBook?: boolean
+  book?: { id: string; title: string } | null
   onChange: (next: Settings) => void
   onClose: () => void
 }
@@ -92,12 +105,13 @@ const RATES = [
   { id: '1.5', label: '1.5×' },
 ]
 
-const AMBIENTS: { id: AmbientSound; label: string }[] = [
-  { id: 'off', label: 'Off' },
-  { id: 'rain', label: 'Rain' },
-  { id: 'hearth', label: 'Hearth' },
-  { id: 'library', label: 'Library' },
-  { id: 'sea', label: 'Sea' },
+const AMBIENTS: { id: AmbientSound; label: string; Icon: LucideIcon }[] = [
+  { id: 'off', label: 'Off', Icon: VolumeX },
+  { id: 'rain', label: ROOM_SOUNDS.rain.label, Icon: CloudRain },
+  { id: 'storm', label: ROOM_SOUNDS.storm.label, Icon: CloudLightning },
+  { id: 'hearth', label: ROOM_SOUNDS.hearth.label, Icon: Flame },
+  { id: 'library', label: ROOM_SOUNDS.library.label, Icon: Clock },
+  { id: 'sea', label: ROOM_SOUNDS.sea.label, Icon: Waves },
 ]
 
 function isAtDefault(settings: Settings): boolean {
@@ -169,6 +183,7 @@ export default function SettingsPanel({
   open,
   settings,
   todayMinutes = 0,
+  book = null,
   onChange,
   onClose,
 }: Props) {
@@ -178,6 +193,7 @@ export default function SettingsPanel({
   const dialogRef = useRef<HTMLDialogElement>(null)
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
   const [tab, setTab] = useState<StudioTab>('page')
+  const suited = book ? BOOK_SOUNDS[book.id] : undefined
 
   useEffect(() => {
     const el = dialogRef.current
@@ -547,11 +563,43 @@ export default function SettingsPanel({
                     </span>
                   )}
                 </div>
-                <Segment
-                  value={settings.ambientSound}
-                  options={AMBIENTS}
-                  onPick={(ambientSound) => onChange({ ...settings, ambientSound })}
-                />
+                <div className="grid grid-cols-3 gap-1.5">
+                  {AMBIENTS.map(({ id, label, Icon }) => (
+                    <button
+                      key={id}
+                      type="button"
+                      aria-pressed={settings.ambientSound === id}
+                      onClick={() => onChange({ ...settings, ambientSound: id })}
+                      className={`flex min-h-14 cursor-pointer flex-col items-center justify-center gap-1 rounded-xl border text-xs font-medium transition-colors ${
+                        settings.ambientSound === id
+                          ? 'border-accent bg-accent-soft text-accent'
+                          : 'border-line bg-bg text-muted hover:text-ink'
+                      }`}
+                    >
+                      <Icon size={16} strokeWidth={1.5} aria-hidden="true" />
+                      {label}
+                    </button>
+                  ))}
+                </div>
+                {settings.ambientSound !== 'off' && (
+                  <p className="mt-2 font-editorial text-sm italic text-muted">
+                    {suited?.sound === settings.ambientSound
+                      ? suited.why
+                      : ROOM_SOUNDS[settings.ambientSound].scene}
+                  </p>
+                )}
+                {book && suited && suited.sound !== settings.ambientSound && (
+                  <button
+                    type="button"
+                    onClick={() => onChange({ ...settings, ambientSound: suited.sound })}
+                    className="mt-2 w-full cursor-pointer rounded-xl border border-dashed border-line px-3 py-2 text-left text-xs text-muted transition-colors hover:border-accent hover:text-ink"
+                  >
+                    <span className="font-medium text-accent">
+                      Suits {book.title}: {ROOM_SOUNDS[suited.sound].label}
+                    </span>
+                    <span className="mt-0.5 block font-editorial text-sm italic">{suited.why}</span>
+                  </button>
+                )}
                 {settings.ambientSound !== 'off' && (
                   <input
                     type="range"

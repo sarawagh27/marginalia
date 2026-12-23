@@ -9,7 +9,7 @@ import {
   Search,
   Trash2,
 } from 'lucide-react'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useState } from 'react'
 import type { BookMeta, Difficulty } from '../../types'
 import { loadProgress } from '../../lib/sync/storage'
 import { getDailyPassage } from '../../lib/books/dailyPassage'
@@ -35,6 +35,8 @@ import {
   isOfflineCacheSupported,
   removeBookDownload,
 } from '../../lib/books/offlineBook'
+import { searchKey } from '../../lib/books/searchKey'
+import ModalDialog from '../shared/ModalDialog'
 import BookCover from './BookCover'
 
 interface Props {
@@ -159,6 +161,17 @@ function readingAidSummary(book: BookMeta): string | null {
   return null
 }
 
+/** Shelf state kept while a book is open, so coming back lands where the reader left off. */
+const shelfMemory: { filter: Filter; pathId: string | null; query: string; scrollY: number } = {
+  filter: 'all',
+  pathId: null,
+  query: '',
+  scrollY: 0,
+}
+
+const CHIP_ROW =
+  'cr-no-scrollbar -mx-4 flex items-center gap-1.5 overflow-x-auto px-4 py-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0'
+
 export default function Library({
   books,
   stats,
@@ -167,8 +180,8 @@ export default function Library({
   vocab,
   goalMinutes,
   preferredGenres = [],
-  onOpen,
-  onOpenChapter,
+  onOpen: openBook,
+  onOpenChapter: openChapter,
   onUseFreeze,
   onOpenImport,
   onDeleteCustomBook,
@@ -179,11 +192,31 @@ export default function Library({
   const install = useInstallPrompt()
   const canCache = isOfflineCacheSupported()
   const [offline, setOffline] = useState<Record<string, OfflineState>>({})
-  const [filter, setFilter] = useState<Filter>('all')
-  const [activePathId, setActivePathId] = useState<string | null>(null)
-  const [query, setQuery] = useState('')
+  const [chosenFilter, setFilter] = useState<Filter>(shelfMemory.filter)
+  const [activePathId, setActivePathId] = useState<string | null>(shelfMemory.pathId)
+  const [query, setQuery] = useState(shelfMemory.query)
+  const [pendingRemoval, setPendingRemoval] = useState<BookMeta | null>(null)
   const [openPreviews, setOpenPreviews] = useState<Record<string, boolean>>({})
   const [hoveredDayKey, setHoveredDayKey] = useState<string | null>(null)
+
+  useLayoutEffect(() => {
+    if (shelfMemory.scrollY > 0) window.scrollTo(0, shelfMemory.scrollY)
+    shelfMemory.scrollY = 0
+  }, [])
+
+  useEffect(() => {
+    Object.assign(shelfMemory, { filter: chosenFilter, pathId: activePathId, query })
+  }, [chosenFilter, activePathId, query])
+
+  const onOpen = (bookId: string) => {
+    shelfMemory.scrollY = window.scrollY
+    openBook(bookId)
+  }
+  const onOpenChapter = (bookId: string, chapterIndex: number) => {
+    shelfMemory.scrollY = window.scrollY
+    if (openChapter) openChapter(bookId, chapterIndex)
+    else openBook(bookId)
+  }
 
   useEffect(() => {
     if (!canCache) return
@@ -258,9 +291,26 @@ export default function Library({
     .map((b) => ({ book: b, progress: loadProgress(b.id) }))
     .filter(
       (x): x is { book: BookMeta; progress: NonNullable<ReturnType<typeof loadProgress>> } =>
-        x.progress !== null,
+        x.progress !== null &&
+        bookProgressPct(x.book.id, x.book.chapters.length, completed) < 100,
     )
     .sort((a, b) => (b.progress.at ?? 0) - (a.progress.at ?? 0))[0]
+
+  const recentPct = recent
+    ? bookProgressPct(recent.book.id, recent.book.chapters.length, completed)
+    : 0
+
+  const customCount = books.filter((b) => b.custom).length
+  const filterOptions: { id: Filter; label: string }[] = [
+    { id: 'all', label: `All (${books.length})` },
+    ...(preferredGenres.length > 0 ? [{ id: 'for-you' as const, label: 'For you' }] : []),
+    { id: 'short', label: 'Short reads' },
+    { id: 'guided', label: 'Guided editions' },
+    { id: 'plays', label: 'Plays' },
+    ...(customCount > 0 ? [{ id: 'custom' as const, label: `My imports (${customCount})` }] : []),
+  ]
+  // A remembered filter can lose its chip (e.g. the last import was removed)
+  const filter = filterOptions.some((f) => f.id === chosenFilter) ? chosenFilter : 'all'
 
   const activePath = useMemo(
     () => READING_PATHS.find((p) => p.id === activePathId) ?? null,
@@ -269,7 +319,7 @@ export default function Library({
   const dailyPassage = useMemo(() => getDailyPassage(books), [books])
 
   const filteredBooks = useMemo(() => {
-    const q = query.trim().toLowerCase()
+    const q = searchKey(query)
     return books.filter((b) => {
       if (filter === 'for-you' && !(b.genre && preferredGenres.includes(b.genre))) return false
       if (filter === 'short' && !(b.wordCount && b.wordCount <= 30000)) return false
@@ -278,17 +328,24 @@ export default function Library({
       if (filter === 'custom' && !b.custom) return false
       if (activePath && !activePath.bookIds.includes(b.id)) return false
       if (q) {
-        const hay = `${b.title} ${b.author} ${b.genre ?? ''} ${b.translator ?? ''} ${b.themes?.join(' ') ?? ''}`.toLowerCase()
+        const hay = searchKey(
+          `${b.title} ${b.author} ${b.genre ?? ''} ${b.translator ?? ''} ${b.themes?.join(' ') ?? ''}`,
+        )
         if (!hay.includes(q)) return false
       }
       return true
     })
   }, [books, filter, activePath, query, preferredGenres])
 
-  const customCount = books.filter((b) => b.custom).length
+  const isNarrowed = filter !== 'all' || activePath !== null || query.trim() !== ''
+  const resetShelf = () => {
+    setFilter('all')
+    setActivePathId(null)
+    setQuery('')
+  }
 
   return (
-    <main id="main-content" className="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8">
+    <main id="main-content" className="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-8">
       {/* Compact top habit bar + Continue Reading so books sit above the fold */}
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-card px-4 py-2.5 text-xs">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
@@ -317,7 +374,7 @@ export default function Library({
             </button>
           )}
           <div
-            className="h-1.5 w-24 overflow-hidden rounded-full bg-raised"
+            className="h-1.5 w-24 overflow-hidden rounded-full bg-ink/15"
             role="progressbar"
             aria-valuenow={goalPct}
             aria-valuemin={0}
@@ -357,11 +414,11 @@ export default function Library({
               <p className="truncate text-sm text-muted">
                 {recent.book.chapters[recent.progress.chapter]?.title ??
                   `Chapter ${recent.progress.chapter + 1}`}{' '}
-                · {bookProgressPct(recent.book.id, recent.book.chapters.length, completed)}% finished
+                · {recentPct > 0 ? `${recentPct}% finished` : 'Just started'}
               </p>
             </div>
             <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl bg-accent px-3.5 py-2 text-xs font-medium text-bg transition-opacity group-hover:opacity-90">
-              Resume
+              <span className="hidden sm:inline">Resume</span>
               <ArrowRight size={14} strokeWidth={1.5} aria-hidden="true" />
             </span>
           </button>
@@ -380,29 +437,16 @@ export default function Library({
         <button
           type="button"
           onClick={onOpenImport}
-          className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-card px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-accent hover:bg-raised"
+          className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-card px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-accent hover:bg-raised pointer-coarse:min-h-10"
         >
           <Plus size={15} strokeWidth={1.5} aria-hidden="true" />
           Import EPUB / PDF / text
         </button>
       </div>
 
-      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter library">
-          {(
-            [
-              { id: 'all', label: `All (${books.length})` },
-              ...(preferredGenres.length > 0
-                ? [{ id: 'for-you' as const, label: 'For you' }]
-                : []),
-              { id: 'short', label: 'Short reads' },
-              { id: 'guided', label: 'Guided editions' },
-              { id: 'plays', label: 'Plays' },
-              ...(customCount > 0
-                ? [{ id: 'custom' as const, label: `My imports (${customCount})` }]
-                : []),
-            ] as const
-          ).map((f) => {
+      <div className="mb-2 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+        <div className={CHIP_ROW} role="group" aria-label="Filter library">
+          {filterOptions.map((f) => {
             const active = filter === f.id
             return (
               <button
@@ -410,7 +454,7 @@ export default function Library({
                 type="button"
                 aria-pressed={active}
                 onClick={() => setFilter(f.id)}
-                className={`rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors ${
+                className={`shrink-0 whitespace-nowrap rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors pointer-coarse:min-h-10 ${
                   active
                     ? 'border-accent bg-accent text-bg'
                     : 'border-line bg-card text-muted hover:text-ink'
@@ -422,7 +466,7 @@ export default function Library({
           })}
         </div>
 
-        <div className="relative w-full sm:w-56">
+        <div className="relative w-full sm:w-64">
           <Search
             size={14}
             strokeWidth={1.5}
@@ -433,16 +477,16 @@ export default function Library({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Filter title or author"
-            aria-label="Filter books by title or author"
-            className="w-full rounded-lg border border-line bg-card py-1.5 pl-8 pr-3 text-xs text-ink"
+            placeholder="Title, author, or genre"
+            aria-label="Search books by title, author, or genre"
+            className="w-full rounded-lg border border-line bg-card py-1.5 pl-8 pr-3 text-xs text-ink pointer-coarse:min-h-11 pointer-coarse:text-base"
           />
         </div>
       </div>
 
       <section aria-label="Curated reading paths" className="mb-6">
-        <div className="flex flex-wrap items-center gap-1.5">
-          <span className="mr-1 text-xs font-medium text-muted">Reading paths:</span>
+        <div className={CHIP_ROW}>
+          <span className="mr-1 shrink-0 text-xs font-medium text-muted">Reading paths:</span>
           {READING_PATHS.map((path) => {
             const active = activePathId === path.id
             return (
@@ -451,7 +495,7 @@ export default function Library({
                 type="button"
                 aria-pressed={active}
                 onClick={() => setActivePathId((cur) => (cur === path.id ? null : path.id))}
-                className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
+                className={`shrink-0 whitespace-nowrap rounded-full border px-3 py-1 text-xs font-medium transition-colors pointer-coarse:min-h-10 ${
                   active
                     ? 'border-accent bg-accent text-bg'
                     : 'border-line bg-card text-muted hover:border-accent/50 hover:text-ink'
@@ -462,26 +506,42 @@ export default function Library({
             )
           })}
         </div>
-        {activePath && (
-          <p className="mt-2 text-xs text-muted">
-            {activePath.subtitle}{' '}
-            <button
-              type="button"
-              onClick={() => setActivePathId(null)}
-              className="ml-1 font-medium text-accent hover:underline"
-            >
-              Show full shelf
-            </button>
-          </p>
-        )}
+        <div role="status">
+          {isNarrowed && filteredBooks.length > 0 && (
+            <p className="mt-2 text-xs text-muted">
+              {activePath && `${activePath.subtitle} `}
+              <span className="tabular-nums">
+                Showing {filteredBooks.length} of {books.length}.
+              </span>{' '}
+              <button
+                type="button"
+                onClick={resetShelf}
+                className="ml-1 font-medium text-accent hover:underline"
+              >
+                Show full shelf
+              </button>
+            </p>
+          )}
+        </div>
       </section>
 
       {filteredBooks.length === 0 ? (
         <div className="rounded-2xl border border-line bg-card p-8 text-center text-sm text-muted">
-          No books match that filter.
+          <p>
+            {query.trim()
+              ? `Nothing on this shelf matches “${query.trim()}”.`
+              : 'No books match these filters together.'}
+          </p>
+          <button
+            type="button"
+            onClick={resetShelf}
+            className="mt-4 rounded-xl border border-line bg-bg px-4 py-2 text-xs font-medium text-ink transition-colors hover:border-accent hover:bg-raised"
+          >
+            Show full shelf
+          </button>
         </div>
       ) : (
-        <ul className="grid gap-4 sm:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
           {filteredBooks.map((b) => {
             const progress = loadProgress(b.id)
             const bookPct = bookProgressPct(b.id, b.chapters.length, completed)
@@ -497,8 +557,8 @@ export default function Library({
                 key={b.id}
                 className="flex h-full flex-col justify-between rounded-2xl border border-line bg-card p-5 transition-colors hover:border-accent/60"
               >
-                <button type="button" onClick={() => onOpen(b.id)} className="group w-full text-left">
-                  <div className="flex gap-4">
+                <button type="button" onClick={() => onOpen(b.id)} className="group flex w-full flex-1 flex-col text-left">
+                  <div className="flex w-full gap-4">
                     <BookCover
                       bookId={b.id}
                       title={b.title}
@@ -517,7 +577,7 @@ export default function Library({
                             Finished
                           </span>
                         ) : (
-                          hasStarted && (
+                          bookPct > 0 && (
                             <span className="shrink-0 text-xs tabular-nums text-muted">{bookPct}%</span>
                           )
                         )}
@@ -530,7 +590,7 @@ export default function Library({
                       )}
                       <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px] text-muted">
                         {b.genre && (
-                          <span className="rounded-md bg-bg px-2 py-0.5 text-ink">{b.genre}</span>
+                          <span className="rounded-md bg-raised px-2 py-0.5 text-ink">{b.genre}</span>
                         )}
                         {diffText && (
                           <span className="rounded-md border border-line px-2 py-0.5 text-ink">
@@ -554,9 +614,9 @@ export default function Library({
                     </p>
                   )}
 
-                  {hasStarted && (
+                  {bookPct > 0 && bookPct < 100 && (
                     <div
-                      className="mt-3 h-1.5 overflow-hidden rounded-full bg-raised"
+                      className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-ink/15"
                       role="progressbar"
                       aria-valuenow={bookPct}
                       aria-valuemin={0}
@@ -570,11 +630,18 @@ export default function Library({
                     </div>
                   )}
 
-                  <p className="mt-3 flex items-center gap-1 text-sm font-medium text-accent">
-                    {progress
-                      ? `Continue · ${b.chapters[progress.chapter]?.title ?? `Chapter ${progress.chapter + 1}`}`
-                      : 'Start reading'}
-                    <ArrowRight size={14} strokeWidth={1.5} aria-hidden="true" />
+                  <p className="mt-auto flex w-full items-center gap-1 pt-3 text-sm font-medium text-accent">
+                    <span className="truncate">
+                      {progress
+                        ? `${bookPct >= 100 ? 'Revisit' : 'Continue'} · ${b.chapters[progress.chapter]?.title ?? `Chapter ${progress.chapter + 1}`}`
+                        : 'Start reading'}
+                    </span>
+                    <ArrowRight
+                      size={14}
+                      strokeWidth={1.5}
+                      className="shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                      aria-hidden="true"
+                    />
                   </p>
                 </button>
 
@@ -594,7 +661,7 @@ export default function Library({
                           onClick={() =>
                             setOpenPreviews((prev) => ({ ...prev, [b.id]: !prev[b.id] }))
                           }
-                          className="inline-flex items-center gap-1 text-muted transition-colors hover:text-ink"
+                          className="inline-flex items-center gap-1 text-muted transition-colors hover:text-ink pointer-coarse:min-h-10"
                         >
                           <span>{previewOpen ? 'Hide opening' : 'First lines'}</span>
                           <ChevronDown
@@ -610,8 +677,8 @@ export default function Library({
                     {b.custom ? (
                       <button
                         type="button"
-                        aria-label="Remove imported book"
-                        onClick={() => onDeleteCustomBook(b.id)}
+                        aria-label={`Remove imported book ${b.title}`}
+                        onClick={() => setPendingRemoval(b)}
                         className="inline-flex items-center gap-1 text-muted hover:text-ink"
                       >
                         <Trash2 size={13} strokeWidth={1.5} aria-hidden="true" />
@@ -625,7 +692,7 @@ export default function Library({
                               type="button"
                               aria-label={`Save ${b.title} offline`}
                               onClick={() => void handleDownload(b)}
-                              className="inline-flex items-center gap-1 text-muted transition-colors hover:text-ink"
+                              className="inline-flex items-center gap-1 text-muted transition-colors hover:text-ink pointer-coarse:min-h-10"
                             >
                               <Download size={13} strokeWidth={1.5} aria-hidden="true" />
                               <span>Save offline</span>
@@ -644,8 +711,9 @@ export default function Library({
                               </span>
                               <button
                                 type="button"
+                                aria-label={`Remove offline copy of ${b.title}`}
                                 onClick={() => void handleRemove(b)}
-                                className="text-muted hover:text-ink"
+                                className="text-muted hover:text-ink pointer-coarse:min-h-10"
                               >
                                 Remove
                               </button>
@@ -694,11 +762,7 @@ export default function Library({
             </span>
             <button
               type="button"
-              onClick={() =>
-                onOpenChapter
-                  ? onOpenChapter(dailyPassage.book.id, dailyPassage.chapterIndex)
-                  : onOpen(dailyPassage.book.id)
-              }
+              onClick={() => onOpenChapter(dailyPassage.book.id, dailyPassage.chapterIndex)}
               className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
             >
               Read excerpt
@@ -896,6 +960,41 @@ export default function Library({
           </button>
         </div>
       </footer>
+
+      <ModalDialog
+        open={pendingRemoval !== null}
+        onClose={() => setPendingRemoval(null)}
+        labelledBy="remove-book-title"
+        className="m-auto w-[calc(100%-2rem)] max-w-sm rounded-2xl shadow-xl"
+      >
+        <div className="p-5">
+          <h2 id="remove-book-title" className="font-editorial text-xl font-medium text-ink">
+            Remove “{pendingRemoval?.title}”?
+          </h2>
+          <p className="mt-2 text-sm leading-relaxed text-muted">
+            This deletes your imported copy. You would need the original file to add it again.
+          </p>
+          <div className="mt-5 flex justify-end gap-2">
+            <button
+              type="button"
+              onClick={() => setPendingRemoval(null)}
+              className="rounded-xl border border-line bg-card px-4 py-2 text-xs font-medium text-ink transition-colors hover:bg-raised"
+            >
+              Keep book
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                if (pendingRemoval) onDeleteCustomBook(pendingRemoval.id)
+                setPendingRemoval(null)
+              }}
+              className="rounded-xl bg-accent px-4 py-2 text-xs font-medium text-bg transition-opacity hover:opacity-90"
+            >
+              Remove book
+            </button>
+          </div>
+        </div>
+      </ModalDialog>
     </main>
   )
 }

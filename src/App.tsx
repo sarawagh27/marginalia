@@ -7,7 +7,7 @@ import {
   signInWithEmailLink,
   type User,
 } from 'firebase/auth'
-import { ArrowLeft, Bookmark, Search, SlidersHorizontal, User as UserIcon } from 'lucide-react'
+import { ArrowLeft, Bookmark, LibraryBig, Search, SlidersHorizontal, User as UserIcon } from 'lucide-react'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { BookMeta, Chapter } from './types'
 import {
@@ -24,6 +24,7 @@ import {
   type Progress,
   type Settings,
 } from './lib/sync/storage'
+import { ambientAudio } from './lib/reader/ambientAudio'
 import { gradeEntry, isDue, loadVocab, saveVocab, type VocabEntry } from './lib/reader/vocab'
 import { loadBookmarks, saveBookmarks, type Bookmark as BookmarkItem } from './lib/sync/bookmarks'
 import {
@@ -77,7 +78,7 @@ import { useReadingTimer } from './lib/sync/useReadingTimer'
 import type { SyncStatus } from './components/shared/AuthModal'
 import BrandMark from './components/shared/BrandMark'
 import Library from './components/library/Library'
-import { LibraryLoadError, LibrarySkeleton } from './components/library/LibrarySkeleton'
+import { LibraryLoadError, LibrarySkeleton, PageSkeleton } from './components/library/LibrarySkeleton'
 import Toast from './components/shared/Toast'
 import UserAvatar from './components/shared/UserAvatar'
 
@@ -236,6 +237,10 @@ export default function App() {
     saveSettings(settings)
   }, [settings])
 
+  useEffect(() => {
+    if (showIntro) ambientAudio.stop()
+  }, [showIntro])
+
   useEffect(() => saveVocab(vocab), [vocab])
   useEffect(() => saveBookmarks(bookmarks), [bookmarks])
   useEffect(() => saveHighlights(highlights), [highlights])
@@ -323,7 +328,7 @@ export default function App() {
             settingsUpdatedAtRef.current,
           )
           const { merged } = mergeResult
-          setSettings(merged.settings)
+          setSettings((prev) => ({ ...merged.settings, ambientSound: prev.ambientSound }))
           setStats(merged.stats)
           setFreezes(merged.freezes)
           setCompleted(merged.completed)
@@ -345,7 +350,7 @@ export default function App() {
           if (cancelled) return
 
           unsubCloud = subscribeUserCloud(nextUser.uid, {
-            onSettings: (s) => setSettings(s),
+            onSettings: (s) => setSettings((prev) => ({ ...s, ambientSound: prev.ambientSound })),
             onActivity: (nextStats, nextFreezes, nextCompleted) => {
               setStats(nextStats)
               setFreezes(nextFreezes)
@@ -752,6 +757,7 @@ export default function App() {
   }, [books])
 
   const openIntro = useCallback(() => {
+    setView('read')
     setShowIntro(true)
     window.scrollTo(0, 0)
   }, [])
@@ -770,13 +776,36 @@ export default function App() {
   }, [])
 
   const headerButton =
-    'inline-flex items-center gap-1.5 rounded-xl border border-line bg-card px-2.5 py-1.5 text-xs font-medium text-ink transition-colors hover:bg-raised sm:px-3'
+    'inline-flex min-h-10 min-w-10 items-center justify-center gap-1.5 rounded-xl border border-line bg-card px-2.5 text-xs font-medium text-ink transition-colors hover:bg-raised sm:min-h-9 sm:px-3'
+  const headerButtonOn = 'border-accent! bg-raised! text-accent!'
+  // Outside a book, phones get these as tabs along the bottom edge instead
+  const headerOnly = book ? '' : 'max-sm:hidden'
+  const places = [
+    { id: 'read' as const, label: 'Library', Icon: LibraryBig },
+    { id: 'saved' as const, label: 'Saved', Icon: Bookmark },
+  ]
+  const accountIcon = user ? (
+    <UserAvatar user={user} size="sm" />
+  ) : (
+    <UserIcon size={14} strokeWidth={1.5} aria-hidden="true" />
+  )
+  const accountLabel = user ? user.displayName?.split(' ')[0] || 'Account' : 'Sign in'
+  const tabButton =
+    'flex min-h-14 flex-1 cursor-pointer flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors'
   const passageActive = passageId !== null && books !== null && book === null && view === 'read'
   const introActive = !passageActive && showIntro && books !== null && book === null && view === 'read'
   const onboardingActive =
     !passageActive && !introActive && showOnboarding && books !== null && book === null && view === 'read'
+  // Full-screen routes own their chrome: don't flash the library header while the catalog loads
+  const fullScreenPending =
+    !books &&
+    !loadFailed &&
+    view === 'read' &&
+    initialRoute.kind !== 'read' &&
+    (showIntro || passageId !== null || showOnboarding)
   const hideHeader =
-    passageActive || introActive || onboardingActive || (settings.focusMode && view === 'read' && book !== null)
+    fullScreenPending || passageActive || introActive || onboardingActive || (settings.focusMode && view === 'read' && book !== null)
+  const showTabs = !hideHeader && !book
 
   // Keep browser URL & document title synchronized with the active route
   useEffect(() => {
@@ -838,7 +867,7 @@ export default function App() {
             : '/library'
 
   return (
-    <div className="min-h-screen bg-bg text-ink">
+    <div className={`min-h-screen bg-bg text-ink ${showTabs ? 'max-sm:pb-20' : ''}`}>
       <a
         href="#main-content"
         className="skip-link fixed left-3 top-3 z-50 rounded-lg bg-accent px-3 py-2 text-xs font-medium text-bg"
@@ -848,7 +877,9 @@ export default function App() {
 
       {!hideHeader && (
         <header className="sticky top-0 z-20 border-b border-line bg-bg/95 backdrop-blur">
-          <div className="mx-auto flex h-14 max-w-5xl items-center gap-2 px-4 sm:px-6">
+          <div
+            className={`mx-auto flex h-14 items-center gap-2 px-4 sm:px-6 ${book ? 'max-w-6xl' : 'max-w-5xl'}`}
+          >
             {book ? (
               <button
                 type="button"
@@ -864,21 +895,46 @@ export default function App() {
                   Library
                 </span>
               </button>
-            ) : (
-              <button
-                type="button"
-                onClick={openIntro}
-                aria-label="Back to Marginalia showcase"
-                title="Back to showcase"
-                className="cursor-pointer rounded-lg p-0.5 transition-opacity hover:opacity-80"
-              >
-                <BrandMark className="h-7 w-7 shrink-0" />
-              </button>
-            )}
+            ) : null}
 
-            <h1 className="font-editorial min-w-0 flex-1 truncate text-lg font-medium sm:text-xl">
-              {book ? book.title : 'Marginalia'}
+            <h1
+              className={`font-editorial text-lg font-medium sm:text-xl ${book ? 'min-w-0 flex-1 truncate' : 'shrink-0'}`}
+            >
+              {book ? (
+                book.title
+              ) : (
+                <button
+                  type="button"
+                  onClick={openIntro}
+                  aria-label="Marginalia main page"
+                  title="Main page"
+                  className="-ml-1 flex min-h-10 cursor-pointer items-center gap-2 rounded-lg px-1 transition-opacity hover:opacity-80"
+                >
+                  <BrandMark className="h-7 w-7 shrink-0" />
+                  <span>Marginalia</span>
+                </button>
+              )}
             </h1>
+
+            {!book && (
+              <nav aria-label="Main" className="ml-4 mr-auto flex self-stretch max-sm:hidden">
+                {places.map(({ id, label }) => (
+                  <button
+                    key={id}
+                    type="button"
+                    onClick={() => goView(id)}
+                    aria-current={view === id ? 'page' : undefined}
+                    className={`cursor-pointer border-b-2 px-3 pt-0.5 text-sm transition-colors ${
+                      view === id
+                        ? 'border-accent font-medium text-ink'
+                        : 'border-transparent text-muted hover:text-ink'
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </nav>
+            )}
 
             {book && (
               <button
@@ -886,22 +942,25 @@ export default function App() {
                 aria-label="Search"
                 onClick={() => goView(view === 'search' ? 'read' : 'search')}
                 aria-pressed={view === 'search'}
-                className={headerButton}
+                className={`${headerButton} ${view === 'search' ? headerButtonOn : ''}`}
               >
                 <Search size={14} strokeWidth={1.5} aria-hidden="true" />
                 <span className="hidden sm:inline">Search</span>
               </button>
             )}
 
-            <button
-              type="button"
-              onClick={() => goView(view === 'saved' ? 'read' : 'saved')}
-              aria-pressed={view === 'saved'}
-              className={headerButton}
-            >
-              <Bookmark size={14} strokeWidth={1.5} aria-hidden="true" />
-              <span>Saved</span>
-            </button>
+            {book && (
+              <button
+                type="button"
+                aria-label="Saved"
+                onClick={() => goView(view === 'saved' ? 'read' : 'saved')}
+                aria-pressed={view === 'saved'}
+                className={`${headerButton} ${view === 'saved' ? headerButtonOn : ''}`}
+              >
+                <Bookmark size={14} strokeWidth={1.5} aria-hidden="true" />
+                <span className="hidden sm:inline">Saved</span>
+              </button>
+            )}
 
             <button
               type="button"
@@ -911,7 +970,7 @@ export default function App() {
               onPointerDown={markStudioTriggerPress}
               onPointerCancel={clearStudioTriggerPress}
               onClick={toggleStudio}
-              className={`${headerButton} ${showSettings ? 'border-accent bg-raised text-accent' : ''}`}
+              className={`${headerButton} ${headerOnly} ${showSettings ? headerButtonOn : ''}`}
             >
               <SlidersHorizontal size={14} strokeWidth={1.5} aria-hidden="true" />
               <span>Aa</span>
@@ -923,32 +982,62 @@ export default function App() {
               onPointerEnter={() => void import('./components/shared/AuthModal')}
               onFocus={() => void import('./components/shared/AuthModal')}
               onClick={() => setShowAuth(true)}
-              className={`${headerButton} whitespace-nowrap ${user ? 'border-accent/50' : ''}`}
+              className={`${headerButton} whitespace-nowrap max-sm:hidden ${user ? 'border-accent/50' : ''}`}
             >
-              {user ? (
-                <>
-                  <UserAvatar user={user} size="sm" />
-                  <span className="hidden sm:inline">
-                    {user.displayName?.split(' ')[0] || 'Account'}
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    className={`h-1.5 w-1.5 rounded-full ${
-                      syncStatus === 'offline' || syncStatus === 'error'
-                        ? 'bg-muted'
-                        : 'bg-accent'
-                    }`}
-                  />
-                </>
-              ) : (
-                <>
-                  <UserIcon size={14} strokeWidth={1.5} aria-hidden="true" />
-                  <span className="hidden sm:inline">Sign in</span>
-                </>
+              {accountIcon}
+              <span className="hidden sm:inline">{accountLabel}</span>
+              {user && (
+                <span
+                  aria-hidden="true"
+                  className={`h-1.5 w-1.5 rounded-full ${
+                    syncStatus === 'offline' || syncStatus === 'error' ? 'bg-muted' : 'bg-accent'
+                  }`}
+                />
               )}
             </button>
           </div>
         </header>
+      )}
+
+      {showTabs && (
+        <nav
+          aria-label="Main"
+          className="fixed inset-x-0 bottom-0 z-20 flex border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] backdrop-blur sm:hidden"
+        >
+          {places.map(({ id, label, Icon }) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => goView(id)}
+              aria-current={view === id ? 'page' : undefined}
+              className={`${tabButton} ${view === id ? 'text-accent' : 'text-muted'}`}
+            >
+              <Icon size={20} strokeWidth={1.5} aria-hidden="true" />
+              {label}
+            </button>
+          ))}
+          <button
+            type="button"
+            aria-label="Reading settings"
+            aria-expanded={showSettings}
+            onPointerDown={markStudioTriggerPress}
+            onPointerCancel={clearStudioTriggerPress}
+            onClick={toggleStudio}
+            className={`${tabButton} ${showSettings ? 'text-accent' : 'text-muted'}`}
+          >
+            <SlidersHorizontal size={20} strokeWidth={1.5} aria-hidden="true" />
+            Settings
+          </button>
+          <button
+            type="button"
+            aria-label={`${accountLabel}: account and cloud sync`}
+            onClick={() => setShowAuth(true)}
+            className={`${tabButton} text-muted`}
+          >
+            {user ? accountIcon : <UserIcon size={20} strokeWidth={1.5} aria-hidden="true" />}
+            <span className="max-w-full truncate px-1">{accountLabel}</span>
+          </button>
+        </nav>
       )}
 
       <Suspense fallback={null}>
@@ -958,8 +1047,17 @@ export default function App() {
             settings={settings}
             todayMinutes={minutesToday(stats)}
             inBook={book !== null && view === 'read'}
+            book={book}
             onChange={(next) => {
               if (next.focusMode && !settings.focusMode) setShowSettings(false)
+              // In a book the reader plays the room sound; elsewhere, start it as it is picked
+              if (
+                (book === null || view !== 'read') &&
+                (next.ambientSound !== settings.ambientSound ||
+                  next.ambientVolume !== settings.ambientVolume)
+              ) {
+                ambientAudio.set(next.ambientSound, next.ambientVolume)
+              }
               updateSettings(next)
             }}
             onClose={() => setShowSettings(false)}
@@ -1018,7 +1116,7 @@ export default function App() {
       </Suspense>
 
       {view === 'saved' && (
-        <Suspense fallback={<LibrarySkeleton />}>
+        <Suspense fallback={<PageSkeleton />}>
           <MyStuffView
             vocab={vocab}
             bookmarks={bookmarks}
@@ -1038,7 +1136,7 @@ export default function App() {
       )}
 
       {view === 'search' && book && (
-        <Suspense fallback={<LibrarySkeleton />}>
+        <Suspense fallback={<PageSkeleton />}>
           <SearchView
             book={book}
             onJump={(chapter, paragraphId) => jumpTo(book.id, chapter, paragraphId)}
@@ -1057,10 +1155,13 @@ export default function App() {
             }}
           />
         )}
-        {!books && !loadFailed && <LibrarySkeleton />}
+        {!books &&
+          !loadFailed &&
+          !fullScreenPending &&
+          (initialRoute.kind === 'read' ? <PageSkeleton /> : <LibrarySkeleton />)}
 
         {books && !book && passageActive && passageId && (
-          <Suspense fallback={<LibrarySkeleton />}>
+          <Suspense fallback={<PageSkeleton />}>
             <PassageView
               passageId={passageId}
               books={books}
@@ -1082,7 +1183,7 @@ export default function App() {
         )}
 
         {books && !book && introActive && (
-          <Suspense fallback={<LibrarySkeleton />}>
+          <Suspense fallback={null}>
             <IntroView
               books={books}
               theme={settings.theme}
@@ -1095,7 +1196,7 @@ export default function App() {
         )}
 
         {books && !book && onboardingActive && (
-          <Suspense fallback={<LibrarySkeleton />}>
+          <Suspense fallback={null}>
             <OnboardingView
               books={books}
               settings={settings}
@@ -1129,7 +1230,7 @@ export default function App() {
         )}
 
         {books && book && open && (
-          <Suspense fallback={<LibrarySkeleton />}>
+          <Suspense fallback={<PageSkeleton />}>
             <Reader
               key={`${open.bookId}:${open.nonce}`}
               book={book}

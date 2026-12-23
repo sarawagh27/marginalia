@@ -1,9 +1,9 @@
 import { ArrowLeft, Search } from 'lucide-react'
 import { Fragment, useEffect, useState } from 'react'
-import type { BookMeta, Chapter } from '../../types'
+import type { BookMeta } from '../../types'
 import { fetchAllBookChapters } from '../../lib/books/bookLoader'
 import { makeSnippet } from '../../lib/sync/bookmarks'
-import { indexBookForSearch, searchIndexedBook, type SearchHit } from '../../lib/reader/wasmSearch'
+import { indexBookForSearch, searchIndexedBook } from '../../lib/reader/search'
 
 interface Props {
   book: BookMeta
@@ -54,8 +54,7 @@ function HighlightedSnippet({ text, query }: { text: string; query: string }) {
 }
 
 export default function SearchView({ book, onJump, onClose }: Props) {
-  const [chapters, setChapters] = useState<{ bookId: string; list: Chapter[] } | null>(null)
-  const [indexedBook, setIndexedBook] = useState<string | null>(null)
+  const [loadedBook, setLoadedBook] = useState<string | null>(null)
   const [failed, setFailed] = useState(false)
   const [query, setQuery] = useState('')
   const [modernOnly, setModernOnly] = useState(false)
@@ -63,11 +62,10 @@ export default function SearchView({ book, onJump, onClose }: Props) {
   useEffect(() => {
     let cancelled = false
     void fetchAllBookChapters(book)
-      .then(async (list) => {
+      .then((list) => {
         if (cancelled) return
-        setChapters({ bookId: book.id, list })
-        await indexBookForSearch(book.id, list)
-        if (!cancelled) setIndexedBook(book.id)
+        indexBookForSearch(list)
+        setLoadedBook(book.id)
       })
       .catch(() => {
         if (!cancelled) setFailed(true)
@@ -77,44 +75,9 @@ export default function SearchView({ book, onJump, onClose }: Props) {
     }
   }, [book])
 
-  const loaded = chapters?.bookId === book.id ? chapters.list : null
+  const loaded = loadedBook === book.id
   const q = query.trim()
-
-  let searchResult: { hits: SearchHit[]; engine: 'rust-wasm' | 'js-fallback'; elapsedMs: number } = {
-    hits: [],
-    engine: 'js-fallback',
-    elapsedMs: 0,
-  }
-  if (loaded && q.length >= 2) {
-    if (indexedBook === book.id) {
-      searchResult = searchIndexedBook(q, modernOnly, MAX_HITS)
-    } else {
-      const needle = q.toLowerCase()
-      const out: SearchHit[] = []
-      for (let ci = 0; ci < loaded.length; ci += 1) {
-        for (const p of loaded[ci].paragraphs) {
-          const inText = !modernOnly && p.text.toLowerCase().includes(needle)
-          const inModern = !inText && (p.modern?.toLowerCase().includes(needle) ?? false)
-          if (inText || inModern) {
-            out.push({
-              chapterIndex: ci,
-              chapterTitle: loaded[ci].title,
-              paragraphId: p.id,
-              speaker: p.speaker,
-              text: inText ? p.text : (p.modern ?? ''),
-              matchedModern: inModern,
-              score: 1,
-            })
-            if (out.length >= MAX_HITS) break
-          }
-        }
-        if (out.length >= MAX_HITS) break
-      }
-      searchResult = { hits: out, engine: 'js-fallback', elapsedMs: 0 }
-    }
-  }
-
-  const { hits, engine, elapsedMs } = searchResult
+  const hits = loaded && q.length >= 2 ? searchIndexedBook(q, modernOnly, MAX_HITS) : []
 
   return (
     <main id="main-content" className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
@@ -166,16 +129,9 @@ export default function SearchView({ book, onJump, onClose }: Props) {
         <p className="mt-4 text-sm text-muted">No matches for “{q}”.</p>
       )}
       {loaded && q.length >= 2 && hits.length > 0 && (
-        <p className="mt-3 flex items-center justify-between text-xs text-muted">
-          <span>
-            {hits.length}
-            {hits.length >= MAX_HITS ? '+' : ''} {hits.length === 1 ? 'match' : 'matches'}
-          </span>
-          {engine === 'rust-wasm' && (
-            <span className="tabular-nums">
-              {elapsedMs.toFixed(1)} ms · Rust WASM BM25
-            </span>
-          )}
+        <p className="mt-3 text-xs text-muted">
+          {hits.length}
+          {hits.length >= MAX_HITS ? '+' : ''} {hits.length === 1 ? 'match' : 'matches'}
         </p>
       )}
 

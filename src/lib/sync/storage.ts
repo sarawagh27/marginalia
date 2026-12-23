@@ -6,7 +6,7 @@ export type PageWidth = 'narrow' | 'standard' | 'wide'
 export type TextAlignMode = 'left' | 'justify'
 export type LetterSpacingMode = 'normal' | 'wide'
 export type ReadingLayout = 'scroll' | 'paginated'
-export type AmbientSound = 'off' | 'rain' | 'hearth' | 'library' | 'sea'
+export type AmbientSound = 'off' | 'rain' | 'storm' | 'hearth' | 'library' | 'sea'
 
 export interface Settings {
   fontSize: number

@@ -212,6 +212,23 @@ body::before {
   font-feature-settings: 'liga' 1, 'kern' 1;
 }
 
+/* Small inline actions get a finger-sized hit area on touch screens, without moving the text */
+@media (pointer: coarse) {
+  .cr-tap {
+    position: relative;
+  }
+  .cr-tap::before {
+    content: '';
+    position: absolute;
+    inset: -10px -7px;
+  }
+}
+
+/* Narrow display serif for the showcase title strip */
+.font-title {
+  font-family: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
+}
+
 .font-press-mono {
   font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
@@ -230,6 +247,10 @@ body::before {
 .cr-no-drag .cr-allow-select {
   user-select: text;
   -webkit-user-select: text;
+}
+
+.cr-no-scrollbar {
+  scrollbar-width: none;
 }
 
 .folio-shadow {

@@ -863,7 +863,7 @@ export default function IntroView({
               wheelLockRef.current = now
               selectIndex(activeIdx + (e.deltaX > 0 ? 1 : -1))
             }}
-            className={`font-press-serif relative z-0 mb-1.5 w-full touch-pan-y select-none overflow-hidden whitespace-nowrap leading-none tracking-[-0.03em] ${
+            className={`font-title relative z-0 -mb-2 w-full pb-3.5 touch-pan-y select-none overflow-hidden whitespace-nowrap leading-none tracking-[-0.02em] ${
               isDragging ? 'cursor-grabbing' : 'cursor-grab'
             }`}
           >
@@ -888,12 +888,12 @@ export default function IntroView({
                       if (didDragRef.current) return
                       selectIndex(idx)
                     }}
-                    className={`inline-flex shrink-0 items-start text-[clamp(2.85rem,3.6vw+0.95rem,4.75rem)] font-normal tracking-[-0.03em] transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-4 ${
+                    className={`inline-flex shrink-0 items-start text-[clamp(2.85rem,3.6vw+0.95rem,4.75rem)] font-normal tracking-[-0.02em] transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-4 ${
                       isDragging ? 'cursor-grabbing' : 'cursor-grab'
                     } ${active ? 'not-italic' : 'italic'}`}
                   >
                     <span>{item.title}</span>
-                    <span className="font-press-serif ml-1.5 mt-[0.2em] text-[11px] font-normal leading-none not-italic tracking-normal opacity-80">
+                    <span className="ml-1.5 mt-[0.2em] text-[11px] font-normal leading-none not-italic tracking-normal opacity-80">
                       ({tag})
                     </span>
                   </button>

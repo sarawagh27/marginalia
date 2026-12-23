@@ -30,6 +30,7 @@ import {
   findCharacterMatch,
 } from '../../lib/reader/literaryGuide'
 import { ambientAudio } from '../../lib/reader/ambientAudio'
+import { ROOM_SOUNDS } from '../../lib/reader/roomSounds'
 import { findPageForParagraph, paginateParagraphs } from '../../lib/books/pagination'
 import {
   getEnglishVoices,
@@ -566,9 +567,9 @@ export default function Reader({
         artwork: !book.custom
           ? [
               {
-                src: `${appBaseUrl()}covers/${book.id}.webp`,
+                src: `${appBaseUrl()}covers/editions/${book.id}.jpg`,
                 sizes: '400x600',
-                type: 'image/webp',
+                type: 'image/jpeg',
               },
             ]
           : undefined,
@@ -962,7 +963,7 @@ export default function Reader({
                         type="button"
                         onClick={() => onSetDrawerOpen(true)}
                         aria-label="Contents and guide"
-                        className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-medium text-ink transition-colors hover:border-accent hover:bg-raised"
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-medium pointer-coarse:min-h-10 text-ink transition-colors hover:border-accent hover:bg-raised"
                       >
                         <List size={14} strokeWidth={1.5} aria-hidden="true" />
                         <span>Guide</span>
@@ -980,7 +981,7 @@ export default function Reader({
                             }
                           }}
                           aria-pressed={speechOpen}
-                          className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                          className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium pointer-coarse:min-h-10 transition-colors ${
                             speechOpen
                               ? 'border-accent bg-accent text-bg'
                               : 'border-line bg-card text-ink hover:bg-raised'
@@ -1000,7 +1001,7 @@ export default function Reader({
                         onClick={toggleEveningRoutine}
                         aria-pressed={eveningOn}
                         aria-label="Evening routine"
-                        className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                        className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium pointer-coarse:min-h-10 transition-colors ${
                           eveningOn
                             ? 'border-accent bg-accent text-bg'
                             : 'border-line bg-card text-ink hover:border-accent hover:bg-raised'
@@ -1017,14 +1018,14 @@ export default function Reader({
                             onClick={() => setAmbientMuted((v) => !v)}
                             aria-pressed={!ambientMuted}
                             aria-label={ambientMuted ? 'Unmute ambient sound' : 'Mute ambient sound'}
-                            className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-medium capitalize text-muted transition-colors hover:border-accent hover:text-ink"
+                            className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-medium pointer-coarse:min-h-10 capitalize text-muted transition-colors hover:border-accent hover:text-ink"
                           >
                             {ambientMuted ? (
                               <VolumeX size={13} strokeWidth={1.5} aria-hidden="true" />
                             ) : (
                               <AudioBars active className="text-accent" />
                             )}
-                            <span>{ambientMuted ? 'Muted' : settings.ambientSound}</span>
+                            <span>{ambientMuted ? 'Muted' : ROOM_SOUNDS[settings.ambientSound].label}</span>
                           </button>
 
                           {!speechOpen && !ambientMuted && (
@@ -1070,7 +1071,7 @@ export default function Reader({
                       aria-label="Jump to chapter"
                       value={chapterIndex}
                       onChange={(e) => goTo(Number(e.target.value))}
-                      className="max-w-[9.5rem] rounded-lg border border-line bg-card px-2 py-1.5 text-xs text-ink sm:max-w-[13rem]"
+                      className="min-w-0 max-w-[9.5rem] rounded-lg border border-line bg-card px-2 py-1.5 text-xs text-ink pointer-coarse:min-h-10 sm:max-w-[13rem]"
                     >
                       {book.chapters.map((c, i) => (
                         <option key={c.file} value={i}>
@@ -1122,7 +1123,7 @@ export default function Reader({
                 <div className={`mx-auto mb-2 space-y-2.5 font-sans text-sm ${widthClass}`}>
                   {prevRecap && (
                     <details className="rounded-2xl border border-line bg-card p-4">
-                      <summary className="cursor-pointer font-medium text-ink">
+                      <summary className="-m-4 cursor-pointer p-4 font-medium text-ink">
                         Previously in {prevRecap.title}
                       </summary>
                       <p className="mt-2 text-sm leading-relaxed text-ink/90">{prevRecap.recap}</p>
@@ -1131,7 +1132,7 @@ export default function Reader({
 
                   {chapter.recap && (
                     <details className="rounded-2xl border border-line bg-card p-4">
-                      <summary className="cursor-pointer font-medium text-accent">
+                      <summary className="-m-4 cursor-pointer p-4 font-medium text-accent">
                         Before you read: what&apos;s going on?
                       </summary>
                       <p className="mt-2 text-sm leading-relaxed text-ink/90">{chapter.recap}</p>
@@ -1140,7 +1141,7 @@ export default function Reader({
 
                   {keyWords.length > 0 && (
                     <details className="rounded-2xl border border-line bg-card p-4 xl:hidden">
-                      <summary className="cursor-pointer font-medium text-ink">
+                      <summary className="-m-4 cursor-pointer p-4 font-medium text-ink">
                         Key words in this chapter ({keyWords.length})
                       </summary>
                       <div className="mt-3 flex flex-wrap gap-1.5">

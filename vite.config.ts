@@ -59,15 +59,10 @@ export default defineConfig({
         ],
       },
       workbox: {
-        navigateFallbackDenylist: [/^\/api\//, /^\/wasm\//, /^\/_vercel\//, /^\/__\//],
+        navigateFallbackDenylist: [/^\/api\//, /^\/_vercel\//, /^\/__\//],
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
-        globIgnores: ['dictionary.json', 'books/*/*.json', 'assets/kokoro*', 'og-card.png', 'brand/**', 'wasm/*.wasm'],
+        globIgnores: ['dictionary.json', 'books/*/*.json', 'assets/kokoro*', 'og-card.png', 'brand/**'],
         runtimeCaching: [
-          {
-            urlPattern: /\/wasm\/[^/]+\.wasm$/,
-            handler: 'CacheFirst',
-            options: { cacheName: 'wasm-search-v1', expiration: { maxEntries: 5 } },
-          },
           {
             urlPattern: /\/assets\/kokoro[^/]*$/,
             handler: 'CacheFirst',
@@ -84,9 +79,15 @@ export default defineConfig({
             options: { cacheName: 'studio-voice-models-v1', expiration: { maxEntries: 30 } },
           },
           {
+            // Must exceed the catalog's 602 chapters, or saving every book offline evicts the first ones
             urlPattern: /\/books\/[^/]+\/chapter-[^/]+\.json$/,
             handler: 'CacheFirst',
-            options: { cacheName: 'offline-books-v1', expiration: { maxEntries: 500 } },
+            options: { cacheName: 'offline-books-v1', expiration: { maxEntries: 1500 } },
+          },
+          {
+            urlPattern: /\/sounds\/[^/]+\.mp3$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'room-sounds-v1', expiration: { maxEntries: 10 } },
           },
           {
             urlPattern: /\/dictionary\.json$/,
