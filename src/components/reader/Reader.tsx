@@ -19,10 +19,11 @@ import {
 } from 'lucide-react'
 import { startTransition, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
 import type { BookMeta, Chapter } from '../../types'
-import type { FontFamily, LineSpacing, PageWidth, Progress, Settings } from '../../lib/sync/storage'
+import type { PageWidth, Progress, Settings } from '../../lib/sync/storage'
 import { saveProgress } from '../../lib/sync/storage'
 import { fetchBookChapter } from '../../lib/books/bookLoader'
 import { appBaseUrl } from '../../lib/sync/routes'
+import { FONT_STACKS, LINE_HEIGHTS } from '../../lib/reader/typography'
 import { cleanWord, loadOfflineDictionary, lookupWord, type Lookup } from '../../lib/reader/dictionary'
 import {
   analyzeChapter,
@@ -99,18 +100,6 @@ interface Loaded {
 }
 
 const WORDS_PER_MINUTE = 200
-
-const FONT_STACKS: Record<FontFamily, string> = {
-  serif: "'Newsreader', Georgia, 'Iowan Old Style', 'Palatino Linotype', serif",
-  sans: "'Instrument Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
-  dyslexia: "'Atkinson Hyperlegible', system-ui, sans-serif",
-}
-
-const LINE_HEIGHTS: Record<LineSpacing, number> = {
-  compact: 1.5,
-  normal: 1.75,
-  relaxed: 2.05,
-}
 
 const WIDTH_CLASSES: Record<PageWidth, string> = {
   narrow: 'max-w-xl',

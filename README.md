@@ -20,49 +20,68 @@
 </p>
 
 <p align="center">
-  <a href="https://read-marginalia.vercel.app"><img src="docs/screenshots/shelf.webp" alt="The Marginalia bookshelf: Pride and Prejudice facing forward beside a row of coloured hardcover spines" width="100%" /></a>
+  <a href="https://read-marginalia.vercel.app">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/shelf.webp" />
+      <img src="docs/screenshots/shelf-demo.webp" alt="The bookshelf in motion: hardcovers slide past in 3D, the room changes colour with each book, and Alice's Adventures in Wonderland opens to its first page" width="100%" />
+    </picture>
+  </a>
 </p>
 
 Old books are hard to read for small reasons: a word nobody uses any more, a character you met forty pages ago, a sentence that needs a second look. Marginalia puts the answer beside the line, so you never have to leave the page.
 
 There is no account to create. Your progress, highlights and saved words stay on your device unless you choose to sign in and sync them.
 
-## Reading
+## What it does
 
 <img src="docs/screenshots/reader.webp" alt="Chapter one of Pride and Prejudice, with a modern-English version under the first sentence and a definition of 'fortune' in the margin" width="100%" />
 
-- **Tap any word for its meaning.** Definitions come from the chapter's own glossary first, then a 42,120-word dictionary that works offline.
-- **Plain English when you want it.** Guided chapters have a modern version of each paragraph: hidden, on tap, or side by side.
-- **Keep track of the story.** Guided chapters also have a spoiler-safe recap and a list of who has appeared so far.
-- **Listen along.** A natural voice reads aloud while the page follows. It runs entirely in your browser after a one-time download of about 90 MB, and your device's built-in voice works without it.
-- **Search the whole book.** Results are ranked by relevance and find related word forms.
-- **Make the page yours.** Choose from four paper colours, three typefaces (one designed for low vision), scrolling or page turns, a reading ruler, and a room sound: rain, a storm, a fire, a clock or the shore, with one suggested for each book.
+| While you read | Around the book |
+| --- | --- |
+| **Tap any word** for its meaning, from the chapter's glossary or a 42,120-word dictionary that works offline | **Pick up where you left off** with one button, and follow a daily reading goal |
+| **Plain English** beside each paragraph of a guided chapter: hidden, on tap or side by side | **Remember what you learn** with flashcards and quizzes, spaced out over time |
+| **Recaps and characters** for guided chapters, without spoilers | **Bring your own** EPUB, PDF or text file. It is read in your browser |
+| **Listen along** to a natural voice that runs on your device after one download of about 90 MB, or use the built-in voice | **Read offline** by installing the app and saving any book |
+| **Search the whole book**, ranked by relevance, including related word forms | **Take your notes with you** as Markdown, CSV, quote images or a full backup |
+
+### Make the page yours
+
+The Reading studio shows each change as you make it: four paper colours, three typefaces (one designed for low vision), spacing, scrolling or page turns, and a reading ruler. Five room sounds are there too, with one suggested for each book.
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/screenshots/reading-settings.webp" alt="The Reading studio open beside White Nights in Sepia, with a live preview above the paper, text size, typeface and layout controls" /></td>
     <td width="50%"><img src="docs/screenshots/reader-midnight.webp" alt="White Nights in the Midnight theme, with glossary notes in the margin" /></td>
-    <td width="50%"><img src="docs/screenshots/reading-settings.webp" alt="The Reading studio panel, with paper colours, text size, typeface and layout" /></td>
   </tr>
   <tr>
+    <td align="center"><sub>The Reading studio</sub></td>
     <td align="center"><sub>The Midnight theme</sub></td>
-    <td align="center"><sub>Paper colour, text size, typeface and layout</sub></td>
   </tr>
 </table>
 
-## The library
+### On your phone
 
-<img src="docs/screenshots/library.webp" alt="The library page: today's reading goal, a Continue reading card for Pride and Prejudice, filters and search, then two columns of book cards" width="100%" />
+<table>
+  <tr>
+    <td width="33%"><img src="docs/screenshots/phone-shelf.webp" alt="The bookshelf on a phone, with White Nights facing forward" /></td>
+    <td width="33%"><img src="docs/screenshots/phone-library.webp" alt="The library on a phone, with search, filters and the first book card" /></td>
+    <td width="33%"><img src="docs/screenshots/phone-word.webp" alt="The meaning of 'fortune' in a sheet at the bottom of the screen" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Swipe along the shelf</sub></td>
+    <td align="center"><sub>Find a book</sub></td>
+    <td align="center"><sub>Tap a word</sub></td>
+  </tr>
+</table>
 
-- **Pick up where you left off** with one button, and see how close you are to today's reading goal.
-- **Find a book quickly** by searching, or choose a reading path such as *Finish in a weekend*, *Russian nights* or *Gothic & mystery*.
-- **Bring your own books.** Import EPUB, PDF or plain text. Files are read in your browser.
-- **Read offline.** Install Marginalia as an app and save any book to your device.
-- **Remember what you learn.** Saved words come back as flashcards and fill-in-the-blank quizzes, spaced out over time.
-- **Take your notes with you.** Export highlights as Markdown, words as CSV, quotes as images, or everything as a backup file.
+## The books
 
-### The books
+Twenty books, 602 chapters and about 1.98 million words, all unabridged. The dictionary, search and audio work in every chapter. Plain-English notes, glossaries and recaps cover all of *White Nights* and the opening of every other book.
 
-Twenty books, 602 chapters and about 1.98 million words, all unabridged. The guide column shows how much of each book has plain-English notes, a glossary and recaps so far. The dictionary, search and audio work in every chapter.
+<details>
+<summary><strong>See all twenty books</strong></summary>
+
+<br/>
 
 | Title | Author | Year | Length | Reading time | Guide |
 | --- | --- | --- | --- | --- | --- |
@@ -89,7 +108,12 @@ Twenty books, 602 chapters and about 1.98 million words, all unabridged. The gui
 
 <sub>Reading times assume 200 words a minute.</sub>
 
-### Keyboard shortcuts
+</details>
+
+<details>
+<summary><strong>Keyboard shortcuts</strong></summary>
+
+<br/>
 
 | Key | While reading |
 | --- | --- |
@@ -100,6 +124,8 @@ Twenty books, 602 chapters and about 1.98 million words, all unabridged. The gui
 | <kbd>m</kbd> | Plain English: off, on tap, always |
 | <kbd>r</kbd> | Reading ruler |
 | <kbd>Esc</kbd> | Leave focus mode |
+
+</details>
 
 ## Run it locally
 
@@ -143,6 +169,14 @@ flowchart LR
 | Passage links | Vercel functions and Postgres | [`api/`](api/) |
 | Book checks | A unit test that validates every chapter | [`src/lib/books/library.test.ts`](src/lib/books/library.test.ts) |
 | Book preparation | Python scripts | [`tools/scripts/`](tools/scripts/) |
+
+### Decisions worth explaining
+
+- **The shelf is CSS, not WebGL.** Each book is a real 3D box in one shared perspective, so its sides turn as it slides. Books move by transform only, and a phone draws about 7 of the 20 at a time.
+- **Nothing loads before it is needed.** Firebase is about 212 KB compressed, so it is downloaded only by people who sign in. On a simulated phone with slow internet, that and similar changes brought the main page from 6.0 to 2.6 seconds, and a link to a book from 5.1 to 2.9.
+- **Scrolling never redraws the chapter.** Progress, minutes left and the scroll bar each update on their own, so long chapters stay smooth.
+- **Search is about 200 lines of TypeScript.** It needs no server and no search library, and works offline.
+- **Private by default.** Reading, imports and narration stay in the browser. An account only adds sync.
 
 ## Development
 

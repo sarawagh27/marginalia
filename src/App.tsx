@@ -892,7 +892,7 @@ export default function App() {
       </a>
 
       {!hideHeader && (
-        <header className="sticky top-0 z-20 border-b border-line bg-bg/95">
+        <header className="sticky top-0 z-20 border-b border-line bg-bg">
           <div
             className={`mx-auto flex h-14 items-center gap-2 px-4 sm:px-6 ${book ? 'max-w-6xl' : 'max-w-5xl'}`}
           >
@@ -914,7 +914,7 @@ export default function App() {
             ) : null}
 
             <h1
-              className={`font-editorial text-lg font-medium sm:text-xl ${book ? 'min-w-0 flex-1 truncate' : 'shrink-0'}`}
+              className={`font-editorial font-medium sm:text-xl ${book ? 'min-w-0 flex-1 truncate text-base' : 'shrink-0 text-lg'}`}
             >
               {book ? (
                 book.title
@@ -988,7 +988,7 @@ export default function App() {
               onClick={toggleStudio}
               className={`${headerButton} ${headerOnly} ${showSettings ? headerButtonOn : ''}`}
             >
-              <SlidersHorizontal size={14} strokeWidth={1.5} aria-hidden="true" />
+              <SlidersHorizontal size={14} className="max-sm:hidden" strokeWidth={1.5} aria-hidden="true" />
               <span>Aa</span>
             </button>
 
@@ -1018,7 +1018,7 @@ export default function App() {
       {showTabs && (
         <nav
           aria-label="Main"
-          className="fixed inset-x-0 bottom-0 z-20 flex border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] sm:hidden"
+          className="fixed inset-x-0 bottom-0 z-20 flex border-t border-line bg-bg pb-[env(safe-area-inset-bottom)] sm:hidden"
         >
           {places.map(({ id, label, Icon }) => (
             <button

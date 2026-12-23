@@ -347,8 +347,8 @@ export default function Library({
   return (
     <main id="main-content" className="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-8">
       {/* Compact top habit bar + Continue Reading so books sit above the fold */}
-      <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-card px-4 py-2.5 text-xs">
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-card px-4 py-2.5 text-xs max-sm:mb-5 max-sm:gap-x-2 max-sm:px-3.5">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1 max-sm:gap-x-3">
           <span className="font-medium text-ink tabular-nums">
             {today} of {goalMinutes} min today
           </span>
@@ -374,7 +374,7 @@ export default function Library({
             </button>
           )}
           <div
-            className="h-1.5 w-24 overflow-hidden rounded-full bg-ink/15"
+            className="h-1.5 w-14 overflow-hidden sm:w-24 rounded-full bg-ink/15"
             role="progressbar"
             aria-valuenow={goalPct}
             aria-valuemin={0}
@@ -425,26 +425,29 @@ export default function Library({
         </section>
       )}
 
-      <div className="mb-4 flex flex-wrap items-end justify-between gap-4">
+      <div className="mb-4 flex items-center justify-between gap-4 max-sm:mb-3 sm:flex-wrap sm:items-end">
         <div>
           <h2 className="font-editorial text-3xl font-medium tracking-tight sm:text-4xl">
             Your library
           </h2>
-          <p className="mt-1 text-sm text-muted">
+          <p className="mt-1 hidden text-sm text-muted sm:block">
             Margin glossaries, plain-English notes, studio audio, and offline editions
           </p>
         </div>
         <button
           type="button"
           onClick={onOpenImport}
-          className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-card px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-accent hover:bg-raised pointer-coarse:min-h-10"
+          aria-label="Import EPUB / PDF / text"
+          className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-line bg-card px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-accent hover:bg-raised pointer-coarse:min-h-10"
         >
           <Plus size={15} strokeWidth={1.5} aria-hidden="true" />
-          Import EPUB / PDF / text
+          <span>
+            Import<span className="hidden sm:inline"> EPUB / PDF / text</span>
+          </span>
         </button>
       </div>
 
-      <div className="mb-2 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+      <div className="mb-2 flex flex-col gap-3 max-sm:mb-1 max-sm:gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
         <div className={CHIP_ROW} role="group" aria-label="Filter library">
           {filterOptions.map((f) => {
             const active = filter === f.id
@@ -466,7 +469,7 @@ export default function Library({
           })}
         </div>
 
-        <div className="relative w-full sm:w-64">
+        <div className="relative w-full max-sm:order-first sm:w-64">
           <Search
             size={14}
             strokeWidth={1.5}
@@ -484,7 +487,7 @@ export default function Library({
         </div>
       </div>
 
-      <section aria-label="Curated reading paths" className="mb-6">
+      <section aria-label="Curated reading paths" className="mb-6 max-sm:mb-4">
         <div className={CHIP_ROW}>
           <span className="mr-1 shrink-0 text-xs font-medium text-muted">Reading paths:</span>
           {READING_PATHS.map((path) => {
@@ -555,7 +558,7 @@ export default function Library({
             return (
               <li
                 key={b.id}
-                className="flex h-full flex-col justify-between rounded-2xl border border-line bg-card p-5 transition-colors hover:border-accent/60"
+                className="flex h-full flex-col justify-between rounded-2xl border border-line bg-card p-5 transition-colors hover:border-accent/60 max-sm:p-4"
               >
                 <button type="button" onClick={() => onOpen(b.id)} className="group flex w-full flex-1 flex-col text-left">
                   <div className="flex w-full gap-4">
@@ -937,7 +940,7 @@ export default function Library({
             <button
               type="button"
               onClick={onOpenIntro}
-              className="font-medium text-muted underline-offset-2 hover:text-ink hover:underline"
+              className="cr-tap font-medium text-muted underline-offset-2 hover:text-ink hover:underline"
             >
               Showcase
             </button>
@@ -946,7 +949,7 @@ export default function Library({
             <button
               type="button"
               onClick={onOpenOnboarding}
-              className="font-medium text-muted underline-offset-2 hover:text-ink hover:underline"
+              className="cr-tap font-medium text-muted underline-offset-2 hover:text-ink hover:underline"
             >
               Personalize desk
             </button>
@@ -954,7 +957,7 @@ export default function Library({
           <button
             type="button"
             onClick={onOpenAbout}
-            className="font-medium text-ink underline-offset-2 hover:underline"
+            className="cr-tap font-medium text-ink underline-offset-2 hover:underline"
           >
             About &amp; licenses
           </button>

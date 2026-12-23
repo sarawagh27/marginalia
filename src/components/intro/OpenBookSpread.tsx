@@ -962,7 +962,7 @@ export default function OpenBookSpread({
 
         {/* Minimalist Stripe Press floating bar beneath the open book */}
         <div
-          className="font-press-mono relative z-20 mt-3.5 flex flex-wrap items-center justify-center gap-3 text-[11px] tracking-[0.12em]"
+          className="font-press-mono relative z-20 mt-3.5 flex flex-wrap items-center justify-center gap-3 text-[11px] max-sm:gap-1.5 tracking-[0.12em]"
           style={{ color: toolbarInk }}
         >
           <button
@@ -970,7 +970,7 @@ export default function OpenBookSpread({
             disabled={displaySpread === 0}
             onClick={() => goToSpread(displaySpread - 1)}
             aria-label="Previous spread"
-            className="cursor-pointer px-1 py-0.5 transition-opacity hover:opacity-70 disabled:cursor-default disabled:opacity-30"
+            className="cr-tap cursor-pointer px-1 py-0.5 transition-opacity hover:opacity-70 disabled:cursor-default disabled:opacity-30"
           >
             [ ← ]
           </button>
@@ -989,7 +989,7 @@ export default function OpenBookSpread({
             disabled={displaySpread >= totalSpreads - 1}
             onClick={() => goToSpread(displaySpread + 1)}
             aria-label="Next spread"
-            className="cursor-pointer px-1 py-0.5 transition-opacity hover:opacity-70 disabled:cursor-default disabled:opacity-30"
+            className="cr-tap cursor-pointer px-1 py-0.5 transition-opacity hover:opacity-70 disabled:cursor-default disabled:opacity-30"
           >
             [ → ]
           </button>
@@ -1008,7 +1008,7 @@ export default function OpenBookSpread({
                 ? 'Close magnifying glass'
                 : 'Inspect text with magnifying glass'
             }
-            className="ml-1 flex h-6 w-6 cursor-pointer items-center justify-center transition-opacity hover:opacity-75"
+            className="cr-tap ml-1 flex h-6 w-6 cursor-pointer items-center justify-center transition-opacity hover:opacity-75"
           >
             {toolMode === 'magnifier' ? (
               <svg viewBox="0 0 18 18" className="h-4 w-4" fill="none" aria-hidden="true">
@@ -1037,7 +1037,7 @@ export default function OpenBookSpread({
           <div
             role="group"
             aria-label="Highlighter pen color"
-            className={`flex h-[13px] w-[22px] overflow-hidden rounded-[2px] border transition-transform ${
+            className={`flex h-[13px] w-[22px] overflow-hidden rounded-[2px] pointer-coarse:h-7 pointer-coarse:w-14 pointer-coarse:rounded-md border transition-transform ${
               toolMode === 'pen' ? 'scale-110 ring-1 ring-current ring-offset-2 ring-offset-transparent' : ''
             }`}
             style={{ borderColor: toolbarInk }}
@@ -1088,7 +1088,7 @@ export default function OpenBookSpread({
             type="button"
             onClick={onClose}
             aria-label="Close open book"
-            className="ml-1 cursor-pointer px-1 py-0.5 transition-opacity hover:opacity-70"
+            className="cr-tap ml-1 cursor-pointer px-1 py-0.5 transition-opacity hover:opacity-70 max-sm:hidden"
           >
             [ × ]
           </button>

@@ -1,4 +1,4 @@
-import { Bookmark, BookOpenText, Flag, Highlighter, Pencil, Split, Volume2 } from 'lucide-react'
+import { Bookmark, BookOpenText, Flag, Highlighter, MoreHorizontal, Pencil, Split, Volume2 } from 'lucide-react'
 import { useState } from 'react'
 import type { Character, Paragraph } from '../../types'
 import type { ModernMode } from '../../lib/sync/storage'
@@ -81,8 +81,13 @@ export default function ParagraphBlock({
   const showModern =
     hasMeaningfulModern && (modernMode === 'always' || (modernMode === 'tap' && open))
 
+  const keepBarVisible = bookmarked || open || showClauses || isRulerActive || isSpeaking
+
   const clauses = !hasMeaningfulModern && paragraph.text.length > 130 ? breakIntoClauses(paragraph.text) : []
   const canBreakClauses = clauses.length > 1
+
+  // On phones the tools stay folded behind one button, except on the first paragraph, which shows them off
+  const toolsOpen = keepBarVisible || isFirst
 
   const report = showModern ? reportUrl(reportRef) : null
 
@@ -110,13 +115,12 @@ export default function ParagraphBlock({
 
   const notes = highlights.filter((h) => h.note)
   const bareHighlights = highlights.filter((h) => !h.note)
-  const keepBarVisible = bookmarked || open || showClauses || isRulerActive || isSpeaking
 
   return (
     <div
       id={`para-${paragraph.id}`}
       onMouseEnter={onFocusParagraph}
-      className={`group relative mb-4 scroll-mt-24 rounded-xl border-l-2 py-1 pl-3 transition-[opacity,background-color,border-color] ${
+      className={`group relative mb-4 scroll-mt-24 rounded-xl border-l-2 py-1 pl-3 max-md:-ml-3.5 transition-[opacity,background-color,border-color] ${
         isSpeaking || isRulerActive
           ? 'border-accent bg-raised/55'
           : bookmarked
@@ -185,6 +189,24 @@ export default function ParagraphBlock({
               </span>
             )
           })}
+          {!focusMode && !toolsOpen && (
+            <button
+              type="button"
+              onClick={() => setOpen(true)}
+              aria-label={
+                modernMode === 'tap' && hasMeaningfulModern
+                  ? 'Show modern English and paragraph tools'
+                  : 'Paragraph tools'
+              }
+              className="cr-tap ml-1.5 inline-flex h-5 w-7 items-center justify-center rounded-md bg-raised align-middle text-muted md:hidden"
+            >
+              {modernMode === 'tap' && hasMeaningfulModern ? (
+                <BookOpenText size={13} strokeWidth={1.6} aria-hidden="true" />
+              ) : (
+                <MoreHorizontal size={14} strokeWidth={1.6} aria-hidden="true" />
+              )}
+            </button>
+          )}
         </p>
       </div>
 
@@ -261,10 +283,12 @@ export default function ParagraphBlock({
 
       {!focusMode && (
         <div
-          className={`flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-[11px] text-muted transition-opacity md:col-span-2 ${
+          className={`flex-wrap items-center gap-x-2 gap-y-1 font-sans text-[11px] text-muted transition-opacity max-md:gap-x-4 max-md:py-1 max-md:text-xs md:flex md:col-span-2 ${
+            toolsOpen ? 'flex' : 'hidden'
+          } ${
             keepBarVisible
               ? 'opacity-100'
-              : 'opacity-45 hover:opacity-100 focus-within:opacity-100 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100'
+              : 'md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100'
           }`}
         >
           {modernMode === 'tap' && hasMeaningfulModern && (

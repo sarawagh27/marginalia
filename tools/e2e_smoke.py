@@ -128,7 +128,8 @@ with sync_playwright() as p:
         expect(page.get_by_role("button", name="Hide modern English").first).to_be_visible()
 
     # bookmark a paragraph (also checks quiet toast confirmation)
-    page.get_by_role("button", name="Bookmark paragraph").nth(2).click()
+    page.get_by_role("button", name=re.compile("paragraph tools", re.I)).nth(1).click()
+    page.get_by_role("button", name="Bookmark paragraph").nth(1).click()
     expect(page.get_by_role("button", name="Remove bookmark")).to_have_count(1)
     expect(page.get_by_role("status")).to_contain_text("Bookmark saved")
 
@@ -178,7 +179,7 @@ with sync_playwright() as p:
     settings_dlg = page.get_by_role("dialog", name="Reading studio")
     expect(settings_dlg).to_be_visible()
     settings_dlg.get_by_role("button", name="Dark", exact=True).click()
-    settings_dlg.get_by_role("button", name="Dyslexia").click()
+    settings_dlg.get_by_role("button", name="Easy to read").click()
     settings_dlg.get_by_role("tab", name="Reading").click()
     settings_dlg.get_by_role("button", name="20 min").click()
     expect(settings_dlg.get_by_text("0 / 20 min")).to_be_visible()
@@ -269,7 +270,7 @@ with sync_playwright() as p:
     d.get_by_role("button", name="Reading settings").click()
     d_pag = d.get_by_role("dialog", name="Reading studio")
     d_pag.get_by_role("button", name="Pages", exact=True).click()
-    d_pag.get_by_role("tab", name="Reading").click()
+    d_pag.get_by_role("tab", name="Sound").click()
     d_pag.get_by_role("button", name="Rain", exact=True).click()
     d_pag.get_by_role("button", name="Close reading studio").click()
     expect(d.get_by_text(re.compile(r"Page 1 of \d+"))).to_be_visible()

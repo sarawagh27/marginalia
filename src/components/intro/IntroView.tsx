@@ -17,9 +17,35 @@ interface Props {
 }
 
 const COVER_WIDTH = 248
-const OPEN_SLOT_PAD = 24
+const OPEN_SLOT_PAD = 38
 const CLOSED_SLOT_PAD = 18
 const DEFAULT_BOOK_ID = 'pride-and-prejudice'
+
+// Left to right along the shelf: brightest books around the middle, where it opens, and dark spines
+// set against light ones. Books not listed here go last.
+const SHELF_ORDER = [
+  'hamlet',
+  'wuthering-heights',
+  'the-metamorphosis',
+  'macbeth',
+  'sherlock-holmes',
+  'jane-eyre',
+  'alice-in-wonderland',
+  'crime-and-punishment',
+  'pride-and-prejudice',
+  'white-nights',
+  'romeo-and-juliet',
+  'the-great-gatsby',
+  'the-awakening',
+  'dorian-gray',
+  'frankenstein',
+  'great-expectations',
+  'the-odyssey',
+  'dracula',
+  'the-brothers-karamazov',
+  'notes-from-underground',
+]
+const shelfPlace = (id: string) => (SHELF_ORDER.indexOf(id) + SHELF_ORDER.length + 1) % (SHELF_ORDER.length + 1)
 
 const ROOM_OPTIONS: { id: Theme; label: string }[] = [
   { id: 'light', label: 'Paper' },
@@ -237,13 +263,14 @@ export default function IntroView({
   onStartBook,
   onOpenAbout,
 }: Props) {
-  const shelf = useMemo(() => books.filter((b) => SPINES[b.id]), [books])
+  const shelf = useMemo(
+    () => books.filter((b) => SPINES[b.id]).sort((a, b) => shelfPlace(a.id) - shelfPlace(b.id)),
+    [books],
+  )
   const shelfCount = shelf.length
 
-  const initialIdx = useMemo(() => {
-    const found = shelf.findIndex((b) => b.id === DEFAULT_BOOK_ID)
-    return found >= 0 ? found : 0
-  }, [shelf])
+  // The shelf rises centred, so it opens on its middle book and stays where it landed
+  const initialIdx = Math.max(0, Math.floor((shelfCount - 1) / 2))
 
   const [pickedIdx, setPickedIdx] = useState<number | null>(null)
   const activeIdx =
@@ -623,7 +650,7 @@ export default function IntroView({
               type="button"
               aria-expanded={catalogueOpen}
               onClick={() => setCatalogueOpen((prev) => !prev)}
-              className="transition-opacity hover:opacity-75"
+              className="cr-tap transition-opacity hover:opacity-75"
             >
               {catalogueOpen ? '[ × Close Catalogue ]' : '[ Full Catalogue ]'}
             </button>
@@ -902,7 +929,7 @@ export default function IntroView({
               wheelLockRef.current = now
               selectIndex(activeIdx + (e.deltaX > 0 ? 1 : -1))
             }}
-            className="font-title relative z-0 -mb-2 w-full pb-3.5 touch-pan-y select-none overflow-hidden whitespace-nowrap leading-none tracking-[-0.02em] cursor-grab active:cursor-grabbing"
+            className="font-title relative z-0 mb-0.5 w-full pb-3.5 touch-pan-y select-none overflow-hidden whitespace-nowrap leading-none tracking-[-0.02em] cursor-grab active:cursor-grabbing"
           >
             <div
               ref={titleTrackRef}
@@ -921,7 +948,7 @@ export default function IntroView({
                       if (didDragRef.current) return
                       selectIndex(idx)
                     }}
-                    className={`inline-flex shrink-0 items-start text-[clamp(2.85rem,3.6vw+0.95rem,4.75rem)] font-normal tracking-[-0.02em] transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-4 cursor-grab active:cursor-grabbing ${active ? 'not-italic' : 'italic'}`}
+                    className={`inline-flex shrink-0 items-start text-[clamp(2.8rem,2.64rem+0.845vw,3.7rem)] font-normal tracking-[-1.6px] [-webkit-text-stroke:0.25px] transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-4 cursor-grab active:cursor-grabbing ${active ? 'not-italic' : Math.abs(idx - activeIdx) === 1 ? 'italic opacity-75' : 'italic opacity-50'}`}
                   >
                     <span>{item.title}</span>
                     <span className="ml-1.5 mt-[0.2em] text-[11px] font-normal leading-none not-italic tracking-normal opacity-80">
@@ -966,19 +993,24 @@ export default function IntroView({
               style={{
                 transform: `translateX(${Math.round(shelfTranslateX)}px)`,
               }}
-              className={`relative flex h-[calc(376px*var(--s))] w-full [transform-style:preserve-3d] motion-safe:transition-[transform,translate,opacity] motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] ${spreadOpen ? 'pointer-events-none' : ''}`}
+              className={`relative flex h-[calc(376px*var(--s))] w-full [transform-style:preserve-3d] motion-safe:transition-[transform,translate,opacity] motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] ${spreadOpen ? 'pointer-events-none max-md:opacity-0' : ''}`}
             >
               {shelf.map((b, idx) => {
                 if (!isNearShelfView(idx)) return null
                 const open = idx === activeIdx && introOpened
                 const spec = SPINES[b.id]
                 const slotWidth = (spec.width + CLOSED_SLOT_PAD) * scale
-                const apexIdx = shelfCount > 0 ? Math.floor((shelfCount - 1) / 2) : 0
-                const dist = Math.abs(idx - apexIdx)
+                const dist = Math.abs(idx - initialIdx)
                 const deltaFromActive = idx - activeIdx
                 const shadowSkew = open
                   ? -3
                   : Math.max(-22, Math.min(22, -deltaFromActive * 4.5))
+                // Far-off books, and those almost edge-on near the middle, show plain cloth: artwork
+                // squeezed into a few pixels only looks jagged
+                const plainSide =
+                  !open &&
+                  (Math.abs(deltaFromActive) > 2 ||
+                    Math.abs(shelfTranslateX + slotCenters[idx] - layout.vw / 2) < slotWidth)
                 const riseVars = {
                   '--rise-delay': `${60 + dist * 24}ms`,
                   '--rise-from': `${340 + dist * 46}px`,
@@ -1000,7 +1032,7 @@ export default function IntroView({
                         ...riseVars,
                       } as CSSProperties
                     }
-                    className="group absolute bottom-0 left-0 flex h-[calc(var(--h)*var(--s))] items-end justify-center [transform-style:preserve-3d] motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]"
+                    className={`${open && spreadOpen ? 'opacity-0' : ''} group absolute bottom-0 left-0 flex h-[calc(var(--h)*var(--s))] items-end justify-center [transform-style:preserve-3d] motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]`}
                   >
                     {/* Tight contact occlusion shadow directly under resting base */}
                     <span
@@ -1035,14 +1067,15 @@ export default function IntroView({
                       } as CSSProperties}
                     />
 
-                    {/* Flat on purpose: each book is drawn head-on, without shelf perspective */}
-                    <div className={`${riseClass} will-change-[transform,opacity] flex h-full w-full items-end justify-center`}>
+                    {/* Shares the shelf's perspective, so each book shows a side that recedes towards the middle.
+                        Anything that flattens (opacity, will-change: opacity) would hide the sides. */}
+                    <div className={`${riseClass} will-change-transform flex h-full w-full items-end justify-center [transform-style:preserve-3d]`}>
                       {/* Real 3D Hardcover Volume */}
                       <div
                         className={`relative h-full w-[calc(var(--w)*var(--s))] [transform-style:preserve-3d] motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] ${
                             open
                               ? '[transform:translateZ(18px)_rotateY(-90deg)]'
-                              : '[transform:translateZ(calc(-0.5*var(--d)*var(--s)))_rotateY(0deg)] group-hover:[transform:translateZ(calc(-0.5*var(--d)*var(--s)+34px))_translateY(-6px)_rotateY(-1.5deg)]'
+                              : '[transform:translateZ(calc(-0.5*var(--d)*var(--s)))_rotateY(0deg)] group-hover:[transform:translateZ(calc(-0.5*var(--d)*var(--s)+40px))_rotateY(0deg)]'
                           }`}
                         >
                           {/* 1. Spine Face (+Z) */}
@@ -1061,7 +1094,7 @@ export default function IntroView({
                               color: spec.spineInk,
                               background: `linear-gradient(90deg, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0.04) 14%, transparent 32%, rgba(0,0,0,0.1) 78%, rgba(0,0,0,0.28) 100%), linear-gradient(180deg, rgba(255,255,255,0.06) 0%, transparent 10%, transparent 88%, rgba(0,0,0,0.18) 100%), ${spec.spineBg ?? spec.color}`,
                             }}
-                            className="absolute inset-0 flex cursor-pointer flex-col items-center justify-between gap-[calc(10px*var(--s))] overflow-hidden rounded-[1px] px-[calc(6px*var(--s))] py-[calc(16px*var(--s))] shadow-[8px_10px_20px_-4px_rgba(0,0,0,0.44),inset_0_1px_0_rgba(255,255,255,0.08),inset_0_-2px_4px_rgba(0,0,0,0.28)] [backface-visibility:hidden] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current group-hover:shadow-[16px_14px_28px_-4px_rgba(0,0,0,0.62),inset_0_1px_0_rgba(255,255,255,0.12),inset_0_-2px_4px_rgba(0,0,0,0.28)]"
+                            className="absolute inset-0 flex cursor-pointer flex-col items-center justify-between gap-[calc(10px*var(--s))] overflow-hidden rounded-[1px] px-[calc(6px*var(--s))] py-[calc(16px*var(--s))] shadow-[8px_10px_20px_-4px_rgba(0,0,0,0.44),inset_0_1px_0_rgba(255,255,255,0.08),inset_0_-2px_4px_rgba(0,0,0,0.28)] [backface-visibility:hidden] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current motion-safe:transition-shadow motion-safe:duration-500 group-hover:shadow-[0_6px_44px_10px_rgba(0,0,0,0.72),inset_0_1px_0_rgba(255,255,255,0.12),inset_0_-2px_4px_rgba(0,0,0,0.28)]"
                           >
                             <span
                               aria-hidden="true"
@@ -1083,8 +1116,9 @@ export default function IntroView({
                               width: 'calc(var(--d) * var(--s))',
                               left: 'calc(0.5 * (var(--w) - var(--d)) * var(--s))',
                               transform:
-                                'rotateY(-90deg) translateZ(calc(0.5 * var(--w) * var(--s)))',
-                              background: `linear-gradient(180deg, rgba(255,255,255,0.14) 0%, transparent 24%, rgba(0,0,0,0.34) 100%), linear-gradient(90deg, rgba(0,0,0,0.42), rgba(0,0,0,0.18) 22%, rgba(0,0,0,0.36)), ${spec.color}`,
+                                // Tucked 1px behind the spine, so no light shows through the seam
+                                'rotateY(-90deg) translateZ(calc(0.5 * var(--w) * var(--s) - 1px))',
+                              background: `linear-gradient(180deg, rgba(255,255,255,0.1) 0%, transparent 24%, rgba(0,0,0,0.2) 100%), linear-gradient(90deg, rgba(0,0,0,0.6), rgba(0,0,0,0.14)), ${spec.color}`,
                             }}
                             className="pointer-events-none absolute top-0 h-full overflow-hidden [backface-visibility:hidden]"
                           >
@@ -1108,7 +1142,7 @@ export default function IntroView({
                                 background: spec.color,
                                 transform: 'translateZ(-1px)',
                               }}
-                              className="absolute inset-0 overflow-hidden rounded-r-[3px] p-[2px_3px_2px_0] shadow-[8px_12px_24px_-6px_rgba(0,0,0,0.45)]"
+                              className={`${open ? '' : 'invisible'} absolute inset-0 overflow-hidden rounded-r-[3px] p-[2px_3px_2px_0] shadow-[8px_12px_24px_-6px_rgba(0,0,0,0.45)]`}
                             >
                               <div
                                 className="relative h-full w-full overflow-hidden rounded-r-[2px] bg-[#ede7d9]"
@@ -1134,21 +1168,15 @@ export default function IntroView({
                                 transform:
                                   open && openBtnHover && !spreadOpen
                                     ? 'translateZ(2px) rotateY(-18deg)'
-                                    : 'translateZ(2px) rotateY(0deg)',
+                                    : open
+                                      ? 'translateZ(2px) rotateY(0deg)'
+                                      : 'translateZ(-1px) rotateY(0deg)',
                               }}
-                              className="group/cover absolute inset-0 origin-left rounded-r-[3px] shadow-[10px_14px_26px_-6px_rgba(0,0,0,0.48),inset_0_1px_0_rgba(255,255,255,0.16),inset_0_-2px_6px_rgba(0,0,0,0.35)] [backface-visibility:hidden] [transform-style:preserve-3d] motion-safe:transition-transform motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]"
-                              onMouseMove={(e) => {
-                                if (!open) return
-                                const rect = e.currentTarget.getBoundingClientRect()
-                                const mx = ((e.clientX - rect.left) / rect.width) * 100
-                                const my = ((e.clientY - rect.top) / rect.height) * 100
-                                e.currentTarget.style.setProperty('--mx', `${mx.toFixed(1)}%`)
-                                e.currentTarget.style.setProperty('--my', `${my.toFixed(1)}%`)
-                              }}
+                              className="absolute inset-0 origin-left rounded-r-[3px] shadow-[10px_14px_26px_-6px_rgba(0,0,0,0.48),inset_0_1px_0_rgba(255,255,255,0.16),inset_0_-2px_6px_rgba(0,0,0,0.35)] group-hover:shadow-[0_8px_52px_10px_rgba(0,0,0,0.66),inset_0_1px_0_rgba(255,255,255,0.16),inset_0_-2px_6px_rgba(0,0,0,0.35)] [backface-visibility:hidden] [transform-style:preserve-3d] motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]"
                             >
                               {/* Clipped cover plate, cloth grain, hinge groove, sheen & colophon tab */}
                               <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-r-[3px]">
-                                <div className="h-full w-full">
+                                <div className={`h-full w-full ${plainSide ? 'invisible' : ''}`}>
                                   <HardcoverArtwork
                                     book={b}
                                     palette={spec}
@@ -1172,17 +1200,11 @@ export default function IntroView({
                                   }}
                                 />
 
-                                {/* Subtle cursor-reactive sheen on open cover */}
-                                {open && (
-                                  <div
-                                    aria-hidden="true"
-                                    className="pointer-events-none absolute inset-0 opacity-0 motion-safe:transition-opacity motion-safe:duration-300 group-hover/cover:opacity-100"
-                                    style={{
-                                      background:
-                                        'radial-gradient(circle 220px at var(--mx, 50%) var(--my, 35%), rgba(255, 248, 232, 0.2), transparent 72%)',
-                                    }}
-                                  />
-                                )}
+                                {/* The cover falls into shade as it recedes, when seen from the side */}
+                                <div
+                                  aria-hidden="true"
+                                  className={`pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,0.12),rgba(0,0,0,0.6))] motion-safe:transition-opacity motion-safe:duration-500 ${open ? 'opacity-0' : ''}`}
+                                />
 
                                 {/* Flush top-right foil colophon tab (only when opened) */}
                                 <span
@@ -1268,7 +1290,7 @@ export default function IntroView({
                 <button
                   type="button"
                   onClick={() => setSpreadOpen(false)}
-                  className="cursor-pointer transition-opacity hover:opacity-75"
+                  className="cr-tap cursor-pointer transition-opacity hover:opacity-75"
                 >
                   Close Book [-]
                 </button>
@@ -1281,7 +1303,7 @@ export default function IntroView({
                     setOpenBtnHover(false)
                     setSpreadOpen(true)
                   }}
-                  className="cursor-pointer transition-opacity hover:opacity-75"
+                  className="cr-tap cursor-pointer transition-opacity hover:opacity-75"
                 >
                   Open Book [+]
                 </button>
@@ -1292,7 +1314,7 @@ export default function IntroView({
               <button
                 type="button"
                 onClick={scrollToSpecimen}
-                className="cursor-pointer transition-opacity hover:opacity-75"
+                className="cr-tap cursor-pointer transition-opacity hover:opacity-75"
               >
                 View Details [+]
               </button>

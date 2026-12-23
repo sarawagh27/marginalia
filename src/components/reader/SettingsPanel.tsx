@@ -1,5 +1,6 @@
 import {
   Check,
+  ChevronDown,
   Clock,
   CloudLightning,
   CloudRain,
@@ -10,7 +11,7 @@ import {
   X,
   type LucideIcon,
 } from 'lucide-react'
-import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react'
+import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent, type ReactNode } from 'react'
 import {
   DEFAULT_SETTINGS,
   type AmbientSound,
@@ -25,6 +26,7 @@ import {
   type Theme,
 } from '../../lib/sync/storage'
 import { BOOK_SOUNDS, ROOM_SOUNDS } from '../../lib/reader/roomSounds'
+import { FONT_STACKS, LINE_HEIGHTS } from '../../lib/reader/typography'
 import VoiceSelect from './VoiceSelect'
 
 interface Props {
@@ -37,11 +39,12 @@ interface Props {
   onClose: () => void
 }
 
-type StudioTab = 'page' | 'reading'
+type StudioTab = 'page' | 'reading' | 'sound'
 
 const TABS: { id: StudioTab; label: string }[] = [
   { id: 'page', label: 'Page' },
   { id: 'reading', label: 'Reading' },
+  { id: 'sound', label: 'Sound' },
 ]
 
 const THEMES: { id: Theme; label: string; bg: string; ink: string; accent: string }[] = [
@@ -52,9 +55,9 @@ const THEMES: { id: Theme; label: string; bg: string; ink: string; accent: strin
 ]
 
 const FONTS: { id: FontFamily; label: string }[] = [
-  { id: 'serif', label: 'Serif' },
-  { id: 'sans', label: 'Sans' },
-  { id: 'dyslexia', label: 'Dyslexia' },
+  { id: 'serif', label: 'Classic' },
+  { id: 'sans', label: 'Modern' },
+  { id: 'dyslexia', label: 'Easy to read' },
 ]
 
 const LAYOUTS: { id: ReadingLayout; label: string }[] = [
@@ -65,7 +68,7 @@ const LAYOUTS: { id: ReadingLayout; label: string }[] = [
 const SPACING: { id: LineSpacing; label: string }[] = [
   { id: 'compact', label: 'Tight' },
   { id: 'normal', label: 'Normal' },
-  { id: 'relaxed', label: 'Wide' },
+  { id: 'relaxed', label: 'Airy' },
 ]
 
 const WIDTHS: { id: PageWidth; label: string }[] = [
@@ -139,9 +142,9 @@ function Segment<T extends string>({
             type="button"
             onClick={() => onPick(o.id)}
             aria-pressed={active}
-            className={`cursor-pointer whitespace-nowrap rounded-md px-2 py-1.5 text-xs font-medium transition-colors ${
+            className={`cursor-pointer whitespace-nowrap min-h-9 rounded-md px-2 text-[13px] font-medium transition-colors ${
               active
-                ? 'bg-card text-ink shadow-xs ring-1 ring-line'
+                ? 'bg-accent-soft text-ink ring-1 ring-accent/60'
                 : 'text-muted hover:text-ink'
             }`}
           >
@@ -153,19 +156,34 @@ function Segment<T extends string>({
   )
 }
 
+/** A label with its options beside it, so short choices each get one easy-to-scan line */
+function Row({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <div className="grid grid-cols-[5.5rem_minmax(0,1fr)] items-center gap-3">
+      <span className="text-[13px] text-muted">{label}</span>
+      {children}
+    </div>
+  )
+}
+
 function ToggleRow({
   label,
+  hint,
   checked,
   onChange,
 }: {
   label: string
+  hint: string
   checked: boolean
   onChange: (checked: boolean) => void
 }) {
   const id = useId()
   return (
-    <label htmlFor={id} className="flex cursor-pointer items-center justify-between gap-3 py-1.5">
-      <span className="text-xs font-medium text-ink">{label}</span>
+    <label htmlFor={id} className="flex cursor-pointer items-center justify-between gap-4 py-2.5">
+      <span>
+        <span className="block text-[13px] font-medium text-ink">{label}</span>
+        <span className="block text-xs text-muted">{hint}</span>
+      </span>
       <input
         id={id}
         type="checkbox"
@@ -190,6 +208,7 @@ export default function SettingsPanel({
   const titleId = useId()
   const pageTabId = useId()
   const readingTabId = useId()
+  const soundTabId = useId()
   const dialogRef = useRef<HTMLDialogElement>(null)
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
   const [tab, setTab] = useState<StudioTab>('page')
@@ -243,9 +262,11 @@ export default function SettingsPanel({
 
   const handleTabKeyDown = (e: KeyboardEvent<HTMLButtonElement>, index: number) => {
     const nextIdx =
-      e.key === 'ArrowRight' || e.key === 'ArrowLeft'
+      e.key === 'ArrowRight'
         ? (index + 1) % TABS.length
-        : e.key === 'Home'
+        : e.key === 'ArrowLeft'
+          ? (index + TABS.length - 1) % TABS.length
+          : e.key === 'Home'
           ? 0
           : e.key === 'End'
             ? TABS.length - 1
@@ -262,21 +283,22 @@ export default function SettingsPanel({
     '--control-value': settings.fontSize,
   } as CSSProperties
 
+  const paper = THEMES.find((p) => p.id === settings.theme) ?? THEMES[0]
   const custom = !isAtDefault(settings)
-  const tabIdMap: Record<StudioTab, string> = { page: pageTabId, reading: readingTabId }
+  const tabIdMap: Record<StudioTab, string> = { page: pageTabId, reading: readingTabId, sound: soundTabId }
 
   return (
     <dialog
       ref={dialogRef}
       {...({ popover: 'auto' } as Record<string, string>)}
       aria-labelledby={titleId}
-      className="cr-studio fixed inset-x-0 bottom-0 top-auto m-0 max-h-[85svh] w-full overflow-y-auto rounded-t-2xl shadow-xl md:inset-auto md:right-5 md:top-16 md:max-h-[calc(100svh-5rem)] md:w-[21.5rem] md:rounded-2xl"
+      className="cr-studio fixed inset-x-0 bottom-0 top-auto m-0 max-h-[85svh] w-full overflow-y-auto rounded-t-2xl shadow-xl md:inset-auto md:right-5 md:top-16 md:max-h-[calc(100svh-5rem)] md:w-[24rem] md:rounded-2xl"
     >
       {open && (
-        <div className="p-4 text-sm">
+        <div className="p-5 text-sm">
           {/* Calm header */}
           <div className="flex items-center justify-between gap-2">
-            <h1 id={titleId} className="font-editorial text-base font-medium leading-none">
+            <h1 id={titleId} className="font-editorial text-xl font-medium leading-none">
               Reading studio
             </h1>
             <div className="flex items-center gap-1">
@@ -288,7 +310,7 @@ export default function SettingsPanel({
                   }
                   aria-label="Reset defaults"
                   title="Reset defaults"
-                  className="inline-flex cursor-pointer items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-medium text-muted transition-colors hover:bg-raised hover:text-ink"
+                  className="inline-flex cursor-pointer items-center gap-1 rounded-lg px-2 py-1.5 text-xs font-medium text-muted transition-colors hover:bg-raised hover:text-ink"
                 >
                   <RotateCcw size={12} strokeWidth={1.6} aria-hidden="true" />
                   Reset
@@ -305,11 +327,40 @@ export default function SettingsPanel({
             </div>
           </div>
 
-          {/* 2 minimal tabs */}
+          {/* The page as it will look, updated with every choice */}
+          <p
+            aria-hidden="true"
+            className="mt-4 flex h-32 items-center overflow-hidden rounded-xl border border-line px-4"
+            style={{
+              background: paper.bg,
+              color: paper.ink,
+              fontFamily: FONT_STACKS[settings.fontFamily],
+              fontSize: settings.fontSize,
+              lineHeight: LINE_HEIGHTS[settings.lineSpacing],
+              letterSpacing: settings.letterSpacing === 'wide' ? '0.025em' : undefined,
+              textAlign: settings.textAlign,
+            }}
+          >
+            <span className="line-clamp-3 w-full">
+              It is a truth universally acknowledged, that a single man in possession of a good{' '}
+              <span
+                style={
+                  settings.highlightGlossary
+                    ? { borderBottom: `1px solid ${paper.accent}` }
+                    : undefined
+                }
+              >
+                fortune
+              </span>
+              , must be in want of a wife.
+            </span>
+          </p>
+
+          {/* Tabs */}
           <div
             role="tablist"
             aria-label="Reading studio sections"
-            className="mt-3 grid grid-cols-2 gap-1 rounded-xl border border-line bg-bg p-0.5"
+            className="mt-3 grid grid-cols-3 gap-1 rounded-xl border border-line bg-bg p-0.5"
           >
             {TABS.map((item, idx) => {
               const active = tab === item.id
@@ -326,7 +377,7 @@ export default function SettingsPanel({
                   tabIndex={active ? 0 : -1}
                   onClick={() => setTab(item.id)}
                   onKeyDown={(e) => handleTabKeyDown(e, idx)}
-                  className={`cursor-pointer rounded-lg py-1.5 text-xs font-medium transition-colors ${
+                  className={`min-h-9 cursor-pointer rounded-lg text-[13px] font-medium transition-colors ${
                     active ? 'bg-card text-ink shadow-xs ring-1 ring-line' : 'text-muted hover:text-ink'
                   }`}
                 >
@@ -353,14 +404,14 @@ export default function SettingsPanel({
                     type="button"
                     aria-pressed={active}
                     onClick={() => onChange({ ...settings, theme: t.id })}
-                    className={`flex cursor-pointer flex-col items-center gap-1.5 rounded-xl border py-2 text-[11px] font-medium transition-colors ${
+                    className={`flex cursor-pointer flex-col items-center gap-1.5 rounded-xl border py-2.5 text-xs font-medium transition-colors ${
                       active
                         ? 'border-accent bg-accent-soft text-ink'
                         : 'border-line bg-bg text-muted hover:text-ink'
                     }`}
                   >
                     <span
-                      className="flex h-7 w-7 items-center justify-center rounded-full border border-black/15"
+                      className="flex h-8 w-8 items-center justify-center rounded-full border border-line"
                       style={{ background: t.bg, color: t.ink }}
                       aria-hidden="true"
                     >
@@ -378,9 +429,9 @@ export default function SettingsPanel({
 
             {/* Text size */}
             <div>
-              <div className="mb-1 flex items-center justify-between text-xs">
+              <div className="mb-1 flex items-center justify-between text-[13px]">
                 <label htmlFor="font-size-range" className="font-medium text-muted">
-                  Size
+                  Text size
                 </label>
                 <span className="tabular-nums font-medium text-ink">{settings.fontSize}px</span>
               </div>
@@ -390,7 +441,7 @@ export default function SettingsPanel({
                   aria-label="Smaller text"
                   disabled={settings.fontSize <= 14}
                   onClick={() => onChange({ ...settings, fontSize: settings.fontSize - 1 })}
-                  className="cursor-pointer rounded-lg border border-line bg-bg px-2.5 py-1 text-xs font-medium hover:bg-raised disabled:opacity-40"
+                  className="min-h-9 min-w-10 cursor-pointer rounded-lg border border-line bg-bg text-[13px] font-medium hover:bg-raised disabled:opacity-40"
                 >
                   A−
                 </button>
@@ -411,7 +462,7 @@ export default function SettingsPanel({
                   aria-label="Larger text"
                   disabled={settings.fontSize >= 36}
                   onClick={() => onChange({ ...settings, fontSize: settings.fontSize + 1 })}
-                  className="cursor-pointer rounded-lg border border-line bg-bg px-2.5 py-1 text-xs font-medium hover:bg-raised disabled:opacity-40"
+                  className="min-h-9 min-w-10 cursor-pointer rounded-lg border border-line bg-bg text-[13px] font-medium hover:bg-raised disabled:opacity-40"
                 >
                   A+
                 </button>
@@ -420,16 +471,35 @@ export default function SettingsPanel({
 
             {/* Typeface & Layout */}
             <div>
-              <span className="mb-1.5 block text-xs font-medium text-muted">Typeface</span>
-              <Segment
-                value={settings.fontFamily}
-                options={FONTS}
-                onPick={(fontFamily) => onChange({ ...settings, fontFamily })}
-              />
+              <span className="mb-1.5 block text-[13px] font-medium text-muted">Typeface</span>
+              <div className="grid grid-cols-3 gap-2">
+                {FONTS.map((f) => (
+                  <button
+                    key={f.id}
+                    type="button"
+                    aria-pressed={settings.fontFamily === f.id}
+                    onClick={() => onChange({ ...settings, fontFamily: f.id })}
+                    className={`flex cursor-pointer flex-col items-center gap-1 rounded-xl border py-2 text-xs font-medium transition-colors ${
+                      settings.fontFamily === f.id
+                        ? 'border-accent bg-accent-soft text-ink'
+                        : 'border-line bg-bg text-muted hover:text-ink'
+                    }`}
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="text-2xl leading-none"
+                      style={{ fontFamily: FONT_STACKS[f.id], fontWeight: 400 }}
+                    >
+                      Aa
+                    </span>
+                    {f.label}
+                  </button>
+                ))}
+              </div>
             </div>
 
             <div>
-              <span className="mb-1.5 block text-xs font-medium text-muted">Layout</span>
+              <span className="mb-1.5 block text-[13px] font-medium text-muted">Layout</span>
               <Segment
                 value={settings.readingLayout}
                 options={LAYOUTS}
@@ -437,48 +507,48 @@ export default function SettingsPanel({
               />
             </div>
 
-            {/* Fine-tuning tucked cleanly out of sight */}
-            <details className="border-t border-line pt-3">
-              <summary className="cursor-pointer select-none text-xs font-medium text-muted hover:text-ink">
-                Spacing &amp; alignment
+            <details className="group border-t border-line pt-3">
+              <summary className="flex min-h-9 cursor-pointer select-none list-none items-center justify-between text-[13px] font-medium text-ink [&::-webkit-details-marker]:hidden">
+                Spacing and alignment
+                <ChevronDown
+                  size={16}
+                  strokeWidth={1.6}
+                  aria-hidden="true"
+                  className="text-muted transition-transform group-open:rotate-180"
+                />
               </summary>
-              <div className="mt-3 space-y-3">
-                <div className="grid grid-cols-2 gap-2.5">
-                  <div>
-                    <span className="mb-1 block text-[11px] text-muted">Line spacing</span>
-                    <Segment
-                      value={settings.lineSpacing}
-                      options={SPACING}
-                      onPick={(lineSpacing) => onChange({ ...settings, lineSpacing })}
-                    />
-                  </div>
-                  <div>
-                    <span className="mb-1 block text-[11px] text-muted">Width</span>
-                    <Segment
-                      value={settings.pageWidth}
-                      options={WIDTHS}
-                      onPick={(pageWidth) => onChange({ ...settings, pageWidth })}
-                    />
-                  </div>
-                  <div>
-                    <span className="mb-1 block text-[11px] text-muted">Align</span>
-                    <Segment
-                      value={settings.textAlign}
-                      options={ALIGNS}
-                      onPick={(textAlign) => onChange({ ...settings, textAlign })}
-                    />
-                  </div>
-                  <div>
-                    <span className="mb-1 block text-[11px] text-muted">Tracking</span>
-                    <Segment
-                      value={settings.letterSpacing}
-                      options={TRACKING}
-                      onPick={(letterSpacing) => onChange({ ...settings, letterSpacing })}
-                    />
-                  </div>
-                </div>
+              <div className="mt-2 space-y-2">
+                <Row label="Lines">
+                  <Segment
+                    value={settings.lineSpacing}
+                    options={SPACING}
+                    onPick={(lineSpacing) => onChange({ ...settings, lineSpacing })}
+                  />
+                </Row>
+                <Row label="Letters">
+                  <Segment
+                    value={settings.letterSpacing}
+                    options={TRACKING}
+                    onPick={(letterSpacing) => onChange({ ...settings, letterSpacing })}
+                  />
+                </Row>
+                <Row label="Page width">
+                  <Segment
+                    value={settings.pageWidth}
+                    options={WIDTHS}
+                    onPick={(pageWidth) => onChange({ ...settings, pageWidth })}
+                  />
+                </Row>
+                <Row label="Edges">
+                  <Segment
+                    value={settings.textAlign}
+                    options={ALIGNS}
+                    onPick={(textAlign) => onChange({ ...settings, textAlign })}
+                  />
+                </Row>
                 <ToggleRow
-                  label="Opening drop cap"
+                  label="Large first letter"
+                  hint="Opens each chapter with a drop cap"
                   checked={settings.dropCap}
                   onChange={(dropCap) => onChange({ ...settings, dropCap })}
                 />
@@ -486,7 +556,7 @@ export default function SettingsPanel({
             </details>
           </div>
 
-          {/* TAB 2: Helpers, Daily Goal & Audio */}
+          {/* TAB 2: Helpers, reading goal */}
           <div
             role="tabpanel"
             aria-labelledby={readingTabId}
@@ -494,7 +564,7 @@ export default function SettingsPanel({
             className="mt-4 space-y-4"
           >
             <div>
-              <span className="mb-1.5 block text-xs font-medium text-muted">Plain-English notes</span>
+              <span className="mb-1.5 block text-[13px] font-medium text-muted">Plain-English notes</span>
               <Segment
                 value={settings.modern}
                 options={MODES}
@@ -504,24 +574,27 @@ export default function SettingsPanel({
 
             <div className="divide-y divide-line border-y border-line py-1">
               <ToggleRow
-                label="Glossary underlines"
+                label="Underline glossary words"
+                hint="Marks words with a note in the margin"
                 checked={settings.highlightGlossary}
                 onChange={(highlightGlossary) => onChange({ ...settings, highlightGlossary })}
               />
               <ToggleRow
                 label="Reading ruler"
+                hint="Follows the paragraph you are on"
                 checked={settings.readingRuler}
                 onChange={(readingRuler) => onChange({ ...settings, readingRuler })}
               />
               <ToggleRow
                 label="Focus mode"
+                hint="Hides everything but the page"
                 checked={settings.focusMode}
                 onChange={(focusMode) => onChange({ ...settings, focusMode })}
               />
             </div>
 
             <div>
-              <div className="mb-1.5 flex items-center justify-between text-xs">
+              <div className="mb-1.5 flex items-center justify-between text-[13px]">
                 <span className="font-medium text-muted">Daily goal</span>
                 <span className="tabular-nums font-medium text-ink">
                   {todayMinutes} / {settings.goalMinutes} min
@@ -534,17 +607,26 @@ export default function SettingsPanel({
               />
             </div>
 
-            <div className="space-y-3 border-t border-line pt-3">
+          </div>
+
+          {/* TAB 3: narrator and room sound */}
+          <div
+            role="tabpanel"
+            aria-labelledby={soundTabId}
+            hidden={tab !== 'sound'}
+            className="mt-4"
+          >
+            <div className="space-y-5">
               <div>
-                <label htmlFor="pref-voice" className="mb-1 block text-xs font-medium text-muted">
-                  Narrator &amp; speed
+                <label htmlFor="pref-voice" className="mb-1.5 block text-[13px] font-medium text-muted">
+                  Narrator
                 </label>
-                <div className="space-y-1.5">
+                <div className="space-y-2">
                   <VoiceSelect
                     id="pref-voice"
                     value={settings.readAloudVoice}
                     onChange={(readAloudVoice) => onChange({ ...settings, readAloudVoice })}
-                    className="w-full rounded-lg border border-line bg-bg px-2.5 py-1.5 text-xs text-ink"
+                    className="w-full rounded-lg border border-line bg-bg px-3 py-2 text-[13px] text-ink"
                   />
                   <Segment
                     value={String(settings.readAloudRate)}
@@ -555,7 +637,7 @@ export default function SettingsPanel({
               </div>
 
               <div>
-                <div className="mb-1 flex items-center justify-between text-xs">
+                <div className="mb-1 flex items-center justify-between text-[13px]">
                   <span className="font-medium text-muted">Room sound</span>
                   {settings.ambientSound !== 'off' && (
                     <span className="tabular-nums text-[11px] text-muted">
@@ -563,14 +645,14 @@ export default function SettingsPanel({
                     </span>
                   )}
                 </div>
-                <div className="grid grid-cols-3 gap-1.5">
+                <div className="grid grid-cols-3 gap-2">
                   {AMBIENTS.map(({ id, label, Icon }) => (
                     <button
                       key={id}
                       type="button"
                       aria-pressed={settings.ambientSound === id}
                       onClick={() => onChange({ ...settings, ambientSound: id })}
-                      className={`flex min-h-14 cursor-pointer flex-col items-center justify-center gap-1 rounded-xl border text-xs font-medium transition-colors ${
+                      className={`flex min-h-16 cursor-pointer flex-col items-center justify-center gap-1 rounded-xl border text-xs font-medium transition-colors ${
                         settings.ambientSound === id
                           ? 'border-accent bg-accent-soft text-accent'
                           : 'border-line bg-bg text-muted hover:text-ink'

@@ -75,7 +75,7 @@ export default function ChapterDrawer({
             type="button"
             onClick={onClose}
             aria-label="Close contents drawer"
-            className="rounded-lg p-1.5 text-muted transition-colors hover:bg-raised hover:text-ink"
+            className="rounded-lg p-2.5 text-muted transition-colors hover:bg-raised hover:text-ink"
           >
             <X size={18} strokeWidth={1.5} aria-hidden="true" />
           </button>
@@ -98,7 +98,7 @@ export default function ChapterDrawer({
                     : 'border-transparent text-muted hover:text-ink'
                 }`}
               >
-                <Icon size={14} strokeWidth={1.5} aria-hidden="true" />
+                <Icon size={14} strokeWidth={1.5} className="max-sm:hidden" aria-hidden="true" />
                 <span className="truncate">{t.label}</span>
               </button>
             )
