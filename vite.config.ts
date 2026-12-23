@@ -43,7 +43,7 @@ export default defineConfig({
     excludeOnnxWasm(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg'],
+      includeAssets: ['favicon.svg', 'textures/grain.webp'],
       manifest: {
         name: 'Marginalia',
         short_name: 'Marginalia',

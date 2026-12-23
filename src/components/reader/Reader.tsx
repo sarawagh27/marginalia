@@ -17,7 +17,7 @@ import {
   VolumeX,
   X,
 } from 'lucide-react'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { startTransition, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
 import type { BookMeta, Chapter } from '../../types'
 import type { FontFamily, LineSpacing, PageWidth, Progress, Settings } from '../../lib/sync/storage'
 import { saveProgress } from '../../lib/sync/storage'
@@ -175,6 +175,55 @@ function readSelectionInParagraph(): PendingSelection | null {
   return { paragraphId: startPara.dataset.paraText!, start, end, quote }
 }
 
+function readScrollPct(): number {
+  const max = document.documentElement.scrollHeight - window.innerHeight
+  return max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0
+}
+
+function subscribeScroll(callback: () => void): () => void {
+  window.addEventListener('scroll', callback, { passive: true })
+  return () => window.removeEventListener('scroll', callback)
+}
+
+// These redraw themselves on scroll, so the chapter's thousands of words don't have to
+function MinutesLeft({ minutes }: { minutes: number }) {
+  const text = useSyncExternalStore(subscribeScroll, () => {
+    const pct = readScrollPct()
+    return pct > 5 && pct < 95 ? ` · ~${Math.round(minutes * (1 - pct / 100))} min left` : ''
+  })
+  return <>{text}</>
+}
+
+function ScrollPercent() {
+  return <>{useSyncExternalStore(subscribeScroll, () => Math.round(readScrollPct()))}%</>
+}
+
+function ScrollBar() {
+  const pct = useSyncExternalStore(subscribeScroll, readScrollPct)
+  return <div className="h-full bg-accent" style={{ width: `${pct}%` }} />
+}
+
+/** Thin bar along the top: the page number in page mode, otherwise how far down the chapter is */
+function ChapterProgress({ pagePct }: { pagePct?: number }) {
+  const scrollPct = useSyncExternalStore(subscribeScroll, readScrollPct)
+  const displayPct = pagePct ?? scrollPct
+  return (
+    <div
+      className="fixed inset-x-0 top-0 z-40 h-[2px] bg-transparent"
+      role="progressbar"
+      aria-label="Chapter progress"
+      aria-valuenow={Math.round(displayPct)}
+      aria-valuemin={0}
+      aria-valuemax={100}
+    >
+      <div
+        className="h-full w-full origin-left bg-accent transition-transform duration-150"
+        style={{ transform: `scaleX(${displayPct / 100})` }}
+      />
+    </div>
+  )
+}
+
 export default function Reader({
   book,
   chapterIndex,
@@ -222,7 +271,6 @@ export default function Reader({
   const [editNoteText, setEditNoteText] = useState('')
   const [editColor, setEditColor] = useState<HighlightColor>('yellow')
   const [rulerIdx, setRulerIdx] = useState(0)
-  const [pct, setPct] = useState(0)
   const [prevChapterInfo, setPrevChapterInfo] = useState<{
     key: string
     title: string
@@ -260,9 +308,13 @@ export default function Reader({
   const speechParaIdx = speechState.key === key ? speechState.paraIdx : 0
 
   useEffect(() => {
-    void loadOfflineDictionary().then((d) => {
-      if (d) setOfflineDict(d)
-    })
+    // 1.4 MB: let the chapter appear first. Tapping a word loads it at once.
+    const timer = window.setTimeout(() => {
+      void loadOfflineDictionary().then((d) => {
+        if (d) startTransition(() => setOfflineDict(d))
+      })
+    }, 2500)
+    return () => window.clearTimeout(timer)
   }, [])
 
   // Load chapter JSON (built-in or custom imported)
@@ -714,19 +766,16 @@ export default function Reader({
     }
   }, [isPaginated, pages.length, currentPage, onFinishChapter, chapterIndex])
 
-  // Save reading progress (debounced) and update progress bar
+  // Save reading progress (debounced) and mark the chapter finished near the end
   useEffect(() => {
     let timer: number | undefined
     let raf = 0
-    const updateBar = () => {
+    const checkFinished = () => {
       raf = 0
-      const max = document.documentElement.scrollHeight - window.innerHeight
-      const nextPct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0
-      setPct(nextPct)
-      if (nextPct >= 95) onFinishChapter(chapterIndex)
+      if (readScrollPct() >= 95) onFinishChapter(chapterIndex)
     }
     const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(updateBar)
+      if (!raf) raf = requestAnimationFrame(checkFinished)
       window.clearTimeout(timer)
       timer = window.setTimeout(() => {
         const nextProgress: Progress = {
@@ -822,8 +871,6 @@ export default function Reader({
     return Math.max(1, Math.round(analysis.wordCount / WORDS_PER_MINUTE))
   }, [analysis])
 
-  const minutesLeft = Math.max(0, Math.round(minutes * (1 - pct / 100)))
-
   const goTo = (i: number) => {
     stopSpeech()
     setSpeechState({ key, open: false, playing: false, paraIdx: 0 })
@@ -904,26 +951,17 @@ export default function Reader({
 
   const widthClass =
     settings.modern === 'always' ? 'max-w-5xl' : WIDTH_CLASSES[settings.pageWidth]
-  const displayPct = isPaginated
-    ? Math.round(((currentPage + 1) / Math.max(1, pages.length)) * 100)
-    : pct
 
   return (
     <main id="main-content" className="mx-auto max-w-6xl px-4 pb-44 pt-6 sm:px-6">
       {!settings.focusMode && (
-        <div
-          className="fixed inset-x-0 top-0 z-40 h-[2px] bg-transparent"
-          role="progressbar"
-          aria-label="Chapter progress"
-          aria-valuenow={Math.round(displayPct)}
-          aria-valuemin={0}
-          aria-valuemax={100}
-        >
-          <div
-            className="h-full w-full origin-left bg-accent transition-transform duration-150"
-            style={{ transform: `scaleX(${displayPct / 100})` }}
-          />
-        </div>
+        <ChapterProgress
+          pagePct={
+            isPaginated
+              ? Math.round(((currentPage + 1) / Math.max(1, pages.length)) * 100)
+              : undefined
+          }
+        />
       )}
 
       {!chapter && !error && (
@@ -1094,7 +1132,7 @@ export default function Reader({
                   <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
                     <span className="tabular-nums">
                       ~{minutes} min read
-                      {pct > 5 && pct < 95 ? ` · ~${minutesLeft} min left` : ''}
+                      <MinutesLeft minutes={minutes} />
                     </span>
                     <span className="rounded-md border border-line bg-card px-2 py-0.5 capitalize text-ink">
                       {analysis.difficulty}
@@ -1167,10 +1205,10 @@ export default function Reader({
                 <div className="rounded-2xl border border-line bg-card p-4 text-xs">
                   <div className="flex items-center justify-between text-muted">
                     <span className="font-medium text-ink">Reading pace</span>
-                    <span className="tabular-nums">{Math.round(pct)}%</span>
+                    <span className="tabular-nums"><ScrollPercent /></span>
                   </div>
                   <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-raised">
-                    <div className="h-full bg-accent" style={{ width: `${pct}%` }} />
+                    <ScrollBar />
                   </div>
                   {analysis && (
                     <p className="mt-2 text-muted tabular-nums">

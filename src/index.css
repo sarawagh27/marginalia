@@ -3,46 +3,6 @@
  * built: the project · redesign: polish · v2.0.0 */
 @import "tailwindcss";
 
-@property --stage-bg-top {
-  syntax: '<color>';
-  inherits: true;
-  initial-value: #efe5df;
-}
-@property --stage-bg-mid {
-  syntax: '<color>';
-  inherits: true;
-  initial-value: #f0e7e1;
-}
-@property --stage-bg-floor {
-  syntax: '<color>';
-  inherits: true;
-  initial-value: #dfd5cd;
-}
-@property --stage-ink {
-  syntax: '<color>';
-  inherits: true;
-  initial-value: #4b361e;
-}
-@property --stage-muted {
-  syntax: '<color>';
-  inherits: true;
-  initial-value: #6e5a44;
-}
-@property --stage-line {
-  syntax: '<color>';
-  inherits: true;
-  initial-value: rgba(75, 54, 30, 0.25);
-}
-@property --dossier-top {
-  syntax: '<color>';
-  inherits: false;
-  initial-value: #141210;
-}
-@property --dossier-bottom {
-  syntax: '<color>';
-  inherits: false;
-  initial-value: #1c1916;
-}
 
 @theme inline {
   --color-bg: var(--bg);
@@ -161,35 +121,21 @@ body {
   color: var(--ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
-  transition: background-color 360ms cubic-bezier(0.22, 1, 0.36, 1),
-    color 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: background-color 360ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.cr-stage-surface {
-  background: linear-gradient(
-    180deg,
-    var(--stage-bg-top) 0%,
-    var(--stage-bg-mid) 68%,
-    var(--stage-bg-floor) 100%
-  );
-  color: var(--stage-ink);
-  transition:
-    --stage-bg-top 580ms cubic-bezier(0.22, 1, 0.36, 1),
-    --stage-bg-mid 580ms cubic-bezier(0.22, 1, 0.36, 1),
-    --stage-bg-floor 580ms cubic-bezier(0.22, 1, 0.36, 1),
-    --stage-ink 400ms cubic-bezier(0.22, 1, 0.36, 1),
-    --stage-muted 400ms cubic-bezier(0.22, 1, 0.36, 1),
-    --stage-line 400ms cubic-bezier(0.22, 1, 0.36, 1),
-    color 400ms cubic-bezier(0.22, 1, 0.36, 1);
+/* Fades the new stage colour in over the old one. Opacity only, so the shelf is never repainted. */
+.cr-stage-wash {
+  animation: cr-stage-wash 420ms ease-out both;
+}
+@keyframes cr-stage-wash {
+  from {
+    opacity: 0;
+  }
 }
 
 .cr-dossier-surface {
   background: linear-gradient(180deg, var(--dossier-top) 0%, var(--dossier-bottom) 100%);
-  transition:
-    --dossier-top 580ms cubic-bezier(0.22, 1, 0.36, 1),
-    --dossier-bottom 580ms cubic-bezier(0.22, 1, 0.36, 1),
-    color 400ms cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 400ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body::before {
@@ -199,7 +145,7 @@ body::before {
   pointer-events: none;
   z-index: 60;
   opacity: 0.024;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background: url("/textures/grain.webp") 0 0 / contain;
 }
 
 .font-editorial {
@@ -234,7 +180,7 @@ body::before {
 }
 
 .press-cloth-grain {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  background: url("/textures/grain.webp") 0 0 / contain;
 }
 
 .cr-no-drag,

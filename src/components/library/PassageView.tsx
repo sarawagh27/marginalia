@@ -44,7 +44,7 @@ export default function PassageView({ passageId, books, onOpenPassage, onOpenLib
 
   return (
     <div className="min-h-dvh bg-bg text-ink">
-      <header className="border-b border-line bg-bg/92 backdrop-blur-md">
+      <header className="border-b border-line bg-bg/92">
         <div className="mx-auto flex h-14 max-w-4xl items-center justify-between px-5 sm:px-8">
           <button
             type="button"

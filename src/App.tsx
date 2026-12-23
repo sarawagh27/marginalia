@@ -1,12 +1,6 @@
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/react'
-import {
-  getRedirectResult,
-  isSignInWithEmailLink,
-  onAuthStateChanged,
-  signInWithEmailLink,
-  type User,
-} from 'firebase/auth'
+import type { User } from 'firebase/auth'
 import { ArrowLeft, Bookmark, LibraryBig, Search, SlidersHorizontal, User as UserIcon } from 'lucide-react'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { BookMeta, Chapter } from './types'
@@ -55,10 +49,7 @@ import {
   type CompletedChapter,
   type DayLog,
 } from './lib/sync/stats'
-import { auth, EMAIL_LINK_STORAGE_KEY, firebaseConfigured } from './lib/sync/firebase'
 import {
-  fetchRemoteSnapshot,
-  mergeSnapshots,
   pushActivityCloud,
   pushBookmarkCloud,
   pushCustomBookCloud,
@@ -70,9 +61,7 @@ import {
   removeCustomBookCloud,
   removeHighlightCloud,
   removeVocabEntryCloud,
-  subscribeUserCloud,
-  uploadMergedDeltas,
-} from './lib/sync/cloudSync'
+} from './lib/sync/lazyCloud'
 import { buildDocumentTitle, buildPath, parseRoute, appBaseUrl } from './lib/sync/routes'
 import { useReadingTimer } from './lib/sync/useReadingTimer'
 import type { SyncStatus } from './components/shared/AuthModal'
@@ -89,7 +78,12 @@ const IntroView = lazy(() => import('./components/intro/IntroView'))
 const MyStuffView = lazy(() => import('./components/shared/MyStuffView'))
 const OnboardingView = lazy(() => import('./components/intro/OnboardingView'))
 const PassageView = lazy(() => import('./components/library/PassageView'))
-const Reader = lazy(() => import('./components/reader/Reader'))
+/** Kept because navigating can drop an emailed link's ?oobCode=... before Firebase has loaded */
+const landingUrl = window.location.href
+const loadReader = () => import('./components/reader/Reader')
+const Reader = lazy(loadReader)
+// Opened straight from a book link: fetch the reader alongside the catalog
+if (window.location.pathname.includes('/read/')) void loadReader()
 const SearchView = lazy(() => import('./components/reader/SearchView'))
 const SettingsPanel = lazy(() => import('./components/reader/SettingsPanel'))
 
@@ -129,14 +123,8 @@ export default function App() {
   const [passageId, setPassageId] = useState<string | null>(
     initialRoute.kind === 'passage' ? initialRoute.passageId : null,
   )
-  const [pendingEmailLink, setPendingEmailLink] = useState<boolean>(() => {
-    if (!firebaseConfigured || typeof window === 'undefined') return false
-    return (
-      isSignInWithEmailLink(auth, window.location.href) &&
-      !window.localStorage.getItem(EMAIL_LINK_STORAGE_KEY)
-    )
-  })
-  const [showAuth, setShowAuth] = useState<boolean>(pendingEmailLink)
+  const [pendingEmailLink, setPendingEmailLink] = useState(false)
+  const [showAuth, setShowAuth] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [open, setOpen] = useState<Open | null>(null)
   const [vocab, setVocab] = useState<VocabEntry[]>(loadVocab)
@@ -168,20 +156,24 @@ export default function App() {
     }
     return true
   })
-  const [user, setUser] = useState<User | null>(() => auth.currentUser)
+  const [user, setUser] = useState<User | null>(null)
   const [syncStatus, setSyncStatus] = useState<SyncStatus>('guest')
   const [syncError, setSyncError] = useState<string | null>(null)
   const [lastSyncedAt, setLastSyncedAt] = useState<number | null>(null)
   const [syncNonce, setSyncNonce] = useState(0)
+  // Firebase is large, so guests only download it if they open sign-in
+  const [cloudWanted, setCloudWanted] = useState(landingUrl.includes('oobCode'))
+  if (showAuth && !cloudWanted) setCloudWanted(true)
   const [view, setView] = useState<View>(initialRoute.kind === 'saved' ? 'saved' : 'read')
   const savedScroll = useRef(0)
   const nonce = useRef(0)
-  const appliedInitialReadRef = useRef(false)
+  const [initialReadPending, setInitialReadPending] = useState(initialRoute.kind === 'read')
   const lastRouteBookIdRef = useRef<string | null>(null)
   const skippingUrlSyncRef = useRef(false)
   const pressedTriggerWhileOpenAt = useRef(0)
   const settingsUpdatedAtRef = useRef<number>(0)
   const dirtyActivityRef = useRef(false)
+  const checkedReturnRef = useRef(false)
   const progressPushTimerRef = useRef<number | undefined>(undefined)
 
   const latestRef = useRef({
@@ -262,39 +254,27 @@ export default function App() {
     toastTimerRef.current = window.setTimeout(() => setToastMessage(null), 2200)
   }, [])
 
-  // Complete Google redirect sign-in if a browser fell back to redirect mode
+  // Signed in before? Firebase keeps the session in its own database in this browser.
   useEffect(() => {
-    if (!firebaseConfigured || typeof window === 'undefined') return
-    void getRedirectResult(auth).catch(() => {})
-  }, [])
-
-  // Complete passwordless email magic-link sign-in when returning with ?oobCode=...
-  useEffect(() => {
-    if (!firebaseConfigured || typeof window === 'undefined') return
-    if (!isSignInWithEmailLink(auth, window.location.href)) return
-    const savedEmail = window.localStorage.getItem(EMAIL_LINK_STORAGE_KEY)
-    if (!savedEmail) return
-    let cancelled = false
-    void signInWithEmailLink(auth, savedEmail, window.location.href)
-      .then(() => {
-        window.localStorage.removeItem(EMAIL_LINK_STORAGE_KEY)
-        window.history.replaceState({}, '', window.location.pathname || '/')
-      })
-      .catch(() => {
-        if (!cancelled) {
-          setPendingEmailLink(true)
-          setShowAuth(true)
+    if (cloudWanted) return
+    const timer = window.setTimeout(() => {
+      void (async () => {
+        try {
+          const dbs = await indexedDB.databases()
+          if (dbs.some((d) => d.name === 'firebaseLocalStorageDb')) setCloudWanted(true)
+        } catch {
+          setCloudWanted(true) // Can't tell in this browser, so check with Firebase
         }
-      })
-    return () => {
-      cancelled = true
-    }
-  }, [])
+      })()
+    }, 1500)
+    return () => window.clearTimeout(timer)
+  }, [cloudWanted])
 
-  // Observe Firebase Auth and run initial merge + realtime cross-device sync
+  // Load Firebase, observe Auth and run initial merge + realtime cross-device sync
   useEffect(() => {
-    if (!firebaseConfigured) return
+    if (!cloudWanted) return
     let unsubCloud: (() => void) | null = null
+    let unsubAuth: (() => void) | null = null
     let cancelled = false
 
     const stopCloud = () => {
@@ -304,83 +284,119 @@ export default function App() {
       }
     }
 
-    const unsubAuth = onAuthStateChanged(auth, (nextUser) => {
-      stopCloud()
-      setUser(nextUser)
-      if (!nextUser) {
-        setSyncStatus('guest')
-        setSyncError(null)
-        setLastSyncedAt(null)
-        return
-      }
+    const start = async () => {
+      const [{ auth, firebaseConfigured, EMAIL_LINK_STORAGE_KEY }, fb, cloud] = await Promise.all([
+        import('./lib/sync/firebase'),
+        import('firebase/auth'),
+        import('./lib/sync/cloudSync'),
+      ])
+      if (cancelled || !firebaseConfigured) return
 
-      setSyncStatus(navigator.onLine ? 'syncing' : 'offline')
-      setSyncError(null)
+      if (!checkedReturnRef.current) {
+        checkedReturnRef.current = true
+        // Complete Google redirect sign-in if a browser fell back to redirect mode
+        void fb.getRedirectResult(auth).catch(() => {})
 
-      void (async () => {
-        try {
-          const remote = await fetchRemoteSnapshot(nextUser.uid)
-          if (cancelled) return
-          const cur = latestRef.current
-          const mergeResult = mergeSnapshots(
-            { ...cur, progress: loadAllProgress() },
-            remote,
-            settingsUpdatedAtRef.current,
-          )
-          const { merged } = mergeResult
-          setSettings((prev) => ({ ...merged.settings, ambientSound: prev.ambientSound }))
-          setStats(merged.stats)
-          setFreezes(merged.freezes)
-          setCompleted(merged.completed)
-          setVocab(merged.vocab)
-          setBookmarks(merged.bookmarks)
-          setHighlights(merged.highlights)
-          setCustomBooks(merged.customBooks)
-          saveAllProgress(merged.progress)
-          if (
-            remote.settings !== null ||
-            Object.keys(remote.progress).length > 0 ||
-            remote.vocab.length > 0
-          ) {
-            saveOnboarded(true)
-            setShowOnboarding(false)
+        // Complete passwordless email magic-link sign-in when returning with ?oobCode=...
+        if (fb.isSignInWithEmailLink(auth, landingUrl)) {
+          const askForEmail = () => {
+            setPendingEmailLink(true)
+            setShowAuth(true)
           }
-
-          await uploadMergedDeltas(nextUser.uid, mergeResult, loadAllCustomChapters)
-          if (cancelled) return
-
-          unsubCloud = subscribeUserCloud(nextUser.uid, {
-            onSettings: (s) => setSettings((prev) => ({ ...s, ambientSound: prev.ambientSound })),
-            onActivity: (nextStats, nextFreezes, nextCompleted) => {
-              setStats(nextStats)
-              setFreezes(nextFreezes)
-              setCompleted(nextCompleted)
-            },
-            onProgress: (p) => saveAllProgress(p),
-            onVocab: (v) => setVocab(v),
-            onBookmarks: (b) => setBookmarks(b),
-            onHighlights: (h) => setHighlights(h),
-            onCustomBooks: (cb) => setCustomBooks(cb),
-          })
-
-          setSyncStatus(navigator.onLine ? 'synced' : 'offline')
-          if (navigator.onLine) setLastSyncedAt(Date.now())
-        } catch (err) {
-          if (cancelled) return
-          setSyncStatus(navigator.onLine ? 'error' : 'offline')
-          if (navigator.onLine) {
-            setSyncError(err instanceof Error ? err.message : 'Cloud sync unavailable')
+          const savedEmail = window.localStorage.getItem(EMAIL_LINK_STORAGE_KEY)
+          if (!savedEmail) askForEmail()
+          else {
+            void fb
+              .signInWithEmailLink(auth, savedEmail, landingUrl)
+              .then(() => {
+                window.localStorage.removeItem(EMAIL_LINK_STORAGE_KEY)
+                window.history.replaceState({}, '', window.location.pathname || '/')
+              })
+              .catch(askForEmail)
           }
         }
-      })()
-    })
+      }
+
+      unsubAuth = fb.onAuthStateChanged(auth, (nextUser) => {
+        stopCloud()
+        setUser(nextUser)
+        if (!nextUser) {
+          setSyncStatus('guest')
+          setSyncError(null)
+          setLastSyncedAt(null)
+          return
+        }
+
+        setSyncStatus(navigator.onLine ? 'syncing' : 'offline')
+        setSyncError(null)
+
+        void (async () => {
+          try {
+            const remote = await cloud.fetchRemoteSnapshot(nextUser.uid)
+            if (cancelled) return
+            const cur = latestRef.current
+            const mergeResult = cloud.mergeSnapshots(
+              { ...cur, progress: loadAllProgress() },
+              remote,
+              settingsUpdatedAtRef.current,
+            )
+            const { merged } = mergeResult
+            setSettings((prev) => ({ ...merged.settings, ambientSound: prev.ambientSound }))
+            setStats(merged.stats)
+            setFreezes(merged.freezes)
+            setCompleted(merged.completed)
+            setVocab(merged.vocab)
+            setBookmarks(merged.bookmarks)
+            setHighlights(merged.highlights)
+            setCustomBooks(merged.customBooks)
+            saveAllProgress(merged.progress)
+            if (
+              remote.settings !== null ||
+              Object.keys(remote.progress).length > 0 ||
+              remote.vocab.length > 0
+            ) {
+              saveOnboarded(true)
+              setShowOnboarding(false)
+            }
+
+            await cloud.uploadMergedDeltas(nextUser.uid, mergeResult, loadAllCustomChapters)
+            if (cancelled) return
+
+            unsubCloud = cloud.subscribeUserCloud(nextUser.uid, {
+              onSettings: (s) => setSettings((prev) => ({ ...s, ambientSound: prev.ambientSound })),
+              onActivity: (nextStats, nextFreezes, nextCompleted) => {
+                setStats(nextStats)
+                setFreezes(nextFreezes)
+                setCompleted(nextCompleted)
+              },
+              onProgress: (p) => saveAllProgress(p),
+              onVocab: (v) => setVocab(v),
+              onBookmarks: (b) => setBookmarks(b),
+              onHighlights: (h) => setHighlights(h),
+              onCustomBooks: (cb) => setCustomBooks(cb),
+            })
+
+            setSyncStatus(navigator.onLine ? 'synced' : 'offline')
+            if (navigator.onLine) setLastSyncedAt(Date.now())
+          } catch (err) {
+            if (cancelled) return
+            setSyncStatus(navigator.onLine ? 'error' : 'offline')
+            if (navigator.onLine) {
+              setSyncError(err instanceof Error ? err.message : 'Cloud sync unavailable')
+            }
+          }
+        })()
+      })
+    }
+
+    void start().catch(() => {})
 
     return () => {
       cancelled = true
       stopCloud()
-      unsubAuth()
+      unsubAuth?.()
     }
-  }, [syncNonce])
+  }, [syncNonce, cloudWanted])
 
   // Flush reading timer activity periodically & on backgrounding when signed in
   useEffect(() => {
@@ -713,22 +729,22 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    if (!books || appliedInitialReadRef.current) return
-    appliedInitialReadRef.current = true
-    if (initialRoute.kind !== 'read') return
+    if (!books || !initialReadPending || initialRoute.kind !== 'read') return
     const target = books.find((b) => b.id === initialRoute.bookId)
-    if (!target) return
-    const saved = loadProgress(target.id)
-    const maxChap = Math.max(0, target.chapters.length - 1)
-    const chap = Math.min(maxChap, initialRoute.chapterIndex ?? saved?.chapter ?? 0)
-    nonce.current += 1
-    setOpen({
-      bookId: target.id,
-      chapter: chap,
-      scroll: initialRoute.chapterIndex !== undefined ? 0 : (saved?.scroll ?? 0),
-      nonce: nonce.current,
-    })
-  }, [books, initialRoute])
+    if (target) {
+      const saved = loadProgress(target.id)
+      const maxChap = Math.max(0, target.chapters.length - 1)
+      const chap = Math.min(maxChap, initialRoute.chapterIndex ?? saved?.chapter ?? 0)
+      nonce.current += 1
+      setOpen({
+        bookId: target.id,
+        chapter: chap,
+        scroll: initialRoute.chapterIndex !== undefined ? 0 : (saved?.scroll ?? 0),
+        nonce: nonce.current,
+      })
+    }
+    setInitialReadPending(false)
+  }, [books, initialRoute, initialReadPending])
 
   useEffect(() => {
     const onPopState = () => {
@@ -876,7 +892,7 @@ export default function App() {
       </a>
 
       {!hideHeader && (
-        <header className="sticky top-0 z-20 border-b border-line bg-bg/95 backdrop-blur">
+        <header className="sticky top-0 z-20 border-b border-line bg-bg/95">
           <div
             className={`mx-auto flex h-14 items-center gap-2 px-4 sm:px-6 ${book ? 'max-w-6xl' : 'max-w-5xl'}`}
           >
@@ -1002,7 +1018,7 @@ export default function App() {
       {showTabs && (
         <nav
           aria-label="Main"
-          className="fixed inset-x-0 bottom-0 z-20 flex border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] backdrop-blur sm:hidden"
+          className="fixed inset-x-0 bottom-0 z-20 flex border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] sm:hidden"
         >
           {places.map(({ id, label, Icon }) => (
             <button
@@ -1209,7 +1225,9 @@ export default function App() {
           </Suspense>
         )}
 
-        {books && !book && !introActive && !onboardingActive && (
+        {books && !book && initialReadPending && <PageSkeleton />}
+
+        {books && !book && !initialReadPending && !introActive && !onboardingActive && (
           <Library
             books={books}
             stats={stats}
