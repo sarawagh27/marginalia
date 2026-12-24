@@ -1,0 +1,6 @@
+* text=auto
+
+# Generated or bundled data: keep out of diffs and language stats
+public/books/**/*.json linguist-generated
+public/dictionary.json linguist-generated
+package-lock.json linguist-generated

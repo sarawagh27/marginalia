@@ -1,0 +1,111 @@
+{
+  "title": "Act I · Scene I. An Open Place",
+  "format": "play",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Thunder and Lightning. Enter three Witches.",
+      "kind": "stage"
+    },
+    {
+      "id": "p2",
+      "text": "When shall we three meet again?\nIn thunder, lightning, or in rain?",
+      "speaker": "First Witch",
+      "kind": "speech",
+      "modern": "When should the three of us meet again—in thunder, lightning, or pouring rain?"
+    },
+    {
+      "id": "p3",
+      "text": "When the hurlyburly’s done,\nWhen the battle’s lost and won.",
+      "speaker": "Second Witch",
+      "kind": "speech",
+      "modern": "Once this chaotic battle is over, once one side has lost and the other has won."
+    },
+    {
+      "id": "p4",
+      "text": "That will be ere the set of sun.",
+      "speaker": "Third Witch",
+      "kind": "speech",
+      "modern": "That will happen before sunset today."
+    },
+    {
+      "id": "p5",
+      "text": "Where the place?",
+      "speaker": "First Witch",
+      "kind": "speech",
+      "modern": "Where should we meet?"
+    },
+    {
+      "id": "p6",
+      "text": "Upon the heath.",
+      "speaker": "Second Witch",
+      "kind": "speech",
+      "modern": "Out on the open moorland."
+    },
+    {
+      "id": "p7",
+      "text": "There to meet with Macbeth.",
+      "speaker": "Third Witch",
+      "kind": "speech",
+      "modern": "There to intercept Macbeth."
+    },
+    {
+      "id": "p8",
+      "text": "I come, Graymalkin!",
+      "speaker": "First Witch",
+      "kind": "speech",
+      "modern": "I’m coming, Graymalkin! (speaking to her spirit cat)"
+    },
+    {
+      "id": "p9",
+      "text": "Paddock calls.",
+      "speaker": "Second Witch",
+      "kind": "speech",
+      "modern": "My toad spirit Paddock is calling me."
+    },
+    {
+      "id": "p10",
+      "text": "Anon.",
+      "speaker": "Third Witch",
+      "kind": "speech",
+      "modern": "Right away!"
+    },
+    {
+      "id": "p11",
+      "text": "Fair is foul, and foul is fair:\nHover through the fog and filthy air.",
+      "speaker": "All",
+      "kind": "speech",
+      "modern": "Good looks evil and evil looks good—let us soar away through the thick fog and filthy air."
+    },
+    {
+      "id": "p12",
+      "text": "Exeunt.",
+      "kind": "stage"
+    }
+  ],
+  "recap": "Amid thunder and lightning on a bleak Scottish heath, three witches make a sinister appointment to meet Macbeth once the current battle has ended at sunset.",
+  "characters": [
+    {
+      "name": "First Witch",
+      "note": "One of the three weird sisters who calls out to her familiar cat Graymalkin."
+    },
+    {
+      "name": "Second Witch",
+      "note": "Names the stormy battle ('hurlyburly') and answers her toad spirit Paddock."
+    },
+    {
+      "name": "Third Witch",
+      "note": "Foresees the meeting upon the heath with Macbeth before nightfall."
+    }
+  ],
+  "glossary": {
+    "hurlyburly’s": "short for 'hurlyburly is' — the noisy chaos and tumult of battle.",
+    "ere": "before.",
+    "heath": "an open expanse of wild, uncultivated moorland.",
+    "graymalkin": "an old name for a grey cat, here the First Witch's familiar spirit.",
+    "paddock": "a toad or frog — the Second Witch's spirit familiar.",
+    "anon": "right away, at once.",
+    "foul": "wicked, corrupted, or stormy (inverting moral order in 'Fair is foul')."
+  },
+  "difficulty": "hard"
+}
