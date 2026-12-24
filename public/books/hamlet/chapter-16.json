@@ -11,31 +11,36 @@
       "id": "p2",
       "text": "I will not speak with her.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I won’t speak to her."
     },
     {
       "id": "p3",
       "text": "She is importunate, indeed distract.\nHer mood will needs be pitied.",
       "speaker": "Gentleman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She keeps asking, and she’s really out of her mind. You can’t help pitying the state she’s in."
     },
     {
       "id": "p4",
       "text": "What would she have?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What does she want?"
     },
     {
       "id": "p5",
       "text": "She speaks much of her father; says she hears\nThere’s tricks i’ th’ world, and hems, and beats her heart,\nSpurns enviously at straws, speaks things in doubt,\nThat carry but half sense. Her speech is nothing,\nYet the unshaped use of it doth move\nThe hearers to collection; they aim at it,\nAnd botch the words up fit to their own thoughts,\nWhich, as her winks, and nods, and gestures yield them,\nIndeed would make one think there might be thought,\nThough nothing sure, yet much unhappily.\n’Twere good she were spoken with, for she may strew\nDangerous conjectures in ill-breeding minds.",
       "speaker": "Gentleman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She talks a lot about her father. She says she hears that there are tricks in the world, and she coughs and beats her breast, gets angry at the smallest things, and says strange things that only half make sense. Her words mean nothing, but the confused way she uses them makes people try to put them together. They guess at them, and patch the words up to fit their own thoughts. And from the way she winks, nods and moves her hands, you really would think that there’s some meaning there, nothing certain, but something very unhappy. It would be good if someone spoke to her, because she may put dangerous ideas into minds that are looking for trouble."
     },
     {
       "id": "p6",
       "text": "Let her come in.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let her come in."
     },
     {
       "id": "p7",
@@ -46,7 +51,8 @@
       "id": "p8",
       "text": "To my sick soul, as sin’s true nature is,\nEach toy seems prologue to some great amiss.\nSo full of artless jealousy is guilt,\nIt spills itself in fearing to be spilt.",
       "kind": "speech",
-      "speaker": "Queen"
+      "speaker": "Queen",
+      "modern": "My soul is sick, as the soul always is when it has sinned, and to me every little thing seems the beginning of some great disaster. Guilt is so full of clumsy suspicion that it gives itself away because it’s so afraid of being found out."
     },
     {
       "id": "p9",
@@ -57,43 +63,50 @@
       "id": "p10",
       "text": "Where is the beauteous Majesty of Denmark?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where’s the beautiful Queen of Denmark?"
     },
     {
       "id": "p11",
       "text": "How now, Ophelia?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is it, Ophelia?"
     },
     {
       "id": "p12",
       "text": "[Sings.]\nHow should I your true love know\nFrom another one?\nBy his cockle hat and staff\nAnd his sandal shoon.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(She sings) How can I tell your own true love from any other man? By the shell on his hat, his walking stick, and the sandals on his feet."
     },
     {
       "id": "p13",
       "text": "Alas, sweet lady, what imports this song?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh dear, sweet lady, what does this song mean?"
     },
     {
       "id": "p14",
       "text": "Say you? Nay, pray you mark.\n[Sings.]\nHe is dead and gone, lady,\nHe is dead and gone,\nAt his head a grass green turf,\nAt his heels a stone.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What did you say? No, please listen. (She sings) He’s dead and gone, lady, he’s dead and gone. At his head there’s green grass, at his feet there’s a stone."
     },
     {
       "id": "p15",
       "text": "Nay, but Ophelia—",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, but Ophelia—"
     },
     {
       "id": "p16",
       "text": "Pray you mark.\n[Sings.]\nWhite his shroud as the mountain snow.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please listen. (She sings) His burial sheet is white as the mountain snow—"
     },
     {
       "id": "p17",
@@ -104,73 +117,85 @@
       "id": "p18",
       "text": "Alas, look here, my lord!",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh dear, look at this, my lord!"
     },
     {
       "id": "p19",
       "text": "[Sings.]\nLarded all with sweet flowers;\nWhich bewept to the grave did not go\nWith true-love showers.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(She sings) Covered all over with sweet flowers, which did not go to the grave wet with the tears of true love."
     },
     {
       "id": "p20",
       "text": "How do you, pretty lady?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How are you, pretty lady?"
     },
     {
       "id": "p21",
       "text": "Well, God dild you! They say the owl was a baker’s daughter. Lord, we\nknow what we are, but know not what we may be. God be at your table!",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, God reward you! They say that the owl was once a baker’s daughter. Lord, we know what we are, but we don’t know what we may become. God be at your table!"
     },
     {
       "id": "p22",
       "text": "Conceit upon her father.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She’s thinking about her father."
     },
     {
       "id": "p23",
       "text": "Pray you, let’s have no words of this; but when they ask you what it\nmeans, say you this:\n[Sings.]\nTomorrow is Saint Valentine’s day,\nAll in the morning betime,\nAnd I a maid at your window,\nTo be your Valentine.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please, let’s not talk about this. But when they ask you what it means, say this. (She sings) Tomorrow is Saint Valentine’s Day, and early in the morning, I, a young girl, will be at your window, to be your Valentine."
     },
     {
       "id": "p24",
       "text": "Then up he rose and donn’d his clothes,\nAnd dupp’d the chamber door,\nLet in the maid, that out a maid\nNever departed more.",
       "kind": "speech",
-      "speaker": "Ophelia"
+      "speaker": "Ophelia",
+      "modern": "Then he got up and put on his clothes, and opened the bedroom door. He let in the girl, and when she went out, she was a virgin no more."
     },
     {
       "id": "p25",
       "text": "Pretty Ophelia!",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Pretty Ophelia!"
     },
     {
       "id": "p26",
       "text": "Indeed la, without an oath, I’ll make an end on’t.\n[Sings.]\nBy Gis and by Saint Charity,\nAlack, and fie for shame!\nYoung men will do’t if they come to’t;\nBy Cock, they are to blame.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Really, I won’t swear, I’ll just finish it. (She sings) By Jesus and by holy Charity, oh dear, for shame! Young men will do it if they get the chance. By God, they are to blame."
     },
     {
       "id": "p27",
       "text": "Quoth she, before you tumbled me,\nYou promis’d me to wed.\nSo would I ha’ done, by yonder sun,\nAn thou hadst not come to my bed.",
       "kind": "speech",
-      "speaker": "Ophelia"
+      "speaker": "Ophelia",
+      "modern": "She said, “Before you got me into bed, you promised you would marry me.” He answers, “And so I would have done, I swear by the sun, if you had not come to my bed.”"
     },
     {
       "id": "p28",
       "text": "How long hath she been thus?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How long has she been like this?"
     },
     {
       "id": "p29",
       "text": "I hope all will be well. We must be patient. But I cannot choose but\nweep, to think they would lay him i’ th’ cold ground. My brother shall\nknow of it. And so I thank you for your good counsel. Come, my coach!\nGood night, ladies; good night, sweet ladies; good night, good night.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I hope that everything will be well. We must be patient. But I can’t help weeping when I think that they’d lay him in the cold ground. My brother will hear about it. And so I thank you for your good advice. Come, my carriage! Good night, ladies, good night, sweet ladies, good night, good night."
     },
     {
       "id": "p30",
@@ -181,7 +206,8 @@
       "id": "p31",
       "text": "Follow her close; give her good watch, I pray you.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Follow her closely. Watch her carefully, please."
     },
     {
       "id": "p32",
@@ -192,7 +218,8 @@
       "id": "p33",
       "text": "O, this is the poison of deep grief; it springs\nAll from her father’s death. O Gertrude, Gertrude,\nWhen sorrows come, they come not single spies,\nBut in battalions. First, her father slain;\nNext, your son gone; and he most violent author\nOf his own just remove; the people muddied,\nThick, and unwholesome in their thoughts and whispers\nFor good Polonius’ death; and we have done but greenly\nIn hugger-mugger to inter him. Poor Ophelia\nDivided from herself and her fair judgement,\nWithout the which we are pictures or mere beasts.\nLast, and as much containing as all these,\nHer brother is in secret come from France,\nFeeds on his wonder, keeps himself in clouds,\nAnd wants not buzzers to infect his ear\nWith pestilent speeches of his father’s death,\nWherein necessity, of matter beggar’d,\nWill nothing stick our person to arraign\nIn ear and ear. O my dear Gertrude, this,\nLike to a murdering piece, in many places\nGives me superfluous death.",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "Oh, this is the poison of deep grief. It all comes from her father’s death. Oh Gertrude, Gertrude, when sorrows come, they don’t come one at a time, like spies, but in whole armies. First, her father was killed. Next, your son has gone, and he himself was the violent cause of being sent away, and rightly. The people are confused, and full of dark, unhealthy thoughts and whispers about good Polonius’s death, and it was foolish of me to bury him so quickly and secretly. Poor Ophelia has lost herself and her good sense, and without that we’re only pictures, or just animals. Last, and as serious as all the rest, her brother has come back from France in secret. He feeds on his doubts, hides himself in clouds, and has plenty of gossips to poison his ear with sick stories about his father’s death. And since they have no facts, they’ll be forced to accuse me, in one ear after another. Oh, my dear Gertrude, this is like a cannon that fires many bullets at once. It kills me many times over."
     },
     {
       "id": "p34",
@@ -203,13 +230,15 @@
       "id": "p35",
       "text": "Alack, what noise is this?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh no, what’s that noise?"
     },
     {
       "id": "p36",
       "text": "Where are my Switzers? Let them guard the door.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where are my Swiss guards? Let them guard the door."
     },
     {
       "id": "p37",
@@ -220,19 +249,22 @@
       "id": "p38",
       "text": "What is the matter?",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "What’s the matter?"
     },
     {
       "id": "p39",
       "text": "Save yourself, my lord.\nThe ocean, overpeering of his list,\nEats not the flats with more impetuous haste\nThan young Laertes, in a riotous head,\nO’erbears your offices. The rabble call him lord,\nAnd, as the world were now but to begin,\nAntiquity forgot, custom not known,\nThe ratifiers and props of every word,\nThey cry ‘Choose we! Laertes shall be king!’\nCaps, hands, and tongues applaud it to the clouds,\n‘Laertes shall be king, Laertes king.’",
       "speaker": "Gentleman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Save yourself, my lord! When the ocean rises over its edge, it doesn’t eat up the flat land any faster or more wildly than young Laertes, at the head of a mob, is sweeping away your officers. The crowd calls him lord. And as if the world were only beginning now, as if the past were forgotten and custom unknown, though they’re what gives every word its strength, they shout, “We choose! Laertes will be king!” Caps, hands and tongues cheer it up to the clouds: “Laertes will be king! Laertes king!”"
     },
     {
       "id": "p40",
       "text": "How cheerfully on the false trail they cry.\nO, this is counter, you false Danish dogs.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How happily they bark as they follow the wrong trail! Oh, you’re running the wrong way, you false Danish dogs!"
     },
     {
       "id": "p41",
@@ -243,7 +275,8 @@
       "id": "p42",
       "text": "The doors are broke.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They’ve broken down the doors."
     },
     {
       "id": "p43",
@@ -254,25 +287,29 @@
       "id": "p44",
       "text": "Where is this king?—Sirs, stand you all without.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where is this king? Gentlemen, all of you wait outside."
     },
     {
       "id": "p45",
-      "text": "Danes.\nNo, let’s come in.",
+      "text": "No, let’s come in.",
       "kind": "speech",
-      "speaker": "Laertes"
+      "speaker": "Danes",
+      "modern": "No, let’s come in."
     },
     {
       "id": "p46",
       "text": "I pray you, give me leave.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please, let me do this alone."
     },
     {
       "id": "p47",
       "text": "We will, we will.",
       "speaker": "Danes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We will, we will."
     },
     {
       "id": "p48",
@@ -283,109 +320,127 @@
       "id": "p49",
       "text": "I thank you. Keep the door. O thou vile king,\nGive me my father.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Thank you. Guard the door. Oh, you wicked king, give me my father!"
     },
     {
       "id": "p50",
       "text": "Calmly, good Laertes.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Calmly, good Laertes."
     },
     {
       "id": "p51",
       "text": "That drop of blood that’s calm proclaims me bastard;\nCries cuckold to my father, brands the harlot\nEven here between the chaste unsmirched brow\nOf my true mother.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If one drop of my blood is calm, it says that I’m not my father’s son, it says that my father’s wife was false to him, and it burns the mark of a whore right here, on the pure, clean forehead of my true mother."
     },
     {
       "id": "p52",
       "text": "What is the cause, Laertes,\nThat thy rebellion looks so giant-like?—\nLet him go, Gertrude. Do not fear our person.\nThere’s such divinity doth hedge a king,\nThat treason can but peep to what it would,\nActs little of his will.—Tell me, Laertes,\nWhy thou art thus incens’d.—Let him go, Gertrude:—\nSpeak, man.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Laertes, what’s the reason for this great, giant rebellion of yours? Let him go, Gertrude. Don’t be afraid for me. God puts such a holy wall around a king that treason can only peep over at what it wants, and can do little of what it wishes. Tell me, Laertes, why you’re so angry. Let him go, Gertrude. Speak, man."
     },
     {
       "id": "p53",
       "text": "Where is my father?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where’s my father?"
     },
     {
       "id": "p54",
       "text": "Dead.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Dead."
     },
     {
       "id": "p55",
       "text": "But not by him.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But the King didn’t kill him."
     },
     {
       "id": "p56",
       "text": "Let him demand his fill.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let him ask as much as he likes."
     },
     {
       "id": "p57",
       "text": "How came he dead? I’ll not be juggled with.\nTo hell, allegiance! Vows, to the blackest devil!\nConscience and grace, to the profoundest pit!\nI dare damnation. To this point I stand,\nThat both the worlds, I give to negligence,\nLet come what comes; only I’ll be reveng’d\nMost throughly for my father.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How did he die? I won’t be tricked. To hell with loyalty! My promises can go to the blackest devil! Conscience and God’s grace can go to the deepest pit! I’m not afraid of being damned. I’ve reached the point where I don’t care about this world or the next. Let whatever comes come, only I’ll have complete revenge for my father."
     },
     {
       "id": "p58",
       "text": "Who shall stay you?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who’ll stop you?"
     },
     {
       "id": "p59",
       "text": "My will, not all the world.\nAnd for my means, I’ll husband them so well,\nThey shall go far with little.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Nothing but my own will, not the whole world. And as for my means, I’ll use them so carefully that a little will go a long way."
     },
     {
       "id": "p60",
       "text": "Good Laertes,\nIf you desire to know the certainty\nOf your dear father’s death, is’t writ in your revenge\nThat, sweepstake, you will draw both friend and foe,\nWinner and loser?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good Laertes, you want to know the truth about your dear father’s death. But is it written in your revenge that you’ll sweep up everything, both friend and enemy, both winner and loser?"
     },
     {
       "id": "p61",
       "text": "None but his enemies.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Only his enemies."
     },
     {
       "id": "p62",
       "text": "Will you know them then?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you want to know who they are, then?"
     },
     {
       "id": "p63",
       "text": "To his good friends thus wide I’ll ope my arms;\nAnd, like the kind life-rendering pelican,\nRepast them with my blood.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To his good friends I’ll open my arms as wide as this, and like the kind pelican, which gives its own life, I’ll feed them with my blood."
     },
     {
       "id": "p64",
       "text": "Why, now you speak\nLike a good child and a true gentleman.\nThat I am guiltless of your father’s death,\nAnd am most sensibly in grief for it,\nIt shall as level to your judgement ’pear\nAs day does to your eye.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, now you’re speaking like a good son and a true gentleman. I’m not guilty of your father’s death, and I feel the deepest grief for it. That will be as clear to your judgement as daylight is to your eye."
     },
     {
       "id": "p65",
       "text": "[Within.] Let her come in.",
       "speaker": "Danes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(From offstage) Let her come in."
     },
     {
       "id": "p66",
       "text": "How now! What noise is that?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What’s this? What’s that noise?"
     },
     {
       "id": "p67",
@@ -396,73 +451,85 @@
       "id": "p68",
       "text": "O heat, dry up my brains. Tears seven times salt,\nBurn out the sense and virtue of mine eye.\nBy heaven, thy madness shall be paid by weight,\nTill our scale turn the beam. O rose of May!\nDear maid, kind sister, sweet Ophelia!\nO heavens, is’t possible a young maid’s wits\nShould be as mortal as an old man’s life?\nNature is fine in love, and where ’tis fine,\nIt sends some precious instance of itself\nAfter the thing it loves.",
       "kind": "speech",
-      "speaker": "Laertes"
+      "speaker": "Laertes",
+      "modern": "Oh, heat, dry up my brain! Tears seven times as salty as other tears, burn out my eyes, so that they can’t see! By heaven, someone will pay for your madness, until our side of the scale is the heavier one! Oh, rose of May! Dear girl, kind sister, sweet Ophelia! Oh heavens, is it possible that a young girl’s mind can die as easily as an old man’s life? Love makes our nature fine and delicate, and when it’s like that, it sends some precious piece of itself after the one it loves."
     },
     {
       "id": "p69",
       "text": "[Sings.]\nThey bore him barefac’d on the bier,\nHey non nonny, nonny, hey nonny\nAnd on his grave rain’d many a tear.—\nFare you well, my dove!",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(She sings) They carried him with his face uncovered to the grave, hey non nonny, nonny, hey nonny, and many tears rained on his grave. Goodbye, my dove!"
     },
     {
       "id": "p70",
       "text": "Hadst thou thy wits, and didst persuade revenge,\nIt could not move thus.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If you were in your right mind and begged me to take revenge, it couldn’t move me as much as this."
     },
     {
       "id": "p71",
       "text": "You must sing ‘Down a-down, and you call him a-down-a.’ O, how the\nwheel becomes it! It is the false steward that stole his master’s\ndaughter.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You must sing “Down, down,” and you, “Call him down.” Oh, how well the chorus fits it! It’s about the wicked servant who stole his master’s daughter."
     },
     {
       "id": "p72",
       "text": "This nothing’s more than matter.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This nonsense says more than good sense could."
     },
     {
       "id": "p73",
       "text": "There’s rosemary, that’s for remembrance; pray love, remember. And\nthere is pansies, that’s for thoughts.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here’s rosemary, that’s for remembering. Please, love, remember. And here are pansies, that’s for thoughts."
     },
     {
       "id": "p74",
       "text": "A document in madness, thoughts and remembrance fitted.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There’s a lesson in her madness. Thoughts and remembering go together."
     },
     {
       "id": "p75",
       "text": "There’s fennel for you, and columbines. There’s rue for you; and here’s\nsome for me. We may call it herb of grace o’ Sundays. O you must wear\nyour rue with a difference. There’s a daisy. I would give you some\nviolets, but they wither’d all when my father died. They say he made a\ngood end.\n[Sings.]\nFor bonny sweet Robin is all my joy.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here’s fennel for you, and columbines. Here’s rue for you, and here’s some for me. We may call it the herb of grace on Sundays. Oh, you must wear your rue in a different way from me. Here’s a daisy. I’d give you some violets, but they all died when my father died. They say he made a good end. (She sings) For dear, sweet Robin is all my joy."
     },
     {
       "id": "p76",
       "text": "Thought and affliction, passion, hell itself\nShe turns to favour and to prettiness.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Sad thoughts, suffering, pain, hell itself, she turns them all into something charming and pretty."
     },
     {
       "id": "p77",
       "text": "[Sings.]\nAnd will he not come again?\nAnd will he not come again?\nNo, no, he is dead,\nGo to thy death-bed,\nHe never will come again.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(She sings) And will he not come again? And will he not come again? No, no, he is dead. Go to your deathbed. He will never come again."
     },
     {
       "id": "p78",
       "text": "His beard was as white as snow,\nAll flaxen was his poll.\nHe is gone, he is gone,\nAnd we cast away moan.\nGod ha’ mercy on his soul.",
       "kind": "speech",
-      "speaker": "Ophelia"
+      "speaker": "Ophelia",
+      "modern": "His beard was as white as snow, and his hair was pale as flax. He’s gone, he’s gone, and our weeping is wasted. God have mercy on his soul!"
     },
     {
       "id": "p79",
       "text": "And of all Christian souls, I pray God. God b’ wi’ ye.",
       "kind": "speech",
-      "speaker": "Ophelia"
+      "speaker": "Ophelia",
+      "modern": "And on all Christian souls, I pray to God. God be with you."
     },
     {
       "id": "p80",
@@ -473,30 +540,153 @@
       "id": "p81",
       "text": "Do you see this, O God?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you see this, oh God?"
     },
     {
       "id": "p82",
       "text": "Laertes, I must commune with your grief,\nOr you deny me right. Go but apart,\nMake choice of whom your wisest friends you will,\nAnd they shall hear and judge ’twixt you and me.\nIf by direct or by collateral hand\nThey find us touch’d, we will our kingdom give,\nOur crown, our life, and all that we call ours\nTo you in satisfaction; but if not,\nBe you content to lend your patience to us,\nAnd we shall jointly labour with your soul\nTo give it due content.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Laertes, I must share your grief, or you’re refusing me my right. Just go aside, choose any of your wisest friends that you like, and they’ll listen and judge between you and me. If they find that I’m guilty, either by my own hand or through someone else’s, I’ll give you my kingdom, my crown, my life and everything I call mine, to make up for it. But if they don’t, then agree to be patient with me, and we’ll work together with your soul to give it the peace it’s owed."
     },
     {
       "id": "p83",
       "text": "Let this be so;\nHis means of death, his obscure burial,—\nNo trophy, sword, nor hatchment o’er his bones,\nNo noble rite, nor formal ostentation,—\nCry to be heard, as ’twere from heaven to earth,\nThat I must call’t in question.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Very well. The way he died, his secret burial, with no monument, no sword, no coat of arms over his bones, no noble ceremony and no proper public show, all shout to be heard, as if from heaven to earth. I must ask why."
     },
     {
       "id": "p84",
       "text": "So you shall.\nAnd where th’offence is let the great axe fall.\nI pray you go with me.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And you will. And wherever the guilt is, let the great axe fall there. Please come with me."
     },
     {
       "id": "p85",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Ophelia has gone mad with grief. She sings sad songs about death and false love, and gives away flowers, each with a meaning. Her brother Laertes has come back from France in secret. He breaks into the castle with a crowd that wants to make him king, and demands revenge for his father. When he sees his sister, his heart breaks. The King promises to prove that he did not kill Polonius, and to help Laertes punish the man who did.",
+  "characters": [
+    {
+      "name": "Ophelia",
+      "note": "Polonius's daughter, who has lost her mind after his death."
+    },
+    {
+      "name": "Laertes",
+      "note": "Ophelia's brother, who wants revenge for their father."
+    },
+    {
+      "name": "The King (Claudius)",
+      "note": "He must calm Laertes to save himself."
+    },
+    {
+      "name": "The Queen (Gertrude)",
+      "note": "She feels guilty, and is afraid of what will happen next."
+    },
+    {
+      "name": "Horatio",
+      "note": "Hamlet's friend, who watches over Ophelia."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "importunate": "asking again and again.",
+    "distract": "here, mad.",
+    "hems": "coughs, makes small noises.",
+    "spurns": "kicks.",
+    "enviously": "here, with anger.",
+    "botch": "patch badly.",
+    "strew": "scatter.",
+    "conjectures": "guesses.",
+    "toy": "here, a small thing.",
+    "prologue": "an introduction, a beginning.",
+    "amiss": "here, a disaster.",
+    "artless": "here, clumsy.",
+    "jealousy": "here, suspicion.",
+    "beauteous": "beautiful.",
+    "cockle hat": "a hat with a shell on it, worn by people on a religious journey.",
+    "shoon": "an old word for shoes.",
+    "imports": "means.",
+    "turf": "grass and the earth under it.",
+    "shroud": "a cloth for wrapping a dead body.",
+    "larded": "here, decorated.",
+    "conceit": "here, thoughts, imagination.",
+    "betime": "early.",
+    "maid": "here, a young unmarried woman, a virgin.",
+    "donn’d": "put on.",
+    "dupp’d": "opened.",
+    "alack": "a cry of sorrow.",
+    "quoth": "said.",
+    "tumbled": "here, had sex with.",
+    "counsel": "advice.",
+    "battalions": "large groups of soldiers.",
+    "remove": "here, being sent away.",
+    "greenly": "here, foolishly.",
+    "hugger-mugger": "secret haste.",
+    "inter": "bury.",
+    "buzzers": "here, gossips.",
+    "pestilent": "poisonous, spreading disease.",
+    "arraign": "accuse.",
+    "murdering piece": "a cannon that fires many bullets at once.",
+    "superfluous": "more than is needed.",
+    "switzers": "Swiss guards.",
+    "overpeering": "rising above.",
+    "list": "here, an edge, a border.",
+    "impetuous": "fast and violent.",
+    "riotous head": "here, a wild armed crowd.",
+    "rabble": "a noisy crowd.",
+    "antiquity": "the distant past.",
+    "ratifiers": "people or things that make something official.",
+    "counter": "here, following a trail in the wrong direction.",
+    "vile": "wicked.",
+    "bastard": "a child whose parents are not married.",
+    "cuckold": "a man whose wife is unfaithful.",
+    "brands": "marks by burning.",
+    "harlot": "a woman paid for sex.",
+    "chaste": "pure.",
+    "unsmirched": "clean.",
+    "divinity": "here, God's protection.",
+    "hedge": "here, protect like a wall.",
+    "treason": "the crime of attacking one's king or country.",
+    "incens’d": "made very angry.",
+    "juggled with": "tricked.",
+    "allegiance": "loyalty.",
+    "damnation": "being sent to hell.",
+    "negligence": "here, not caring.",
+    "husband": "here, use carefully.",
+    "sweepstake": "here, taking everything at once.",
+    "pelican": "a large bird; people believed that it fed its young with its own blood.",
+    "repast": "feed.",
+    "sensibly": "here, with strong feeling.",
+    "beam": "here, the bar of a weighing scale.",
+    "mortal": "able to die.",
+    "instance": "here, a piece that proves something.",
+    "bier": "a frame for carrying a dead body.",
+    "steward": "a servant who runs a house.",
+    "rosemary": "a plant with a strong smell, given to help people remember.",
+    "pansies": "small flowers; the name comes from the French word for thoughts.",
+    "document": "here, a lesson.",
+    "fennel": "a plant that stood for flattery.",
+    "columbines": "flowers that stood for unfaithful love.",
+    "rue": "a bitter plant that stood for sorrow and being sorry.",
+    "wither’d": "dried up and died.",
+    "bonny": "pretty, dear.",
+    "affliction": "suffering.",
+    "favour": "here, charm.",
+    "flaxen": "pale yellow, almost white.",
+    "poll": "here, the head.",
+    "moan": "here, sad weeping.",
+    "commune": "here, share.",
+    "collateral": "here, indirect.",
+    "jointly": "together.",
+    "obscure": "here, secret, without honour.",
+    "hatchment": "a board showing a dead person's coat of arms.",
+    "rite": "a ceremony.",
+    "ostentation": "here, public ceremony."
+  }
 }

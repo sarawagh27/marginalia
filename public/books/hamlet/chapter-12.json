@@ -11,13 +11,15 @@
       "id": "p2",
       "text": "There’s matter in these sighs. These profound heaves\nYou must translate; ’tis fit we understand them.\nWhere is your son?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There’s some meaning in these sighs. You must explain these deep breaths. It’s right that we should understand them. Where’s your son?"
     },
     {
       "id": "p3",
       "text": "Bestow this place on us a little while.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Leave us alone here for a little while."
     },
     {
       "id": "p4",
@@ -28,37 +30,43 @@
       "id": "p5",
       "text": "Ah, my good lord, what have I seen tonight!",
       "kind": "speech",
-      "speaker": "Queen"
+      "speaker": "Queen",
+      "modern": "Ah, my good lord, what I’ve seen tonight!"
     },
     {
       "id": "p6",
       "text": "What, Gertrude? How does Hamlet?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, Gertrude? How is Hamlet?"
     },
     {
       "id": "p7",
       "text": "Mad as the sea and wind, when both contend\nWhich is the mightier. In his lawless fit\nBehind the arras hearing something stir,\nWhips out his rapier, cries ‘A rat, a rat!’\nAnd in this brainish apprehension kills\nThe unseen good old man.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "As mad as the sea and the wind when they fight over which is stronger. In his wild fit he heard something move behind the curtain. He pulled out his sword, shouted, “A rat, a rat!” and in this mad belief he killed the good old man, who was hidden there."
     },
     {
       "id": "p8",
       "text": "O heavy deed!\nIt had been so with us, had we been there.\nHis liberty is full of threats to all;\nTo you yourself, to us, to everyone.\nAlas, how shall this bloody deed be answer’d?\nIt will be laid to us, whose providence\nShould have kept short, restrain’d, and out of haunt\nThis mad young man. But so much was our love\nWe would not understand what was most fit,\nBut like the owner of a foul disease,\nTo keep it from divulging, let it feed\nEven on the pith of life. Where is he gone?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what a terrible thing! It would have happened to me if I’d been there. While he’s free, he’s a danger to everyone, to you yourself, to me, to all of us. Oh dear, how will we answer for this bloody act? People will blame me. I should have been careful enough to keep this mad young man under control, locked up and away from others. But I loved him so much that I wouldn’t see what was the right thing to do. I was like a man with a horrible disease who keeps it secret, and lets it feed on the very heart of his life. Where has he gone?"
     },
     {
       "id": "p9",
       "text": "To draw apart the body he hath kill’d,\nO’er whom his very madness, like some ore\nAmong a mineral of metals base,\nShows itself pure. He weeps for what is done.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To take away the body of the man he killed. Even in his madness, something pure shows itself, like gold among cheap metals. He’s weeping for what he has done."
     },
     {
       "id": "p10",
       "text": "O Gertrude, come away!\nThe sun no sooner shall the mountains touch\nBut we will ship him hence, and this vile deed\nWe must with all our majesty and skill\nBoth countenance and excuse.—Ho, Guildenstern!",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh Gertrude, come away! As soon as the sun touches the mountains, we’ll send him away by ship. And I’ll need all my power as king, and all my skill, to face this horrible act and excuse it. Hey, Guildenstern!"
     },
     {
       "id": "p11",
@@ -69,7 +77,8 @@
       "id": "p12",
       "text": "Friends both, go join you with some further aid:\nHamlet in madness hath Polonius slain,\nAnd from his mother’s closet hath he dragg’d him.\nGo seek him out, speak fair, and bring the body\nInto the chapel. I pray you haste in this.",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "My two friends, go and get some more people to help you. In his madness Hamlet has killed Polonius, and has dragged him out of his mother’s room. Go and find him, speak kindly to him, and bring the body into the chapel. Please hurry."
     },
     {
       "id": "p13",
@@ -80,12 +89,59 @@
       "id": "p14",
       "text": "Come, Gertrude, we’ll call up our wisest friends,\nAnd let them know both what we mean to do\nAnd what’s untimely done, so haply slander,\nWhose whisper o’er the world’s diameter,\nAs level as the cannon to his blank,\nTransports his poison’d shot, may miss our name,\nAnd hit the woundless air. O, come away!\nMy soul is full of discord and dismay.",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "Come, Gertrude, we’ll call our wisest friends together, and tell them both what we mean to do and what has so sadly been done. Then perhaps the lies people whisper, which carry their poisoned shot across the whole world, as straight as a cannon at its target, may miss our name and hit only the air, which can’t be hurt. Oh, come away! My soul is full of trouble and fear."
     },
     {
       "id": "p15",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "The Queen tells the King that Hamlet has killed Polonius. The King sees that he himself might have been the one behind the curtain. He is afraid that people will blame him, and decides to send Hamlet away at sunrise. He sends Rosencrantz and Guildenstern to find Hamlet and the body.",
+  "characters": [
+    {
+      "name": "The King (Claudius)",
+      "note": "He is afraid for his own life and his good name."
+    },
+    {
+      "name": "The Queen (Gertrude)",
+      "note": "Hamlet's mother, who tells the King that Hamlet is mad, as she promised her son."
+    },
+    {
+      "name": "Rosencrantz and Guildenstern",
+      "note": "The friends who are sent to find Hamlet."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "profound": "very deep.",
+    "heaves": "here, deep sighs.",
+    "bestow": "here, give, leave.",
+    "contend": "fight, compete.",
+    "lawless": "wild, out of control.",
+    "arras": "a large, heavy curtain with pictures on it.",
+    "rapier": "a long, thin sword.",
+    "brainish": "mad, imagined.",
+    "apprehension": "here, a belief.",
+    "providence": "here, care in planning ahead.",
+    "restrain’d": "held back.",
+    "out of haunt": "away from other people.",
+    "divulging": "becoming known.",
+    "pith": "the central, most important part.",
+    "ore": "rock that contains metal; here, gold.",
+    "base": "here, cheap, of low value.",
+    "vile": "horrible, wicked.",
+    "countenance": "here, accept and face.",
+    "slain": "killed.",
+    "closet": "here, a private room.",
+    "chapel": "a small church.",
+    "untimely": "happening too soon.",
+    "haply": "perhaps.",
+    "slander": "lies that hurt someone's name.",
+    "diameter": "the width of a circle.",
+    "blank": "here, the centre of a target.",
+    "discord": "lack of peace.",
+    "dismay": "fear and worry."
+  }
 }

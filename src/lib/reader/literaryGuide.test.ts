@@ -5,9 +5,15 @@ import {
   extractChapterKeyWords,
   findCharacterMatch,
   isCharacterToken,
+  isSceneBreak,
 } from './literaryGuide'
 
 describe('literaryGuide on-device intelligence', () => {
+  it('recognises printed scene breaks, but not text with dashes', () => {
+    expect(['-'.repeat(72), '* * *', '***', '———'].every(isSceneBreak)).toBe(true)
+    expect(['', '—', '“…”', '* A bath every other day', '—I was walking'].some(isSceneBreak)).toBe(false)
+  })
+
   it('computes readability and extracts speakers for play scenes', () => {
     const res = analyzeChapter({
       title: 'Act I · Scene I',

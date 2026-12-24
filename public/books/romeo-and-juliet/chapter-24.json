@@ -1,5 +1,5 @@
 {
-  "title": "Act V · Scene II. Friar Lawrence’S Cell",
+  "title": "Act V · Scene II. Friar Lawrence’s Cell",
   "format": "play",
   "paragraphs": [
     {
@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "Holy Franciscan Friar! Brother, ho!",
       "speaker": "Friar John",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Holy Franciscan friar! Brother, hello!"
     },
     {
       "id": "p3",
@@ -22,37 +23,43 @@
       "id": "p4",
       "text": "This same should be the voice of Friar John.\nWelcome from Mantua. What says Romeo?\nOr, if his mind be writ, give me his letter.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That sounds like Friar John’s voice. Welcome back from Mantua. What does Romeo say? Or if he wrote it down, give me his letter."
     },
     {
       "id": "p5",
       "text": "Going to find a barefoot brother out,\nOne of our order, to associate me,\nHere in this city visiting the sick,\nAnd finding him, the searchers of the town,\nSuspecting that we both were in a house\nWhere the infectious pestilence did reign,\nSeal’d up the doors, and would not let us forth,\nSo that my speed to Mantua there was stay’d.",
       "speaker": "Friar John",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I went to find another barefoot friar from our order to travel with me. He was here in the city, visiting the sick. When I found him, the town’s health officers suspected that we’d both been in a house where there was plague. They sealed the doors and wouldn’t let us out, so my journey to Mantua was stopped there."
     },
     {
       "id": "p6",
       "text": "Who bare my letter then to Romeo?",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then who took my letter to Romeo?"
     },
     {
       "id": "p7",
       "text": "I could not send it,—here it is again,—\nNor get a messenger to bring it thee,\nSo fearful were they of infection.",
       "speaker": "Friar John",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I couldn’t send it. Here it is again. And I couldn’t get a messenger to bring it back to you, because they were so afraid of infection."
     },
     {
       "id": "p8",
       "text": "Unhappy fortune! By my brotherhood,\nThe letter was not nice, but full of charge,\nOf dear import, and the neglecting it\nMay do much danger. Friar John, go hence,\nGet me an iron crow and bring it straight\nUnto my cell.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What terrible luck! By my holy order, that letter wasn’t trivial. It was full of important news, and not delivering it may do great harm. Friar John, go and get me an iron crowbar, and bring it straight to my room."
     },
     {
       "id": "p9",
       "text": "Brother, I’ll go and bring it thee.",
       "speaker": "Friar John",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Brother, I’ll go and bring it to you."
     },
     {
       "id": "p10",
@@ -63,12 +70,38 @@
       "id": "p11",
       "text": "Now must I to the monument alone.\nWithin this three hours will fair Juliet wake.\nShe will beshrew me much that Romeo\nHath had no notice of these accidents;\nBut I will write again to Mantua,\nAnd keep her at my cell till Romeo come.\nPoor living corse, clos’d in a dead man’s tomb.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Now I must go to the tomb alone. Beautiful Juliet will wake within three hours. She’ll be very angry with me that Romeo hasn’t been told what has happened. But I’ll write to Mantua again, and keep her in my room until Romeo comes. Poor living body, shut in a dead man’s tomb!"
     },
     {
       "id": "p12",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Friar John tells Friar Lawrence that he could not deliver the letter to Romeo, because he was locked in a house by officers who feared the plague. Friar Lawrence is horrified, because Romeo does not know that Juliet is alive. She will wake in less than three hours, so he hurries to the tomb alone, planning to hide her until Romeo can come.",
+  "characters": [
+    {
+      "name": "Friar John",
+      "note": "The friar who was given a letter for Romeo."
+    },
+    {
+      "name": "Friar Lawrence",
+      "note": "Waiting to hear that Romeo has received his letter."
+    }
+  ],
+  "glossary": {
+    "franciscan": "belonging to the religious order of Saint Francis.",
+    "associate": "here, go with.",
+    "infectious": "easily passed from person to person.",
+    "pestilence": "a deadly disease, such as plague.",
+    "stay’d": "here, stopped.",
+    "nice": "here, unimportant.",
+    "import": "here, importance.",
+    "crow": "here, a crowbar, an iron bar for forcing things open.",
+    "beshrew": "here, blame or curse.",
+    "corse": "here, a body.",
+    "tomb": "a place where a dead person is buried."
+  },
+  "difficulty": "hard"
 }

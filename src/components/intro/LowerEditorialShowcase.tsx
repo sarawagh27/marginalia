@@ -1,4 +1,4 @@
-import { memo, useEffect, useState, type CSSProperties, type RefObject } from 'react'
+import { memo, useEffect, useRef, useState, type ComponentProps, type CSSProperties, type ReactNode, type RefObject } from 'react'
 import type { BookMeta } from '../../types'
 import HardcoverArtwork from './HardcoverArtwork'
 import SpineColophon from './SpineColophon'
@@ -212,6 +212,79 @@ function FloatingBook3D({
   )
 }
 
+const clampTilt = (deg: number) => Math.max(-52, Math.min(52, deg))
+
+/** A FloatingBook3D the reader can turn by dragging or with the arrow keys. A press without a drag calls onTap. */
+function DraggableBook({
+  onTap,
+  className = '',
+  children,
+  ...bookProps
+}: Omit<ComponentProps<typeof FloatingBook3D>, 'tilt' | 'dragging'> & {
+  onTap?: () => void
+  className?: string
+  children?: ReactNode
+}) {
+  const [spin, setSpin] = useState({ rx: 0, ry: 0 })
+  const [dragging, setDragging] = useState(false)
+  const origin = useRef<{ x: number; y: number; rx: number; ry: number; moved: boolean } | null>(null)
+
+  const endDrag = () => {
+    origin.current = null
+    setDragging(false)
+  }
+
+  return (
+    <div
+      role="application"
+      aria-roledescription="3D book viewer"
+      aria-label={`Interactive 3D edition of ${bookProps.book.title}. Drag or use arrow keys to rotate, Home to reset.`}
+      tabIndex={0}
+      onPointerDown={(e) => {
+        if (e.button !== 0) return
+        e.currentTarget.setPointerCapture(e.pointerId)
+        origin.current = { x: e.clientX, y: e.clientY, ...spin, moved: false }
+        setDragging(true)
+      }}
+      onPointerMove={(e) => {
+        const from = origin.current
+        if (!from) return
+        const dx = e.clientX - from.x
+        const dy = e.clientY - from.y
+        if (Math.hypot(dx, dy) > 5) from.moved = true
+        if (from.moved) setSpin({ rx: clampTilt(from.rx - dy * 0.45), ry: from.ry + dx * 0.65 })
+      }}
+      onPointerUp={() => {
+        const tapped = origin.current && !origin.current.moved
+        endDrag()
+        if (tapped) onTap?.()
+      }}
+      onPointerCancel={endDrag}
+      onDoubleClick={() => setSpin({ rx: 0, ry: 0 })}
+      onKeyDown={(e) => {
+        const step = 18
+        const next = {
+          ArrowLeft: { ...spin, ry: spin.ry - step },
+          ArrowRight: { ...spin, ry: spin.ry + step },
+          ArrowUp: { ...spin, rx: clampTilt(spin.rx + step) },
+          ArrowDown: { ...spin, rx: clampTilt(spin.rx - step) },
+          Home: { rx: 0, ry: 0 },
+          '0': { rx: 0, ry: 0 },
+        }[e.key]
+        if (!next) return
+        e.preventDefault()
+        setSpin(next)
+      }}
+      className={`select-none focus-visible:outline-2 focus-visible:outline-offset-4 ${
+        dragging ? 'cursor-grabbing' : 'cursor-grab'
+      } ${className}`}
+    >
+      {children}
+      <FloatingBook3D {...bookProps} tilt={spin} dragging={dragging} />
+    </div>
+  )
+}
+
 /**
  * Stripe Press-inspired lower editorial showcase: interactive 3D floating edition dossier,
  * atmospheric floating-book apparatus bands, live voice preview, and tactile cloth theme swatches.
@@ -230,17 +303,6 @@ export default memo(function LowerEditorialShowcase({
   onOpenSpread,
   onOpenLibrary,
 }: Props) {
-  const [spinState, setSpinState] = useState<{ bookId?: string; rx: number; ry: number }>({
-    rx: 0,
-    ry: 0,
-  })
-  const [draggingBook, setDraggingBook] = useState(false)
-  const [dragOrigin, setDragOrigin] = useState<{
-    x: number
-    y: number
-    rx: number
-    ry: number
-  } | null>(null)
   const [charState, setCharState] = useState<{ bookId?: string; idx: number }>({ idx: 0 })
   const [speechBookId, setSpeechBookId] = useState<string | null>(null)
   const [speechRate, setSpeechRate] = useState<1 | 1.25>(1)
@@ -284,8 +346,6 @@ export default memo(function LowerEditorialShowcase({
     }
   }, [featureBookA?.id, featureBookB?.id, book?.id, bandCache])
 
-  const activeSpin =
-    spinState.bookId === book?.id ? { rx: spinState.rx, ry: spinState.ry } : { rx: 0, ry: 0 }
   const activeCharIdx = charState.bookId === featureBookA?.id ? charState.idx : 0
   const speaking = Boolean(featureBookB?.id && speechBookId === featureBookB.id)
 
@@ -369,6 +429,11 @@ export default memo(function LowerEditorialShowcase({
     })
   }
 
+  const inspectBook = (id: string) => {
+    onSelectBookById(id)
+    jumpToSpecimen()
+  }
+
   return (
     <main id="main-content" tabIndex={-1}>
       {/* 1. Dark Stripe Press-style Editorial Intro & Apparatus Gallery right below the shelf */}
@@ -409,31 +474,30 @@ export default memo(function LowerEditorialShowcase({
               className="pointer-events-none absolute inset-0 h-full w-full scale-125 object-cover opacity-[0.06] blur-3xl select-none"
             />
             <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 sm:px-8 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.25fr)] md:py-16">
-              <button
-                type="button"
-                onClick={() => {
-                  onSelectBookById(featureBookA.id)
-                  jumpToSpecimen()
-                }}
-                aria-label={`Inspect ${featureBookA.title} edition`}
-                className="group cursor-pointer text-left"
-              >
-                <div className="transition-transform duration-500 group-hover:-translate-y-2">
-                  <FloatingBook3D
-                    book={featureBookA}
-                    palette={featureSpecA}
-                    baseRotateY={-22}
-                    baseRotateX={14}
-                    baseRotateZ={-10}
-                  />
-                </div>
-                <p
+              <div className="flex flex-col items-center">
+                <DraggableBook
+                  key={featureBookA.id}
+                  onTap={() => inspectBook(featureBookA.id)}
+                  className="w-full max-w-[380px] touch-pan-y"
+                  book={featureBookA}
+                  palette={featureSpecA}
+                  baseRotateY={-22}
+                  baseRotateX={14}
+                  baseRotateZ={-10}
+                />
+                <button
+                  type="button"
+                  onClick={() => inspectBook(featureBookA.id)}
+                  aria-label={`Inspect ${featureBookA.title} edition`}
                   style={{ color: bandA.inkAccent }}
-                  className="font-press-mono mt-1 text-center text-[10.5px] uppercase tracking-[0.14em]"
+                  className="font-press-mono mt-1 cursor-pointer text-center text-[10.5px] uppercase tracking-[0.14em]"
                 >
                   [ ▸ Inspect {featureBookA.title} ]
+                </button>
+                <p className="font-press-mono mt-1.5 text-[10px] uppercase tracking-[0.12em] text-[#f4efe4]/70">
+                  Drag to turn volume
                 </p>
-              </button>
+              </div>
 
               <div>
                 <p
@@ -597,31 +661,30 @@ export default memo(function LowerEditorialShowcase({
                 </div>
               </div>
 
-              <button
-                type="button"
-                onClick={() => {
-                  onSelectBookById(featureBookB.id)
-                  jumpToSpecimen()
-                }}
-                aria-label={`Inspect ${featureBookB.title} edition`}
-                className="group cursor-pointer text-left"
-              >
-                <div className="transition-transform duration-500 group-hover:-translate-y-2">
-                  <FloatingBook3D
-                    book={featureBookB}
-                    palette={featureSpecB}
-                    baseRotateY={22}
-                    baseRotateX={12}
-                    baseRotateZ={9}
-                  />
-                </div>
-                <p
+              <div className="flex flex-col items-center">
+                <DraggableBook
+                  key={featureBookB.id}
+                  onTap={() => inspectBook(featureBookB.id)}
+                  className="w-full max-w-[380px] touch-pan-y"
+                  book={featureBookB}
+                  palette={featureSpecB}
+                  baseRotateY={22}
+                  baseRotateX={12}
+                  baseRotateZ={9}
+                />
+                <button
+                  type="button"
+                  onClick={() => inspectBook(featureBookB.id)}
+                  aria-label={`Inspect ${featureBookB.title} edition`}
                   style={{ color: bandB.inkAccent }}
-                  className="font-press-mono mt-1 text-center text-[10.5px] uppercase tracking-[0.14em]"
+                  className="font-press-mono mt-1 cursor-pointer text-center text-[10.5px] uppercase tracking-[0.14em]"
                 >
                   [ ▸ Inspect {featureBookB.title} ]
+                </button>
+                <p className="font-press-mono mt-1.5 text-[10px] uppercase tracking-[0.12em] text-[#f4efe4]/70">
+                  Drag to turn volume
                 </p>
-              </button>
+              </div>
             </div>
           </div>
         )}
@@ -661,69 +724,14 @@ export default memo(function LowerEditorialShowcase({
             <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.25fr)] lg:gap-16">
               {/* Left: Open-stage 360° draggable 3D hardcover volume (no framing box or tab buttons) */}
               <div className="flex flex-col items-center">
-                <div
-                  role="application"
-                  aria-roledescription="3D book viewer"
-                  aria-label={`Interactive 3D edition of ${book.title}. Drag or use arrow keys to rotate, double-click to reset.`}
-                  tabIndex={0}
-                  onPointerDown={(e) => {
-                    if (e.button !== 0) return
-                    e.currentTarget.setPointerCapture(e.pointerId)
-                    setDraggingBook(true)
-                    setDragOrigin({
-                      x: e.clientX,
-                      y: e.clientY,
-                      rx: activeSpin.rx,
-                      ry: activeSpin.ry,
-                    })
-                  }}
-                  onPointerMove={(e) => {
-                    if (!draggingBook || !dragOrigin) return
-                    const dx = e.clientX - dragOrigin.x
-                    const dy = e.clientY - dragOrigin.y
-                    const nextRx = Math.max(-52, Math.min(52, dragOrigin.rx - dy * 0.45))
-                    const nextRy = dragOrigin.ry + dx * 0.65
-                    setSpinState({ bookId: book.id, rx: nextRx, ry: nextRy })
-                  }}
-                  onPointerUp={() => {
-                    setDraggingBook(false)
-                    setDragOrigin(null)
-                  }}
-                  onPointerCancel={() => {
-                    setDraggingBook(false)
-                    setDragOrigin(null)
-                  }}
-                  onDoubleClick={() => setSpinState({ bookId: book.id, rx: 0, ry: 0 })}
-                  onKeyDown={(e) => {
-                    const step = 18
-                    if (e.key === 'ArrowLeft') {
-                      e.preventDefault()
-                      setSpinState({ bookId: book.id, rx: activeSpin.rx, ry: activeSpin.ry - step })
-                    } else if (e.key === 'ArrowRight') {
-                      e.preventDefault()
-                      setSpinState({ bookId: book.id, rx: activeSpin.rx, ry: activeSpin.ry + step })
-                    } else if (e.key === 'ArrowUp') {
-                      e.preventDefault()
-                      setSpinState({
-                        bookId: book.id,
-                        rx: Math.min(52, activeSpin.rx + step),
-                        ry: activeSpin.ry,
-                      })
-                    } else if (e.key === 'ArrowDown') {
-                      e.preventDefault()
-                      setSpinState({
-                        bookId: book.id,
-                        rx: Math.max(-52, activeSpin.rx - step),
-                        ry: activeSpin.ry,
-                      })
-                    } else if (e.key === 'Home' || e.key === '0') {
-                      e.preventDefault()
-                      setSpinState({ bookId: book.id, rx: 0, ry: 0 })
-                    }
-                  }}
-                  className={`relative flex w-full max-w-[380px] touch-none select-none items-center justify-center py-4 focus-visible:outline-2 focus-visible:outline-offset-4 ${
-                    draggingBook ? 'cursor-grabbing' : 'cursor-grab'
-                  }`}
+                <DraggableBook
+                  key={book.id}
+                  className="relative flex w-full max-w-[380px] touch-none items-center justify-center py-4"
+                  book={book}
+                  palette={activeSpec}
+                  baseRotateY={-20}
+                  baseRotateX={10}
+                  baseRotateZ={-4}
                 >
                   {/* Soft ambient stage glow blended cleanly behind the hovering book */}
                   <span
@@ -733,17 +741,7 @@ export default memo(function LowerEditorialShowcase({
                     }}
                     className="pointer-events-none absolute inset-4 rounded-full blur-2xl"
                   />
-
-                  <FloatingBook3D
-                    book={book}
-                    palette={activeSpec}
-                    tilt={activeSpin}
-                    baseRotateY={-20}
-                    baseRotateX={10}
-                    baseRotateZ={-4}
-                    dragging={draggingBook}
-                  />
-                </div>
+                </DraggableBook>
 
                 <div
                   style={{ color: dossierMuted }}

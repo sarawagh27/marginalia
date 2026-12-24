@@ -5,67 +5,77 @@
     {
       "id": "p1",
       "text": "Thunder. Enter the three Witches.",
-      "kind": "speech"
+      "kind": "stage"
     },
     {
       "id": "p2",
       "text": "Thrice the brinded cat hath mew’d.",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The striped cat has mewed three times."
     },
     {
       "id": "p3",
       "text": "Thrice, and once the hedge-pig whin’d.",
       "speaker": "Second Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The hedgehog has whined three times, and once more."
     },
     {
       "id": "p4",
       "text": "Harpier cries:—’Tis time, ’tis time.",
       "speaker": "Third Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My spirit Harpier is calling:—It’s time, it’s time!"
     },
     {
       "id": "p5",
       "text": "Round about the cauldron go;\nIn the poison’d entrails throw.—\nToad, that under cold stone\nDays and nights has thirty-one\nSwelter’d venom sleeping got,\nBoil thou first i’ th’ charmed pot!",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Walk in a circle around the cauldron, and throw in the poisoned guts.—First, the toad that slept under a cold stone for thirty-one days and nights, sweating out poison. You boil first in the magic pot!"
     },
     {
       "id": "p6",
       "text": "Double, double, toil and trouble;\nFire, burn; and cauldron, bubble.",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Double, double the work and the trouble. Burn, fire, and bubble, cauldron!"
     },
     {
       "id": "p7",
       "text": "Fillet of a fenny snake,\nIn the cauldron boil and bake;\nEye of newt, and toe of frog,\nWool of bat, and tongue of dog,\nAdder’s fork, and blind-worm’s sting,\nLizard’s leg, and howlet’s wing,\nFor a charm of powerful trouble,\nLike a hell-broth boil and bubble.",
       "speaker": "Second Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A slice of snake from the marshes, boil and bake in the cauldron. A newt’s eye and a frog’s toe, a bat’s fur and a dog’s tongue, an adder’s forked tongue and a slow-worm’s sting, a lizard’s leg and a young owl’s wing. To make a spell of powerful trouble, boil and bubble like a soup from hell."
     },
     {
       "id": "p8",
       "text": "Double, double, toil and trouble;\nFire, burn; and cauldron, bubble.",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Double, double the work and the trouble. Burn, fire, and bubble, cauldron!"
     },
     {
       "id": "p9",
       "text": "Scale of dragon, tooth of wolf,\nWitch’s mummy, maw and gulf\nOf the ravin’d salt-sea shark,\nRoot of hemlock digg’d i’ th’ dark,\nLiver of blaspheming Jew,\nGall of goat, and slips of yew\nSliver’d in the moon’s eclipse,\nNose of Turk, and Tartar’s lips,\nFinger of birth-strangled babe\nDitch-deliver’d by a drab,\nMake the gruel thick and slab:\nAdd thereto a tiger’s chaudron,\nFor th’ ingredients of our cauldron.",
       "speaker": "Third Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A dragon’s scale, a wolf’s tooth, a witch’s dried flesh, the throat and stomach of a greedy shark from the salt sea, a root of poisonous hemlock dug up in the dark, the liver of a Jew who denies Christ, a goat’s bile, and twigs of yew cut during an eclipse of the moon, a Turk’s nose and a Tartar’s lips, the finger of a baby strangled at birth, born in a ditch to a prostitute. Make the mixture thick and sticky. Then add a tiger’s guts to the ingredients in our cauldron. (The witches list people who were not Christians among their horrors, which shows the prejudice of Shakespeare’s time.)"
     },
     {
       "id": "p10",
       "text": "Double, double, toil and trouble;\nFire, burn; and cauldron, bubble.",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Double, double the work and the trouble. Burn, fire, and bubble, cauldron!"
     },
     {
       "id": "p11",
       "text": "Cool it with a baboon’s blood.\nThen the charm is firm and good.",
       "speaker": "Second Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Cool it with a baboon’s blood. Then the spell is strong and ready."
     },
     {
       "id": "p12",
@@ -76,7 +86,8 @@
       "id": "p13",
       "text": "O, well done! I commend your pains,\nAnd everyone shall share i’ th’ gains.\nAnd now about the cauldron sing,\nLike elves and fairies in a ring,\nEnchanting all that you put in.",
       "speaker": "Hecate",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, well done! I praise your hard work, and each of you will share in what we gain. Now sing around the cauldron, like elves and fairies in a ring, and put a spell on everything you have thrown in."
     },
     {
       "id": "p14",
@@ -92,7 +103,8 @@
       "id": "p16",
       "text": "By the pricking of my thumbs,\nSomething wicked this way comes.\nOpen, locks,\nWhoever knocks!",
       "speaker": "Second Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My thumbs are tingling, so I know that something wicked is coming this way. Open, locks, for whoever is knocking!"
     },
     {
       "id": "p17",
@@ -103,61 +115,71 @@
       "id": "p18",
       "text": "How now, you secret, black, and midnight hags!\nWhat is’t you do?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well now, you secret, evil hags of midnight! What are you doing?"
     },
     {
       "id": "p19",
       "text": "A deed without a name.",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Something that has no name."
     },
     {
       "id": "p20",
       "text": "I conjure you, by that which you profess,\n(Howe’er you come to know it) answer me:\nThough you untie the winds, and let them fight\nAgainst the churches; though the yesty waves\nConfound and swallow navigation up;\nThough bladed corn be lodg’d, and trees blown down;\nThough castles topple on their warders’ heads;\nThough palaces and pyramids do slope\nTheir heads to their foundations; though the treasure\nOf nature’s germens tumble all together,\nEven till destruction sicken, answer me\nTo what I ask you.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I call on you, by the magic you practise, however you learned it: answer me. Even if you let the winds loose to fight against the churches, even if foaming waves wreck and swallow every ship, even if the unripe corn is flattened and trees are blown down, even if castles fall on their guards’ heads, and palaces and pyramids bow down to their foundations, even if all the precious seeds of nature are thrown into confusion until destruction itself is sick of it, answer what I ask you."
     },
     {
       "id": "p21",
       "text": "Speak.",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Speak."
     },
     {
       "id": "p22",
       "text": "Demand.",
       "speaker": "Second Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Ask."
     },
     {
       "id": "p23",
       "text": "We’ll answer.",
       "speaker": "Third Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ll answer."
     },
     {
       "id": "p24",
       "text": "Say, if thou’dst rather hear it from our mouths,\nOr from our masters?",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tell us, would you rather hear it from our mouths or from our masters?"
     },
     {
       "id": "p25",
       "text": "Call ’em, let me see ’em.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Call them. Let me see them."
     },
     {
       "id": "p26",
       "text": "Pour in sow’s blood, that hath eaten\nHer nine farrow; grease that’s sweaten\nFrom the murderer’s gibbet throw\nInto the flame.",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Pour in the blood of a sow that has eaten her nine piglets. Throw into the flame the grease that dripped from a murderer’s gallows."
     },
     {
       "id": "p27",
       "text": "Come, high or low;\nThyself and office deftly show!",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come, spirit, from high or low. Show yourself and your skill!"
     },
     {
       "id": "p28",
@@ -168,19 +190,22 @@
       "id": "p29",
       "text": "Tell me, thou unknown power,—",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tell me, you unknown power—"
     },
     {
       "id": "p30",
       "text": "He knows thy thought:\nHear his speech, but say thou naught.",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He knows what you’re thinking. Listen to him, but say nothing."
     },
     {
       "id": "p31",
       "text": "Macbeth! Macbeth! Macbeth! Beware Macduff;\nBeware the Thane of Fife.—Dismiss me.—Enough.",
       "speaker": "Apparition",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Macbeth! Macbeth! Macbeth! Beware of Macduff. Beware of the Thane of Fife.—Let me go.—That’s enough."
     },
     {
       "id": "p32",
@@ -191,13 +216,15 @@
       "id": "p33",
       "text": "Whate’er thou art, for thy good caution, thanks;\nThou hast harp’d my fear aright.—But one word more.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Whatever you are, thank you for your good warning. You have touched exactly what I was afraid of.—But one word more—"
     },
     {
       "id": "p34",
       "text": "He will not be commanded. Here’s another,\nMore potent than the first.",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He won’t take orders. Here’s another, more powerful than the first."
     },
     {
       "id": "p35",
@@ -208,19 +235,22 @@
       "id": "p36",
       "text": "Macbeth! Macbeth! Macbeth!",
       "speaker": "Apparition",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Macbeth! Macbeth! Macbeth!"
     },
     {
       "id": "p37",
       "text": "Had I three ears, I’d hear thee.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If I had three ears, I’d listen with all of them."
     },
     {
       "id": "p38",
       "text": "Be bloody, bold, and resolute. Laugh to scorn\nThe power of man, for none of woman born\nShall harm Macbeth.",
       "speaker": "Apparition",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Be violent, brave and determined. Laugh at the power of men, because no one born from a woman will ever harm Macbeth."
     },
     {
       "id": "p39",
@@ -231,7 +261,8 @@
       "id": "p40",
       "text": "Then live, Macduff: what need I fear of thee?\nBut yet I’ll make assurance double sure,\nAnd take a bond of fate. Thou shalt not live;\nThat I may tell pale-hearted fear it lies,\nAnd sleep in spite of thunder.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then live, Macduff. Why should I be afraid of you? But I’ll make doubly sure and get a guarantee from fate. You won’t live. Then I can tell my cowardly fear that it’s lying, and sleep even through thunder."
     },
     {
       "id": "p41",
@@ -241,19 +272,23 @@
     {
       "id": "p42",
       "text": "What is this,\nThat rises like the issue of a king,\nAnd wears upon his baby brow the round\nAnd top of sovereignty?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "What is this, rising like a king’s child and wearing a royal crown on its baby head?"
     },
     {
       "id": "p43",
       "text": "Listen, but speak not to’t.",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Listen, but don’t speak to it."
     },
     {
       "id": "p44",
       "text": "Be lion-mettled, proud, and take no care\nWho chafes, who frets, or where conspirers are:\nMacbeth shall never vanquish’d be, until\nGreat Birnam wood to high Dunsinane hill\nShall come against him.",
       "speaker": "Apparition",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Be as brave as a lion, be proud, and don’t worry about who is angry, who complains or where people are plotting. Macbeth will never be defeated until the great wood of Birnam comes to the high hill of Dunsinane to fight him."
     },
     {
       "id": "p45",
@@ -264,19 +299,22 @@
       "id": "p46",
       "text": "That will never be:\nWho can impress the forest; bid the tree\nUnfix his earth-bound root? Sweet bodements, good!\nRebellious head, rise never till the wood\nOf Birnam rise, and our high-plac’d Macbeth\nShall live the lease of nature, pay his breath\nTo time and mortal custom.—Yet my heart\nThrobs to know one thing: tell me, if your art\nCan tell so much, shall Banquo’s issue ever\nReign in this kingdom?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That will never happen. Who can order a forest to join an army, or tell a tree to pull its roots out of the earth? What sweet predictions, how good! Rebellion won’t raise its head until Birnam wood gets up and moves, and Macbeth, in his high place, will live out his natural life and breathe his last only when time and nature ask it.—Yet my heart is pounding to know one thing. Tell me, if your magic can say so much: will Banquo’s descendants ever rule this kingdom?"
     },
     {
       "id": "p47",
       "text": "Seek to know no more.",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t try to learn any more."
     },
     {
       "id": "p48",
       "text": "I will be satisfied: deny me this,\nAnd an eternal curse fall on you! Let me know.\nWhy sinks that cauldron? and what noise is this?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I must know! If you refuse me this, may an eternal curse fall on you! Tell me. Why is that cauldron sinking? And what is that noise?"
     },
     {
       "id": "p49",
@@ -287,25 +325,29 @@
       "id": "p50",
       "text": "Show!",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Show!"
     },
     {
       "id": "p51",
       "text": "Show!",
       "speaker": "Second Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Show!"
     },
     {
       "id": "p52",
       "text": "Show!",
       "speaker": "Third Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Show!"
     },
     {
       "id": "p53",
       "text": "Show his eyes, and grieve his heart;\nCome like shadows, so depart!",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Show his eyes, and make his heart ache. Come like shadows, and leave the same way!"
     },
     {
       "id": "p54",
@@ -316,13 +358,15 @@
       "id": "p55",
       "text": "Thou are too like the spirit of Banquo. Down!\nThy crown does sear mine eyeballs:—and thy hair,\nThou other gold-bound brow, is like the first.\nA third is like the former.—Filthy hags!\nWhy do you show me this?—A fourth!—Start, eyes!\nWhat, will the line stretch out to th’ crack of doom?\nAnother yet!—A seventh!—I’ll see no more:—\nAnd yet the eighth appears, who bears a glass\nWhich shows me many more; and some I see\nThat twofold balls and treble sceptres carry.\nHorrible sight!—Now I see ’tis true;\nFor the blood-bolter’d Banquo smiles upon me,\nAnd points at them for his.—What! is this so?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You look too much like Banquo’s spirit. Go down! Your crown burns my eyes.—And you, the second one with a gold crown around your forehead, your hair is like the first one’s. The third is like the second.—Filthy hags! Why are you showing me this?—A fourth! Jump out of my head, eyes! What, will this line go on until the end of the world? Another one! A seventh! I won’t look any more.—And yet an eighth appears, holding a mirror that shows me many more, and I see some carrying two orbs and three sceptres, the signs of more than one kingdom. What a horrible sight!—Now I see that it’s true, because Banquo, his hair clotted with blood, is smiling at me and pointing at them to show that they are his.—What! Is this so?"
     },
     {
       "id": "p56",
       "text": "Ay, sir, all this is so:—but why\nStands Macbeth thus amazedly?—\nCome, sisters, cheer we up his sprites,\nAnd show the best of our delights.\nI’ll charm the air to give a sound,\nWhile you perform your antic round;\nThat this great king may kindly say,\nOur duties did his welcome pay.",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, sir, all this is so.—But why does Macbeth stand there so shocked?—Come, sisters, let’s cheer him up and show him the best of our entertainments. I’ll put a spell on the air to make music while you dance your wild circle dance, so that this great king may kindly say we served him well and earned our welcome."
     },
     {
       "id": "p57",
@@ -333,7 +377,8 @@
       "id": "p58",
       "text": "Where are they? Gone?—Let this pernicious hour\nStand aye accursed in the calendar!—\nCome in, without there!",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where are they? Gone?—May this evil hour be cursed in the calendar forever!—Come in, you out there!"
     },
     {
       "id": "p59",
@@ -344,66 +389,148 @@
       "id": "p60",
       "text": "What’s your Grace’s will?",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What does your Grace want?"
     },
     {
       "id": "p61",
       "text": "Saw you the Weird Sisters?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Did you see the Weird Sisters?"
     },
     {
       "id": "p62",
       "text": "No, my lord.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, my lord."
     },
     {
       "id": "p63",
       "text": "Came they not by you?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Didn’t they pass you?"
     },
     {
       "id": "p64",
       "text": "No, indeed, my lord.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, really, my lord."
     },
     {
       "id": "p65",
       "text": "Infected be the air whereon they ride;\nAnd damn’d all those that trust them!—I did hear\nThe galloping of horse: who was’t came by?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "May the air they ride on be diseased, and may everyone who trusts them be damned!—I heard horses galloping. Who came by?"
     },
     {
       "id": "p66",
       "text": "’Tis two or three, my lord, that bring you word\nMacduff is fled to England.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Two or three men, my lord, bringing you word that Macduff has fled to England."
     },
     {
       "id": "p67",
       "text": "Fled to England!",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Fled to England!"
     },
     {
       "id": "p68",
       "text": "Ay, my good lord.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my good lord."
     },
     {
       "id": "p69",
       "text": "Time, thou anticipat’st my dread exploits:\nThe flighty purpose never is o’ertook\nUnless the deed go with it. From this moment\nThe very firstlings of my heart shall be\nThe firstlings of my hand. And even now,\nTo crown my thoughts with acts, be it thought and done:\nThe castle of Macduff I will surprise;\nSeize upon Fife; give to th’ edge o’ th’ sword\nHis wife, his babes, and all unfortunate souls\nThat trace him in his line. No boasting like a fool;\nThis deed I’ll do before this purpose cool:\nBut no more sights!—Where are these gentlemen?\nCome, bring me where they are.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(Aside) Time, you have got ahead of the dreadful things I planned. A quick idea is never caught unless we act on it at once. From now on, the first feeling in my heart will be the first act of my hand. And I’ll start right now, by crowning my thoughts with action. I’ll think it and do it. I’ll attack Macduff’s castle by surprise, seize Fife, and put to the sword his wife, his babies and every unlucky soul in his family line. No boasting like a fool. I’ll do this before the idea cools. But no more visions!—(Aloud) Where are these gentlemen? Come, take me to them."
     },
     {
       "id": "p70",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Macbeth visits the witches as they stir a horrible brew. Spirits warn him to beware of Macduff, but also say that no one born from a woman can harm him, and that he is safe until Birnam wood comes to Dunsinane. He feels sure he cannot lose, until he sees a line of kings descended from Banquo. When he hears that Macduff has fled to England, he decides to have Macduff’s wife and children killed at once.",
+  "characters": [
+    {
+      "name": "The Three Witches",
+      "note": "The Weird Sisters, brewing a spell in their cave."
+    },
+    {
+      "name": "Hecate",
+      "note": "The goddess of witchcraft, who praises their work."
+    },
+    {
+      "name": "Macbeth",
+      "note": "The King, who has come to ask about his future."
+    },
+    {
+      "name": "The Apparitions",
+      "note": "Spirits that rise from the cauldron to speak to Macbeth."
+    },
+    {
+      "name": "Lennox",
+      "note": "The nobleman who has come with Macbeth."
+    }
+  ],
+  "glossary": {
+    "cauldron": "a large pot for boiling things over a fire.",
+    "thrice": "three times.",
+    "brinded": "striped or streaked.",
+    "entrails": "the insides of an animal; guts.",
+    "swelter’d": "here, sweated out.",
+    "venom": "poison from an animal such as a snake.",
+    "toil": "hard work.",
+    "fenny": "from a marsh or fen.",
+    "howlet’s": "belonging to a young owl.",
+    "maw": "stomach or throat.",
+    "gulf": "here, a throat that swallows greedily.",
+    "hemlock": "a very poisonous plant.",
+    "blaspheming": "speaking against God or religion.",
+    "gall": "bitter bile.",
+    "yew": "a poisonous tree often planted in churchyards.",
+    "sliver’d": "cut off in thin pieces.",
+    "drab": "here, an old insulting word for a prostitute.",
+    "gruel": "thin porridge.",
+    "slab": "here, thick and sticky.",
+    "chaudron": "here, guts.",
+    "conjure": "here, call on someone solemnly.",
+    "profess": "here, claim to know or practise.",
+    "yesty": "foaming.",
+    "lodg’d": "here, beaten flat.",
+    "topple": "fall over.",
+    "germens": "seeds.",
+    "farrow": "a litter of piglets.",
+    "gibbet": "a post where executed criminals were hung.",
+    "deftly": "skilfully.",
+    "apparition": "a ghost or vision.",
+    "potent": "powerful.",
+    "resolute": "determined.",
+    "mettled": "spirited and brave.",
+    "chafes": "here, is angry.",
+    "frets": "here, worries or complains.",
+    "vanquish’d": "defeated.",
+    "bodements": "signs of what will happen.",
+    "issue": "here, children and descendants.",
+    "sear": "burn.",
+    "sceptres": "decorated rods that show a ruler’s power.",
+    "bolter’d": "clotted and matted.",
+    "antic": "strange and wild.",
+    "pernicious": "very harmful.",
+    "aye": "here, forever.",
+    "exploits": "bold or daring acts.",
+    "firstlings": "the first things produced."
+  },
+  "difficulty": "hard"
 }

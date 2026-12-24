@@ -3,331 +3,474 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "The Lobster Quadrille"
+      "text": "The Lobster Quadrille",
+      "modern": "The Lobster Quadrille"
     },
     {
       "id": "p2",
-      "text": "The Mock Turtle sighed deeply, and drew the back of one flapper across his eyes. He looked at Alice, and tried to speak, but for a minute or two sobs choked his voice. “Same as if he had a bone in his throat,” said the Gryphon: and it set to work shaking him and punching him in the back. At last the Mock Turtle recovered his voice, and, with tears running down his cheeks, he went on again:—"
+      "text": "The Mock Turtle sighed deeply, and drew the back of one flapper across his eyes. He looked at Alice, and tried to speak, but for a minute or two sobs choked his voice. “Same as if he had a bone in his throat,” said the Gryphon: and it set to work shaking him and punching him in the back. At last the Mock Turtle recovered his voice, and, with tears running down his cheeks, he went on again:—",
+      "modern": "The Mock Turtle sighed deeply, and wiped his eyes with the back of one flipper. He looked at Alice and tried to speak, but for a minute or two his voice was choked with sobs. “It’s the same as if he had a bone in his throat,” said the Gryphon, and it set to work shaking him and hitting him on the back. At last the Mock Turtle got his voice back, and with tears running down his cheeks he went on again:"
     },
     {
       "id": "p3",
-      "text": "“You may not have lived much under the sea—” (“I haven’t,” said Alice)—“and perhaps you were never even introduced to a lobster—” (Alice began to say “I once tasted—” but checked herself hastily, and said “No, never”) “—so you can have no idea what a delightful thing a Lobster Quadrille is!”"
+      "text": "“You may not have lived much under the sea—” (“I haven’t,” said Alice)—“and perhaps you were never even introduced to a lobster—” (Alice began to say “I once tasted—” but checked herself hastily, and said “No, never”) “—so you can have no idea what a delightful thing a Lobster Quadrille is!”",
+      "modern": "“You may not have lived much under the sea—” (“I haven’t,” said Alice) “—and perhaps you were never even introduced to a lobster—” (Alice began to say, “I once tasted—” but stopped herself quickly, and said, “No, never”) “—so you can have no idea what a wonderful thing a Lobster Quadrille is!”"
     },
     {
       "id": "p4",
-      "text": "“No, indeed,” said Alice. “What sort of a dance is it?”"
+      "text": "“No, indeed,” said Alice. “What sort of a dance is it?”",
+      "modern": "“No, indeed,” said Alice. “What sort of a dance is it?”"
     },
     {
       "id": "p5",
-      "text": "“Why,” said the Gryphon, “you first form into a line along the sea-shore—”"
+      "text": "“Why,” said the Gryphon, “you first form into a line along the sea-shore—”",
+      "modern": "“Why,” said the Gryphon, “first you make a line along the seashore—”"
     },
     {
       "id": "p6",
-      "text": "“Two lines!” cried the Mock Turtle. “Seals, turtles, salmon, and so on; then, when you’ve cleared all the jelly-fish out of the way—”"
+      "text": "“Two lines!” cried the Mock Turtle. “Seals, turtles, salmon, and so on; then, when you’ve cleared all the jelly-fish out of the way—”",
+      "modern": "“Two lines!” cried the Mock Turtle. “Seals, turtles, salmon and so on. Then, when you’ve cleared all the jellyfish out of the way—”"
     },
     {
       "id": "p7",
-      "text": "“That generally takes some time,” interrupted the Gryphon."
+      "text": "“That generally takes some time,” interrupted the Gryphon.",
+      "modern": "“That usually takes some time,” interrupted the Gryphon."
     },
     {
       "id": "p8",
-      "text": "“—you advance twice—”"
+      "text": "“—you advance twice—”",
+      "modern": "“—you go forward twice—”"
     },
     {
       "id": "p9",
-      "text": "“Each with a lobster as a partner!” cried the Gryphon."
+      "text": "“Each with a lobster as a partner!” cried the Gryphon.",
+      "modern": "“Each with a lobster as a partner!” cried the Gryphon."
     },
     {
       "id": "p10",
-      "text": "“Of course,” the Mock Turtle said: “advance twice, set to partners—”"
+      "text": "“Of course,” the Mock Turtle said: “advance twice, set to partners—”",
+      "modern": "“Of course,” the Mock Turtle said. “Go forward twice, turn to your partners—”"
     },
     {
       "id": "p11",
-      "text": "“—change lobsters, and retire in same order,” continued the Gryphon."
+      "text": "“—change lobsters, and retire in same order,” continued the Gryphon.",
+      "modern": "“—change lobsters, and go back in the same order,” continued the Gryphon."
     },
     {
       "id": "p12",
-      "text": "“Then, you know,” the Mock Turtle went on, “you throw the—”"
+      "text": "“Then, you know,” the Mock Turtle went on, “you throw the—”",
+      "modern": "“Then, you know,” the Mock Turtle went on, “you throw the—”"
     },
     {
       "id": "p13",
-      "text": "“The lobsters!” shouted the Gryphon, with a bound into the air."
+      "text": "“The lobsters!” shouted the Gryphon, with a bound into the air.",
+      "modern": "“The lobsters!” shouted the Gryphon, jumping into the air."
     },
     {
       "id": "p14",
-      "text": "“—as far out to sea as you can—”"
+      "text": "“—as far out to sea as you can—”",
+      "modern": "“—as far out to sea as you can—”"
     },
     {
       "id": "p15",
-      "text": "“Swim after them!” screamed the Gryphon."
+      "text": "“Swim after them!” screamed the Gryphon.",
+      "modern": "“Swim after them!” screamed the Gryphon."
     },
     {
       "id": "p16",
-      "text": "“Turn a somersault in the sea!” cried the Mock Turtle, capering wildly about."
+      "text": "“Turn a somersault in the sea!” cried the Mock Turtle, capering wildly about.",
+      "modern": "“Turn a somersault in the sea!” cried the Mock Turtle, jumping wildly about."
     },
     {
       "id": "p17",
-      "text": "“Change lobsters again!” yelled the Gryphon at the top of its voice."
+      "text": "“Change lobsters again!” yelled the Gryphon at the top of its voice.",
+      "modern": "“Change lobsters again!” yelled the Gryphon at the top of its voice."
     },
     {
       "id": "p18",
-      "text": "“Back to land again, and that’s all the first figure,” said the Mock Turtle, suddenly dropping his voice; and the two creatures, who had been jumping about like mad things all this time, sat down again very sadly and quietly, and looked at Alice."
+      "text": "“Back to land again, and that’s all the first figure,” said the Mock Turtle, suddenly dropping his voice; and the two creatures, who had been jumping about like mad things all this time, sat down again very sadly and quietly, and looked at Alice.",
+      "modern": "“Back to land again, and that’s the whole of the first part,” said the Mock Turtle, suddenly dropping his voice. And the two creatures, who had been jumping about like mad things all this time, sat down again very sadly and quietly, and looked at Alice."
     },
     {
       "id": "p19",
-      "text": "“It must be a very pretty dance,” said Alice timidly."
+      "text": "“It must be a very pretty dance,” said Alice timidly.",
+      "modern": "“It must be a very pretty dance,” said Alice shyly."
     },
     {
       "id": "p20",
-      "text": "“Would you like to see a little of it?” said the Mock Turtle."
+      "text": "“Would you like to see a little of it?” said the Mock Turtle.",
+      "modern": "“Would you like to see a little of it?” said the Mock Turtle."
     },
     {
       "id": "p21",
-      "text": "“Very much indeed,” said Alice."
+      "text": "“Very much indeed,” said Alice.",
+      "modern": "“Very much indeed,” said Alice."
     },
     {
       "id": "p22",
-      "text": "“Come, let’s try the first figure!” said the Mock Turtle to the Gryphon. “We can do without lobsters, you know. Which shall sing?”"
+      "text": "“Come, let’s try the first figure!” said the Mock Turtle to the Gryphon. “We can do without lobsters, you know. Which shall sing?”",
+      "modern": "“Come, let’s try the first part!” said the Mock Turtle to the Gryphon. “We can do it without lobsters, you know. Which of us will sing?”"
     },
     {
       "id": "p23",
-      "text": "“Oh, you sing,” said the Gryphon. “I’ve forgotten the words.”"
+      "text": "“Oh, you sing,” said the Gryphon. “I’ve forgotten the words.”",
+      "modern": "“Oh, you sing,” said the Gryphon. “I’ve forgotten the words.”"
     },
     {
       "id": "p24",
-      "text": "So they began solemnly dancing round and round Alice, every now and then treading on her toes when they passed too close, and waving their forepaws to mark the time, while the Mock Turtle sang this, very slowly and sadly:—"
+      "text": "So they began solemnly dancing round and round Alice, every now and then treading on her toes when they passed too close, and waving their forepaws to mark the time, while the Mock Turtle sang this, very slowly and sadly:—",
+      "modern": "So they began solemnly dancing around and around Alice, now and then stepping on her toes when they passed too close, and waving their front paws to keep time, while the Mock Turtle sang this, very slowly and sadly:"
     },
     {
       "id": "p25",
-      "text": "“Will you walk a little faster?” said a whiting to a snail. “There’s a porpoise close behind us, and he’s treading on my tail. See how eagerly the lobsters and the turtles all advance! They are waiting on the shingle—will you come and join the dance? Will you, won’t you, will you, won’t you, will you join the dance? Will you, won’t you, will you, won’t you, won’t you join the dance?"
+      "text": "“Will you walk a little faster?” said a whiting to a snail. “There’s a porpoise close behind us, and he’s treading on my tail. See how eagerly the lobsters and the turtles all advance! They are waiting on the shingle—will you come and join the dance? Will you, won’t you, will you, won’t you, will you join the dance? Will you, won’t you, will you, won’t you, won’t you join the dance?",
+      "modern": "“Will you walk a little faster?” said a whiting to a snail. “There’s a porpoise close behind us, and he’s stepping on my tail. See how eagerly the lobsters and the turtles all come on! They are waiting on the beach. Will you come and join the dance? Will you, won’t you, will you, won’t you, will you join the dance? Will you, won’t you, will you, won’t you, won’t you join the dance?"
     },
     {
       "id": "p26",
-      "text": "“You can really have no notion how delightful it will be When they take us up and throw us, with the lobsters, out to sea!” But the snail replied “Too far, too far!” and gave a look askance— Said he thanked the whiting kindly, but he would not join the dance. Would not, could not, would not, could not, would not join the dance. Would not, could not, would not, could not, could not join the dance."
+      "text": "“You can really have no notion how delightful it will be When they take us up and throw us, with the lobsters, out to sea!” But the snail replied “Too far, too far!” and gave a look askance— Said he thanked the whiting kindly, but he would not join the dance. Would not, could not, would not, could not, would not join the dance. Would not, could not, would not, could not, could not join the dance.",
+      "modern": "“You really can’t imagine how wonderful it will be when they pick us up and throw us, with the lobsters, out to sea!” But the snail answered, “Too far, too far!” and gave a doubtful look. He said that he thanked the whiting kindly, but he would not join the dance. Would not, could not, would not, could not, would not join the dance. Would not, could not, would not, could not, could not join the dance."
     },
     {
       "id": "p27",
-      "text": "“What matters it how far we go?” his scaly friend replied. “There is another shore, you know, upon the other side. The further off from England the nearer is to France— Then turn not pale, beloved snail, but come and join the dance. Will you, won’t you, will you, won’t you, will you join the dance? Will you, won’t you, will you, won’t you, won’t you join the dance?”"
+      "text": "“What matters it how far we go?” his scaly friend replied. “There is another shore, you know, upon the other side. The further off from England the nearer is to France— Then turn not pale, beloved snail, but come and join the dance. Will you, won’t you, will you, won’t you, will you join the dance? Will you, won’t you, will you, won’t you, won’t you join the dance?”",
+      "modern": "“What does it matter how far we go?” his scaly friend answered. “There is another shore, you know, on the other side. The further away from England, the nearer it is to France. So don’t turn pale, beloved snail, but come and join the dance. Will you, won’t you, will you, won’t you, will you join the dance? Will you, won’t you, will you, won’t you, won’t you join the dance?”"
     },
     {
       "id": "p28",
-      "text": "“Thank you, it’s a very interesting dance to watch,” said Alice, feeling very glad that it was over at last: “and I do so like that curious song about the whiting!”"
+      "text": "“Thank you, it’s a very interesting dance to watch,” said Alice, feeling very glad that it was over at last: “and I do so like that curious song about the whiting!”",
+      "modern": "“Thank you, it’s a very interesting dance to watch,” said Alice, feeling very glad that it was over at last, “and I do so like that strange song about the whiting!”"
     },
     {
       "id": "p29",
-      "text": "“Oh, as to the whiting,” said the Mock Turtle, “they—you’ve seen them, of course?”"
+      "text": "“Oh, as to the whiting,” said the Mock Turtle, “they—you’ve seen them, of course?”",
+      "modern": "“Oh, as for the whiting,” said the Mock Turtle, “they... you’ve seen them, of course?”"
     },
     {
       "id": "p30",
-      "text": "“Yes,” said Alice, “I’ve often seen them at dinn—” she checked herself hastily."
+      "text": "“Yes,” said Alice, “I’ve often seen them at dinn—” she checked herself hastily.",
+      "modern": "“Yes,” said Alice, “I’ve often seen them at dinn—” She stopped herself quickly."
     },
     {
       "id": "p31",
-      "text": "“I don’t know where Dinn may be,” said the Mock Turtle, “but if you’ve seen them so often, of course you know what they’re like.”"
+      "text": "“I don’t know where Dinn may be,” said the Mock Turtle, “but if you’ve seen them so often, of course you know what they’re like.”",
+      "modern": "“I don’t know where Dinn may be,” said the Mock Turtle, “but if you’ve seen them so often, of course you know what they’re like.”"
     },
     {
       "id": "p32",
-      "text": "“I believe so,” Alice replied thoughtfully. “They have their tails in their mouths—and they’re all over crumbs.”"
+      "text": "“I believe so,” Alice replied thoughtfully. “They have their tails in their mouths—and they’re all over crumbs.”",
+      "modern": "“I believe so,” Alice answered thoughtfully. “They have their tails in their mouths, and they’re covered all over in crumbs.”"
     },
     {
       "id": "p33",
-      "text": "“You’re wrong about the crumbs,” said the Mock Turtle: “crumbs would all wash off in the sea. But they have their tails in their mouths; and the reason is—” here the Mock Turtle yawned and shut his eyes.—“Tell her about the reason and all that,” he said to the Gryphon."
+      "text": "“You’re wrong about the crumbs,” said the Mock Turtle: “crumbs would all wash off in the sea. But they have their tails in their mouths; and the reason is—” here the Mock Turtle yawned and shut his eyes.—“Tell her about the reason and all that,” he said to the Gryphon.",
+      "modern": "“You’re wrong about the crumbs,” said the Mock Turtle. “Crumbs would all wash off in the sea. But they do have their tails in their mouths, and the reason is—” Here the Mock Turtle yawned and shut his eyes. “Tell her about the reason and all that,” he said to the Gryphon."
     },
     {
       "id": "p34",
-      "text": "“The reason is,” said the Gryphon, “that they would go with the lobsters to the dance. So they got thrown out to sea. So they had to fall a long way. So they got their tails fast in their mouths. So they couldn’t get them out again. That’s all.”"
+      "text": "“The reason is,” said the Gryphon, “that they would go with the lobsters to the dance. So they got thrown out to sea. So they had to fall a long way. So they got their tails fast in their mouths. So they couldn’t get them out again. That’s all.”",
+      "modern": "“The reason is,” said the Gryphon, “that they would go with the lobsters to the dance. So they got thrown out to sea. So they had to fall a long way. So they got their tails stuck in their mouths. So they couldn’t get them out again. That’s all.”"
     },
     {
       "id": "p35",
-      "text": "“Thank you,” said Alice, “it’s very interesting. I never knew so much about a whiting before.”"
+      "text": "“Thank you,” said Alice, “it’s very interesting. I never knew so much about a whiting before.”",
+      "modern": "“Thank you,” said Alice, “it’s very interesting. I never knew so much about a whiting before.”"
     },
     {
       "id": "p36",
-      "text": "“I can tell you more than that, if you like,” said the Gryphon. “Do you know why it’s called a whiting?”"
+      "text": "“I can tell you more than that, if you like,” said the Gryphon. “Do you know why it’s called a whiting?”",
+      "modern": "“I can tell you more than that, if you like,” said the Gryphon. “Do you know why it’s called a whiting?”"
     },
     {
       "id": "p37",
-      "text": "“I never thought about it,” said Alice. “Why?”"
+      "text": "“I never thought about it,” said Alice. “Why?”",
+      "modern": "“I never thought about it,” said Alice. “Why?”"
     },
     {
       "id": "p38",
-      "text": "“It does the boots and shoes,” the Gryphon replied very solemnly."
+      "text": "“It does the boots and shoes,” the Gryphon replied very solemnly.",
+      "modern": "“It does the boots and shoes,” the Gryphon answered very solemnly."
     },
     {
       "id": "p39",
-      "text": "Alice was thoroughly puzzled. “Does the boots and shoes!” she repeated in a wondering tone."
+      "text": "Alice was thoroughly puzzled. “Does the boots and shoes!” she repeated in a wondering tone.",
+      "modern": "Alice was completely puzzled. “Does the boots and shoes!” she repeated in a wondering voice."
     },
     {
       "id": "p40",
-      "text": "“Why, what are your shoes done with?” said the Gryphon. “I mean, what makes them so shiny?”"
+      "text": "“Why, what are your shoes done with?” said the Gryphon. “I mean, what makes them so shiny?”",
+      "modern": "“Why, what are your shoes done with?” said the Gryphon. “I mean, what makes them so shiny?”"
     },
     {
       "id": "p41",
-      "text": "Alice looked down at them, and considered a little before she gave her answer. “They’re done with blacking, I believe.”"
+      "text": "Alice looked down at them, and considered a little before she gave her answer. “They’re done with blacking, I believe.”",
+      "modern": "Alice looked down at them, and thought a little before she gave her answer. “They’re done with blacking, I believe.”"
     },
     {
       "id": "p42",
-      "text": "“Boots and shoes under the sea,” the Gryphon went on in a deep voice, “are done with a whiting. Now you know.”"
+      "text": "“Boots and shoes under the sea,” the Gryphon went on in a deep voice, “are done with a whiting. Now you know.”",
+      "modern": "“Boots and shoes under the sea,” the Gryphon went on in a deep voice, “are done with a whiting. Now you know.”"
     },
     {
       "id": "p43",
-      "text": "“And what are they made of?” Alice asked in a tone of great curiosity."
+      "text": "“And what are they made of?” Alice asked in a tone of great curiosity.",
+      "modern": "“And what are they made of?” Alice asked with great curiosity."
     },
     {
       "id": "p44",
-      "text": "“Soles and eels, of course,” the Gryphon replied rather impatiently: “any shrimp could have told you that.”"
+      "text": "“Soles and eels, of course,” the Gryphon replied rather impatiently: “any shrimp could have told you that.”",
+      "modern": "“Soles and eels, of course,” the Gryphon answered rather impatiently. “Any shrimp could have told you that.”"
     },
     {
       "id": "p45",
-      "text": "“If I’d been the whiting,” said Alice, whose thoughts were still running on the song, “I’d have said to the porpoise, ‘Keep back, please: we don’t want you with us!’”"
+      "text": "“If I’d been the whiting,” said Alice, whose thoughts were still running on the song, “I’d have said to the porpoise, ‘Keep back, please: we don’t want you with us!’”",
+      "modern": "“If I’d been the whiting,” said Alice, who was still thinking about the song, “I’d have said to the porpoise, ‘Stay back, please. We don’t want you with us!’”"
     },
     {
       "id": "p46",
-      "text": "“They were obliged to have him with them,” the Mock Turtle said: “no wise fish would go anywhere without a porpoise.”"
+      "text": "“They were obliged to have him with them,” the Mock Turtle said: “no wise fish would go anywhere without a porpoise.”",
+      "modern": "“They had to have him with them,” the Mock Turtle said. “No wise fish would go anywhere without a porpoise.”"
     },
     {
       "id": "p47",
-      "text": "“Wouldn’t it really?” said Alice in a tone of great surprise."
+      "text": "“Wouldn’t it really?” said Alice in a tone of great surprise.",
+      "modern": "“Wouldn’t it really?” said Alice, very surprised."
     },
     {
       "id": "p48",
-      "text": "“Of course not,” said the Mock Turtle: “why, if a fish came to me, and told me he was going a journey, I should say ‘With what porpoise?’”"
+      "text": "“Of course not,” said the Mock Turtle: “why, if a fish came to me, and told me he was going a journey, I should say ‘With what porpoise?’”",
+      "modern": "“Of course not,” said the Mock Turtle. “Why, if a fish came to me and told me that he was going on a journey, I’d say, ‘With what porpoise?’”"
     },
     {
       "id": "p49",
-      "text": "“Don’t you mean ‘purpose’?” said Alice."
+      "text": "“Don’t you mean ‘purpose’?” said Alice.",
+      "modern": "“Don’t you mean ‘purpose’?” said Alice."
     },
     {
       "id": "p50",
-      "text": "“I mean what I say,” the Mock Turtle replied in an offended tone. And the Gryphon added “Come, let’s hear some of your adventures.”"
+      "text": "“I mean what I say,” the Mock Turtle replied in an offended tone. And the Gryphon added “Come, let’s hear some of your adventures.”",
+      "modern": "“I mean what I say,” the Mock Turtle answered in an offended voice. And the Gryphon added, “Come, let’s hear some of your adventures.”"
     },
     {
       "id": "p51",
-      "text": "“I could tell you my adventures—beginning from this morning,” said Alice a little timidly: “but it’s no use going back to yesterday, because I was a different person then.”"
+      "text": "“I could tell you my adventures—beginning from this morning,” said Alice a little timidly: “but it’s no use going back to yesterday, because I was a different person then.”",
+      "modern": "“I could tell you my adventures, beginning from this morning,” said Alice a little shyly, “but it’s no use going back to yesterday, because I was a different person then.”"
     },
     {
       "id": "p52",
-      "text": "“Explain all that,” said the Mock Turtle."
+      "text": "“Explain all that,” said the Mock Turtle.",
+      "modern": "“Explain all that,” said the Mock Turtle."
     },
     {
       "id": "p53",
-      "text": "“No, no! The adventures first,” said the Gryphon in an impatient tone: “explanations take such a dreadful time.”"
+      "text": "“No, no! The adventures first,” said the Gryphon in an impatient tone: “explanations take such a dreadful time.”",
+      "modern": "“No, no! The adventures first,” said the Gryphon impatiently. “Explanations take such a terribly long time.”"
     },
     {
       "id": "p54",
-      "text": "So Alice began telling them her adventures from the time when she first saw the White Rabbit. She was a little nervous about it just at first, the two creatures got so close to her, one on each side, and opened their eyes and mouths so very wide, but she gained courage as she went on. Her listeners were perfectly quiet till she got to the part about her repeating “You are old, Father William,” to the Caterpillar, and the words all coming different, and then the Mock Turtle drew a long breath, and said “That’s very curious.”"
+      "text": "So Alice began telling them her adventures from the time when she first saw the White Rabbit. She was a little nervous about it just at first, the two creatures got so close to her, one on each side, and opened their eyes and mouths so very wide, but she gained courage as she went on. Her listeners were perfectly quiet till she got to the part about her repeating “You are old, Father William,” to the Caterpillar, and the words all coming different, and then the Mock Turtle drew a long breath, and said “That’s very curious.”",
+      "modern": "So Alice began to tell them her adventures from the time when she first saw the White Rabbit. She was a little nervous about it just at first, because the two creatures got so close to her, one on each side, and opened their eyes and mouths so very wide, but she became braver as she went on. Her listeners were perfectly quiet until she got to the part where she repeated “You are old, Father William” to the Caterpillar, and the words all came out different. Then the Mock Turtle took a long breath, and said, “That’s very strange.”"
     },
     {
       "id": "p55",
-      "text": "“It’s all about as curious as it can be,” said the Gryphon."
+      "text": "“It’s all about as curious as it can be,” said the Gryphon.",
+      "modern": "“It’s all about as strange as it can be,” said the Gryphon."
     },
     {
       "id": "p56",
-      "text": "“It all came different!” the Mock Turtle repeated thoughtfully. “I should like to hear her try and repeat something now. Tell her to begin.” He looked at the Gryphon as if he thought it had some kind of authority over Alice."
+      "text": "“It all came different!” the Mock Turtle repeated thoughtfully. “I should like to hear her try and repeat something now. Tell her to begin.” He looked at the Gryphon as if he thought it had some kind of authority over Alice.",
+      "modern": "“It all came out different!” the Mock Turtle repeated thoughtfully. “I’d like to hear her try to repeat something now. Tell her to begin.” He looked at the Gryphon as if he thought that it had some kind of power over Alice."
     },
     {
       "id": "p57",
-      "text": "“Stand up and repeat ‘’Tis the voice of the sluggard,’” said the Gryphon."
+      "text": "“Stand up and repeat ‘’Tis the voice of the sluggard,’” said the Gryphon.",
+      "modern": "“Stand up and repeat ‘It’s the voice of the lazy man,’” said the Gryphon."
     },
     {
       "id": "p58",
-      "text": "“How the creatures order one about, and make one repeat lessons!” thought Alice; “I might as well be at school at once.” However, she got up, and began to repeat it, but her head was so full of the Lobster Quadrille, that she hardly knew what she was saying, and the words came very queer indeed:—"
+      "text": "“How the creatures order one about, and make one repeat lessons!” thought Alice; “I might as well be at school at once.” However, she got up, and began to repeat it, but her head was so full of the Lobster Quadrille, that she hardly knew what she was saying, and the words came very queer indeed:—",
+      "modern": "“How these creatures give me orders, and make me repeat lessons!” thought Alice. “I might as well be at school right now.” However, she got up and began to repeat it. But her head was so full of the Lobster Quadrille that she hardly knew what she was saying, and the words came out very strange indeed:"
     },
     {
       "id": "p59",
-      "text": "“’Tis the voice of the Lobster; I heard him declare, “You have baked me too brown, I must sugar my hair.” As a duck with its eyelids, so he with his nose Trims his belt and his buttons, and turns out his toes.”"
+      "text": "“’Tis the voice of the Lobster; I heard him declare, “You have baked me too brown, I must sugar my hair.” As a duck with its eyelids, so he with his nose Trims his belt and his buttons, and turns out his toes.”",
+      "modern": "“It’s the voice of the Lobster. I heard him declare, ‘You have baked me too brown, I must sugar my hair.’ As a duck does with its eyelids, so he does with his nose: he tidies his belt and his buttons, and turns out his toes.”"
     },
     {
       "id": "p60",
-      "text": "[later editions continued as follows When the sands are all dry, he is gay as a lark, And will talk in contemptuous tones of the Shark, But, when the tide rises and sharks are around, His voice has a timid and tremulous sound.]"
+      "text": "[later editions continued as follows When the sands are all dry, he is gay as a lark, And will talk in contemptuous tones of the Shark, But, when the tide rises and sharks are around, His voice has a timid and tremulous sound.]",
+      "modern": "[later editions went on like this: When the sands are all dry, he is as happy as a lark, and will talk with scorn about the Shark. But when the tide rises and sharks are around, his voice has a frightened and trembling sound.]"
     },
     {
       "id": "p61",
-      "text": "“That’s different from what I used to say when I was a child,” said the Gryphon."
+      "text": "“That’s different from what I used to say when I was a child,” said the Gryphon.",
+      "modern": "“That’s different from what I used to say when I was a child,” said the Gryphon."
     },
     {
       "id": "p62",
-      "text": "“Well, I never heard it before,” said the Mock Turtle; “but it sounds uncommon nonsense.”"
+      "text": "“Well, I never heard it before,” said the Mock Turtle; “but it sounds uncommon nonsense.”",
+      "modern": "“Well, I never heard it before,” said the Mock Turtle, “but it sounds like great nonsense.”"
     },
     {
       "id": "p63",
-      "text": "Alice said nothing; she had sat down with her face in her hands, wondering if anything would ever happen in a natural way again."
+      "text": "Alice said nothing; she had sat down with her face in her hands, wondering if anything would ever happen in a natural way again.",
+      "modern": "Alice said nothing. She had sat down with her face in her hands, wondering if anything would ever happen in a natural way again."
     },
     {
       "id": "p64",
-      "text": "“I should like to have it explained,” said the Mock Turtle."
+      "text": "“I should like to have it explained,” said the Mock Turtle.",
+      "modern": "“I’d like to have it explained,” said the Mock Turtle."
     },
     {
       "id": "p65",
-      "text": "“She can’t explain it,” said the Gryphon hastily. “Go on with the next verse.”"
+      "text": "“She can’t explain it,” said the Gryphon hastily. “Go on with the next verse.”",
+      "modern": "“She can’t explain it,” said the Gryphon quickly. “Go on with the next verse.”"
     },
     {
       "id": "p66",
-      "text": "“But about his toes?” the Mock Turtle persisted. “How could he turn them out with his nose, you know?”"
+      "text": "“But about his toes?” the Mock Turtle persisted. “How could he turn them out with his nose, you know?”",
+      "modern": "“But what about his toes?” the Mock Turtle insisted. “How could he turn them out with his nose, you know?”"
     },
     {
       "id": "p67",
-      "text": "“It’s the first position in dancing.” Alice said; but was dreadfully puzzled by the whole thing, and longed to change the subject."
+      "text": "“It’s the first position in dancing.” Alice said; but was dreadfully puzzled by the whole thing, and longed to change the subject.",
+      "modern": "“It’s the first position in dancing,” Alice said. But she was terribly puzzled by the whole thing, and longed to change the subject."
     },
     {
       "id": "p68",
-      "text": "“Go on with the next verse,” the Gryphon repeated impatiently: “it begins ‘I passed by his garden.’”"
+      "text": "“Go on with the next verse,” the Gryphon repeated impatiently: “it begins ‘I passed by his garden.’”",
+      "modern": "“Go on with the next verse,” the Gryphon repeated impatiently. “It begins, ‘I passed by his garden.’”"
     },
     {
       "id": "p69",
-      "text": "Alice did not dare to disobey, though she felt sure it would all come wrong, and she went on in a trembling voice:—"
+      "text": "Alice did not dare to disobey, though she felt sure it would all come wrong, and she went on in a trembling voice:—",
+      "modern": "Alice did not dare to disobey, though she felt sure that it would all come out wrong, and she went on in a trembling voice:"
     },
     {
       "id": "p70",
-      "text": "“I passed by his garden, and marked, with one eye, How the Owl and the Panther were sharing a pie—”"
+      "text": "“I passed by his garden, and marked, with one eye, How the Owl and the Panther were sharing a pie—”",
+      "modern": "“I passed by his garden, and noticed, with one eye, how the Owl and the Panther were sharing a pie—”"
     },
     {
       "id": "p71",
-      "text": "[later editions continued as follows The Panther took pie-crust, and gravy, and meat, While the Owl had the dish as its share of the treat. When the pie was all finished, the Owl, as a boon, Was kindly permitted to pocket the spoon: While the Panther received knife and fork with a growl, And concluded the banquet—]"
+      "text": "[later editions continued as follows The Panther took pie-crust, and gravy, and meat, While the Owl had the dish as its share of the treat. When the pie was all finished, the Owl, as a boon, Was kindly permitted to pocket the spoon: While the Panther received knife and fork with a growl, And concluded the banquet—]",
+      "modern": "[later editions went on like this: The Panther took the pie crust, the gravy and the meat, while the Owl had the dish as its share of the treat. When the pie was all finished, the Owl, as a favour, was kindly allowed to put the spoon in its pocket, while the Panther was given the knife and fork with a growl, and finished the feast—]"
     },
     {
       "id": "p72",
-      "text": "“What is the use of repeating all that stuff,” the Mock Turtle interrupted, “if you don’t explain it as you go on? It’s by far the most confusing thing I ever heard!”"
+      "text": "“What is the use of repeating all that stuff,” the Mock Turtle interrupted, “if you don’t explain it as you go on? It’s by far the most confusing thing I ever heard!”",
+      "modern": "“What’s the use of repeating all that stuff,” the Mock Turtle interrupted, “if you don’t explain it as you go on? It’s by far the most confusing thing I ever heard!”"
     },
     {
       "id": "p73",
-      "text": "“Yes, I think you’d better leave off,” said the Gryphon: and Alice was only too glad to do so."
+      "text": "“Yes, I think you’d better leave off,” said the Gryphon: and Alice was only too glad to do so.",
+      "modern": "“Yes, I think you’d better stop,” said the Gryphon, and Alice was only too glad to do so."
     },
     {
       "id": "p74",
-      "text": "“Shall we try another figure of the Lobster Quadrille?” the Gryphon went on. “Or would you like the Mock Turtle to sing you a song?”"
+      "text": "“Shall we try another figure of the Lobster Quadrille?” the Gryphon went on. “Or would you like the Mock Turtle to sing you a song?”",
+      "modern": "“Shall we try another part of the Lobster Quadrille?” the Gryphon went on. “Or would you like the Mock Turtle to sing you a song?”"
     },
     {
       "id": "p75",
-      "text": "“Oh, a song, please, if the Mock Turtle would be so kind,” Alice replied, so eagerly that the Gryphon said, in a rather offended tone, “Hm! No accounting for tastes! Sing her ‘Turtle Soup,’ will you, old fellow?”"
+      "text": "“Oh, a song, please, if the Mock Turtle would be so kind,” Alice replied, so eagerly that the Gryphon said, in a rather offended tone, “Hm! No accounting for tastes! Sing her ‘Turtle Soup,’ will you, old fellow?”",
+      "modern": "“Oh, a song, please, if the Mock Turtle would be so kind,” Alice answered, so eagerly that the Gryphon said, in rather an offended voice, “Hm! Everyone to their own taste! Sing her ‘Turtle Soup,’ will you, old fellow?”"
     },
     {
       "id": "p76",
-      "text": "The Mock Turtle sighed deeply, and began, in a voice sometimes choked with sobs, to sing this:—"
+      "text": "The Mock Turtle sighed deeply, and began, in a voice sometimes choked with sobs, to sing this:—",
+      "modern": "The Mock Turtle sighed deeply, and began, in a voice sometimes choked with sobs, to sing this:"
     },
     {
       "id": "p77",
-      "text": "“Beautiful Soup, so rich and green, Waiting in a hot tureen! Who for such dainties would not stoop? Soup of the evening, beautiful Soup! Soup of the evening, beautiful Soup! Beau—ootiful Soo—oop! Beau—ootiful Soo—oop! Soo—oop of the e—e—evening, Beautiful, beautiful Soup!"
+      "text": "“Beautiful Soup, so rich and green, Waiting in a hot tureen! Who for such dainties would not stoop? Soup of the evening, beautiful Soup! Soup of the evening, beautiful Soup! Beau—ootiful Soo—oop! Beau—ootiful Soo—oop! Soo—oop of the e—e—evening, Beautiful, beautiful Soup!",
+      "modern": "“Beautiful Soup, so rich and green, waiting in a hot bowl! Who would not bend down for such a treat? Soup of the evening, beautiful Soup! Soup of the evening, beautiful Soup! Beau—ootiful Soo—oop! Beau—ootiful Soo—oop! Soo—oop of the e—e—evening, beautiful, beautiful Soup!"
     },
     {
       "id": "p78",
-      "text": "“Beautiful Soup! Who cares for fish, Game, or any other dish? Who would not give all else for two p ennyworth only of beautiful Soup? Pennyworth only of beautiful Soup? Beau—ootiful Soo—oop! Beau—ootiful Soo—oop! Soo—oop of the e—e—evening, Beautiful, beauti—FUL SOUP!”"
+      "text": "“Beautiful Soup! Who cares for fish, Game, or any other dish? Who would not give all else for two pennyworth only of beautiful Soup? Pennyworth only of beautiful Soup? Beau—ootiful Soo—oop! Beau—ootiful Soo—oop! Soo—oop of the e—e—evening, Beautiful, beauti—FUL SOUP!”",
+      "modern": "“Beautiful Soup! Who cares for fish, meat, or any other dish? Who would not give up everything else for just two pennies’ worth of beautiful Soup? Just a penny’s worth of beautiful Soup? Beau—ootiful Soo—oop! Beau—ootiful Soo—oop! Soo—oop of the e—e—evening, beautiful, beauti—FUL SOUP!”"
     },
     {
       "id": "p79",
-      "text": "“Chorus again!” cried the Gryphon, and the Mock Turtle had just begun to repeat it, when a cry of “The trial’s beginning!” was heard in the distance."
+      "text": "“Chorus again!” cried the Gryphon, and the Mock Turtle had just begun to repeat it, when a cry of “The trial’s beginning!” was heard in the distance.",
+      "modern": "“Chorus again!” cried the Gryphon, and the Mock Turtle had just begun to repeat it when they heard a cry in the distance: “The trial’s beginning!”"
     },
     {
       "id": "p80",
-      "text": "“Come on!” cried the Gryphon, and, taking Alice by the hand, it hurried off, without waiting for the end of the song."
+      "text": "“Come on!” cried the Gryphon, and, taking Alice by the hand, it hurried off, without waiting for the end of the song.",
+      "modern": "“Come on!” cried the Gryphon, and it took Alice by the hand and hurried off, without waiting for the end of the song."
     },
     {
       "id": "p81",
-      "text": "“What trial is it?” Alice panted as she ran; but the Gryphon only answered “Come on!” and ran the faster, while more and more faintly came, carried on the breeze that followed them, the melancholy words:—"
+      "text": "“What trial is it?” Alice panted as she ran; but the Gryphon only answered “Come on!” and ran the faster, while more and more faintly came, carried on the breeze that followed them, the melancholy words:—",
+      "modern": "“What trial is it?” Alice asked, out of breath, as she ran. But the Gryphon only answered, “Come on!” and ran even faster, while more and more faintly, carried on the wind that followed them, came the sad words:"
     },
     {
       "id": "p82",
-      "text": "“Soo—oop of the e—e—evening, Beautiful, beautiful Soup!”"
+      "text": "“Soo—oop of the e—e—evening, Beautiful, beautiful Soup!”",
+      "modern": "“Soo—oop of the e—e—evening, beautiful, beautiful Soup!”"
     }
-  ]
+  ],
+  "recap": "The Mock Turtle and the Gryphon explain a dance called the Lobster Quadrille, and dance it around Alice. She tells them her adventures and tries to repeat a poem, but the words come out as nonsense about a lobster. The Mock Turtle is singing a sad song about soup when someone cries that a trial is beginning. The Gryphon takes Alice's hand and runs.",
+  "characters": [
+    {
+      "name": "Alice",
+      "note": "A curious little girl who is lost in a strange, magical world."
+    },
+    {
+      "name": "The Mock Turtle",
+      "note": "A sad creature who loves to sing and dance."
+    },
+    {
+      "name": "The Gryphon",
+      "note": "The Mock Turtle's impatient friend."
+    }
+  ],
+  "difficulty": "easy",
+  "glossary": {
+    "lobster": "a sea animal with a hard shell and two large claws.",
+    "quadrille": "a dance for four couples, popular in the 1800s.",
+    "choked": "here, stopped by crying.",
+    "set to partners": "here, turn and face the partner in a dance.",
+    "retire": "here, move back.",
+    "bound": "here, a jump.",
+    "somersault": "a turn in which the feet go over the head.",
+    "capering": "jumping about.",
+    "figure": "here, one part of a dance.",
+    "solemnly": "very seriously.",
+    "treading": "stepping.",
+    "forepaws": "front paws.",
+    "mark the time": "here, show the beat of the music.",
+    "whiting": "a small sea fish; also, a white powder for cleaning.",
+    "porpoise": "a sea animal like a small dolphin; it sounds like \"purpose\".",
+    "shingle": "here, a beach of small stones.",
+    "notion": "an idea.",
+    "askance": "with doubt.",
+    "scaly": "covered with scales, like a fish.",
+    "blacking": "black polish for shoes.",
+    "soles": "here, both flat fish and the bottoms of shoes.",
+    "eels": "long, thin fish; here, a joke on the heels of shoes.",
+    "shrimp": "a very small sea animal; also, a small person.",
+    "sluggard": "a lazy person.",
+    "declare": "say clearly.",
+    "trims": "here, makes tidy.",
+    "lark": "a small bird that sings happily.",
+    "contemptuous": "showing no respect.",
+    "tide": "the rise and fall of the sea.",
+    "tremulous": "shaking.",
+    "uncommon": "here, unusually great.",
+    "persisted": "went on asking.",
+    "boon": "a favour, a gift.",
+    "banquet": "a large, formal meal.",
+    "tureen": "a deep dish for serving soup.",
+    "dainties": "small, delicious things to eat.",
+    "stoop": "bend down.",
+    "game": "here, wild birds and animals used as food.",
+    "pennyworth": "the amount that one penny can buy.",
+    "chorus": "the part of a song that is repeated.",
+    "trial": "a meeting in court to decide if someone is guilty.",
+    "breeze": "a light wind.",
+    "melancholy": "very sad."
+  }
 }

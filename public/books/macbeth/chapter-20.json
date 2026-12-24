@@ -1,5 +1,5 @@
 {
-  "title": "Act IV · Scene III. England. Before The King’S Palace",
+  "title": "Act IV · Scene III. England. Before The King’s Palace",
   "format": "play",
   "paragraphs": [
     {
@@ -11,133 +11,155 @@
       "id": "p2",
       "text": "Let us seek out some desolate shade and there\nWeep our sad bosoms empty.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let’s find some lonely, shady place and cry until our sad hearts are empty."
     },
     {
       "id": "p3",
       "text": "Let us rather\nHold fast the mortal sword, and, like good men,\nBestride our down-fall’n birthdom. Each new morn\nNew widows howl, new orphans cry; new sorrows\nStrike heaven on the face, that it resounds\nAs if it felt with Scotland, and yell’d out\nLike syllable of dolour.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let’s hold tight to our deadly swords instead and, like good men, stand and defend our fallen homeland. Every new morning new widows howl, new orphans cry, and new sorrows slap heaven in the face, until it echoes as if it felt Scotland’s pain and shouted out the same cry of grief."
     },
     {
       "id": "p4",
       "text": "What I believe, I’ll wail;\nWhat know, believe; and what I can redress,\nAs I shall find the time to friend, I will.\nWhat you have spoke, it may be so, perchance.\nThis tyrant, whose sole name blisters our tongues,\nWas once thought honest: you have loved him well;\nHe hath not touch’d you yet. I am young; but something\nYou may deserve of him through me; and wisdom\nTo offer up a weak, poor, innocent lamb\nTo appease an angry god.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll weep for what I believe, and believe what I know. What I can put right, I will, when the time is on my side. What you have said may perhaps be true. This tyrant, whose name alone blisters our tongues, was once thought to be honest. You loved him well, and he hasn’t hurt you yet. I’m young, but you might earn something from him by betraying me. It could seem wise to offer up a weak, poor, innocent lamb to calm an angry god."
     },
     {
       "id": "p5",
       "text": "I am not treacherous.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m not a traitor."
     },
     {
       "id": "p6",
       "text": "But Macbeth is.\nA good and virtuous nature may recoil\nIn an imperial charge. But I shall crave your pardon.\nThat which you are, my thoughts cannot transpose.\nAngels are bright still, though the brightest fell:\nThough all things foul would wear the brows of grace,\nYet grace must still look so.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But Macbeth is. Even a good, honest man may give way when a king commands him. But I ask you to forgive me. My thoughts can’t change what you really are. Angels are still bright, though the brightest of them, Lucifer, fell. Even if everything evil tried to look good, goodness would still have to look like itself."
     },
     {
       "id": "p7",
       "text": "I have lost my hopes.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have lost my hopes."
     },
     {
       "id": "p8",
       "text": "Perchance even there where I did find my doubts.\nWhy in that rawness left you wife and child,\nThose precious motives, those strong knots of love,\nWithout leave-taking?—I pray you,\nLet not my jealousies be your dishonours,\nBut mine own safeties. You may be rightly just,\nWhatever I shall think.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Perhaps you lost them in the same place where I found my doubts. Why did you leave your wife and children so suddenly, those precious reasons for living, those strong ties of love, without saying goodbye?—Please don’t take my suspicions as an insult. I’m only protecting myself. You may be completely honest, whatever I think."
     },
     {
       "id": "p9",
       "text": "Bleed, bleed, poor country!\nGreat tyranny, lay thou thy basis sure,\nFor goodness dare not check thee! wear thou thy wrongs;\nThe title is affeer’d.—Fare thee well, lord:\nI would not be the villain that thou think’st\nFor the whole space that’s in the tyrant’s grasp\nAnd the rich East to boot.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Bleed, bleed, poor country! Great tyranny, build your foundations firmly, because goodness doesn’t dare to stop you! Enjoy what you have stolen, for your right to it is confirmed!—Goodbye, my lord. I wouldn’t be the villain you think I am for all the land in the tyrant’s grip, with the riches of the East as well."
     },
     {
       "id": "p10",
       "text": "Be not offended:\nI speak not as in absolute fear of you.\nI think our country sinks beneath the yoke;\nIt weeps, it bleeds; and each new day a gash\nIs added to her wounds. I think, withal,\nThere would be hands uplifted in my right;\nAnd here, from gracious England, have I offer\nOf goodly thousands: but, for all this,\nWhen I shall tread upon the tyrant’s head,\nOr wear it on my sword, yet my poor country\nShall have more vices than it had before,\nMore suffer, and more sundry ways than ever,\nBy him that shall succeed.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t be offended. I’m not saying this because I’m completely afraid of you. I think our country is sinking under its burden. It weeps, it bleeds, and each new day another cut is added to its wounds. I also think that many hands would be raised to support my right, and here the good King of England has offered me thousands of men. But even so, when I have stamped on the tyrant’s head, or stuck it on my sword, my poor country will have more evils than before. It will suffer more, and in more ways than ever, under the man who comes after him."
     },
     {
       "id": "p11",
       "text": "What should he be?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who would that be?"
     },
     {
       "id": "p12",
       "text": "It is myself I mean; in whom I know\nAll the particulars of vice so grafted\nThat, when they shall be open’d, black Macbeth\nWill seem as pure as snow; and the poor state\nEsteem him as a lamb, being compar’d\nWith my confineless harms.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I mean myself. I know that every kind of evil is so deeply planted in me that, when it all opens up, black Macbeth will seem as pure as snow, and our poor country will think him a lamb compared with my endless wickedness."
     },
     {
       "id": "p13",
       "text": "Not in the legions\nOf horrid hell can come a devil more damn’d\nIn evils to top Macbeth.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not even in the armies of horrible hell could there be a devil more damned than Macbeth, or worse in evil."
     },
     {
       "id": "p14",
       "text": "I grant him bloody,\nLuxurious, avaricious, false, deceitful,\nSudden, malicious, smacking of every sin\nThat has a name: but there’s no bottom, none,\nIn my voluptuousness: your wives, your daughters,\nYour matrons, and your maids, could not fill up\nThe cistern of my lust; and my desire\nAll continent impediments would o’erbear,\nThat did oppose my will: better Macbeth\nThan such an one to reign.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I admit he’s murderous, lustful, greedy, false, lying, violent and spiteful, with a taste of every sin that has a name. But there’s no bottom to my lust, none. Your wives, your daughters, your older women and your girls couldn’t fill up the well of my desire, and it would sweep aside every barrier that stood in my way. Better Macbeth than a king like that."
     },
     {
       "id": "p15",
       "text": "Boundless intemperance\nIn nature is a tyranny; it hath been\nTh’ untimely emptying of the happy throne,\nAnd fall of many kings. But fear not yet\nTo take upon you what is yours: you may\nConvey your pleasures in a spacious plenty,\nAnd yet seem cold—the time you may so hoodwink.\nWe have willing dames enough; there cannot be\nThat vulture in you, to devour so many\nAs will to greatness dedicate themselves,\nFinding it so inclin’d.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Endless lust is a kind of tyranny over a man’s nature. It has emptied happy thrones too early and caused many kings to fall. But don’t be afraid to take what is yours. You can enjoy plenty of pleasures in secret and still seem pure, and so fool everyone. We have enough willing women. You can’t be such a vulture that you could devour all those who would offer themselves to a king, once they found that he wanted it."
     },
     {
       "id": "p16",
       "text": "With this there grows\nIn my most ill-compos’d affection such\nA staunchless avarice, that, were I king,\nI should cut off the nobles for their lands;\nDesire his jewels, and this other’s house:\nAnd my more-having would be as a sauce\nTo make me hunger more; that I should forge\nQuarrels unjust against the good and loyal,\nDestroying them for wealth.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Along with this, there grows in my badly made character a greed that nothing can stop. If I were king, I’d kill the nobles for their lands. I’d want one man’s jewels and another man’s house, and having more would only be a sauce that made me hungrier. I’d invent unfair quarrels with good and loyal people, and destroy them for their wealth."
     },
     {
       "id": "p17",
       "text": "This avarice\nSticks deeper; grows with more pernicious root\nThan summer-seeming lust; and it hath been\nThe sword of our slain kings: yet do not fear;\nScotland hath foisons to fill up your will,\nOf your mere own. All these are portable,\nWith other graces weigh’d.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This greed goes deeper, and its root is more harmful than lust, which passes like summer. It has been the sword that killed our kings. But don’t be afraid. Scotland has more than enough riches to satisfy you from what is already yours. All these faults can be put up with, when they are balanced by good qualities."
     },
     {
       "id": "p18",
       "text": "But I have none: the king-becoming graces,\nAs justice, verity, temp’rance, stableness,\nBounty, perseverance, mercy, lowliness,\nDevotion, patience, courage, fortitude,\nI have no relish of them; but abound\nIn the division of each several crime,\nActing it many ways. Nay, had I power, I should\nPour the sweet milk of concord into hell,\nUproar the universal peace, confound\nAll unity on earth.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But I have none. The qualities that suit a king, such as justice, truth, self-control, steadiness, generosity, perseverance, mercy, humility, devotion, patience, courage and strength of mind, I have no trace of them. Instead I’m full of every version of every crime, and commit it in many ways. If I had the power, I’d pour the sweet milk of harmony into hell, throw the world’s peace into uproar and destroy all unity on earth."
     },
     {
       "id": "p19",
       "text": "O Scotland, Scotland!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh Scotland, Scotland!"
     },
     {
       "id": "p20",
       "text": "If such a one be fit to govern, speak:\nI am as I have spoken.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If a man like that is fit to rule, say so. I am what I have described."
     },
     {
       "id": "p21",
       "text": "Fit to govern?\nNo, not to live.—O nation miserable,\nWith an untitled tyrant bloody-scepter’d,\nWhen shalt thou see thy wholesome days again,\nSince that the truest issue of thy throne\nBy his own interdiction stands accus’d,\nAnd does blaspheme his breed? Thy royal father\nWas a most sainted king. The queen that bore thee,\nOft’ner upon her knees than on her feet,\nDied every day she lived. Fare thee well!\nThese evils thou repeat’st upon thyself\nHave banish’d me from Scotland.—O my breast,\nThy hope ends here!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Fit to rule? No, not fit to live!—Oh miserable nation, ruled by a tyrant with no right to the throne and a bloody sceptre, when will you see healthy days again, now that the true heir to your throne stands condemned by his own words and shames his family? (To Malcolm) Your royal father was a most holy king. The queen who gave birth to you was more often on her knees in prayer than on her feet, and prepared for heaven every day she lived. Goodbye! The evils you accuse yourself of have shut me out of Scotland forever.—Oh, my heart, your hope ends here!"
     },
     {
       "id": "p22",
       "text": "Macduff, this noble passion,\nChild of integrity, hath from my soul\nWiped the black scruples, reconcil’d my thoughts\nTo thy good truth and honour. Devilish Macbeth\nBy many of these trains hath sought to win me\nInto his power, and modest wisdom plucks me\nFrom over-credulous haste: but God above\nDeal between thee and me! for even now\nI put myself to thy direction, and\nUnspeak mine own detraction; here abjure\nThe taints and blames I laid upon myself,\nFor strangers to my nature. I am yet\nUnknown to woman; never was forsworn;\nScarcely have coveted what was mine own;\nAt no time broke my faith; would not betray\nThe devil to his fellow; and delight\nNo less in truth than life: my first false speaking\nWas this upon myself. What I am truly,\nIs thine and my poor country’s to command:\nWhither, indeed, before thy here-approach,\nOld Siward, with ten thousand warlike men,\nAlready at a point, was setting forth.\nNow we’ll together, and the chance of goodness\nBe like our warranted quarrel. Why are you silent?",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Macduff, this noble outburst comes from an honest heart. It has wiped the dark doubts from my soul and convinced me of your truth and honour. Devilish Macbeth has tried many tricks like this to get me into his power, and common sense holds me back from believing people too quickly. But let God above judge between you and me! From this moment I put myself in your hands, and I take back everything I said against myself. I reject the faults and blame I laid on myself, because they are strangers to my nature. I have never been with a woman. I have never broken an oath. I have hardly even wanted what was my own. I have never broken my word, I wouldn’t betray the devil to another devil, and I love truth as much as life. The first lies I ever told were these, about myself. What I truly am is yours and my poor country’s to command. In fact, before you came here, old Siward was already setting out for Scotland with ten thousand soldiers, all ready for war. Now we’ll go together, and may our chance of success be as good as our cause is just! Why are you silent?"
     },
     {
       "id": "p23",
       "text": "Such welcome and unwelcome things at once\n’Tis hard to reconcile.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s hard to make sense of such welcome and unwelcome things all at once."
     },
     {
       "id": "p24",
@@ -148,19 +170,22 @@
       "id": "p25",
       "text": "Well; more anon.—Comes the King forth, I pray you?",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, we’ll talk more soon.—(To the Doctor) Is the King coming out, please?"
     },
     {
       "id": "p26",
       "text": "Ay, sir. There are a crew of wretched souls\nThat stay his cure: their malady convinces\nThe great assay of art; but at his touch,\nSuch sanctity hath heaven given his hand,\nThey presently amend.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, sir. A crowd of poor souls is waiting for him to cure them. Their illness defeats the best efforts of medicine, but heaven has made his hand so holy that they get better as soon as he touches them."
     },
     {
       "id": "p27",
       "text": "I thank you, doctor.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Thank you, doctor."
     },
     {
       "id": "p28",
@@ -171,13 +196,15 @@
       "id": "p29",
       "text": "What’s the disease he means?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What disease does he mean?"
     },
     {
       "id": "p30",
       "text": "’Tis call’d the evil:\nA most miraculous work in this good king;\nWhich often, since my here-remain in England,\nI have seen him do. How he solicits heaven,\nHimself best knows, but strangely-visited people,\nAll swoln and ulcerous, pitiful to the eye,\nThe mere despair of surgery, he cures;\nHanging a golden stamp about their necks,\nPut on with holy prayers: and ’tis spoken,\nTo the succeeding royalty he leaves\nThe healing benediction. With this strange virtue,\nHe hath a heavenly gift of prophecy;\nAnd sundry blessings hang about his throne,\nThat speak him full of grace.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s called the evil. This good king does a truly miraculous thing, which I have often seen since I came to England. Only he knows how he prays to heaven for it, but he cures people with strange illnesses, all swollen and covered in sores, pitiful to look at, whom doctors have given up on. He hangs a gold coin around their necks while saying holy prayers, and they say he’ll pass this healing blessing on to the kings who follow him. As well as this strange power, he has a heavenly gift of prophecy, and the many blessings around his throne show that he is full of God’s grace."
     },
     {
       "id": "p31",
@@ -188,234 +215,361 @@
       "id": "p32",
       "text": "See, who comes here?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look, who’s coming?"
     },
     {
       "id": "p33",
       "text": "My countryman; but yet I know him not.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "One of my countrymen, by his clothes, but I don’t recognise him yet."
     },
     {
       "id": "p34",
       "text": "My ever-gentle cousin, welcome hither.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My always kind cousin, welcome."
     },
     {
       "id": "p35",
       "text": "I know him now. Good God, betimes remove\nThe means that makes us strangers!",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I know him now. Good God, quickly take away whatever keeps us strangers!"
     },
     {
       "id": "p36",
       "text": "Sir, amen.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Amen to that, sir."
     },
     {
       "id": "p37",
       "text": "Stands Scotland where it did?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is Scotland still the same?"
     },
     {
       "id": "p38",
       "text": "Alas, poor country,\nAlmost afraid to know itself! It cannot\nBe call’d our mother, but our grave, where nothing,\nBut who knows nothing, is once seen to smile;\nWhere sighs, and groans, and shrieks, that rent the air,\nAre made, not mark’d; where violent sorrow seems\nA modern ecstasy. The dead man’s knell\nIs there scarce ask’d for who; and good men’s lives\nExpire before the flowers in their caps,\nDying or ere they sicken.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, our poor country is almost afraid to recognise itself! We can’t call it our mother, but our grave. Nobody is ever seen to smile there, except those who know nothing. Sighs, groans and shrieks tear the air, and nobody notices them. Violent sorrow seems like an everyday feeling. When the funeral bell rings, people hardly ask who it’s for, and good men’s lives end before the flowers in their caps have faded. They die before they even fall ill."
     },
     {
       "id": "p39",
       "text": "O, relation\nToo nice, and yet too true!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, your account is too exact, and yet too true!"
     },
     {
       "id": "p40",
       "text": "What’s the newest grief?",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is the latest sorrow?"
     },
     {
       "id": "p41",
       "text": "That of an hour’s age doth hiss the speaker;\nEach minute teems a new one.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If you tell one that’s an hour old, people hiss at you for stale news. Every minute gives birth to a new one."
     },
     {
       "id": "p42",
       "text": "How does my wife?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How is my wife?"
     },
     {
       "id": "p43",
       "text": "Why, well.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, well."
     },
     {
       "id": "p44",
       "text": "And all my children?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And all my children?"
     },
     {
       "id": "p45",
       "text": "Well too.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They’re well too."
     },
     {
       "id": "p46",
       "text": "The tyrant has not batter’d at their peace?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The tyrant hasn’t attacked their peace?"
     },
     {
       "id": "p47",
       "text": "No; they were well at peace when I did leave ’em.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, they were at peace when I left them."
     },
     {
       "id": "p48",
       "text": "Be not a niggard of your speech: how goes’t?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t be so mean with your words. How are things?"
     },
     {
       "id": "p49",
       "text": "When I came hither to transport the tidings,\nWhich I have heavily borne, there ran a rumour\nOf many worthy fellows that were out;\nWhich was to my belief witness’d the rather,\nFor that I saw the tyrant’s power afoot.\nNow is the time of help. Your eye in Scotland\nWould create soldiers, make our women fight,\nTo doff their dire distresses.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "When I set out to bring you the news, which has been heavy to carry, there was a rumour that many good men had taken up arms. I believed it all the more because I saw the tyrant’s army on the move. Now is the time to help. (To Malcolm) If you were seen in Scotland, soldiers would appear, and even our women would fight to throw off their terrible suffering."
     },
     {
       "id": "p50",
       "text": "Be’t their comfort\nWe are coming thither. Gracious England hath\nLent us good Siward and ten thousand men;\nAn older and a better soldier none\nThat Christendom gives out.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let them take comfort, because we’re coming. The good King of England has lent us noble Siward and ten thousand men. There is no older or better soldier in the Christian world."
     },
     {
       "id": "p51",
       "text": "Would I could answer\nThis comfort with the like! But I have words\nThat would be howl’d out in the desert air,\nWhere hearing should not latch them.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I wish I could answer this comfort with something like it! But I have words that should be howled into empty desert air, where no ear could catch them."
     },
     {
       "id": "p52",
       "text": "What concern they?\nThe general cause? or is it a fee-grief\nDue to some single breast?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What are they about? Are they everyone’s concern, or a private grief that belongs to one person?"
     },
     {
       "id": "p53",
       "text": "No mind that’s honest\nBut in it shares some woe, though the main part\nPertains to you alone.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No honest mind could fail to share some of this sorrow, but most of it belongs to you alone."
     },
     {
       "id": "p54",
       "text": "If it be mine,\nKeep it not from me, quickly let me have it.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If it’s mine, don’t keep it from me. Tell me quickly."
     },
     {
       "id": "p55",
       "text": "Let not your ears despise my tongue for ever,\nWhich shall possess them with the heaviest sound\nThat ever yet they heard.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t let your ears hate my tongue forever for giving them the saddest news they have ever heard."
     },
     {
       "id": "p56",
       "text": "Humh! I guess at it.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Ah! I can guess."
     },
     {
       "id": "p57",
       "text": "Your castle is surpris’d; your wife and babes\nSavagely slaughter’d. To relate the manner\nWere, on the quarry of these murder’d deer,\nTo add the death of you.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your castle was attacked by surprise. Your wife and babies were savagely slaughtered. If I told you how, I’d only add your death to the pile of these murdered deer."
     },
     {
       "id": "p58",
       "text": "Merciful heaven!—\nWhat, man! ne’er pull your hat upon your brows.\nGive sorrow words. The grief that does not speak\nWhispers the o’er-fraught heart, and bids it break.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Merciful heaven!—(To Macduff) Come, man, don’t hide your face under your hat. Put your sorrow into words. Grief that doesn’t speak whispers to the overloaded heart and tells it to break."
     },
     {
       "id": "p59",
       "text": "My children too?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My children too?"
     },
     {
       "id": "p60",
       "text": "Wife, children, servants, all\nThat could be found.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your wife, children, servants, everyone they could find."
     },
     {
       "id": "p61",
       "text": "And I must be from thence!\nMy wife kill’d too?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And I had to be away! My wife was killed too?"
     },
     {
       "id": "p62",
       "text": "I have said.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have told you."
     },
     {
       "id": "p63",
       "text": "Be comforted:\nLet’s make us med’cines of our great revenge,\nTo cure this deadly grief.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Take comfort. Let’s make our great revenge into a medicine to cure this deadly grief."
     },
     {
       "id": "p64",
       "text": "He has no children.—All my pretty ones?\nDid you say all?—O hell-kite!—All?\nWhat, all my pretty chickens and their dam\nAt one fell swoop?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He has no children.—All my pretty ones? Did you say all?—Oh, that hawk from hell!—All? What, all my pretty chicks and their mother, in one savage swoop?"
     },
     {
       "id": "p65",
       "text": "Dispute it like a man.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Fight it like a man."
     },
     {
       "id": "p66",
       "text": "I shall do so;\nBut I must also feel it as a man:\nI cannot but remember such things were,\nThat were most precious to me.—Did heaven look on,\nAnd would not take their part? Sinful Macduff,\nThey were all struck for thee! Naught that I am,\nNot for their own demerits, but for mine,\nFell slaughter on their souls: heaven rest them now!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I will. But I must also feel it like a man. I can’t help remembering that they were real, and more precious to me than anything.—Did heaven look on and not take their side? Sinful Macduff, they were all struck down because of you! Worthless as I am, they were slaughtered not for their own faults but for mine. May heaven give them rest now!"
     },
     {
       "id": "p67",
       "text": "Be this the whetstone of your sword. Let grief\nConvert to anger; blunt not the heart, enrage it.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let this be the stone that sharpens your sword. Let grief turn into anger. Don’t dull your heart, enrage it."
     },
     {
       "id": "p68",
       "text": "O, I could play the woman with mine eyes,\nAnd braggart with my tongue!—But, gentle heavens,\nCut short all intermission; front to front,\nBring thou this fiend of Scotland and myself;\nWithin my sword’s length set him; if he ’scape,\nHeaven forgive him too!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, I could cry like a woman and boast with my tongue!—But, gentle heavens, allow no delay. Bring this devil of Scotland face to face with me. Put him within reach of my sword, and if he escapes, then heaven forgive him too!"
     },
     {
       "id": "p69",
       "text": "This tune goes manly.\nCome, go we to the King. Our power is ready;\nOur lack is nothing but our leave. Macbeth\nIs ripe for shaking, and the powers above\nPut on their instruments. Receive what cheer you may;\nThe night is long that never finds the day.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Now you sound like a man. Come, let’s go to the King. Our army is ready, and we only need his permission to leave. Macbeth is like ripe fruit, ready to be shaken from the tree, and the powers above are arming those who will do it. Take whatever comfort you can. However long the night is, day always comes in the end."
     },
     {
       "id": "p70",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "In England, Malcolm tests Macduff by pretending to be even worse than Macbeth. When Macduff despairs for Scotland, Malcolm knows he is honest and says he already has ten thousand English soldiers ready. Then Ross arrives and, after avoiding the truth, tells Macduff that his wife, children and servants have been murdered. Macduff is heartbroken, but promises to turn his grief into revenge on Macbeth.",
+  "characters": [
+    {
+      "name": "Malcolm",
+      "note": "Duncan’s elder son and the rightful heir, living in safety in England."
+    },
+    {
+      "name": "Macduff",
+      "note": "The Thane of Fife, who has come to ask Malcolm for help."
+    },
+    {
+      "name": "Ross",
+      "note": "Macduff’s cousin, arriving with news from Scotland."
+    },
+    {
+      "name": "The Doctor",
+      "note": "A doctor at the English court."
+    },
+    {
+      "name": "Siward",
+      "note": "An experienced English commander."
+    },
+    {
+      "name": "King Edward",
+      "note": "The holy King of England, whose touch is said to heal the sick."
+    }
+  ],
+  "glossary": {
+    "desolate": "empty and lonely.",
+    "bestride": "stand over with a leg on each side; here, defend.",
+    "dolour": "grief.",
+    "redress": "put right.",
+    "perchance": "perhaps.",
+    "appease": "make calm or satisfied.",
+    "recoil": "here, give way.",
+    "transpose": "here, change.",
+    "jealousies": "here, suspicions.",
+    "affeer’d": "here, legally confirmed.",
+    "yoke": "a wooden bar for oxen; here, a heavy burden or cruel rule.",
+    "sundry": "various.",
+    "succeed": "here, follow as the next ruler.",
+    "grafted": "here, planted deeply, like a branch joined to a tree.",
+    "avaricious": "greedy for money.",
+    "luxurious": "here, lustful.",
+    "voluptuousness": "here, strong sexual desire.",
+    "cistern": "a large water tank.",
+    "impediments": "things that get in the way.",
+    "intemperance": "lack of self-control.",
+    "hoodwink": "trick or deceive.",
+    "avarice": "greed for money.",
+    "pernicious": "very harmful.",
+    "foisons": "plentiful supplies.",
+    "verity": "truth.",
+    "fortitude": "strength of mind in hard times.",
+    "concord": "peace and agreement.",
+    "interdiction": "here, a declaration against someone.",
+    "integrity": "honesty and strong morals.",
+    "scruples": "here, doubts.",
+    "credulous": "too ready to believe.",
+    "detraction": "here, harmful words about someone.",
+    "abjure": "solemnly reject.",
+    "forsworn": "having broken an oath.",
+    "coveted": "wanted something, especially what belongs to another.",
+    "anon": "soon.",
+    "malady": "an illness.",
+    "sanctity": "holiness.",
+    "amend": "here, get better.",
+    "ulcerous": "covered in open sores.",
+    "benediction": "a blessing.",
+    "betimes": "here, quickly.",
+    "rent": "here, tear.",
+    "knell": "the sound of a bell rung for a death or funeral.",
+    "teems": "here, gives birth to.",
+    "niggard": "an old word for a mean, ungenerous person.",
+    "tidings": "news.",
+    "doff": "take off.",
+    "dire": "terrible.",
+    "woe": "great sadness.",
+    "pertains": "belongs or relates.",
+    "quarry": "here, a heap of hunted, dead animals.",
+    "dam": "here, a mother animal.",
+    "swoop": "a sudden dive, as by a bird of prey. This line gave us ‘one fell swoop’.",
+    "demerits": "faults.",
+    "whetstone": "a stone for sharpening blades.",
+    "braggart": "a person who boasts.",
+    "intermission": "here, delay.",
+    "fiend": "a devil or very evil person."
+  },
+  "difficulty": "hard"
 }

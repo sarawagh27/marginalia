@@ -1,5 +1,5 @@
 {
-  "title": "Act IV · Scene II. Hall In Capulet’S House",
+  "title": "Act IV · Scene II. Hall In Capulet’s House",
   "format": "play",
   "paragraphs": [
     {
@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "So many guests invite as here are writ.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Invite all the guests whose names are written here."
     },
     {
       "id": "p3",
@@ -21,31 +22,37 @@
     {
       "id": "p4",
       "text": "Sirrah, go hire me twenty cunning cooks.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Capulet",
+      "modern": "You, go and hire me twenty skilled cooks."
     },
     {
       "id": "p5",
       "text": "You shall have none ill, sir; for I’ll try if they can lick their\nfingers.",
       "speaker": "Second Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You won’t get any bad ones, sir, because I’ll test whether they can lick their fingers."
     },
     {
       "id": "p6",
       "text": "How canst thou try them so?",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How will that test them?"
     },
     {
       "id": "p7",
       "text": "Marry, sir, ’tis an ill cook that cannot lick his own fingers;\ntherefore he that cannot lick his fingers goes not with me.",
       "speaker": "Second Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, sir, it’s a bad cook who won’t lick his own fingers. So anyone who won’t lick his fingers doesn’t come with me."
     },
     {
       "id": "p8",
       "text": "Go, begone.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go on, off you go."
     },
     {
       "id": "p9",
@@ -55,19 +62,23 @@
     {
       "id": "p10",
       "text": "We shall be much unfurnish’d for this time.\nWhat, is my daughter gone to Friar Lawrence?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Capulet",
+      "modern": "We’ll be very badly prepared this time. What, has my daughter gone to Friar Lawrence?"
     },
     {
       "id": "p11",
       "text": "Ay, forsooth.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, she really has."
     },
     {
       "id": "p12",
       "text": "Well, he may chance to do some good on her.\nA peevish self-will’d harlotry it is.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, perhaps he’ll do her some good. She’s a bad-tempered, stubborn girl."
     },
     {
       "id": "p13",
@@ -78,55 +89,64 @@
       "id": "p14",
       "text": "See where she comes from shrift with merry look.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look, here she comes from confession, and she looks happy."
     },
     {
       "id": "p15",
       "text": "How now, my headstrong. Where have you been gadding?",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well now, my stubborn girl, where have you been wandering?"
     },
     {
       "id": "p16",
       "text": "Where I have learnt me to repent the sin\nOf disobedient opposition\nTo you and your behests; and am enjoin’d\nBy holy Lawrence to fall prostrate here,\nTo beg your pardon. Pardon, I beseech you.\nHenceforward I am ever rul’d by you.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Somewhere I’ve learned to be sorry for the sin of disobeying you and your orders. Holy Friar Lawrence told me to fall on my knees here and beg you to forgive me. Forgive me, please! From now on I’ll always do as you say."
     },
     {
       "id": "p17",
       "text": "Send for the County, go tell him of this.\nI’ll have this knot knit up tomorrow morning.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Send for the Count. Go and tell him about this. I’ll have this knot tied tomorrow morning."
     },
     {
       "id": "p18",
       "text": "I met the youthful lord at Lawrence’ cell,\nAnd gave him what becomed love I might,\nNot stepping o’er the bounds of modesty.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I met the young lord at Friar Lawrence’s room, and showed him as much love as was proper, without being too bold."
     },
     {
       "id": "p19",
       "text": "Why, I am glad on’t. This is well. Stand up.\nThis is as’t should be. Let me see the County.\nAy, marry. Go, I say, and fetch him hither.\nNow afore God, this reverend holy Friar,\nAll our whole city is much bound to him.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, I’m glad to hear it. This is good. Stand up. This is how it should be. Let me see the Count. Yes, go, I say, and bring him here. Now, before God, our whole city owes a lot to this holy friar!"
     },
     {
       "id": "p20",
       "text": "Nurse, will you go with me into my closet,\nTo help me sort such needful ornaments\nAs you think fit to furnish me tomorrow?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Nurse, will you come with me to my room, to help me choose the jewels and clothes you think I should wear tomorrow?"
     },
     {
       "id": "p21",
       "text": "No, not till Thursday. There is time enough.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, not until Thursday. There’s plenty of time."
     },
     {
       "id": "p22",
       "text": "Go, Nurse, go with her. We’ll to church tomorrow.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go, Nurse, go with her. We’ll go to church tomorrow."
     },
     {
       "id": "p23",
@@ -137,18 +157,62 @@
       "id": "p24",
       "text": "We shall be short in our provision,\n’Tis now near night.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We won’t have enough food ready. It’s almost night now."
     },
     {
       "id": "p25",
       "text": "Tush, I will stir about,\nAnd all things shall be well, I warrant thee, wife.\nGo thou to Juliet, help to deck up her.\nI’ll not to bed tonight, let me alone.\nI’ll play the housewife for this once.—What, ho!—\nThey are all forth: well, I will walk myself\nTo County Paris, to prepare him up\nAgainst tomorrow. My heart is wondrous light\nSince this same wayward girl is so reclaim’d.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Nonsense, I’ll get busy, and everything will be fine, I promise you, wife. Go to Juliet and help her dress up. I won’t go to bed tonight. Leave me to it. I’ll be the housewife for once.—Hey there!—They’re all out. Well, I’ll walk to Count Paris myself, to get him ready for tomorrow. My heart is wonderfully light, now that this difficult girl has come to her senses."
     },
     {
       "id": "p26",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Capulet is busy planning the wedding when Juliet comes home and pretends to be sorry. She begs his forgiveness and says that she will obey him. He is so delighted that he moves the wedding forward a day, to the next morning, Wednesday. This leaves less time for the friar’s plan, but Juliet cannot say so. Capulet stays up all night to get everything ready.",
+  "characters": [
+    {
+      "name": "Capulet",
+      "note": "Juliet’s father, excited about the wedding."
+    },
+    {
+      "name": "Juliet",
+      "note": "Back from her visit to Friar Lawrence."
+    },
+    {
+      "name": "Lady Capulet",
+      "note": "Juliet’s mother, worried that there isn’t enough time."
+    },
+    {
+      "name": "The Nurse",
+      "note": "Helping with the preparations."
+    }
+  ],
+  "glossary": {
+    "writ": "written.",
+    "sirrah": "a way of speaking to a servant.",
+    "cunning": "here, skilful.",
+    "forsooth": "truly.",
+    "peevish": "bad-tempered.",
+    "harlotry": "here, a silly, badly behaved girl.",
+    "shrift": "confession.",
+    "gadding": "wandering about for fun.",
+    "repent": "be sorry for.",
+    "behests": "orders.",
+    "enjoin’d": "ordered.",
+    "prostrate": "lying face down.",
+    "beseech": "beg.",
+    "reverend": "deserving respect, used of priests.",
+    "closet": "here, a private room.",
+    "ornaments": "decorations, such as jewels.",
+    "provision": "here, supplies of food.",
+    "deck": "decorate, dress up.",
+    "wayward": "difficult to control.",
+    "reclaim’d": "here, brought back to good behaviour."
+  },
+  "difficulty": "hard"
 }

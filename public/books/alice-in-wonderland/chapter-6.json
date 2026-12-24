@@ -3,327 +3,476 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "Pig and Pepper"
+      "text": "Pig and Pepper",
+      "modern": "Pig and Pepper"
     },
     {
       "id": "p2",
-      "text": "For a minute or two she stood looking at the house, and wondering what to do next, when suddenly a footman in livery came running out of the wood—(she considered him to be a footman because he was in livery: otherwise, judging by his face only, she would have called him a fish)—and rapped loudly at the door with his knuckles. It was opened by another footman in livery, with a round face, and large eyes like a frog; and both footmen, Alice noticed, had powdered hair that curled all over their heads. She felt very curious to know what it was all about, and crept a little way out of the wood to listen."
+      "text": "For a minute or two she stood looking at the house, and wondering what to do next, when suddenly a footman in livery came running out of the wood—(she considered him to be a footman because he was in livery: otherwise, judging by his face only, she would have called him a fish)—and rapped loudly at the door with his knuckles. It was opened by another footman in livery, with a round face, and large eyes like a frog; and both footmen, Alice noticed, had powdered hair that curled all over their heads. She felt very curious to know what it was all about, and crept a little way out of the wood to listen.",
+      "modern": "For a minute or two she stood looking at the house and wondering what to do next, when suddenly a footman in uniform came running out of the wood (she thought that he was a footman because he was in uniform; otherwise, judging only by his face, she would have called him a fish) and knocked loudly at the door with his knuckles. It was opened by another footman in uniform, with a round face and large eyes like a frog. Both footmen, Alice noticed, had white powdered hair that curled all over their heads. She felt very curious to know what it was all about, and crept a little way out of the wood to listen."
     },
     {
       "id": "p3",
-      "text": "The Fish-Footman began by producing from under his arm a great letter, nearly as large as himself, and this he handed over to the other, saying, in a solemn tone, “For the Duchess. An invitation from the Queen to play croquet.” The Frog-Footman repeated, in the same solemn tone, only changing the order of the words a little, “From the Queen. An invitation for the Duchess to play croquet.”"
+      "text": "The Fish-Footman began by producing from under his arm a great letter, nearly as large as himself, and this he handed over to the other, saying, in a solemn tone, “For the Duchess. An invitation from the Queen to play croquet.” The Frog-Footman repeated, in the same solemn tone, only changing the order of the words a little, “From the Queen. An invitation for the Duchess to play croquet.”",
+      "modern": "The Fish-Footman began by taking from under his arm a great letter, nearly as large as himself, and he handed this over to the other, saying in a solemn voice, “For the Duchess. An invitation from the Queen to play croquet.” The Frog-Footman repeated, in the same solemn voice, only changing the order of the words a little, “From the Queen. An invitation for the Duchess to play croquet.”"
     },
     {
       "id": "p4",
-      "text": "Then they both bowed low, and their curls got entangled together."
+      "text": "Then they both bowed low, and their curls got entangled together.",
+      "modern": "Then they both bowed low, and their curls got caught together."
     },
     {
       "id": "p5",
-      "text": "Alice laughed so much at this, that she had to run back into the wood for fear of their hearing her; and when she next peeped out the Fish-Footman was gone, and the other was sitting on the ground near the door, staring stupidly up into the sky."
+      "text": "Alice laughed so much at this, that she had to run back into the wood for fear of their hearing her; and when she next peeped out the Fish-Footman was gone, and the other was sitting on the ground near the door, staring stupidly up into the sky.",
+      "modern": "Alice laughed so much at this that she had to run back into the wood, because she was afraid that they would hear her. When she next looked out, the Fish-Footman was gone, and the other was sitting on the ground near the door, staring stupidly up into the sky."
     },
     {
       "id": "p6",
-      "text": "Alice went timidly up to the door, and knocked."
+      "text": "Alice went timidly up to the door, and knocked.",
+      "modern": "Alice went shyly up to the door and knocked."
     },
     {
       "id": "p7",
-      "text": "“There’s no sort of use in knocking,” said the Footman, “and that for two reasons. First, because I’m on the same side of the door as you are; secondly, because they’re making such a noise inside, no one could possibly hear you.” And certainly there was a most extraordinary noise going on within—a constant howling and sneezing, and every now and then a great crash, as if a dish or kettle had been broken to pieces."
+      "text": "“There’s no sort of use in knocking,” said the Footman, “and that for two reasons. First, because I’m on the same side of the door as you are; secondly, because they’re making such a noise inside, no one could possibly hear you.” And certainly there was a most extraordinary noise going on within—a constant howling and sneezing, and every now and then a great crash, as if a dish or kettle had been broken to pieces.",
+      "modern": "“There’s no use at all in knocking,” said the Footman, “and that’s for two reasons. First, because I’m on the same side of the door as you are. Secondly, because they’re making so much noise inside that no one could possibly hear you.” And there certainly was a most extraordinary noise going on inside: a constant howling and sneezing, and every now and then a great crash, as if a dish or a kettle had been broken to pieces."
     },
     {
       "id": "p8",
-      "text": "“Please, then,” said Alice, “how am I to get in?”"
+      "text": "“Please, then,” said Alice, “how am I to get in?”",
+      "modern": "“Please, then,” said Alice, “how am I to get in?”"
     },
     {
       "id": "p9",
-      "text": "“There might be some sense in your knocking,” the Footman went on without attending to her, “if we had the door between us. For instance, if you were inside, you might knock, and I could let you out, you know.” He was looking up into the sky all the time he was speaking, and this Alice thought decidedly uncivil. “But perhaps he can’t help it,” she said to herself; “his eyes are so very nearly at the top of his head. But at any rate he might answer questions.—How am I to get in?” she repeated, aloud."
+      "text": "“There might be some sense in your knocking,” the Footman went on without attending to her, “if we had the door between us. For instance, if you were inside, you might knock, and I could let you out, you know.” He was looking up into the sky all the time he was speaking, and this Alice thought decidedly uncivil. “But perhaps he can’t help it,” she said to herself; “his eyes are so very nearly at the top of his head. But at any rate he might answer questions.—How am I to get in?” she repeated, aloud.",
+      "modern": "“There might be some sense in your knocking,” the Footman went on, without listening to her, “if we had the door between us. For example, if you were inside, you might knock, and I could let you out, you know.” He was looking up into the sky all the time he was speaking, and Alice thought that this was certainly rude. “But perhaps he can’t help it,” she said to herself. “His eyes are so very near the top of his head. But anyway, he might answer questions. How am I to get in?” she repeated aloud."
     },
     {
       "id": "p10",
-      "text": "“I shall sit here,” the Footman remarked, “till tomorrow—”"
+      "text": "“I shall sit here,” the Footman remarked, “till tomorrow—”",
+      "modern": "“I’ll sit here,” the Footman remarked, “until tomorrow—”"
     },
     {
       "id": "p11",
-      "text": "At this moment the door of the house opened, and a large plate came skimming out, straight at the Footman’s head: it just grazed his nose, and broke to pieces against one of the trees behind him."
+      "text": "At this moment the door of the house opened, and a large plate came skimming out, straight at the Footman’s head: it just grazed his nose, and broke to pieces against one of the trees behind him.",
+      "modern": "At this moment the door of the house opened, and a large plate came flying out, straight at the Footman’s head. It just touched his nose, and broke to pieces against one of the trees behind him."
     },
     {
       "id": "p12",
-      "text": "“—or next day, maybe,” the Footman continued in the same tone, exactly as if nothing had happened."
+      "text": "“—or next day, maybe,” the Footman continued in the same tone, exactly as if nothing had happened.",
+      "modern": "“—or the next day, maybe,” the Footman went on in the same voice, exactly as if nothing had happened."
     },
     {
       "id": "p13",
-      "text": "“How am I to get in?” asked Alice again, in a louder tone."
+      "text": "“How am I to get in?” asked Alice again, in a louder tone.",
+      "modern": "“How am I to get in?” asked Alice again, more loudly."
     },
     {
       "id": "p14",
-      "text": "“Are you to get in at all?” said the Footman. “That’s the first question, you know.”"
+      "text": "“Are you to get in at all?” said the Footman. “That’s the first question, you know.”",
+      "modern": "“Are you to get in at all?” said the Footman. “That’s the first question, you know.”"
     },
     {
       "id": "p15",
-      "text": "It was, no doubt: only Alice did not like to be told so. “It’s really dreadful,” she muttered to herself, “the way all the creatures argue. It’s enough to drive one crazy!”"
+      "text": "It was, no doubt: only Alice did not like to be told so. “It’s really dreadful,” she muttered to herself, “the way all the creatures argue. It’s enough to drive one crazy!”",
+      "modern": "It certainly was, only Alice did not like to be told so. “It’s really terrible,” she said quietly to herself, “the way all these creatures argue. It’s enough to make you go crazy!”"
     },
     {
       "id": "p16",
-      "text": "The Footman seemed to think this a good opportunity for repeating his remark, with variations. “I shall sit here,” he said, “on and off, for days and days.”"
+      "text": "The Footman seemed to think this a good opportunity for repeating his remark, with variations. “I shall sit here,” he said, “on and off, for days and days.”",
+      "modern": "The Footman seemed to think that this was a good chance to repeat his remark, with some changes. “I’ll sit here,” he said, “on and off, for days and days.”"
     },
     {
       "id": "p17",
-      "text": "“But what am I to do?” said Alice."
+      "text": "“But what am I to do?” said Alice.",
+      "modern": "“But what am I to do?” said Alice."
     },
     {
       "id": "p18",
-      "text": "“Anything you like,” said the Footman, and began whistling."
+      "text": "“Anything you like,” said the Footman, and began whistling.",
+      "modern": "“Anything you like,” said the Footman, and began whistling."
     },
     {
       "id": "p19",
-      "text": "“Oh, there’s no use in talking to him,” said Alice desperately: “he’s perfectly idiotic!” And she opened the door and went in."
+      "text": "“Oh, there’s no use in talking to him,” said Alice desperately: “he’s perfectly idiotic!” And she opened the door and went in.",
+      "modern": "“Oh, there’s no use in talking to him,” said Alice in despair. “He’s a perfect idiot!” And she opened the door and went in."
     },
     {
       "id": "p20",
-      "text": "The door led right into a large kitchen, which was full of smoke from one end to the other: the Duchess was sitting on a three-legged stool in the middle, nursing a baby; the cook was leaning over the fire, stirring a large cauldron which seemed to be full of soup."
+      "text": "The door led right into a large kitchen, which was full of smoke from one end to the other: the Duchess was sitting on a three-legged stool in the middle, nursing a baby; the cook was leaning over the fire, stirring a large cauldron which seemed to be full of soup.",
+      "modern": "The door led straight into a large kitchen, which was full of smoke from one end to the other. The Duchess was sitting on a three-legged stool in the middle, holding a baby. The cook was leaning over the fire, stirring a large pot which seemed to be full of soup."
     },
     {
       "id": "p21",
-      "text": "“There’s certainly too much pepper in that soup!” Alice said to herself, as well as she could for sneezing."
+      "text": "“There’s certainly too much pepper in that soup!” Alice said to herself, as well as she could for sneezing.",
+      "modern": "“There’s certainly too much pepper in that soup!” Alice said to herself, as well as she could while she was sneezing."
     },
     {
       "id": "p22",
-      "text": "There was certainly too much of it in the air. Even the Duchess sneezed occasionally; and as for the baby, it was sneezing and howling alternately without a moment’s pause. The only things in the kitchen that did not sneeze, were the cook, and a large cat which was sitting on the hearth and grinning from ear to ear."
+      "text": "There was certainly too much of it in the air. Even the Duchess sneezed occasionally; and as for the baby, it was sneezing and howling alternately without a moment’s pause. The only things in the kitchen that did not sneeze, were the cook, and a large cat which was sitting on the hearth and grinning from ear to ear.",
+      "modern": "There was certainly too much of it in the air. Even the Duchess sneezed now and then. And as for the baby, it was sneezing and howling in turn, without a moment’s rest. The only things in the kitchen that did not sneeze were the cook, and a large cat which was sitting by the fire and grinning from ear to ear."
     },
     {
       "id": "p23",
-      "text": "“Please would you tell me,” said Alice, a little timidly, for she was not quite sure whether it was good manners for her to speak first, “why your cat grins like that?”"
+      "text": "“Please would you tell me,” said Alice, a little timidly, for she was not quite sure whether it was good manners for her to speak first, “why your cat grins like that?”",
+      "modern": "“Please, would you tell me,” said Alice, a little shyly, because she was not quite sure whether it was good manners for her to speak first, “why your cat grins like that?”"
     },
     {
       "id": "p24",
-      "text": "“It’s a Cheshire cat,” said the Duchess, “and that’s why. Pig!”"
+      "text": "“It’s a Cheshire cat,” said the Duchess, “and that’s why. Pig!”",
+      "modern": "“It’s a Cheshire cat,” said the Duchess, “and that’s why. Pig!”"
     },
     {
       "id": "p25",
-      "text": "She said the last word with such sudden violence that Alice quite jumped; but she saw in another moment that it was addressed to the baby, and not to her, so she took courage, and went on again:—"
+      "text": "She said the last word with such sudden violence that Alice quite jumped; but she saw in another moment that it was addressed to the baby, and not to her, so she took courage, and went on again:—",
+      "modern": "She said the last word so suddenly and violently that Alice quite jumped. But she saw in another moment that it was meant for the baby, and not for her, so she found her courage and went on again:"
     },
     {
       "id": "p26",
-      "text": "“I didn’t know that Cheshire cats always grinned; in fact, I didn’t know that cats could grin.”"
+      "text": "“I didn’t know that Cheshire cats always grinned; in fact, I didn’t know that cats could grin.”",
+      "modern": "“I didn’t know that Cheshire cats always grinned. In fact, I didn’t know that cats could grin.”"
     },
     {
       "id": "p27",
-      "text": "“They all can,” said the Duchess; “and most of ’em do.”"
+      "text": "“They all can,” said the Duchess; “and most of ’em do.”",
+      "modern": "“They all can,” said the Duchess, “and most of them do.”"
     },
     {
       "id": "p28",
-      "text": "“I don’t know of any that do,” Alice said very politely, feeling quite pleased to have got into a conversation."
+      "text": "“I don’t know of any that do,” Alice said very politely, feeling quite pleased to have got into a conversation.",
+      "modern": "“I don’t know of any that do,” Alice said very politely, feeling quite pleased to have started a conversation."
     },
     {
       "id": "p29",
-      "text": "“You don’t know much,” said the Duchess; “and that’s a fact.”"
+      "text": "“You don’t know much,” said the Duchess; “and that’s a fact.”",
+      "modern": "“You don’t know much,” said the Duchess, “and that’s a fact.”"
     },
     {
       "id": "p30",
-      "text": "Alice did not at all like the tone of this remark, and thought it would be as well to introduce some other subject of conversation. While she was trying to fix on one, the cook took the cauldron of soup off the fire, and at once set to work throwing everything within her reach at the Duchess and the baby—the fire-irons came first; then followed a shower of saucepans, plates, and dishes. The Duchess took no notice of them even when they hit her; and the baby was howling so much already, that it was quite impossible to say whether the blows hurt it or not."
+      "text": "Alice did not at all like the tone of this remark, and thought it would be as well to introduce some other subject of conversation. While she was trying to fix on one, the cook took the cauldron of soup off the fire, and at once set to work throwing everything within her reach at the Duchess and the baby—the fire-irons came first; then followed a shower of saucepans, plates, and dishes. The Duchess took no notice of them even when they hit her; and the baby was howling so much already, that it was quite impossible to say whether the blows hurt it or not.",
+      "modern": "Alice did not like the sound of this remark at all, and thought that it would be a good idea to talk about something else. While she was trying to choose a subject, the cook took the pot of soup off the fire, and at once began throwing everything she could reach at the Duchess and the baby. The tools for the fire came first, and then a shower of saucepans, plates and dishes. The Duchess took no notice of them even when they hit her, and the baby was howling so much already that it was quite impossible to say whether they hurt it or not."
     },
     {
       "id": "p31",
-      "text": "“Oh, please mind what you’re doing!” cried Alice, jumping up and down in an agony of terror. “Oh, there goes his precious nose!” as an unusually large saucepan flew close by it, and very nearly carried it off."
+      "text": "“Oh, please mind what you’re doing!” cried Alice, jumping up and down in an agony of terror. “Oh, there goes his precious nose!” as an unusually large saucepan flew close by it, and very nearly carried it off.",
+      "modern": "“Oh, please be careful what you’re doing!” cried Alice, jumping up and down in terror. “Oh, there goes his precious nose!” she added, as an unusually large saucepan flew close by it, and very nearly carried it off."
     },
     {
       "id": "p32",
-      "text": "“If everybody minded their own business,” the Duchess said in a hoarse growl, “the world would go round a deal faster than it does.”"
+      "text": "“If everybody minded their own business,” the Duchess said in a hoarse growl, “the world would go round a deal faster than it does.”",
+      "modern": "“If everybody minded their own business,” the Duchess said in a rough growl, “the world would go around a lot faster than it does.”"
     },
     {
       "id": "p33",
-      "text": "“Which would not be an advantage,” said Alice, who felt very glad to get an opportunity of showing off a little of her knowledge. “Just think of what work it would make with the day and night! You see the earth takes twenty-four hours to turn round on its axis—”"
+      "text": "“Which would not be an advantage,” said Alice, who felt very glad to get an opportunity of showing off a little of her knowledge. “Just think of what work it would make with the day and night! You see the earth takes twenty-four hours to turn round on its axis—”",
+      "modern": "“And that wouldn’t be a good thing,” said Alice, who felt very glad to get a chance to show off a little of her knowledge. “Just think what it would do to the day and night! You see, the earth takes twenty-four hours to turn around on its axis—”"
     },
     {
       "id": "p34",
-      "text": "“Talking of axes,” said the Duchess, “chop off her head!”"
+      "text": "“Talking of axes,” said the Duchess, “chop off her head!”",
+      "modern": "“Talking of axes,” said the Duchess, “chop off her head!”"
     },
     {
       "id": "p35",
-      "text": "Alice glanced rather anxiously at the cook, to see if she meant to take the hint; but the cook was busily stirring the soup, and seemed not to be listening, so she went on again: “Twenty-four hours, I think; or is it twelve? I—”"
+      "text": "Alice glanced rather anxiously at the cook, to see if she meant to take the hint; but the cook was busily stirring the soup, and seemed not to be listening, so she went on again: “Twenty-four hours, I think; or is it twelve? I—”",
+      "modern": "Alice looked rather anxiously at the cook, to see if she meant to obey. But the cook was busily stirring the soup, and did not seem to be listening, so she went on again, “Twenty-four hours, I think. Or is it twelve? I—”"
     },
     {
       "id": "p36",
-      "text": "“Oh, don’t bother me,” said the Duchess; “I never could abide figures!” And with that she began nursing her child again, singing a sort of lullaby to it as she did so, and giving it a violent shake at the end of every line:"
+      "text": "“Oh, don’t bother me,” said the Duchess; “I never could abide figures!” And with that she began nursing her child again, singing a sort of lullaby to it as she did so, and giving it a violent shake at the end of every line:",
+      "modern": "“Oh, don’t bother me,” said the Duchess. “I never could stand numbers!” And with that she began rocking her child again, singing a sort of lullaby to it as she did so, and giving it a violent shake at the end of every line:"
     },
     {
       "id": "p37",
-      "text": "“Speak roughly to your little boy, And beat him when he sneezes: He only does it to annoy, Because he knows it teases.”"
+      "text": "“Speak roughly to your little boy, And beat him when he sneezes: He only does it to annoy, Because he knows it teases.”",
+      "modern": "“Speak roughly to your little boy, and beat him when he sneezes. He only does it to annoy you, because he knows it teases.”"
     },
     {
       "id": "p38",
-      "text": "CHORUS. (In which the cook and the baby joined):"
+      "text": "CHORUS. (In which the cook and the baby joined):",
+      "modern": "CHORUS. (Here the cook and the baby joined in):"
     },
     {
       "id": "p39",
-      "text": "“Wow! wow! wow!”"
+      "text": "“Wow! wow! wow!”",
+      "modern": "“Wow! Wow! Wow!”"
     },
     {
       "id": "p40",
-      "text": "While the Duchess sang the second verse of the song, she kept tossing the baby violently up and down, and the poor little thing howled so, that Alice could hardly hear the words:—"
+      "text": "While the Duchess sang the second verse of the song, she kept tossing the baby violently up and down, and the poor little thing howled so, that Alice could hardly hear the words:—",
+      "modern": "While the Duchess sang the second verse of the song, she kept throwing the baby violently up and down, and the poor little thing howled so much that Alice could hardly hear the words:"
     },
     {
       "id": "p41",
-      "text": "“I speak severely to my boy, I beat him when he sneezes; For he can thoroughly enjoy The pepper when he pleases!”"
+      "text": "“I speak severely to my boy, I beat him when he sneezes; For he can thoroughly enjoy The pepper when he pleases!”",
+      "modern": "“I speak severely to my boy, I beat him when he sneezes, because he can really enjoy the pepper when he pleases!”"
     },
     {
       "id": "p42",
-      "text": "CHORUS."
+      "text": "CHORUS.",
+      "modern": "CHORUS."
     },
     {
       "id": "p43",
-      "text": "“Wow! wow! wow!”"
+      "text": "“Wow! wow! wow!”",
+      "modern": "“Wow! Wow! Wow!”"
     },
     {
       "id": "p44",
-      "text": "“Here! you may nurse it a bit, if you like!” the Duchess said to Alice, flinging the baby at her as she spoke. “I must go and get ready to play croquet with the Queen,” and she hurried out of the room. The cook threw a frying-pan after her as she went out, but it just missed her."
+      "text": "“Here! you may nurse it a bit, if you like!” the Duchess said to Alice, flinging the baby at her as she spoke. “I must go and get ready to play croquet with the Queen,” and she hurried out of the room. The cook threw a frying-pan after her as she went out, but it just missed her.",
+      "modern": "“Here! You can hold it for a bit, if you like!” the Duchess said to Alice, throwing the baby at her as she spoke. “I must go and get ready to play croquet with the Queen.” And she hurried out of the room. The cook threw a frying pan after her as she went out, but it just missed her."
     },
     {
       "id": "p45",
-      "text": "Alice caught the baby with some difficulty, as it was a queer-shaped little creature, and held out its arms and legs in all directions, “just like a star-fish,” thought Alice. The poor little thing was snorting like a steam-engine when she caught it, and kept doubling itself up and straightening itself out again, so that altogether, for the first minute or two, it was as much as she could do to hold it."
+      "text": "Alice caught the baby with some difficulty, as it was a queer-shaped little creature, and held out its arms and legs in all directions, “just like a star-fish,” thought Alice. The poor little thing was snorting like a steam-engine when she caught it, and kept doubling itself up and straightening itself out again, so that altogether, for the first minute or two, it was as much as she could do to hold it.",
+      "modern": "Alice caught the baby with some difficulty, because it was a strangely shaped little creature, and held out its arms and legs in all directions, “just like a starfish,” thought Alice. The poor little thing was snorting like a steam engine when she caught it, and kept folding itself up and straightening itself out again, so that altogether, for the first minute or two, it was all she could do to hold it."
     },
     {
       "id": "p46",
-      "text": "As soon as she had made out the proper way of nursing it, (which was to twist it up into a sort of knot, and then keep tight hold of its right ear and left foot, so as to prevent its undoing itself,) she carried it out into the open air. “If I don’t take this child away with me,” thought Alice, “they’re sure to kill it in a day or two: wouldn’t it be murder to leave it behind?” She said the last words out loud, and the little thing grunted in reply (it had left off sneezing by this time). “Don’t grunt,” said Alice; “that’s not at all a proper way of expressing yourself.”"
+      "text": "As soon as she had made out the proper way of nursing it, (which was to twist it up into a sort of knot, and then keep tight hold of its right ear and left foot, so as to prevent its undoing itself,) she carried it out into the open air. “If I don’t take this child away with me,” thought Alice, “they’re sure to kill it in a day or two: wouldn’t it be murder to leave it behind?” She said the last words out loud, and the little thing grunted in reply (it had left off sneezing by this time). “Don’t grunt,” said Alice; “that’s not at all a proper way of expressing yourself.”",
+      "modern": "As soon as she had found the right way to hold it (which was to twist it up into a sort of knot, and then keep tight hold of its right ear and left foot, to stop it from undoing itself), she carried it out into the open air. “If I don’t take this child away with me,” thought Alice, “they’re sure to kill it in a day or two. Wouldn’t it be murder to leave it behind?” She said the last words out loud, and the little thing grunted in reply (it had stopped sneezing by this time). “Don’t grunt,” said Alice. “That’s not at all a proper way to express yourself.”"
     },
     {
       "id": "p47",
-      "text": "The baby grunted again, and Alice looked very anxiously into its face to see what was the matter with it. There could be no doubt that it had a very turn-up nose, much more like a snout than a real nose; also its eyes were getting extremely small for a baby: altogether Alice did not like the look of the thing at all. “But perhaps it was only sobbing,” she thought, and looked into its eyes again, to see if there were any tears."
+      "text": "The baby grunted again, and Alice looked very anxiously into its face to see what was the matter with it. There could be no doubt that it had a very turn-up nose, much more like a snout than a real nose; also its eyes were getting extremely small for a baby: altogether Alice did not like the look of the thing at all. “But perhaps it was only sobbing,” she thought, and looked into its eyes again, to see if there were any tears.",
+      "modern": "The baby grunted again, and Alice looked very anxiously into its face to see what was the matter with it. There was no doubt that it had a very turned-up nose, much more like a pig’s nose than a real one. Also, its eyes were getting extremely small for a baby. Altogether, Alice did not like the look of the thing at all. “But perhaps it was only sobbing,” she thought, and she looked into its eyes again, to see if there were any tears."
     },
     {
       "id": "p48",
-      "text": "No, there were no tears. “If you’re going to turn into a pig, my dear,” said Alice, seriously, “I’ll have nothing more to do with you. Mind now!” The poor little thing sobbed again (or grunted, it was impossible to say which), and they went on for some while in silence."
+      "text": "No, there were no tears. “If you’re going to turn into a pig, my dear,” said Alice, seriously, “I’ll have nothing more to do with you. Mind now!” The poor little thing sobbed again (or grunted, it was impossible to say which), and they went on for some while in silence.",
+      "modern": "No, there were no tears. “If you’re going to turn into a pig, my dear,” said Alice seriously, “I’ll have nothing more to do with you. Remember that!” The poor little thing sobbed again (or grunted, it was impossible to say which), and they went on for some time in silence."
     },
     {
       "id": "p49",
-      "text": "Alice was just beginning to think to herself, “Now, what am I to do with this creature when I get it home?” when it grunted again, so violently, that she looked down into its face in some alarm. This time there could be no mistake about it: it was neither more nor less than a pig, and she felt that it would be quite absurd for her to carry it further."
+      "text": "Alice was just beginning to think to herself, “Now, what am I to do with this creature when I get it home?” when it grunted again, so violently, that she looked down into its face in some alarm. This time there could be no mistake about it: it was neither more nor less than a pig, and she felt that it would be quite absurd for her to carry it further.",
+      "modern": "Alice was just beginning to think to herself, “Now, what am I to do with this creature when I get it home?” when it grunted again, so violently that she looked down into its face in some alarm. This time there could be no mistake about it. It was a pig, no more and no less, and she felt that it would be quite ridiculous to carry it any further."
     },
     {
       "id": "p50",
-      "text": "So she set the little creature down, and felt quite relieved to see it trot away quietly into the wood. “If it had grown up,” she said to herself, “it would have made a dreadfully ugly child: but it makes rather a handsome pig, I think.” And she began thinking over other children she knew, who might do very well as pigs, and was just saying to herself, “if one only knew the right way to change them—” when she was a little startled by seeing the Cheshire Cat sitting on a bough of a tree a few yards off."
+      "text": "So she set the little creature down, and felt quite relieved to see it trot away quietly into the wood. “If it had grown up,” she said to herself, “it would have made a dreadfully ugly child: but it makes rather a handsome pig, I think.” And she began thinking over other children she knew, who might do very well as pigs, and was just saying to herself, “if one only knew the right way to change them—” when she was a little startled by seeing the Cheshire Cat sitting on a bough of a tree a few yards off.",
+      "modern": "So she put the little creature down, and felt quite relieved to see it trot quietly away into the wood. “If it had grown up,” she said to herself, “it would have been a terribly ugly child. But it makes rather a handsome pig, I think.” And she began to think of other children she knew who might do very well as pigs, and was just saying to herself, “if I only knew the right way to change them—” when she was a little startled to see the Cheshire Cat sitting on the branch of a tree a few yards away."
     },
     {
       "id": "p51",
-      "text": "The Cat only grinned when it saw Alice. It looked good-natured, she thought: still it had very long claws and a great many teeth, so she felt that it ought to be treated with respect."
+      "text": "The Cat only grinned when it saw Alice. It looked good-natured, she thought: still it had very long claws and a great many teeth, so she felt that it ought to be treated with respect.",
+      "modern": "The Cat only grinned when it saw Alice. It looked friendly, she thought. Still, it had very long claws and a great many teeth, so she felt that she should treat it with respect."
     },
     {
       "id": "p52",
-      "text": "“Cheshire Puss,” she began, rather timidly, as she did not at all know whether it would like the name: however, it only grinned a little wider. “Come, it’s pleased so far,” thought Alice, and she went on. “Would you tell me, please, which way I ought to go from here?”"
+      "text": "“Cheshire Puss,” she began, rather timidly, as she did not at all know whether it would like the name: however, it only grinned a little wider. “Come, it’s pleased so far,” thought Alice, and she went on. “Would you tell me, please, which way I ought to go from here?”",
+      "modern": "“Cheshire Puss,” she began, rather shyly, because she did not know at all whether it would like the name. However, it only grinned a little wider. “Come, it’s pleased so far,” thought Alice, and she went on, “Would you tell me, please, which way I ought to go from here?”"
     },
     {
       "id": "p53",
-      "text": "“That depends a good deal on where you want to get to,” said the Cat."
+      "text": "“That depends a good deal on where you want to get to,” said the Cat.",
+      "modern": "“That depends a good deal on where you want to get to,” said the Cat."
     },
     {
       "id": "p54",
-      "text": "“I don’t much care where—” said Alice."
+      "text": "“I don’t much care where—” said Alice.",
+      "modern": "“I don’t much care where—” said Alice."
     },
     {
       "id": "p55",
-      "text": "“Then it doesn’t matter which way you go,” said the Cat."
+      "text": "“Then it doesn’t matter which way you go,” said the Cat.",
+      "modern": "“Then it doesn’t matter which way you go,” said the Cat."
     },
     {
       "id": "p56",
-      "text": "“—so long as I get somewhere,” Alice added as an explanation."
+      "text": "“—so long as I get somewhere,” Alice added as an explanation.",
+      "modern": "“—as long as I get somewhere,” Alice added as an explanation."
     },
     {
       "id": "p57",
-      "text": "“Oh, you’re sure to do that,” said the Cat, “if you only walk long enough.”"
+      "text": "“Oh, you’re sure to do that,” said the Cat, “if you only walk long enough.”",
+      "modern": "“Oh, you’re sure to do that,” said the Cat, “if you only walk long enough.”"
     },
     {
       "id": "p58",
-      "text": "Alice felt that this could not be denied, so she tried another question. “What sort of people live about here?”"
+      "text": "Alice felt that this could not be denied, so she tried another question. “What sort of people live about here?”",
+      "modern": "Alice felt that nobody could argue with this, so she tried another question. “What sort of people live around here?”"
     },
     {
       "id": "p59",
-      "text": "“In that direction,” the Cat said, waving its right paw round, “lives a Hatter: and in that direction,” waving the other paw, “lives a March Hare. Visit either you like: they’re both mad.”"
+      "text": "“In that direction,” the Cat said, waving its right paw round, “lives a Hatter: and in that direction,” waving the other paw, “lives a March Hare. Visit either you like: they’re both mad.”",
+      "modern": "“In that direction,” the Cat said, waving its right paw around, “lives a Hatter. And in that direction,” waving the other paw, “lives a March Hare. Visit whichever you like. They’re both mad.”"
     },
     {
       "id": "p60",
-      "text": "“But I don’t want to go among mad people,” Alice remarked."
+      "text": "“But I don’t want to go among mad people,” Alice remarked.",
+      "modern": "“But I don’t want to go among mad people,” Alice remarked."
     },
     {
       "id": "p61",
-      "text": "“Oh, you can’t help that,” said the Cat: “we’re all mad here. I’m mad. You’re mad.”"
+      "text": "“Oh, you can’t help that,” said the Cat: “we’re all mad here. I’m mad. You’re mad.”",
+      "modern": "“Oh, you can’t help that,” said the Cat. “We’re all mad here. I’m mad. You’re mad.”"
     },
     {
       "id": "p62",
-      "text": "“How do you know I’m mad?” said Alice."
+      "text": "“How do you know I’m mad?” said Alice.",
+      "modern": "“How do you know I’m mad?” said Alice."
     },
     {
       "id": "p63",
-      "text": "“You must be,” said the Cat, “or you wouldn’t have come here.”"
+      "text": "“You must be,” said the Cat, “or you wouldn’t have come here.”",
+      "modern": "“You must be,” said the Cat, “or you wouldn’t have come here.”"
     },
     {
       "id": "p64",
-      "text": "Alice didn’t think that proved it at all; however, she went on “And how do you know that you’re mad?”"
+      "text": "Alice didn’t think that proved it at all; however, she went on “And how do you know that you’re mad?”",
+      "modern": "Alice did not think that this proved it at all. However, she went on, “And how do you know that you’re mad?”"
     },
     {
       "id": "p65",
-      "text": "“To begin with,” said the Cat, “a dog’s not mad. You grant that?”"
+      "text": "“To begin with,” said the Cat, “a dog’s not mad. You grant that?”",
+      "modern": "“To begin with,” said the Cat, “a dog’s not mad. Do you agree?”"
     },
     {
       "id": "p66",
-      "text": "“I suppose so,” said Alice."
+      "text": "“I suppose so,” said Alice.",
+      "modern": "“I suppose so,” said Alice."
     },
     {
       "id": "p67",
-      "text": "“Well, then,” the Cat went on, “you see, a dog growls when it’s angry, and wags its tail when it’s pleased. Now I growl when I’m pleased, and wag my tail when I’m angry. Therefore I’m mad.”"
+      "text": "“Well, then,” the Cat went on, “you see, a dog growls when it’s angry, and wags its tail when it’s pleased. Now I growl when I’m pleased, and wag my tail when I’m angry. Therefore I’m mad.”",
+      "modern": "“Well, then,” the Cat went on, “you see, a dog growls when it’s angry, and wags its tail when it’s pleased. Now, I growl when I’m pleased, and wag my tail when I’m angry. Therefore I’m mad.”"
     },
     {
       "id": "p68",
-      "text": "“I call it purring, not growling,” said Alice."
+      "text": "“I call it purring, not growling,” said Alice.",
+      "modern": "“I call it purring, not growling,” said Alice."
     },
     {
       "id": "p69",
-      "text": "“Call it what you like,” said the Cat. “Do you play croquet with the Queen to-day?”"
+      "text": "“Call it what you like,” said the Cat. “Do you play croquet with the Queen to-day?”",
+      "modern": "“Call it what you like,” said the Cat. “Are you playing croquet with the Queen today?”"
     },
     {
       "id": "p70",
-      "text": "“I should like it very much,” said Alice, “but I haven’t been invited yet.”"
+      "text": "“I should like it very much,” said Alice, “but I haven’t been invited yet.”",
+      "modern": "“I’d like that very much,” said Alice, “but I haven’t been invited yet.”"
     },
     {
       "id": "p71",
-      "text": "“You’ll see me there,” said the Cat, and vanished."
+      "text": "“You’ll see me there,” said the Cat, and vanished.",
+      "modern": "“You’ll see me there,” said the Cat, and it vanished."
     },
     {
       "id": "p72",
-      "text": "Alice was not much surprised at this, she was getting so used to queer things happening. While she was looking at the place where it had been, it suddenly appeared again."
+      "text": "Alice was not much surprised at this, she was getting so used to queer things happening. While she was looking at the place where it had been, it suddenly appeared again.",
+      "modern": "Alice was not very surprised at this, as she was getting so used to strange things happening. While she was looking at the place where it had been, it suddenly appeared again."
     },
     {
       "id": "p73",
-      "text": "“By-the-bye, what became of the baby?” said the Cat. “I’d nearly forgotten to ask.”"
+      "text": "“By-the-bye, what became of the baby?” said the Cat. “I’d nearly forgotten to ask.”",
+      "modern": "“By the way, what became of the baby?” said the Cat. “I’d nearly forgotten to ask.”"
     },
     {
       "id": "p74",
-      "text": "“It turned into a pig,” Alice quietly said, just as if it had come back in a natural way."
+      "text": "“It turned into a pig,” Alice quietly said, just as if it had come back in a natural way.",
+      "modern": "“It turned into a pig,” Alice said quietly, just as if the Cat had come back in a natural way."
     },
     {
       "id": "p75",
-      "text": "“I thought it would,” said the Cat, and vanished again."
+      "text": "“I thought it would,” said the Cat, and vanished again.",
+      "modern": "“I thought it would,” said the Cat, and it vanished again."
     },
     {
       "id": "p76",
-      "text": "Alice waited a little, half expecting to see it again, but it did not appear, and after a minute or two she walked on in the direction in which the March Hare was said to live. “I’ve seen hatters before,” she said to herself; “the March Hare will be much the most interesting, and perhaps as this is May it won’t be raving mad—at least not so mad as it was in March.” As she said this, she looked up, and there was the Cat again, sitting on a branch of a tree."
+      "text": "Alice waited a little, half expecting to see it again, but it did not appear, and after a minute or two she walked on in the direction in which the March Hare was said to live. “I’ve seen hatters before,” she said to herself; “the March Hare will be much the most interesting, and perhaps as this is May it won’t be raving mad—at least not so mad as it was in March.” As she said this, she looked up, and there was the Cat again, sitting on a branch of a tree.",
+      "modern": "Alice waited a little, half expecting to see it again, but it did not appear, and after a minute or two she walked on in the direction in which the March Hare was said to live. “I’ve seen hatters before,” she said to herself. “The March Hare will be much more interesting, and perhaps, as this is May, it won’t be raving mad, at least not as mad as it was in March.” As she said this, she looked up, and there was the Cat again, sitting on the branch of a tree."
     },
     {
       "id": "p77",
-      "text": "“Did you say pig, or fig?” said the Cat."
+      "text": "“Did you say pig, or fig?” said the Cat.",
+      "modern": "“Did you say pig, or fig?” said the Cat."
     },
     {
       "id": "p78",
-      "text": "“I said pig,” replied Alice; “and I wish you wouldn’t keep appearing and vanishing so suddenly: you make one quite giddy.”"
+      "text": "“I said pig,” replied Alice; “and I wish you wouldn’t keep appearing and vanishing so suddenly: you make one quite giddy.”",
+      "modern": "“I said pig,” answered Alice, “and I wish you wouldn’t keep appearing and vanishing so suddenly. You make me quite dizzy.”"
     },
     {
       "id": "p79",
-      "text": "“All right,” said the Cat; and this time it vanished quite slowly, beginning with the end of the tail, and ending with the grin, which remained some time after the rest of it had gone."
+      "text": "“All right,” said the Cat; and this time it vanished quite slowly, beginning with the end of the tail, and ending with the grin, which remained some time after the rest of it had gone.",
+      "modern": "“All right,” said the Cat. And this time it vanished quite slowly, beginning with the end of the tail and ending with the grin, which stayed for some time after the rest of it had gone."
     },
     {
       "id": "p80",
-      "text": "“Well! I’ve often seen a cat without a grin,” thought Alice; “but a grin without a cat! It’s the most curious thing I ever saw in my life!”"
+      "text": "“Well! I’ve often seen a cat without a grin,” thought Alice; “but a grin without a cat! It’s the most curious thing I ever saw in my life!”",
+      "modern": "“Well! I’ve often seen a cat without a grin,” thought Alice, “but a grin without a cat! It’s the strangest thing I ever saw in my life!”"
     },
     {
       "id": "p81",
-      "text": "She had not gone much farther before she came in sight of the house of the March Hare: she thought it must be the right house, because the chimneys were shaped like ears and the roof was thatched with fur. It was so large a house, that she did not like to go nearer till she had nibbled some more of the lefthand bit of mushroom, and raised herself to about two feet high: even then she walked up towards it rather timidly, saying to herself “Suppose it should be raving mad after all! I almost wish I’d gone to see the Hatter instead!”"
+      "text": "She had not gone much farther before she came in sight of the house of the March Hare: she thought it must be the right house, because the chimneys were shaped like ears and the roof was thatched with fur. It was so large a house, that she did not like to go nearer till she had nibbled some more of the lefthand bit of mushroom, and raised herself to about two feet high: even then she walked up towards it rather timidly, saying to herself “Suppose it should be raving mad after all! I almost wish I’d gone to see the Hatter instead!”",
+      "modern": "She had not gone much further before she saw the house of the March Hare. She thought that it must be the right house, because the chimneys were shaped like ears, and the roof was covered with fur. It was such a large house that she did not like to go nearer until she had eaten a little more of the left-hand bit of mushroom, and made herself about two feet tall. Even then she walked up to it rather nervously, saying to herself, “What if it’s raving mad after all! I almost wish I’d gone to see the Hatter instead!”"
     }
-  ]
+  ],
+  "recap": "At the Duchess's house, the air is full of pepper and the cook throws plates. The Duchess gives Alice her baby to hold, but outside it turns into a pig and runs away. A grinning Cheshire Cat tells Alice that everyone in this place is mad, including her. It disappears slowly, until only its grin is left. Alice decides to visit the March Hare.",
+  "characters": [
+    {
+      "name": "Alice",
+      "note": "A curious little girl who is lost in a strange, magical world."
+    },
+    {
+      "name": "The Duchess",
+      "note": "A rude, bad-tempered lady who shouts at her baby."
+    },
+    {
+      "name": "The cook",
+      "note": "She puts too much pepper in the soup and throws things."
+    },
+    {
+      "name": "The Cheshire Cat",
+      "note": "A cat that is always grinning, and can appear and disappear."
+    },
+    {
+      "name": "The Footmen",
+      "note": "Two servants, one like a fish and one like a frog."
+    }
+  ],
+  "difficulty": "easy",
+  "glossary": {
+    "footman": "a man servant who opens doors and carries messages.",
+    "livery": "a servant's uniform.",
+    "rapped": "knocked.",
+    "knuckles": "the joints of the fingers.",
+    "solemn": "very serious.",
+    "croquet": "a game in which you hit balls through hoops.",
+    "entangled": "caught and twisted together.",
+    "timidly": "shyly.",
+    "howling": "crying loudly.",
+    "uncivil": "rude, not polite.",
+    "skimming": "flying fast and low.",
+    "grazed": "touched lightly in passing.",
+    "variations": "small changes.",
+    "cauldron": "a very large cooking pot.",
+    "occasionally": "sometimes.",
+    "alternately": "first one, then the other.",
+    "hearth": "the floor around a fireplace.",
+    "grinning": "smiling widely.",
+    "cheshire": "a part of England; people used to say \"to grin like a Cheshire cat\".",
+    "fire-irons": "metal tools for looking after a fire.",
+    "agony": "here, great fear or pain.",
+    "hoarse": "rough, not clear.",
+    "axis": "the line around which the earth turns; in the plural it sounds like \"axes\".",
+    "hint": "here, a suggestion.",
+    "abide": "here, bear, stand.",
+    "lullaby": "a quiet song to make a baby sleep.",
+    "severely": "very strictly.",
+    "flinging": "throwing hard.",
+    "snorting": "breathing noisily through the nose.",
+    "grunted": "made a short, low sound, like a pig.",
+    "snout": "the nose of an animal like a pig.",
+    "sobbing": "crying noisily.",
+    "startled": "suddenly surprised.",
+    "bough": "a large branch.",
+    "hatter": "a person who makes or sells hats; people used to say \"as mad as a hatter\".",
+    "march hare": "hares run and jump wildly in spring; people used to say \"as mad as a March hare\".",
+    "grant": "here, agree.",
+    "wags": "moves from side to side.",
+    "purring": "the soft, low sound of a happy cat.",
+    "raving mad": "completely mad.",
+    "giddy": "dizzy.",
+    "thatched": "here, covered; usually with straw."
+  }
 }

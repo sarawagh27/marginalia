@@ -3,307 +3,450 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "Advice from a Caterpillar"
+      "text": "Advice from a Caterpillar",
+      "modern": "Advice from a Caterpillar"
     },
     {
       "id": "p2",
-      "text": "The Caterpillar and Alice looked at each other for some time in silence: at last the Caterpillar took the hookah out of its mouth, and addressed her in a languid, sleepy voice."
+      "text": "The Caterpillar and Alice looked at each other for some time in silence: at last the Caterpillar took the hookah out of its mouth, and addressed her in a languid, sleepy voice.",
+      "modern": "The Caterpillar and Alice looked at each other for some time in silence. At last the Caterpillar took the hookah out of its mouth, and spoke to her in a slow, sleepy voice."
     },
     {
       "id": "p3",
-      "text": "“Who are you?” said the Caterpillar."
+      "text": "“Who are you?” said the Caterpillar.",
+      "modern": "“Who are you?” said the Caterpillar."
     },
     {
       "id": "p4",
-      "text": "This was not an encouraging opening for a conversation. Alice replied, rather shyly, “I—I hardly know, sir, just at present—at least I know who I was when I got up this morning, but I think I must have been changed several times since then.”"
+      "text": "This was not an encouraging opening for a conversation. Alice replied, rather shyly, “I—I hardly know, sir, just at present—at least I know who I was when I got up this morning, but I think I must have been changed several times since then.”",
+      "modern": "This was not a very encouraging way to begin a conversation. Alice answered rather shyly, “I... I hardly know, sir, just now. At least, I know who I was when I got up this morning, but I think I must have been changed several times since then.”"
     },
     {
       "id": "p5",
-      "text": "“What do you mean by that?” said the Caterpillar sternly. “Explain yourself!”"
+      "text": "“What do you mean by that?” said the Caterpillar sternly. “Explain yourself!”",
+      "modern": "“What do you mean by that?” said the Caterpillar sternly. “Explain yourself!”"
     },
     {
       "id": "p6",
-      "text": "“I can’t explain myself, I’m afraid, sir,” said Alice, “because I’m not myself, you see.”"
+      "text": "“I can’t explain myself, I’m afraid, sir,” said Alice, “because I’m not myself, you see.”",
+      "modern": "“I’m afraid I can’t explain myself, sir,” said Alice, “because I’m not myself, you see.”"
     },
     {
       "id": "p7",
-      "text": "“I don’t see,” said the Caterpillar."
+      "text": "“I don’t see,” said the Caterpillar.",
+      "modern": "“I don’t see,” said the Caterpillar."
     },
     {
       "id": "p8",
-      "text": "“I’m afraid I can’t put it more clearly,” Alice replied very politely, “for I can’t understand it myself to begin with; and being so many different sizes in a day is very confusing.”"
+      "text": "“I’m afraid I can’t put it more clearly,” Alice replied very politely, “for I can’t understand it myself to begin with; and being so many different sizes in a day is very confusing.”",
+      "modern": "“I’m afraid I can’t put it more clearly,” Alice answered very politely, “because, to begin with, I can’t understand it myself. And being so many different sizes in one day is very confusing.”"
     },
     {
       "id": "p9",
-      "text": "“It isn’t,” said the Caterpillar."
+      "text": "“It isn’t,” said the Caterpillar.",
+      "modern": "“It isn’t,” said the Caterpillar."
     },
     {
       "id": "p10",
-      "text": "“Well, perhaps you haven’t found it so yet,” said Alice; “but when you have to turn into a chrysalis—you will some day, you know—and then after that into a butterfly, I should think you’ll feel it a little queer, won’t you?”"
+      "text": "“Well, perhaps you haven’t found it so yet,” said Alice; “but when you have to turn into a chrysalis—you will some day, you know—and then after that into a butterfly, I should think you’ll feel it a little queer, won’t you?”",
+      "modern": "“Well, perhaps you haven’t found it so yet,” said Alice. “But when you have to turn into a chrysalis (you will some day, you know) and then after that into a butterfly, I think you’ll find it a little strange, won’t you?”"
     },
     {
       "id": "p11",
-      "text": "“Not a bit,” said the Caterpillar."
+      "text": "“Not a bit,” said the Caterpillar.",
+      "modern": "“Not a bit,” said the Caterpillar."
     },
     {
       "id": "p12",
-      "text": "“Well, perhaps your feelings may be different,” said Alice; “all I know is, it would feel very queer to me.”"
+      "text": "“Well, perhaps your feelings may be different,” said Alice; “all I know is, it would feel very queer to me.”",
+      "modern": "“Well, perhaps your feelings may be different,” said Alice. “All I know is, it would feel very strange to me.”"
     },
     {
       "id": "p13",
-      "text": "“You!” said the Caterpillar contemptuously. “Who are you?”"
+      "text": "“You!” said the Caterpillar contemptuously. “Who are you?”",
+      "modern": "“You!” said the Caterpillar scornfully. “Who are you?”"
     },
     {
       "id": "p14",
-      "text": "Which brought them back again to the beginning of the conversation. Alice felt a little irritated at the Caterpillar’s making such very short remarks, and she drew herself up and said, very gravely, “I think, you ought to tell me who you are, first.”"
+      "text": "Which brought them back again to the beginning of the conversation. Alice felt a little irritated at the Caterpillar’s making such very short remarks, and she drew herself up and said, very gravely, “I think, you ought to tell me who you are, first.”",
+      "modern": "And that brought them back again to the beginning of the conversation. Alice felt a little annoyed that the Caterpillar made such very short remarks, and she stood up very straight and said, very seriously, “I think you ought to tell me who you are, first.”"
     },
     {
       "id": "p15",
-      "text": "“Why?” said the Caterpillar."
+      "text": "“Why?” said the Caterpillar.",
+      "modern": "“Why?” said the Caterpillar."
     },
     {
       "id": "p16",
-      "text": "Here was another puzzling question; and as Alice could not think of any good reason, and as the Caterpillar seemed to be in a very unpleasant state of mind, she turned away."
+      "text": "Here was another puzzling question; and as Alice could not think of any good reason, and as the Caterpillar seemed to be in a very unpleasant state of mind, she turned away.",
+      "modern": "Here was another puzzling question. And as Alice could not think of any good reason, and as the Caterpillar seemed to be in a very bad mood, she turned away."
     },
     {
       "id": "p17",
-      "text": "“Come back!” the Caterpillar called after her. “I’ve something important to say!”"
+      "text": "“Come back!” the Caterpillar called after her. “I’ve something important to say!”",
+      "modern": "“Come back!” the Caterpillar called after her. “I’ve something important to say!”"
     },
     {
       "id": "p18",
-      "text": "This sounded promising, certainly: Alice turned and came back again."
+      "text": "This sounded promising, certainly: Alice turned and came back again.",
+      "modern": "This certainly sounded hopeful. Alice turned and came back again."
     },
     {
       "id": "p19",
-      "text": "“Keep your temper,” said the Caterpillar."
+      "text": "“Keep your temper,” said the Caterpillar.",
+      "modern": "“Keep your temper,” said the Caterpillar."
     },
     {
       "id": "p20",
-      "text": "“Is that all?” said Alice, swallowing down her anger as well as she could."
+      "text": "“Is that all?” said Alice, swallowing down her anger as well as she could.",
+      "modern": "“Is that all?” said Alice, hiding her anger as well as she could."
     },
     {
       "id": "p21",
-      "text": "“No,” said the Caterpillar."
+      "text": "“No,” said the Caterpillar.",
+      "modern": "“No,” said the Caterpillar."
     },
     {
       "id": "p22",
-      "text": "Alice thought she might as well wait, as she had nothing else to do, and perhaps after all it might tell her something worth hearing. For some minutes it puffed away without speaking, but at last it unfolded its arms, took the hookah out of its mouth again, and said, “So you think you’re changed, do you?”"
+      "text": "Alice thought she might as well wait, as she had nothing else to do, and perhaps after all it might tell her something worth hearing. For some minutes it puffed away without speaking, but at last it unfolded its arms, took the hookah out of its mouth again, and said, “So you think you’re changed, do you?”",
+      "modern": "Alice thought that she might as well wait, as she had nothing else to do, and perhaps after all it might tell her something worth hearing. For some minutes it blew out smoke without speaking, but at last it unfolded its arms, took the hookah out of its mouth again, and said, “So you think you’re changed, do you?”"
     },
     {
       "id": "p23",
-      "text": "“I’m afraid I am, sir,” said Alice; “I can’t remember things as I used—and I don’t keep the same size for ten minutes together!”"
+      "text": "“I’m afraid I am, sir,” said Alice; “I can’t remember things as I used—and I don’t keep the same size for ten minutes together!”",
+      "modern": "“I’m afraid I am, sir,” said Alice. “I can’t remember things as I used to, and I don’t stay the same size for ten minutes at a time!”"
     },
     {
       "id": "p24",
-      "text": "“Can’t remember what things?” said the Caterpillar."
+      "text": "“Can’t remember what things?” said the Caterpillar.",
+      "modern": "“Can’t remember what things?” said the Caterpillar."
     },
     {
       "id": "p25",
-      "text": "“Well, I’ve tried to say “How doth the little busy bee,” but it all came different!” Alice replied in a very melancholy voice."
+      "text": "“Well, I’ve tried to say “How doth the little busy bee,” but it all came different!” Alice replied in a very melancholy voice.",
+      "modern": "“Well, I’ve tried to say ‘How doth the little busy bee,’ but it all came out different!” Alice answered in a very sad voice."
     },
     {
       "id": "p26",
-      "text": "“Repeat, ‘You are old, Father William,’” said the Caterpillar."
+      "text": "“Repeat, ‘You are old, Father William,’” said the Caterpillar.",
+      "modern": "“Repeat ‘You are old, Father William,’” said the Caterpillar."
     },
     {
       "id": "p27",
-      "text": "Alice folded her hands, and began:—"
+      "text": "Alice folded her hands, and began:—",
+      "modern": "Alice folded her hands and began:"
     },
     {
       "id": "p28",
-      "text": "“You are old, Father William,” the young man said, “And your hair has become very white; And yet you incessantly stand on your head— Do you think, at your age, it is right?”"
+      "text": "“You are old, Father William,” the young man said, “And your hair has become very white; And yet you incessantly stand on your head— Do you think, at your age, it is right?”",
+      "modern": "“You are old, Father William,” the young man said, “and your hair has become very white. And yet you’re always standing on your head. Do you think, at your age, that it’s right?”"
     },
     {
       "id": "p29",
-      "text": "“In my youth,” Father William replied to his son, “I feared it might injure the brain; But, now that I’m perfectly sure I have none, Why, I do it again and again.”"
+      "text": "“In my youth,” Father William replied to his son, “I feared it might injure the brain; But, now that I’m perfectly sure I have none, Why, I do it again and again.”",
+      "modern": "“When I was young,” Father William answered his son, “I was afraid that it might hurt my brain. But now that I’m perfectly sure I have none, why, I do it again and again.”"
     },
     {
       "id": "p30",
-      "text": "“You are old,” said the youth, “as I mentioned before, And have grown most uncommonly fat; Yet you turned a back-somersault in at the door— Pray, what is the reason of that?”"
+      "text": "“You are old,” said the youth, “as I mentioned before, And have grown most uncommonly fat; Yet you turned a back-somersault in at the door— Pray, what is the reason of that?”",
+      "modern": "“You are old,” said the young man, “as I told you before, and have grown most unusually fat. Yet you turned a somersault backwards in at the door. Please, what is the reason for that?”"
     },
     {
       "id": "p31",
-      "text": "“In my youth,” said the sage, as he shook his grey locks, “I kept all my limbs very supple By the use of this ointment—one shilling the box— Allow me to sell you a couple?”"
+      "text": "“In my youth,” said the sage, as he shook his grey locks, “I kept all my limbs very supple By the use of this ointment—one shilling the box— Allow me to sell you a couple?”",
+      "modern": "“When I was young,” said the wise man, as he shook his grey hair, “I kept all my arms and legs easy to bend by using this ointment, one shilling a box. Will you let me sell you a couple?”"
     },
     {
       "id": "p32",
-      "text": "“You are old,” said the youth, “and your jaws are too weak For anything tougher than suet; Yet you finished the goose, with the bones and the beak— Pray, how did you manage to do it?”"
+      "text": "“You are old,” said the youth, “and your jaws are too weak For anything tougher than suet; Yet you finished the goose, with the bones and the beak— Pray, how did you manage to do it?”",
+      "modern": "“You are old,” said the young man, “and your jaws are too weak for anything harder than fat. Yet you finished the goose, with the bones and the beak. Please, how did you manage to do it?”"
     },
     {
       "id": "p33",
-      "text": "“In my youth,” said his father, “I took to the law, And argued each case with my wife; And the muscular strength, which it gave to my jaw, Has lasted the rest of my life.”"
+      "text": "“In my youth,” said his father, “I took to the law, And argued each case with my wife; And the muscular strength, which it gave to my jaw, Has lasted the rest of my life.”",
+      "modern": "“When I was young,” said his father, “I studied the law, and argued each case with my wife. And the strong muscles that it gave to my jaw have lasted for the rest of my life.”"
     },
     {
       "id": "p34",
-      "text": "“You are old,” said the youth, “one would hardly suppose That your eye was as steady as ever; Yet you balanced an eel on the end of your nose— What made you so awfully clever?”"
+      "text": "“You are old,” said the youth, “one would hardly suppose That your eye was as steady as ever; Yet you balanced an eel on the end of your nose— What made you so awfully clever?”",
+      "modern": "“You are old,” said the young man, “and no one would think that your eye was as steady as ever. Yet you balanced an eel on the end of your nose. What made you so terribly clever?”"
     },
     {
       "id": "p35",
-      "text": "“I have answered three questions, and that is enough,” Said his father; “don’t give yourself airs! Do you think I can listen all day to such stuff? Be off, or I’ll kick you down stairs!”"
+      "text": "“I have answered three questions, and that is enough,” Said his father; “don’t give yourself airs! Do you think I can listen all day to such stuff? Be off, or I’ll kick you down stairs!”",
+      "modern": "“I’ve answered three questions, and that is enough,” said his father. “Don’t think you’re so grand! Do you think I can listen all day to such stuff? Go away, or I’ll kick you downstairs!”"
     },
     {
       "id": "p36",
-      "text": "“That is not said right,” said the Caterpillar."
+      "text": "“That is not said right,” said the Caterpillar.",
+      "modern": "“That isn’t said right,” said the Caterpillar."
     },
     {
       "id": "p37",
-      "text": "“Not quite right, I’m afraid,” said Alice, timidly; “some of the words have got altered.”"
+      "text": "“Not quite right, I’m afraid,” said Alice, timidly; “some of the words have got altered.”",
+      "modern": "“Not quite right, I’m afraid,” said Alice shyly. “Some of the words have got changed.”"
     },
     {
       "id": "p38",
-      "text": "“It is wrong from beginning to end,” said the Caterpillar decidedly, and there was silence for some minutes."
+      "text": "“It is wrong from beginning to end,” said the Caterpillar decidedly, and there was silence for some minutes.",
+      "modern": "“It’s wrong from beginning to end,” said the Caterpillar firmly, and there was silence for some minutes."
     },
     {
       "id": "p39",
-      "text": "The Caterpillar was the first to speak."
+      "text": "The Caterpillar was the first to speak.",
+      "modern": "The Caterpillar was the first to speak."
     },
     {
       "id": "p40",
-      "text": "“What size do you want to be?” it asked."
+      "text": "“What size do you want to be?” it asked.",
+      "modern": "“What size do you want to be?” it asked."
     },
     {
       "id": "p41",
-      "text": "“Oh, I’m not particular as to size,” Alice hastily replied; “only one doesn’t like changing so often, you know.”"
+      "text": "“Oh, I’m not particular as to size,” Alice hastily replied; “only one doesn’t like changing so often, you know.”",
+      "modern": "“Oh, I don’t mind much about the size,” Alice answered quickly. “Only, nobody likes changing so often, you know.”"
     },
     {
       "id": "p42",
-      "text": "“I don’t know,” said the Caterpillar."
+      "text": "“I don’t know,” said the Caterpillar.",
+      "modern": "“I don’t know,” said the Caterpillar."
     },
     {
       "id": "p43",
-      "text": "Alice said nothing: she had never been so much contradicted in her life before, and she felt that she was losing her temper."
+      "text": "Alice said nothing: she had never been so much contradicted in her life before, and she felt that she was losing her temper.",
+      "modern": "Alice said nothing. Nobody had ever disagreed with her so much in all her life before, and she felt that she was losing her temper."
     },
     {
       "id": "p44",
-      "text": "“Are you content now?” said the Caterpillar."
+      "text": "“Are you content now?” said the Caterpillar.",
+      "modern": "“Are you happy with your size now?” said the Caterpillar."
     },
     {
       "id": "p45",
-      "text": "“Well, I should like to be a little larger, sir, if you wouldn’t mind,” said Alice: “three inches is such a wretched height to be.”"
+      "text": "“Well, I should like to be a little larger, sir, if you wouldn’t mind,” said Alice: “three inches is such a wretched height to be.”",
+      "modern": "“Well, I’d like to be a little larger, sir, if you wouldn’t mind,” said Alice. “Three inches is such a miserable height to be.”"
     },
     {
       "id": "p46",
-      "text": "“It is a very good height indeed!” said the Caterpillar angrily, rearing itself upright as it spoke (it was exactly three inches high)."
+      "text": "“It is a very good height indeed!” said the Caterpillar angrily, rearing itself upright as it spoke (it was exactly three inches high).",
+      "modern": "“It’s a very good height indeed!” said the Caterpillar angrily, standing straight up as it spoke (it was exactly three inches high)."
     },
     {
       "id": "p47",
-      "text": "“But I’m not used to it!” pleaded poor Alice in a piteous tone. And she thought of herself, “I wish the creatures wouldn’t be so easily offended!”"
+      "text": "“But I’m not used to it!” pleaded poor Alice in a piteous tone. And she thought of herself, “I wish the creatures wouldn’t be so easily offended!”",
+      "modern": "“But I’m not used to it!” begged poor Alice in a sad little voice. And she thought to herself, “I wish these creatures weren’t so easily offended!”"
     },
     {
       "id": "p48",
-      "text": "“You’ll get used to it in time,” said the Caterpillar; and it put the hookah into its mouth and began smoking again."
+      "text": "“You’ll get used to it in time,” said the Caterpillar; and it put the hookah into its mouth and began smoking again.",
+      "modern": "“You’ll get used to it in time,” said the Caterpillar, and it put the hookah into its mouth and began smoking again."
     },
     {
       "id": "p49",
-      "text": "This time Alice waited patiently until it chose to speak again. In a minute or two the Caterpillar took the hookah out of its mouth and yawned once or twice, and shook itself. Then it got down off the mushroom, and crawled away in the grass, merely remarking as it went, “One side will make you grow taller, and the other side will make you grow shorter.”"
+      "text": "This time Alice waited patiently until it chose to speak again. In a minute or two the Caterpillar took the hookah out of its mouth and yawned once or twice, and shook itself. Then it got down off the mushroom, and crawled away in the grass, merely remarking as it went, “One side will make you grow taller, and the other side will make you grow shorter.”",
+      "modern": "This time Alice waited patiently until it chose to speak again. In a minute or two the Caterpillar took the hookah out of its mouth, yawned once or twice and shook itself. Then it got down off the mushroom and crawled away into the grass, only saying as it went, “One side will make you grow taller, and the other side will make you grow shorter.”"
     },
     {
       "id": "p50",
-      "text": "“One side of what? The other side of what?” thought Alice to herself."
+      "text": "“One side of what? The other side of what?” thought Alice to herself.",
+      "modern": "“One side of what? The other side of what?” thought Alice to herself."
     },
     {
       "id": "p51",
-      "text": "“Of the mushroom,” said the Caterpillar, just as if she had asked it aloud; and in another moment it was out of sight."
+      "text": "“Of the mushroom,” said the Caterpillar, just as if she had asked it aloud; and in another moment it was out of sight.",
+      "modern": "“Of the mushroom,” said the Caterpillar, just as if she had asked it aloud. And in another moment it was out of sight."
     },
     {
       "id": "p52",
-      "text": "Alice remained looking thoughtfully at the mushroom for a minute, trying to make out which were the two sides of it; and as it was perfectly round, she found this a very difficult question. However, at last she stretched her arms round it as far as they would go, and broke off a bit of the edge with each hand."
+      "text": "Alice remained looking thoughtfully at the mushroom for a minute, trying to make out which were the two sides of it; and as it was perfectly round, she found this a very difficult question. However, at last she stretched her arms round it as far as they would go, and broke off a bit of the edge with each hand.",
+      "modern": "Alice stood looking thoughtfully at the mushroom for a minute, trying to work out which were its two sides. And as it was perfectly round, she found this a very difficult question. However, at last she stretched her arms around it as far as they would go, and broke off a bit of the edge with each hand."
     },
     {
       "id": "p53",
-      "text": "“And now which is which?” she said to herself, and nibbled a little of the right-hand bit to try the effect: the next moment she felt a violent blow underneath her chin: it had struck her foot!"
+      "text": "“And now which is which?” she said to herself, and nibbled a little of the right-hand bit to try the effect: the next moment she felt a violent blow underneath her chin: it had struck her foot!",
+      "modern": "“And now which is which?” she said to herself, and she bit off a little of the right-hand piece to see what it would do. The next moment she felt a violent blow under her chin. It had hit her foot!"
     },
     {
       "id": "p54",
-      "text": "She was a good deal frightened by this very sudden change, but she felt that there was no time to be lost, as she was shrinking rapidly; so she set to work at once to eat some of the other bit. Her chin was pressed so closely against her foot, that there was hardly room to open her mouth; but she did it at last, and managed to swallow a morsel of the lefthand bit."
+      "text": "She was a good deal frightened by this very sudden change, but she felt that there was no time to be lost, as she was shrinking rapidly; so she set to work at once to eat some of the other bit. Her chin was pressed so closely against her foot, that there was hardly room to open her mouth; but she did it at last, and managed to swallow a morsel of the lefthand bit.",
+      "modern": "She was quite frightened by this very sudden change, but she felt that there was no time to lose, as she was shrinking fast. So she set to work at once to eat some of the other piece. Her chin was pressed so closely against her foot that there was hardly room to open her mouth. But she did it at last, and managed to swallow a tiny bit of the left-hand piece."
     },
     {
       "id": "p55",
-      "text": "“Come, my head’s free at last!” said Alice in a tone of delight, which changed into alarm in another moment, when she found that her shoulders were nowhere to be found: all she could see, when she looked down, was an immense length of neck, which seemed to rise like a stalk out of a sea of green leaves that lay far below her."
+      "text": "“Come, my head’s free at last!” said Alice in a tone of delight, which changed into alarm in another moment, when she found that her shoulders were nowhere to be found: all she could see, when she looked down, was an immense length of neck, which seemed to rise like a stalk out of a sea of green leaves that lay far below her.",
+      "modern": "“Come, my head’s free at last!” said Alice in delight. But this changed to alarm in another moment, when she found that her shoulders were nowhere to be found. All that she could see, when she looked down, was an enormous length of neck, which seemed to rise like a stem out of a sea of green leaves that lay far below her."
     },
     {
       "id": "p56",
-      "text": "“What can all that green stuff be?” said Alice. “And where have my shoulders got to? And oh, my poor hands, how is it I can’t see you?” She was moving them about as she spoke, but no result seemed to follow, except a little shaking among the distant green leaves."
+      "text": "“What can all that green stuff be?” said Alice. “And where have my shoulders got to? And oh, my poor hands, how is it I can’t see you?” She was moving them about as she spoke, but no result seemed to follow, except a little shaking among the distant green leaves.",
+      "modern": "“What can all that green stuff be?” said Alice. “And where have my shoulders got to? And oh, my poor hands, how is it that I can’t see you?” She was moving them about as she spoke, but nothing seemed to happen, except for a little shaking among the green leaves far away."
     },
     {
       "id": "p57",
-      "text": "As there seemed to be no chance of getting her hands up to her head, she tried to get her head down to them, and was delighted to find that her neck would bend about easily in any direction, like a serpent. She had just succeeded in curving it down into a graceful zigzag, and was going to dive in among the leaves, which she found to be nothing but the tops of the trees under which she had been wandering, when a sharp hiss made her draw back in a hurry: a large pigeon had flown into her face, and was beating her violently with its wings."
+      "text": "As there seemed to be no chance of getting her hands up to her head, she tried to get her head down to them, and was delighted to find that her neck would bend about easily in any direction, like a serpent. She had just succeeded in curving it down into a graceful zigzag, and was going to dive in among the leaves, which she found to be nothing but the tops of the trees under which she had been wandering, when a sharp hiss made her draw back in a hurry: a large pigeon had flown into her face, and was beating her violently with its wings.",
+      "modern": "As there seemed to be no chance of getting her hands up to her head, she tried to get her head down to them, and was delighted to find that her neck would bend about easily in any direction, like a snake. She had just managed to curve it down into a graceful zigzag, and was going to dive in among the leaves, which she now saw were only the tops of the trees she had been wandering under, when a sharp hiss made her pull back in a hurry. A large pigeon had flown into her face, and was beating her violently with its wings."
     },
     {
       "id": "p58",
-      "text": "“Serpent!” screamed the Pigeon."
+      "text": "“Serpent!” screamed the Pigeon.",
+      "modern": "“Snake!” screamed the Pigeon."
     },
     {
       "id": "p59",
-      "text": "“I’m not a serpent!” said Alice indignantly. “Let me alone!”"
+      "text": "“I’m not a serpent!” said Alice indignantly. “Let me alone!”",
+      "modern": "“I’m not a snake!” said Alice angrily. “Leave me alone!”"
     },
     {
       "id": "p60",
-      "text": "“Serpent, I say again!” repeated the Pigeon, but in a more subdued tone, and added with a kind of sob, “I’ve tried every way, and nothing seems to suit them!”"
+      "text": "“Serpent, I say again!” repeated the Pigeon, but in a more subdued tone, and added with a kind of sob, “I’ve tried every way, and nothing seems to suit them!”",
+      "modern": "“Snake, I say again!” repeated the Pigeon, but in a quieter voice, and it added with a kind of sob, “I’ve tried every way, and nothing seems to suit them!”"
     },
     {
       "id": "p61",
-      "text": "“I haven’t the least idea what you’re talking about,” said Alice."
+      "text": "“I haven’t the least idea what you’re talking about,” said Alice.",
+      "modern": "“I haven’t the least idea what you’re talking about,” said Alice."
     },
     {
       "id": "p62",
-      "text": "“I’ve tried the roots of trees, and I’ve tried banks, and I’ve tried hedges,” the Pigeon went on, without attending to her; “but those serpents! There’s no pleasing them!”"
+      "text": "“I’ve tried the roots of trees, and I’ve tried banks, and I’ve tried hedges,” the Pigeon went on, without attending to her; “but those serpents! There’s no pleasing them!”",
+      "modern": "“I’ve tried the roots of trees, and I’ve tried banks, and I’ve tried hedges,” the Pigeon went on, without listening to her. “But those snakes! There’s no pleasing them!”"
     },
     {
       "id": "p63",
-      "text": "Alice was more and more puzzled, but she thought there was no use in saying anything more till the Pigeon had finished."
+      "text": "Alice was more and more puzzled, but she thought there was no use in saying anything more till the Pigeon had finished.",
+      "modern": "Alice was more and more puzzled, but she thought that there was no use in saying anything more until the Pigeon had finished."
     },
     {
       "id": "p64",
-      "text": "“As if it wasn’t trouble enough hatching the eggs,” said the Pigeon; “but I must be on the look-out for serpents night and day! Why, I haven’t had a wink of sleep these three weeks!”"
+      "text": "“As if it wasn’t trouble enough hatching the eggs,” said the Pigeon; “but I must be on the look-out for serpents night and day! Why, I haven’t had a wink of sleep these three weeks!”",
+      "modern": "“As if it wasn’t enough trouble hatching the eggs,” said the Pigeon, “but I have to watch out for snakes night and day! Why, I haven’t had a moment’s sleep these three weeks!”"
     },
     {
       "id": "p65",
-      "text": "“I’m very sorry you’ve been annoyed,” said Alice, who was beginning to see its meaning."
+      "text": "“I’m very sorry you’ve been annoyed,” said Alice, who was beginning to see its meaning.",
+      "modern": "“I’m very sorry that you’ve been bothered,” said Alice, who was beginning to see what it meant."
     },
     {
       "id": "p66",
-      "text": "“And just as I’d taken the highest tree in the wood,” continued the Pigeon, raising its voice to a shriek, “and just as I was thinking I should be free of them at last, they must needs come wriggling down from the sky! Ugh, Serpent!”"
+      "text": "“And just as I’d taken the highest tree in the wood,” continued the Pigeon, raising its voice to a shriek, “and just as I was thinking I should be free of them at last, they must needs come wriggling down from the sky! Ugh, Serpent!”",
+      "modern": "“And just when I’d taken the highest tree in the wood,” the Pigeon went on, raising its voice to a scream, “and just when I was thinking that I’d be free of them at last, they have to come wriggling down from the sky! Ugh, Snake!”"
     },
     {
       "id": "p67",
-      "text": "“But I’m not a serpent, I tell you!” said Alice. “I’m a—I’m a—”"
+      "text": "“But I’m not a serpent, I tell you!” said Alice. “I’m a—I’m a—”",
+      "modern": "“But I’m not a snake, I tell you!” said Alice. “I’m a... I’m a...”"
     },
     {
       "id": "p68",
-      "text": "“Well! What are you?” said the Pigeon. “I can see you’re trying to invent something!”"
+      "text": "“Well! What are you?” said the Pigeon. “I can see you’re trying to invent something!”",
+      "modern": "“Well! What are you?” said the Pigeon. “I can see that you’re trying to invent something!”"
     },
     {
       "id": "p69",
-      "text": "“I—I’m a little girl,” said Alice, rather doubtfully, as she remembered the number of changes she had gone through that day."
+      "text": "“I—I’m a little girl,” said Alice, rather doubtfully, as she remembered the number of changes she had gone through that day.",
+      "modern": "“I... I’m a little girl,” said Alice, rather doubtfully, as she remembered how many times she had changed that day."
     },
     {
       "id": "p70",
-      "text": "“A likely story indeed!” said the Pigeon in a tone of the deepest contempt. “I’ve seen a good many little girls in my time, but never one with such a neck as that! No, no! You’re a serpent; and there’s no use denying it. I suppose you’ll be telling me next that you never tasted an egg!”"
+      "text": "“A likely story indeed!” said the Pigeon in a tone of the deepest contempt. “I’ve seen a good many little girls in my time, but never one with such a neck as that! No, no! You’re a serpent; and there’s no use denying it. I suppose you’ll be telling me next that you never tasted an egg!”",
+      "modern": "“A likely story indeed!” said the Pigeon, with the deepest scorn. “I’ve seen a good many little girls in my time, but never one with a neck like that! No, no! You’re a snake, and there’s no use denying it. I suppose you’ll be telling me next that you’ve never tasted an egg!”"
     },
     {
       "id": "p71",
-      "text": "“I have tasted eggs, certainly,” said Alice, who was a very truthful child; “but little girls eat eggs quite as much as serpents do, you know.”"
+      "text": "“I have tasted eggs, certainly,” said Alice, who was a very truthful child; “but little girls eat eggs quite as much as serpents do, you know.”",
+      "modern": "“I have tasted eggs, certainly,” said Alice, who was a very truthful child. “But little girls eat eggs quite as much as snakes do, you know.”"
     },
     {
       "id": "p72",
-      "text": "“I don’t believe it,” said the Pigeon; “but if they do, why then they’re a kind of serpent, that’s all I can say.”"
+      "text": "“I don’t believe it,” said the Pigeon; “but if they do, why then they’re a kind of serpent, that’s all I can say.”",
+      "modern": "“I don’t believe it,” said the Pigeon. “But if they do, why, then they’re a kind of snake, that’s all I can say.”"
     },
     {
       "id": "p73",
-      "text": "This was such a new idea to Alice, that she was quite silent for a minute or two, which gave the Pigeon the opportunity of adding, “You’re looking for eggs, I know that well enough; and what does it matter to me whether you’re a little girl or a serpent?”"
+      "text": "This was such a new idea to Alice, that she was quite silent for a minute or two, which gave the Pigeon the opportunity of adding, “You’re looking for eggs, I know that well enough; and what does it matter to me whether you’re a little girl or a serpent?”",
+      "modern": "This was such a new idea to Alice that she was quite silent for a minute or two, which gave the Pigeon the chance to add, “You’re looking for eggs, I know that well enough. And what does it matter to me whether you’re a little girl or a snake?”"
     },
     {
       "id": "p74",
-      "text": "“It matters a good deal to me,” said Alice hastily; “but I’m not looking for eggs, as it happens; and if I was, I shouldn’t want yours: I don’t like them raw.”"
+      "text": "“It matters a good deal to me,” said Alice hastily; “but I’m not looking for eggs, as it happens; and if I was, I shouldn’t want yours: I don’t like them raw.”",
+      "modern": "“It matters a lot to me,” said Alice quickly. “But I’m not looking for eggs, as it happens. And if I was, I wouldn’t want yours. I don’t like them raw.”"
     },
     {
       "id": "p75",
-      "text": "“Well, be off, then!” said the Pigeon in a sulky tone, as it settled down again into its nest. Alice crouched down among the trees as well as she could, for her neck kept getting entangled among the branches, and every now and then she had to stop and untwist it. After a while she remembered that she still held the pieces of mushroom in her hands, and she set to work very carefully, nibbling first at one and then at the other, and growing sometimes taller and sometimes shorter, until she had succeeded in bringing herself down to her usual height."
+      "text": "“Well, be off, then!” said the Pigeon in a sulky tone, as it settled down again into its nest. Alice crouched down among the trees as well as she could, for her neck kept getting entangled among the branches, and every now and then she had to stop and untwist it. After a while she remembered that she still held the pieces of mushroom in her hands, and she set to work very carefully, nibbling first at one and then at the other, and growing sometimes taller and sometimes shorter, until she had succeeded in bringing herself down to her usual height.",
+      "modern": "“Well, go away, then!” said the Pigeon in a sulky voice, as it settled down again into its nest. Alice bent down among the trees as well as she could, because her neck kept getting caught in the branches, and every now and then she had to stop and untwist it. After a while she remembered that she still had the pieces of mushroom in her hands, and she set to work very carefully, biting a little first from one and then from the other, and growing sometimes taller and sometimes shorter, until she had managed to bring herself down to her usual height."
     },
     {
       "id": "p76",
-      "text": "It was so long since she had been anything near the right size, that it felt quite strange at first; but she got used to it in a few minutes, and began talking to herself, as usual. “Come, there’s half my plan done now! How puzzling all these changes are! I’m never sure what I’m going to be, from one minute to another! However, I’ve got back to my right size: the next thing is, to get into that beautiful garden—how is that to be done, I wonder?” As she said this, she came suddenly upon an open place, with a little house in it about four feet high. “Whoever lives there,” thought Alice, “it’ll never do to come upon them this size: why, I should frighten them out of their wits!” So she began nibbling at the righthand bit again, and did not venture to go near the house till she had brought herself down to nine inches high."
+      "text": "It was so long since she had been anything near the right size, that it felt quite strange at first; but she got used to it in a few minutes, and began talking to herself, as usual. “Come, there’s half my plan done now! How puzzling all these changes are! I’m never sure what I’m going to be, from one minute to another! However, I’ve got back to my right size: the next thing is, to get into that beautiful garden—how is that to be done, I wonder?” As she said this, she came suddenly upon an open place, with a little house in it about four feet high. “Whoever lives there,” thought Alice, “it’ll never do to come upon them this size: why, I should frighten them out of their wits!” So she began nibbling at the righthand bit again, and did not venture to go near the house till she had brought herself down to nine inches high.",
+      "modern": "It was so long since she had been anything near the right size that it felt quite strange at first. But she got used to it in a few minutes, and began talking to herself, as usual. “Come, there’s half my plan done now! How puzzling all these changes are! I’m never sure what I’m going to be from one minute to another! But I’ve got back to my right size. The next thing is to get into that beautiful garden. How can I do that, I wonder?” As she said this, she came suddenly to an open place, with a little house in it about four feet high. “Whoever lives there,” thought Alice, “I can’t go and meet them at this size. Why, I’d frighten them out of their minds!” So she began to eat a little of the right-hand piece again, and did not dare to go near the house until she had brought herself down to nine inches high."
     }
-  ]
+  ],
+  "recap": "A Caterpillar asks Alice who she is, and she finds that she does not know. It tells her that one side of the mushroom will make her taller, and the other side shorter. One bite makes her neck so long that a Pigeon thinks she is a snake coming to steal its eggs. At last Alice gets back to her right size. Then she makes herself small again, to visit a little house.",
+  "characters": [
+    {
+      "name": "Alice",
+      "note": "A curious little girl who is lost in a strange, magical world."
+    },
+    {
+      "name": "The Caterpillar",
+      "note": "A calm, rude blue caterpillar who smokes and asks hard questions."
+    },
+    {
+      "name": "The Pigeon",
+      "note": "A tired mother bird who is always protecting her eggs from snakes."
+    },
+    {
+      "name": "Father William",
+      "note": "A silly old man in the poem that Alice repeats."
+    }
+  ],
+  "difficulty": "easy",
+  "glossary": {
+    "languid": "slow and without energy.",
+    "sternly": "in a serious, strict way.",
+    "chrysalis": "the hard case in which a caterpillar changes into a butterfly.",
+    "contemptuously": "with no respect at all.",
+    "irritated": "annoyed.",
+    "drew herself up": "stood up very straight.",
+    "gravely": "seriously.",
+    "keep your temper": "do not get angry.",
+    "melancholy": "sad.",
+    "incessantly": "without stopping.",
+    "back-somersault": "a backward turn, heels over head.",
+    "sage": "here, a wise old man.",
+    "locks": "here, hair.",
+    "limbs": "arms and legs.",
+    "supple": "easy to bend.",
+    "ointment": "a cream for the skin.",
+    "shilling": "an old British coin.",
+    "suet": "hard animal fat used in cooking.",
+    "took to the law": "became a lawyer.",
+    "muscular": "of the muscles.",
+    "eel": "a long, thin fish like a snake.",
+    "give yourself airs": "act as if you are very important.",
+    "timidly": "shyly.",
+    "contradicted": "told that one is wrong.",
+    "wretched": "here, miserable, very bad.",
+    "rearing": "here, lifting itself up.",
+    "piteous": "making people feel pity.",
+    "offended": "hurt or angry because of something said.",
+    "nibbled": "took small bites.",
+    "morsel": "a very small piece of food.",
+    "alarm": "sudden fear.",
+    "immense": "very large.",
+    "stalk": "the stem of a plant.",
+    "serpent": "a snake.",
+    "graceful": "moving in a beautiful way.",
+    "indignantly": "in an angry way, because something is unfair.",
+    "subdued": "here, quiet.",
+    "hatching": "here, keeping eggs warm until the babies come out.",
+    "wink of sleep": "a moment of sleep.",
+    "wriggling": "moving by twisting from side to side.",
+    "contempt": "a complete lack of respect.",
+    "sulky": "silent and bad-tempered.",
+    "crouched": "bent down low.",
+    "entangled": "caught and twisted.",
+    "venture": "dare."
+  }
 }

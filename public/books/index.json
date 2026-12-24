@@ -853,7 +853,7 @@
           "file": "chapter-8.json"
         },
         {
-          "title": "IX. The Adventure Of The Engineer’S Thumb",
+          "title": "IX. The Adventure Of The Engineer’s Thumb",
           "file": "chapter-9.json"
         },
         {
@@ -888,7 +888,7 @@
       "cover": "ochre",
       "format": "play",
       "wordCount": 24500,
-      "guidedChapters": 1,
+      "guidedChapters": 25,
       "blurb": "Two young lovers from rival Veronese families risk everything in Shakespeare's enduring tragedy.",
       "chapters": [
         {
@@ -904,7 +904,7 @@
           "file": "chapter-3.json"
         },
         {
-          "title": "Act I · Scene III. Room In Capulet’S House",
+          "title": "Act I · Scene III. Room In Capulet’s House",
           "file": "chapter-4.json"
         },
         {
@@ -912,19 +912,19 @@
           "file": "chapter-5.json"
         },
         {
-          "title": "Act I · Scene V. A Hall In Capulet’S House",
+          "title": "Act I · Scene V. A Hall In Capulet’s House",
           "file": "chapter-6.json"
         },
         {
-          "title": "Act II · Scene I. An Open Place Adjoining Capulet’S Garden",
+          "title": "Act II · Scene I. An Open Place Adjoining Capulet’s Garden",
           "file": "chapter-7.json"
         },
         {
-          "title": "Act II · Scene II. Capulet’S Garden",
+          "title": "Act II · Scene II. Capulet’s Garden",
           "file": "chapter-8.json"
         },
         {
-          "title": "Act II · Scene III. Friar Lawrence’S Cell",
+          "title": "Act II · Scene III. Friar Lawrence’s Cell",
           "file": "chapter-9.json"
         },
         {
@@ -932,11 +932,11 @@
           "file": "chapter-10.json"
         },
         {
-          "title": "Act II · Scene V. Capulet’S Garden",
+          "title": "Act II · Scene V. Capulet’s Garden",
           "file": "chapter-11.json"
         },
         {
-          "title": "Act II · Scene VI. Friar Lawrence’S Cell",
+          "title": "Act II · Scene VI. Friar Lawrence’s Cell",
           "file": "chapter-12.json"
         },
         {
@@ -944,39 +944,39 @@
           "file": "chapter-13.json"
         },
         {
-          "title": "Act III · Scene II. A Room In Capulet’S House",
+          "title": "Act III · Scene II. A Room In Capulet’s House",
           "file": "chapter-14.json"
         },
         {
-          "title": "Act III · Scene III. Friar Lawrence’S Cell",
+          "title": "Act III · Scene III. Friar Lawrence’s Cell",
           "file": "chapter-15.json"
         },
         {
-          "title": "Act III · Scene IV. A Room In Capulet’S House",
+          "title": "Act III · Scene IV. A Room In Capulet’s House",
           "file": "chapter-16.json"
         },
         {
-          "title": "Act III · Scene V. An Open Gallery To Juliet’S Chamber, Overlooking The Garden",
+          "title": "Act III · Scene V. An Open Gallery To Juliet’s Chamber, Overlooking The Garden",
           "file": "chapter-17.json"
         },
         {
-          "title": "Act IV · Scene I. Friar Lawrence’S Cell",
+          "title": "Act IV · Scene I. Friar Lawrence’s Cell",
           "file": "chapter-18.json"
         },
         {
-          "title": "Act IV · Scene II. Hall In Capulet’S House",
+          "title": "Act IV · Scene II. Hall In Capulet’s House",
           "file": "chapter-19.json"
         },
         {
-          "title": "Act IV · Scene III. Juliet’S Chamber",
+          "title": "Act IV · Scene III. Juliet’s Chamber",
           "file": "chapter-20.json"
         },
         {
-          "title": "Act IV · Scene IV. Hall In Capulet’S House",
+          "title": "Act IV · Scene IV. Hall In Capulet’s House",
           "file": "chapter-21.json"
         },
         {
-          "title": "Act IV · Scene V. Juliet’S Chamber; Juliet On The Bed",
+          "title": "Act IV · Scene V. Juliet’s Chamber; Juliet On The Bed",
           "file": "chapter-22.json"
         },
         {
@@ -984,7 +984,7 @@
           "file": "chapter-23.json"
         },
         {
-          "title": "Act V · Scene II. Friar Lawrence’S Cell",
+          "title": "Act V · Scene II. Friar Lawrence’s Cell",
           "file": "chapter-24.json"
         },
         {
@@ -1410,7 +1410,7 @@
           "file": "chapter-37.json"
         },
         {
-          "title": "Chapter Xxxviii—Conclusion",
+          "title": "Chapter XXXVIII—Conclusion",
           "file": "chapter-38.json"
         }
       ]
@@ -1425,7 +1425,7 @@
       "cover": "slate",
       "format": "prose",
       "wordCount": 21932,
-      "guidedChapters": 1,
+      "guidedChapters": 3,
       "edition": 12,
       "difficulty": "medium",
       "translator": "David Wyllie",
@@ -1461,7 +1461,7 @@
       "cover": "forest",
       "format": "play",
       "wordCount": 16986,
-      "guidedChapters": 1,
+      "guidedChapters": 28,
       "edition": 13,
       "difficulty": "hard",
       "editionNote": "First Folio 1623 edition",
@@ -1489,7 +1489,7 @@
           "file": "chapter-4.json"
         },
         {
-          "title": "Act I · Scene V. Inverness. A Room In Macbeth’S Castle",
+          "title": "Act I · Scene V. Inverness. A Room In Macbeth’s Castle",
           "file": "chapter-5.json"
         },
         {
@@ -1545,11 +1545,11 @@
           "file": "chapter-18.json"
         },
         {
-          "title": "Act IV · Scene II. Fife. A Room In Macduff’S Castle",
+          "title": "Act IV · Scene II. Fife. A Room In Macduff’s Castle",
           "file": "chapter-19.json"
         },
         {
-          "title": "Act IV · Scene III. England. Before The King’S Palace",
+          "title": "Act IV · Scene III. England. Before The King’s Palace",
           "file": "chapter-20.json"
         },
         {

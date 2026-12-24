@@ -1,5 +1,5 @@
 {
-  "title": "Act I · Scene III. Room In Capulet’S House",
+  "title": "Act I · Scene III. Room In Capulet’s House",
   "format": "play",
   "paragraphs": [
     {
@@ -11,13 +11,15 @@
       "id": "p2",
       "text": "Nurse, where’s my daughter? Call her forth to me.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Nurse, where’s my daughter? Tell her to come to me."
     },
     {
       "id": "p3",
       "text": "Now, by my maidenhead, at twelve year old,\nI bade her come. What, lamb! What ladybird!\nGod forbid! Where’s this girl? What, Juliet!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I swear I told her to come already. Hey, my lamb! My ladybird! Heaven forbid! Where is that girl? Hey, Juliet!"
     },
     {
       "id": "p4",
@@ -28,145 +30,169 @@
       "id": "p5",
       "text": "How now, who calls?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is it? Who’s calling?"
     },
     {
       "id": "p6",
       "text": "Your mother.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your mother."
     },
     {
       "id": "p7",
       "text": "Madam, I am here. What is your will?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Madam, I’m here. What would you like?"
     },
     {
       "id": "p8",
       "text": "This is the matter. Nurse, give leave awhile,\nWe must talk in secret. Nurse, come back again,\nI have remember’d me, thou’s hear our counsel.\nThou knowest my daughter’s of a pretty age.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s about this. Nurse, leave us for a moment, we must talk in private. No, Nurse, come back. I’ve thought again, and you should hear what we say. You know my daughter is at an important age."
     },
     {
       "id": "p9",
       "text": "Faith, I can tell her age unto an hour.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, I can tell you her age to the hour."
     },
     {
       "id": "p10",
       "text": "She’s not fourteen.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She isn’t fourteen yet."
     },
     {
       "id": "p11",
       "text": "I’ll lay fourteen of my teeth,\nAnd yet, to my teen be it spoken, I have but four,\nShe is not fourteen. How long is it now\nTo Lammas-tide?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’d bet fourteen of my teeth, though I’m sorry to say I only have four, that she isn’t fourteen. How long is it until Lammas, the first of August?"
     },
     {
       "id": "p12",
       "text": "A fortnight and odd days.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Two weeks and a few days."
     },
     {
       "id": "p13",
       "text": "Even or odd, of all days in the year,\nCome Lammas Eve at night shall she be fourteen.\nSusan and she,—God rest all Christian souls!—\nWere of an age. Well, Susan is with God;\nShe was too good for me. But as I said,\nOn Lammas Eve at night shall she be fourteen;\nThat shall she, marry; I remember it well.\n’Tis since the earthquake now eleven years;\nAnd she was wean’d,—I never shall forget it—,\nOf all the days of the year, upon that day:\nFor I had then laid wormwood to my dug,\nSitting in the sun under the dovehouse wall;\nMy lord and you were then at Mantua:\nNay, I do bear a brain. But as I said,\nWhen it did taste the wormwood on the nipple\nOf my dug and felt it bitter, pretty fool,\nTo see it tetchy, and fall out with the dug!\nShake, quoth the dovehouse: ’twas no need, I trow,\nTo bid me trudge.\nAnd since that time it is eleven years;\nFor then she could stand alone; nay, by th’rood\nShe could have run and waddled all about;\nFor even the day before she broke her brow,\nAnd then my husband,—God be with his soul!\nA was a merry man,—took up the child:\n‘Yea,’ quoth he, ‘dost thou fall upon thy face?\nThou wilt fall backward when thou hast more wit;\nWilt thou not, Jule?’ and, by my holidame,\nThe pretty wretch left crying, and said ‘Ay’.\nTo see now how a jest shall come about.\nI warrant, and I should live a thousand years,\nI never should forget it. ‘Wilt thou not, Jule?’ quoth he;\nAnd, pretty fool, it stinted, and said ‘Ay.’",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "More or less, on Lammas Eve, at night, she’ll be fourteen. She and my daughter Susan (God rest all Christian souls!) were the same age. Well, Susan is with God. She was too good for me. But as I was saying, on Lammas Eve at night Juliet will be fourteen. Yes, she will, I remember it well. It’s eleven years since the earthquake, and that was the day, of all days in the year, that she stopped taking my milk. I’ll never forget it. I had put bitter wormwood on my breast, and was sitting in the sun by the wall of the dove house. You and my lord were away in Mantua. Oh, I have a good memory! But as I was saying, when she tasted the wormwood and found it bitter, the pretty little fool, how cross she was with me! Then the dove house shook, and nobody had to tell me to run. That was eleven years ago, and she could already stand by herself. No, I swear she could run and toddle all over the place, because just the day before, she had fallen and cut her forehead. My husband (God be with his soul, he was a cheerful man) picked the child up. “So,” he said, “did you fall on your face? You’ll fall on your back when you know more, won’t you, Jule?” And I swear, the pretty little thing stopped crying and said, “Yes.” Now see how an old joke comes true! I promise, if I live a thousand years I’ll never forget it. “Won’t you, Jule?” he said, and the pretty little fool stopped crying and said, “Yes.”"
     },
     {
       "id": "p14",
       "text": "Enough of this; I pray thee hold thy peace.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s enough. Please be quiet."
     },
     {
       "id": "p15",
       "text": "Yes, madam, yet I cannot choose but laugh,\nTo think it should leave crying, and say ‘Ay’;\nAnd yet I warrant it had upon it brow\nA bump as big as a young cockerel’s stone;\nA perilous knock, and it cried bitterly.\n‘Yea,’ quoth my husband, ‘fall’st upon thy face?\nThou wilt fall backward when thou comest to age;\nWilt thou not, Jule?’ it stinted, and said ‘Ay’.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, madam. But I can’t help laughing when I think how she stopped crying and said, “Yes.” And yet I promise she had a bump on her forehead as big as a small egg, a nasty knock, and she was crying hard. “So,” said my husband, “did you fall on your face? You’ll fall on your back when you grow up, won’t you, Jule?” And she stopped and said, “Yes.”"
     },
     {
       "id": "p16",
       "text": "And stint thou too, I pray thee, Nurse, say I.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And you stop too, please, Nurse, I say."
     },
     {
       "id": "p17",
       "text": "Peace, I have done. God mark thee to his grace\nThou wast the prettiest babe that e’er I nurs’d:\nAnd I might live to see thee married once, I have my wish.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "All right, I’ve finished. May God bless you! You were the prettiest baby I ever nursed. If I live to see you married one day, I’ll have my wish."
     },
     {
       "id": "p18",
       "text": "Marry, that marry is the very theme\nI came to talk of. Tell me, daughter Juliet,\nHow stands your disposition to be married?",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, marriage is exactly what I came to talk about. Tell me, Juliet, my daughter, how do you feel about getting married?"
     },
     {
       "id": "p19",
       "text": "It is an honour that I dream not of.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s an honour I’ve never dreamed of."
     },
     {
       "id": "p20",
       "text": "An honour! Were not I thine only nurse,\nI would say thou hadst suck’d wisdom from thy teat.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "An honour! If I hadn’t been your only nurse, I’d say you had drunk in wisdom with your milk."
     },
     {
       "id": "p21",
       "text": "Well, think of marriage now: younger than you,\nHere in Verona, ladies of esteem,\nAre made already mothers. By my count\nI was your mother much upon these years\nThat you are now a maid. Thus, then, in brief;\nThe valiant Paris seeks you for his love.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, think about marriage now. Here in Verona, respected ladies younger than you are already mothers. By my count, I was already your mother at about the age you are now. So, in short, the noble Paris wants to marry you."
     },
     {
       "id": "p22",
       "text": "A man, young lady! Lady, such a man\nAs all the world—why he’s a man of wax.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a man, young lady! Lady, a man that all the world—why, he’s as perfect as a wax statue."
     },
     {
       "id": "p23",
       "text": "Verona’s summer hath not such a flower.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No summer in Verona ever had a flower like him."
     },
     {
       "id": "p24",
       "text": "Nay, he’s a flower, in faith a very flower.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, he’s a flower, really, a true flower."
     },
     {
       "id": "p25",
       "text": "What say you, can you love the gentleman?\nThis night you shall behold him at our feast;\nRead o’er the volume of young Paris’ face,\nAnd find delight writ there with beauty’s pen.\nExamine every married lineament,\nAnd see how one another lends content;\nAnd what obscur’d in this fair volume lies,\nFind written in the margent of his eyes.\nThis precious book of love, this unbound lover,\nTo beautify him, only lacks a cover:\nThe fish lives in the sea; and ’tis much pride\nFor fair without the fair within to hide.\nThat book in many’s eyes doth share the glory,\nThat in gold clasps locks in the golden story;\nSo shall you share all that he doth possess,\nBy having him, making yourself no less.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What do you say? Can you love this gentleman? You’ll see him tonight at our feast. Read young Paris’s face like a book, and find the pleasure that beauty’s pen has written there. Look at how well all his features go together, and how each one suits the others. Whatever isn’t clear in this fine book, you’ll find explained in his eyes, like notes in the margin. This precious book of love, this unbound lover, needs only a cover, a wife, to make him perfect. Fish belong in the sea, and it’s right for something beautiful outside to hold something beautiful inside. Many people think that a book with a golden story deserves gold clasps, and both share the glory. In the same way you’ll share everything he has, and lose nothing yourself by marrying him."
     },
     {
       "id": "p26",
       "text": "No less, nay bigger. Women grow by men.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Lose nothing? No, she’ll get bigger! Women grow because of men."
     },
     {
       "id": "p27",
       "text": "Speak briefly, can you like of Paris’ love?",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tell us quickly, could you accept Paris’s love?"
     },
     {
       "id": "p28",
       "text": "I’ll look to like, if looking liking move:\nBut no more deep will I endart mine eye\nThan your consent gives strength to make it fly.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll look at him and try to like him, if looking can make me like him. But I won’t let my eyes go any deeper than you allow them to."
     },
     {
       "id": "p29",
@@ -177,13 +203,15 @@
       "id": "p30",
       "text": "Madam, the guests are come, supper served up, you called, my young lady\nasked for, the Nurse cursed in the pantry, and everything in extremity.\nI must hence to wait, I beseech you follow straight.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Madam, the guests are here, supper is served, people are calling for you and asking for my young lady, they’re cursing the Nurse in the pantry, and everything is in a mess. I must go and serve. Please come straight away."
     },
     {
       "id": "p31",
       "text": "We follow thee.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’re coming."
     },
     {
       "id": "p32",
@@ -193,18 +221,68 @@
     {
       "id": "p33",
       "text": "Juliet, the County stays.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Lady Capulet",
+      "modern": "Juliet, the Count is waiting."
     },
     {
       "id": "p34",
       "text": "Go, girl, seek happy nights to happy days.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go, girl, and look for happy nights to follow happy days."
     },
     {
       "id": "p35",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Lady Capulet wants to talk to Juliet about marriage. The Nurse, who has looked after Juliet since she was a baby, interrupts with a long, funny story about her childhood. Lady Capulet says that Count Paris wants to marry Juliet and will be at the feast that night. Juliet has never thought about marriage, but politely agrees to look at him and see if she could like him.",
+  "characters": [
+    {
+      "name": "Juliet",
+      "note": "The Capulets’ only daughter, almost fourteen."
+    },
+    {
+      "name": "Lady Capulet",
+      "note": "Juliet’s mother, rather formal with her."
+    },
+    {
+      "name": "The Nurse",
+      "note": "The woman who raised Juliet, warm, talkative and fond of rude jokes."
+    },
+    {
+      "name": "Paris",
+      "note": "The count whom Juliet’s parents like."
+    }
+  ],
+  "glossary": {
+    "bade": "told or asked.",
+    "counsel": "here, private talk.",
+    "teen": "here, sorrow.",
+    "lammas": "a harvest festival on 1 August.",
+    "fortnight": "two weeks.",
+    "wean’d": "changed from mother’s milk to other food.",
+    "wormwood": "a very bitter plant.",
+    "tetchy": "easily annoyed.",
+    "quoth": "said.",
+    "th’rood": "the rood, meaning the cross of Christ.",
+    "waddled": "walked with short, unsteady steps.",
+    "jest": "a joke.",
+    "stinted": "stopped.",
+    "cockerel’s": "belonging to a young male chicken.",
+    "perilous": "dangerous.",
+    "disposition": "here, feelings about something.",
+    "esteem": "respect.",
+    "valiant": "brave.",
+    "lineament": "a feature of the face.",
+    "obscur’d": "hidden or not clear.",
+    "margent": "the margin of a page.",
+    "clasps": "here, metal fasteners on a book.",
+    "extremity": "here, a crisis or state of confusion.",
+    "beseech": "beg.",
+    "county": "here, a count, which is a noble title."
+  },
+  "difficulty": "hard"
 }

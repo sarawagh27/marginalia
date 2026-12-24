@@ -1,5 +1,5 @@
 {
-  "title": "Act I · Scene V. Inverness. A Room In Macbeth’S Castle",
+  "title": "Act I · Scene V. Inverness. A Room In Macbeth’s Castle",
   "format": "play",
   "paragraphs": [
     {
@@ -11,12 +11,15 @@
       "id": "p2",
       "text": "“They met me in the day of success; and I have learned by the\nperfect’st report they have more in them than mortal knowledge. When I\nburned in desire to question them further, they made themselves air,\ninto which they vanished. Whiles I stood rapt in the wonder of it, came\nmissives from the King, who all-hailed me, ‘Thane of Cawdor’; by which\ntitle, before, these Weird Sisters saluted me, and referred me to the\ncoming on of time, with ‘Hail, king that shalt be!’ This have I thought\ngood to deliver thee (my dearest partner of greatness) that thou\nmight’st not lose the dues of rejoicing, by being ignorant of what\ngreatness is promis’d thee. Lay it to thy heart, and farewell.”",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "“They met me on the day of my victory, and I have learned from the most reliable reports that they know more than any human can. When I was burning to ask them more, they turned into air and vanished. While I stood lost in amazement, messengers came from the King and greeted me as ‘Thane of Cawdor.’ The Weird Sisters had already called me by that title, and had pointed to my future with, ‘Hail, king that will be!’ I thought it right to tell you this, my dearest partner in greatness, so that you wouldn’t miss your share of the joy by not knowing what greatness is promised to you. Keep it close to your heart, and goodbye.”"
     },
     {
       "id": "p3",
       "text": "Glamis thou art, and Cawdor; and shalt be\nWhat thou art promis’d. Yet do I fear thy nature;\nIt is too full o’ th’ milk of human kindness\nTo catch the nearest way. Thou wouldst be great;\nArt not without ambition, but without\nThe illness should attend it. What thou wouldst highly,\nThat wouldst thou holily; wouldst not play false,\nAnd yet wouldst wrongly win. Thou’dst have, great Glamis,\nThat which cries, “Thus thou must do,” if thou have it;\nAnd that which rather thou dost fear to do,\nThan wishest should be undone. Hie thee hither,\nThat I may pour my spirits in thine ear,\nAnd chastise with the valour of my tongue\nAll that impedes thee from the golden round,\nWhich fate and metaphysical aid doth seem\nTo have thee crown’d withal.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Lady Macbeth",
+      "modern": "You are Glamis, and Cawdor, and you will be what you were promised. But I’m worried about your nature. It’s too full of the milk of human kindness to take the shortest way. You want to be great, and you have ambition, but not the wickedness that should go with it. What you want badly, you want to get in a holy way. You don’t want to cheat, yet you want what isn’t rightly yours. Great Glamis, the thing you want cries out, “You must do this to have me,” and you are more afraid to do it than you wish it not to be done. Hurry home, so that I can pour my spirit into your ear, and let my brave words drive out everything that keeps you from the golden crown, which fate and supernatural help seem to have placed on your head already."
     },
     {
       "id": "p4",
@@ -26,31 +29,37 @@
     {
       "id": "p5",
       "text": "What is your tidings?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Lady Macbeth",
+      "modern": "What news do you bring?"
     },
     {
       "id": "p6",
       "text": "The King comes here tonight.",
       "speaker": "Messenger",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The King is coming here tonight."
     },
     {
       "id": "p7",
       "text": "Thou’rt mad to say it.\nIs not thy master with him? who, were’t so,\nWould have inform’d for preparation.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re mad to say so! Isn’t your master with him? If it were true, he would have told me, so that I could get ready."
     },
     {
       "id": "p8",
       "text": "So please you, it is true. Our thane is coming.\nOne of my fellows had the speed of him,\nWho, almost dead for breath, had scarcely more\nThan would make up his message.",
       "speaker": "Messenger",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If you please, it is true. Our thane is on his way. One of the other servants rode ahead of him and was so out of breath that he could hardly give his message."
     },
     {
       "id": "p9",
       "text": "Give him tending.\nHe brings great news.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look after him. He brings great news."
     },
     {
       "id": "p10",
@@ -60,7 +69,9 @@
     {
       "id": "p11",
       "text": "The raven himself is hoarse\nThat croaks the fatal entrance of Duncan\nUnder my battlements. Come, you spirits\nThat tend on mortal thoughts, unsex me here,\nAnd fill me, from the crown to the toe, top-full\nOf direst cruelty! make thick my blood,\nStop up th’ access and passage to remorse,\nThat no compunctious visitings of nature\nShake my fell purpose, nor keep peace between\nTh’ effect and it! Come to my woman’s breasts,\nAnd take my milk for gall, your murd’ring ministers,\nWherever in your sightless substances\nYou wait on nature’s mischief! Come, thick night,\nAnd pall thee in the dunnest smoke of hell\nThat my keen knife see not the wound it makes,\nNor heaven peep through the blanket of the dark\nTo cry, “Hold, hold!”",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Lady Macbeth",
+      "modern": "Even the raven is hoarse from croaking that Duncan will enter my castle and meet his death. Come, you spirits that serve murderous thoughts! Take away my womanhood and fill me from head to toe with the worst cruelty! Make my blood thick, and block every path that pity could take to reach me, so that no natural feelings of guilt can shake my cruel purpose or come between it and the deed! Come to my woman’s breasts and turn my milk to bitter poison, you servants of murder, wherever you wait, invisible, to help the evil in nature! Come, thick night, and wrap yourself in the darkest smoke of hell, so that my sharp knife can’t see the wound it makes, and heaven can’t peep through the blanket of the dark to cry, “Stop, stop!”"
     },
     {
       "id": "p12",
@@ -70,48 +81,100 @@
     {
       "id": "p13",
       "text": "Great Glamis, worthy Cawdor!\nGreater than both, by the all-hail hereafter!\nThy letters have transported me beyond\nThis ignorant present, and I feel now\nThe future in the instant.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Lady Macbeth",
+      "modern": "Great Glamis! Noble Cawdor! And greater than both, by the greeting that promised your future! Your letter has carried me beyond the present, which knows nothing of what is coming, and I feel the future right now."
     },
     {
       "id": "p14",
       "text": "My dearest love,\nDuncan comes here tonight.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My dearest love, Duncan is coming here tonight."
     },
     {
       "id": "p15",
       "text": "And when goes hence?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And when does he leave?"
     },
     {
       "id": "p16",
       "text": "Tomorrow, as he purposes.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tomorrow, or so he plans."
     },
     {
       "id": "p17",
       "text": "O, never\nShall sun that morrow see!\nYour face, my thane, is as a book where men\nMay read strange matters. To beguile the time,\nLook like the time; bear welcome in your eye,\nYour hand, your tongue: look like the innocent flower,\nBut be the serpent under’t. He that’s coming\nMust be provided for; and you shall put\nThis night’s great business into my dispatch;\nWhich shall to all our nights and days to come\nGive solely sovereign sway and masterdom.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, the sun will never see that tomorrow! Your face, my thane, is like a book in which people can read strange things. To fool everyone, look the way they expect you to look. Show welcome in your eyes, your hands and your words. Look like the innocent flower, but be the snake underneath it. We must prepare for our guest, and you must leave tonight’s great business to me. It will give us alone royal power and control for all our nights and days to come."
     },
     {
       "id": "p18",
       "text": "We will speak further.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ll talk about this more."
     },
     {
       "id": "p19",
       "text": "Only look up clear;\nTo alter favour ever is to fear.\nLeave all the rest to me.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Just look calm and cheerful. A changing face is always a sign of fear. Leave everything else to me."
     },
     {
       "id": "p20",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Lady Macbeth reads her husband’s letter about the witches and decides he will be king, though she fears he is too kind to take the quickest way. When she hears that Duncan will stay the night, she calls on dark spirits to remove all pity from her. Macbeth arrives, and she tells him that Duncan must not live to see the morning. He is to look innocent and leave the rest to her.",
+  "characters": [
+    {
+      "name": "Lady Macbeth",
+      "note": "Macbeth’s wife, whom he calls his ‘dearest partner of greatness’. She is at home in Inverness."
+    },
+    {
+      "name": "Macbeth",
+      "note": "The new Thane of Cawdor, hurrying home ahead of the King."
+    },
+    {
+      "name": "Messenger",
+      "note": "A servant who brings news of visitors."
+    },
+    {
+      "name": "Duncan",
+      "note": "The King, who is on his way to the castle."
+    }
+  ],
+  "glossary": {
+    "mortal": "human; in ‘mortal thoughts’, deadly.",
+    "missives": "here, messengers.",
+    "rapt": "completely lost in thought.",
+    "dues": "what someone is owed.",
+    "illness": "here, wickedness.",
+    "hie": "hurry.",
+    "chastise": "punish or scold.",
+    "impedes": "gets in the way of.",
+    "metaphysical": "here, supernatural.",
+    "tidings": "news.",
+    "raven": "a large black bird, seen as a sign of death.",
+    "battlements": "the low walls with gaps along the top of a castle.",
+    "unsex": "take away the qualities thought natural to a woman.",
+    "remorse": "here, pity; also deep regret.",
+    "compunctious": "full of guilt or regret.",
+    "fell": "here, cruel and deadly.",
+    "gall": "bitter bile; bitterness.",
+    "pall": "here, wrap as if in a funeral cloth.",
+    "dunnest": "darkest.",
+    "beguile": "deceive or charm.",
+    "sovereign": "royal; having the highest power.",
+    "sway": "here, power or rule."
+  },
+  "difficulty": "hard"
 }

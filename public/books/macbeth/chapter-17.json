@@ -11,42 +11,95 @@
       "id": "p2",
       "text": "My former speeches have but hit your thoughts,\nWhich can interpret farther: only, I say,\nThing’s have been strangely borne. The gracious Duncan\nWas pitied of Macbeth:—marry, he was dead:—\nAnd the right valiant Banquo walk’d too late;\nWhom, you may say, if’t please you, Fleance kill’d,\nFor Fleance fled. Men must not walk too late.\nWho cannot want the thought, how monstrous\nIt was for Malcolm and for Donalbain\nTo kill their gracious father? damned fact!\nHow it did grieve Macbeth! did he not straight,\nIn pious rage, the two delinquents tear\nThat were the slaves of drink and thralls of sleep?\nWas not that nobly done? Ay, and wisely too;\nFor ’twould have anger’d any heart alive,\nTo hear the men deny’t. So that, I say,\nHe has borne all things well: and I do think,\nThat had he Duncan’s sons under his key\n(As, and’t please heaven, he shall not) they should find\nWhat ’twere to kill a father; so should Fleance.\nBut, peace!—for from broad words, and ’cause he fail’d\nHis presence at the tyrant’s feast, I hear,\nMacduff lives in disgrace. Sir, can you tell\nWhere he bestows himself?",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What I said before only matched what you were thinking, and you can work out the rest. I’ll just say that things have been managed strangely. Macbeth felt sorry for good Duncan, but, well, only once he was dead. And brave Banquo went out walking too late. You could say, if you like, that Fleance killed him, because Fleance ran away. Men mustn’t walk too late! Who could help thinking how monstrous it was of Malcolm and Donalbain to kill their good father? What a damnable crime! How it upset Macbeth! Didn’t he, in his holy rage, immediately cut down the two guilty men, who were slaves to drink and prisoners of sleep? Wasn’t that a noble thing to do? Yes, and a wise one too, because it would have made anyone angry to hear those men deny it. So I say he has handled everything well. And I think that if he had Duncan’s sons locked up (and please heaven he never will), they would find out what it means to kill a father. So would Fleance. But enough! I hear that Macduff is in disgrace because he spoke too openly and didn’t go to the tyrant’s feast. Sir, can you tell me where he is staying?"
     },
     {
       "id": "p3",
       "text": "The son of Duncan,\nFrom whom this tyrant holds the due of birth,\nLives in the English court and is receiv’d\nOf the most pious Edward with such grace\nThat the malevolence of fortune nothing\nTakes from his high respect. Thither Macduff\nIs gone to pray the holy king, upon his aid\nTo wake Northumberland, and warlike Siward\nThat, by the help of these (with Him above\nTo ratify the work), we may again\nGive to our tables meat, sleep to our nights;\nFree from our feasts and banquets bloody knives,\nDo faithful homage, and receive free honours,\nAll which we pine for now. And this report\nHath so exasperate the King that he\nPrepares for some attempt of war.",
       "speaker": "Lord",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Duncan’s son Malcolm, whose birthright this tyrant is keeping from him, lives at the English court. The very holy King Edward treats him so kindly that his bad luck has taken away none of the respect he is given. Macduff has gone there to beg the holy king to help him rouse the people of Northumberland and the warrior Siward. With their help (and the approval of God above) we may once again put food on our tables, sleep at night, keep bloody knives away from our feasts, serve our king honestly and receive honours as free men. We long for all of these now. And this news has made Macbeth so angry that he is preparing for war."
     },
     {
       "id": "p4",
       "text": "Sent he to Macduff?",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Did he send for Macduff?"
     },
     {
       "id": "p5",
       "text": "He did: and with an absolute “Sir, not I,”\nThe cloudy messenger turns me his back,\nAnd hums, as who should say, “You’ll rue the time\nThat clogs me with this answer.”",
       "speaker": "Lord",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He did. When Macduff answered with a firm “Sir, I won’t,” the gloomy messenger turned his back and muttered, as if to say, “You’ll be sorry for the day you burdened me with this answer.”"
     },
     {
       "id": "p6",
       "text": "And that well might\nAdvise him to a caution, t’ hold what distance\nHis wisdom can provide. Some holy angel\nFly to the court of England, and unfold\nHis message ere he come, that a swift blessing\nMay soon return to this our suffering country\nUnder a hand accurs’d!",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That should warn Macduff to be careful and keep as far away as his wisdom tells him. May some holy angel fly to the court of England and give his message before he gets there, so that a blessing may soon come back to our country, which is suffering under a cursed hand!"
     },
     {
       "id": "p7",
       "text": "I’ll send my prayers with him.",
       "speaker": "Lord",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll send my prayers with him."
     },
     {
       "id": "p8",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Lennox speaks to another lord with heavy irony, showing that he no longer believes Macbeth’s story about any of the deaths. The lord tells him that Malcolm is safe at the court of the English king, Edward, and that Macduff has gone there to ask for an army. Macbeth is getting ready for war, and both men pray that Scotland will soon be free of him.",
+  "characters": [
+    {
+      "name": "Lennox",
+      "note": "A Scottish nobleman who has learned to choose his words carefully."
+    },
+    {
+      "name": "A Lord",
+      "note": "Another nobleman, who has news from England."
+    },
+    {
+      "name": "Macduff",
+      "note": "The Thane of Fife, who refused to come to Macbeth’s feast."
+    },
+    {
+      "name": "Malcolm",
+      "note": "Duncan’s elder son, living in England."
+    },
+    {
+      "name": "Siward",
+      "note": "The Earl of Northumberland, an English war leader."
+    }
+  ],
+  "glossary": {
+    "gracious": "kind and generous.",
+    "valiant": "very brave.",
+    "monstrous": "shockingly wrong.",
+    "grieve": "here, make very sad.",
+    "pious": "deeply religious.",
+    "delinquents": "here, people guilty of a crime.",
+    "thralls": "slaves.",
+    "tyrant’s": "belonging to a tyrant, a cruel ruler.",
+    "bestows": "here, stays or lodges.",
+    "due": "here, something rightly owed.",
+    "malevolence": "the wish to do evil; here, cruelty.",
+    "thither": "to that place.",
+    "ratify": "officially approve.",
+    "homage": "public respect and loyalty to a ruler.",
+    "pine": "here, long for.",
+    "exasperate": "here, very angry.",
+    "absolute": "here, firm and final.",
+    "rue": "regret.",
+    "clogs": "here, burdens or weighs down.",
+    "unfold": "here, reveal or tell.",
+    "accurs’d": "cursed; hateful."
+  },
+  "difficulty": "hard"
 }

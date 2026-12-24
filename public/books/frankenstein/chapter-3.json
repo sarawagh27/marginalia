@@ -9,37 +9,37 @@
     {
       "id": "p2",
       "text": "July 7th, 17—.",
-      "modern": "July 7, 17—."
+      "modern": "July 7th, 17—."
     },
     {
       "id": "p3",
       "text": "My dear Sister,",
-      "modern": "My dear sister,"
+      "modern": "My dear Sister,"
     },
     {
       "id": "p4",
       "text": "I write a few lines in haste to say that I am safe—and well advanced on my voyage. This letter will reach England by a merchantman now on its homeward voyage from Archangel; more fortunate than I, who may not see my native land, perhaps, for many years. I am, however, in good spirits: my men are bold and apparently firm of purpose, nor do the floating sheets of ice that continually pass us, indicating the dangers of the region towards which we are advancing, appear to dismay them. We have already reached a very high latitude; but it is the height of summer, and although not so warm as in England, the southern gales, which blow us speedily towards those shores which I so ardently desire to attain, breathe a degree of renovating warmth which I had not expected.",
-      "modern": "I write hurriedly to tell you I am safe and far out at sea, sending this via a merchant ship sailing home from Archangel. My crew stays bold and cheerful even as drifting icebergs warn of Arctic hazards ahead—and though we're far north, warm summer winds push us steadily toward the Pole."
+      "modern": "I am writing a few quick lines to say that I am safe, and that my voyage is going well. This letter will reach England on a trading ship that is now on its way home from Archangel. It is luckier than I am, because I may not see my own country for many years. But I am in good spirits. My men are brave and seem to be firm in their purpose. Even the floating sheets of ice that keep passing us, and that show how dangerous the place ahead of us is, do not seem to frighten them. We are already very far north. But it is the middle of summer, and although it is not as warm as in England, the strong south winds that are blowing us quickly towards the shores I so badly want to reach bring a refreshing warmth that I had not expected."
     },
     {
       "id": "p5",
       "text": "No incidents have hitherto befallen us that would make a figure in a letter. One or two stiff gales and the springing of a leak are accidents which experienced navigators scarcely remember to record, and I shall be well content if nothing worse happen to us during our voyage.",
-      "modern": "So far we've weathered nothing worth noting—just a couple of stiff gales and a minor leak that seasoned sailors barely bother recording."
+      "modern": "So far, nothing has happened to us that would be worth describing in a letter. One or two strong storms and a leak in the ship are accidents that experienced sailors hardly remember to write down. I will be very happy if nothing worse happens to us on our voyage."
     },
     {
       "id": "p6",
       "text": "Adieu, my dear Margaret. Be assured that for my own sake, as well as yours, I will not rashly encounter danger. I will be cool, persevering, and prudent.",
-      "modern": "Goodbye for now, Margaret—rest assured I will stay cool, steady, and cautious for both your sake and mine."
+      "modern": "Goodbye, my dear Margaret. I promise you that, for my own sake as well as yours, I will not rush carelessly into danger. I will be calm, patient and careful."
     },
     {
       "id": "p7",
       "text": "But success shall crown my endeavours. Wherefore not? Thus far I have gone, tracing a secure way over the pathless seas, the very stars themselves being witnesses and testimonies of my triumph. Why not still proceed over the untamed yet obedient element? What can stop the determined heart and resolved will of man?",
-      "modern": "Success will surely crown our effort! Already we've charted a safe path across open waters; what can halt a fearless heart and determined human will?"
+      "modern": "But my efforts will be crowned with success. Why not? I have already come this far, finding a safe way over seas that have no paths, and the stars themselves have seen my triumph and can prove it. Why should I not go further over the sea, which is wild but still obeys me? What can stop a man with a determined heart and a firm will?"
     },
     {
       "id": "p8",
       "text": "My swelling heart involuntarily pours itself out thus. But I must finish. Heaven bless my beloved sister!",
-      "modern": "My overflowing excitement carries me away—time to wrap up. God bless my dear sister!"
+      "modern": "My heart is so full that it pours itself out like this without my meaning it to. But I must finish. Heaven bless my beloved sister!"
     },
     {
       "id": "p9",
@@ -48,17 +48,36 @@
     }
   ],
   "difficulty": "easy",
-  "recap": "Sailing north in July amid drifting icebergs and stiff winds, Walton sends a brief confident note via a passing merchant ship, insisting nothing can stop a determined human will.",
+  "recap": "In July, Walton sends his sister a short letter from the far north, carried by a trading ship on its way home. The voyage is going well. His men are brave, even though sheets of ice are floating past. He promises Margaret that he will be careful, but he is full of confidence, and asks what could stop a man with a determined heart.",
   "characters": [
     {
       "name": "Robert Walton",
-      "note": "Confident and exhilarated as his ship enters high northern latitudes in July."
+      "note": "The captain, now at sea and sailing north with his crew."
+    },
+    {
+      "name": "Margaret Saville",
+      "note": "Walton's sister in England, to whom he writes."
     }
   ],
   "glossary": {
-    "merchantman": "A commercial trading vessel carrying cargo.",
-    "latitude": "Distance north or south of the equator measured in degrees.",
-    "renovating": "Refreshing and energizing.",
-    "adieu": "Farewell or goodbye (French)."
+    "merchantman": "A ship that carries goods for trade.",
+    "dismay": "Frighten or discourage.",
+    "latitude": "Distance north or south of the equator.",
+    "gales": "Very strong winds.",
+    "ardently": "With strong feeling, eagerly.",
+    "attain": "Reach.",
+    "renovating": "Here, refreshing, giving new strength.",
+    "hitherto": "Until now.",
+    "befallen": "Happened to.",
+    "adieu": "Goodbye, from French.",
+    "rashly": "Without thinking of the danger.",
+    "persevering": "Continuing to try, even when it is hard.",
+    "prudent": "Careful and sensible.",
+    "endeavours": "Efforts.",
+    "wherefore": "Why.",
+    "testimonies": "Things that prove something is true.",
+    "element": "Here, the sea.",
+    "resolved": "Here, firm and determined.",
+    "involuntarily": "Without meaning to."
   }
 }

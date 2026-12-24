@@ -11,19 +11,22 @@
       "id": "p2",
       "text": "Go, Captain, from me greet the Danish king.\nTell him that by his license, Fortinbras\nCraves the conveyance of a promis’d march\nOver his kingdom. You know the rendezvous.\nIf that his Majesty would aught with us,\nWe shall express our duty in his eye;\nAnd let him know so.",
       "speaker": "Fortinbras",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go, Captain, and give my greetings to the Danish King. Tell him that, with his permission, Fortinbras asks to be led safely on the march across his kingdom, as he promised. You know where we’re to meet. If his Majesty wants anything from us, we’ll come and pay our respects to him in person. Tell him that."
     },
     {
       "id": "p3",
       "text": "I will do’t, my lord.",
       "speaker": "Captain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll do it, my lord."
     },
     {
       "id": "p4",
       "text": "Go softly on.",
       "speaker": "Fortinbras",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "March on slowly."
     },
     {
       "id": "p5",
@@ -39,73 +42,85 @@
       "id": "p7",
       "text": "Good sir, whose powers are these?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good sir, whose army is this?"
     },
     {
       "id": "p8",
       "text": "They are of Norway, sir.",
       "speaker": "Captain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s Norway’s, sir."
     },
     {
       "id": "p9",
       "text": "How purpos’d, sir, I pray you?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where is it going, sir, please?"
     },
     {
       "id": "p10",
       "text": "Against some part of Poland.",
       "speaker": "Captain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To fight against some part of Poland."
     },
     {
       "id": "p11",
       "text": "Who commands them, sir?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who’s leading it, sir?"
     },
     {
       "id": "p12",
       "text": "The nephew to old Norway, Fortinbras.",
       "speaker": "Captain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Fortinbras, the nephew of the old King of Norway."
     },
     {
       "id": "p13",
       "text": "Goes it against the main of Poland, sir,\nOr for some frontier?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is it going against the main part of Poland, sir, or some place on the border?"
     },
     {
       "id": "p14",
       "text": "Truly to speak, and with no addition,\nWe go to gain a little patch of ground\nThat hath in it no profit but the name.\nTo pay five ducats, five, I would not farm it;\nNor will it yield to Norway or the Pole\nA ranker rate, should it be sold in fee.",
       "speaker": "Captain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To tell the truth, and add nothing to it, we’re going to win a little piece of ground that’s worth nothing except its name. I wouldn’t pay five gold coins, only five, to farm it. And it wouldn’t bring Norway or Poland any more than that if it were sold outright."
     },
     {
       "id": "p15",
       "text": "Why, then the Polack never will defend it.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, then the Poles will never defend it."
     },
     {
       "id": "p16",
       "text": "Yes, it is already garrison’d.",
       "speaker": "Captain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, they will. There are already soldiers there."
     },
     {
       "id": "p17",
       "text": "Two thousand souls and twenty thousand ducats\nWill not debate the question of this straw!\nThis is th’imposthume of much wealth and peace,\nThat inward breaks, and shows no cause without\nWhy the man dies. I humbly thank you, sir.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Two thousand lives and twenty thousand gold coins won’t be enough to settle this quarrel over a piece of straw! This is the kind of poisoned sore that grows out of too much wealth and peace. It bursts on the inside, and nothing shows on the outside to tell us why the man dies. I humbly thank you, sir."
     },
     {
       "id": "p18",
       "text": "God b’ wi’ you, sir.",
       "speaker": "Captain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God be with you, sir."
     },
     {
       "id": "p19",
@@ -116,13 +131,15 @@
       "id": "p20",
       "text": "Will’t please you go, my lord?",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Will you come now, my lord?"
     },
     {
       "id": "p21",
       "text": "I’ll be with you straight. Go a little before.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll be with you at once. Go on a little ahead."
     },
     {
       "id": "p22",
@@ -133,12 +150,66 @@
       "id": "p23",
       "text": "How all occasions do inform against me,\nAnd spur my dull revenge. What is a man\nIf his chief good and market of his time\nBe but to sleep and feed? A beast, no more.\nSure he that made us with such large discourse,\nLooking before and after, gave us not\nThat capability and godlike reason\nTo fust in us unus’d. Now whether it be\nBestial oblivion, or some craven scruple\nOf thinking too precisely on th’event,—\nA thought which, quarter’d, hath but one part wisdom\nAnd ever three parts coward,—I do not know\nWhy yet I live to say this thing’s to do,\nSith I have cause, and will, and strength, and means\nTo do’t. Examples gross as earth exhort me,\nWitness this army of such mass and charge,\nLed by a delicate and tender prince,\nWhose spirit, with divine ambition puff’d,\nMakes mouths at the invisible event,\nExposing what is mortal and unsure\nTo all that fortune, death, and danger dare,\nEven for an eggshell. Rightly to be great\nIs not to stir without great argument,\nBut greatly to find quarrel in a straw\nWhen honour’s at the stake. How stand I then,\nThat have a father kill’d, a mother stain’d,\nExcitements of my reason and my blood,\nAnd let all sleep, while to my shame I see\nThe imminent death of twenty thousand men\nThat, for a fantasy and trick of fame,\nGo to their graves like beds, fight for a plot\nWhereon the numbers cannot try the cause,\nWhich is not tomb enough and continent\nTo hide the slain? O, from this time forth,\nMy thoughts be bloody or be nothing worth.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "How everything that happens accuses me, and pushes me on to my slow revenge! What is a man, if the best thing he does with his time is only to sleep and eat? An animal, no more. Surely God, who gave us such great powers of thought, so that we can look back and look ahead, didn’t give us that ability and that godlike reason to grow mouldy in us without being used. Now, whether it’s because I forget, like an animal, or because of some cowardly doubt that comes from thinking too carefully about what will happen (and if you cut that thought into four, only one part is wisdom, and three parts are always cowardice), I don’t know why I’m still alive to say “This must be done,” when I have the reason, the will, the strength and the means to do it. Examples as big as the earth push me on. Look at this army, so large and so costly, led by a gentle young prince whose spirit is swollen with holy ambition. He laughs in the face of a future he can’t see, and puts his life, which can’t last and isn’t safe, in the way of everything that luck, death and danger can do, only for an eggshell. To be truly great isn’t to refuse to act without a great reason, but to find a great reason to fight even over a piece of straw, when honour is at risk. Then what about me? My father has been killed, and my mother has been shamed, which should stir up both my mind and my blood, and I let it all sleep. Meanwhile, to my shame, I see twenty thousand men about to die, who, for a dream and a trick of fame, go to their graves as if to their beds, and fight for a piece of ground too small for them all to fight on, and not big enough to bury the dead. Oh, from now on, let my thoughts be bloody, or be worth nothing!"
     },
     {
       "id": "p24",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "On his way to the ship, Hamlet sees Fortinbras's army marching to fight for a worthless little piece of land in Poland. He is ashamed. These men will die for almost nothing, while he, with a murdered father, has done nothing at all. He promises himself that from now on his thoughts will be bloody.",
+  "characters": [
+    {
+      "name": "Fortinbras",
+      "note": "The young prince of Norway, who is leading his army to Poland."
+    },
+    {
+      "name": "The Captain",
+      "note": "An officer in Fortinbras's army, who speaks honestly to Hamlet."
+    },
+    {
+      "name": "Hamlet",
+      "note": "The Prince, who compares himself with Fortinbras."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "license": "permission.",
+    "craves": "here, asks for.",
+    "conveyance": "here, an escort, safe passage.",
+    "rendezvous": "a meeting place.",
+    "aught": "here, anything.",
+    "powers": "here, an army.",
+    "frontier": "a border.",
+    "ducats": "gold coins.",
+    "ranker": "here, higher.",
+    "in fee": "outright, with full ownership.",
+    "polack": "an old word for a Polish person; today it is an insult.",
+    "garrison’d": "defended by soldiers.",
+    "th’imposthume": "a sore full of poison.",
+    "occasions": "here, events.",
+    "inform against": "here, accuse.",
+    "spur": "push to go faster.",
+    "discourse": "here, the power to think.",
+    "capability": "an ability.",
+    "fust": "grow mouldy.",
+    "bestial": "like an animal.",
+    "oblivion": "forgetting.",
+    "craven": "cowardly.",
+    "scruple": "here, a doubt.",
+    "sith": "since.",
+    "gross": "here, large and clear.",
+    "exhort": "strongly encourage.",
+    "charge": "here, cost.",
+    "makes mouths": "makes faces, laughs at.",
+    "mortal": "certain to die.",
+    "at the stake": "here, at risk.",
+    "imminent": "about to happen.",
+    "fantasy": "here, a dream or empty idea.",
+    "plot": "here, a small piece of ground.",
+    "continent": "here, a container.",
+    "slain": "killed."
+  }
 }

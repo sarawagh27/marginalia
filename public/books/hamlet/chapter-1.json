@@ -12,14 +12,14 @@
       "text": "Who’s there?",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "Who is out there?"
+      "modern": "Who’s there?"
     },
     {
       "id": "p3",
       "text": "Nay, answer me. Stand and unfold yourself.",
       "speaker": "Francisco",
       "kind": "speech",
-      "modern": "No, you tell me first. Halt and identify yourself."
+      "modern": "No, you answer me. Stop, and tell me who you are."
     },
     {
       "id": "p4",
@@ -33,35 +33,35 @@
       "text": "Barnardo?",
       "speaker": "Francisco",
       "kind": "speech",
-      "modern": "Is that Barnardo?"
+      "modern": "Barnardo?"
     },
     {
       "id": "p6",
       "text": "He.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "Yes, it is me."
+      "modern": "Yes, it’s me."
     },
     {
       "id": "p7",
       "text": "You come most carefully upon your hour.",
       "speaker": "Francisco",
       "kind": "speech",
-      "modern": "You arrived right on time to relieve me."
+      "modern": "You’ve come exactly on time."
     },
     {
       "id": "p8",
       "text": "’Tis now struck twelve. Get thee to bed, Francisco.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "It just struck midnight. Go get some sleep, Francisco."
+      "modern": "It has just struck twelve. Go to bed, Francisco."
     },
     {
       "id": "p9",
       "text": "For this relief much thanks. ’Tis bitter cold,\nAnd I am sick at heart.",
       "speaker": "Francisco",
       "kind": "speech",
-      "modern": "Thank you for taking over—it is freezing cold, and I feel uneasy deep down."
+      "modern": "Thank you very much for taking over from me. It’s bitterly cold, and I’m sad at heart."
     },
     {
       "id": "p10",
@@ -75,14 +75,14 @@
       "text": "Not a mouse stirring.",
       "speaker": "Francisco",
       "kind": "speech",
-      "modern": "Not even a mouse has stirred."
+      "modern": "Not even a mouse has moved."
     },
     {
       "id": "p12",
       "text": "Well, good night.\nIf you do meet Horatio and Marcellus,\nThe rivals of my watch, bid them make haste.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "Good night, then. If you run into Horatio and Marcellus, my fellow guards tonight, tell them to hurry up."
+      "modern": "Well, good night. If you meet Horatio and Marcellus, who are sharing my watch, tell them to hurry."
     },
     {
       "id": "p13",
@@ -94,42 +94,42 @@
       "text": "I think I hear them. Stand, ho! Who is there?",
       "speaker": "Francisco",
       "kind": "speech",
-      "modern": "I hear footsteps! Halt—who goes there?"
+      "modern": "I think I hear them. Stop! Who’s there?"
     },
     {
       "id": "p15",
       "text": "Friends to this ground.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "Friends to Denmark."
+      "modern": "Friends of this country."
     },
     {
       "id": "p16",
       "text": "And liegemen to the Dane.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "And loyal subjects of the Danish king."
+      "modern": "And loyal servants of the King of Denmark."
     },
     {
       "id": "p17",
       "text": "Give you good night.",
       "speaker": "Francisco",
       "kind": "speech",
-      "modern": "Good night to you all."
+      "modern": "I wish you good night."
     },
     {
       "id": "p18",
       "text": "O, farewell, honest soldier, who hath reliev’d you?",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Farewell, good soldier. Who took your post?"
+      "modern": "Oh, goodbye, honest soldier. Who has taken over from you?"
     },
     {
       "id": "p19",
       "text": "Barnardo has my place. Give you good-night.",
       "speaker": "Francisco",
       "kind": "speech",
-      "modern": "Barnardo is on duty now. Have a good night."
+      "modern": "Barnardo has taken my place. I wish you good night."
     },
     {
       "id": "p20",
@@ -141,21 +141,21 @@
       "text": "Holla, Barnardo!",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Hey there, Barnardo!"
+      "modern": "Hello, Barnardo!"
     },
     {
       "id": "p22",
       "text": "Say, what, is Horatio there?",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "Tell me—has Horatio come with you?"
+      "modern": "Tell me, is Horatio there?"
     },
     {
       "id": "p23",
       "text": "A piece of him.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "What's left of him in this cold."
+      "modern": "A piece of him is."
     },
     {
       "id": "p24",
@@ -169,56 +169,56 @@
       "text": "What, has this thing appear’d again tonight?",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Well, has that strange apparition appeared again tonight?"
+      "modern": "So, has this thing appeared again tonight?"
     },
     {
       "id": "p26",
       "text": "I have seen nothing.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "I haven't seen a thing so far."
+      "modern": "I’ve seen nothing."
     },
     {
       "id": "p27",
       "text": "Horatio says ’tis but our fantasy,\nAnd will not let belief take hold of him\nTouching this dreaded sight, twice seen of us.\nTherefore I have entreated him along\nWith us to watch the minutes of this night,\nThat if again this apparition come\nHe may approve our eyes and speak to it.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Horatio insists it is just our imagination and refuses to believe we saw this terrifying figure twice. So I begged him to join our watch tonight—if it returns, he can confirm what we saw and address it himself."
+      "modern": "Horatio says that it’s only our imagination, and he won’t let himself believe in this terrible sight, which we have seen twice. So I’ve begged him to come and watch with us through every minute of this night. Then, if this ghost comes again, he can confirm what our eyes have seen, and speak to it."
     },
     {
       "id": "p28",
       "text": "Tush, tush, ’twill not appear.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "Nonsense, nothing is going to appear."
+      "modern": "Nonsense, nonsense, it won’t appear."
     },
     {
       "id": "p29",
       "text": "Sit down awhile,\nAnd let us once again assail your ears,\nThat are so fortified against our story,\nWhat we two nights have seen.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "Sit down for a minute, and let us tell Horatio—stubborn as he is—everything we saw the last two nights."
+      "modern": "Sit down for a while, and let us attack your ears once more with what we’ve seen for two nights, although they’re so well defended against our story."
     },
     {
       "id": "p30",
       "text": "Well, sit we down,\nAnd let us hear Barnardo speak of this.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "All right, let's sit down and hear Barnardo's account."
+      "modern": "Well, let’s sit down and hear Barnardo tell us about it."
     },
     {
       "id": "p31",
       "text": "Last night of all,\nWhen yond same star that’s westward from the pole,\nHad made his course t’illume that part of heaven\nWhere now it burns, Marcellus and myself,\nThe bell then beating one—",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "Just last night, when that bright star west of the North Star had wheeled into the spot overhead where it shines right now, and the clock was striking one—"
+      "modern": "Just last night, when that same star there, to the west of the pole star, had moved round to light up the part of the sky where it’s burning now, Marcellus and I, as the bell was striking one—"
     },
     {
       "id": "p32",
       "text": "Peace, break thee off. Look where it comes again.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Quiet—stop talking! Look, here it comes again!"
+      "modern": "Quiet, stop talking! Look, here it comes again!"
     },
     {
       "id": "p33",
@@ -230,28 +230,28 @@
       "text": "In the same figure, like the King that’s dead.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "Looking exactly like our late dead King!"
+      "modern": "It looks exactly like the King who’s dead."
     },
     {
       "id": "p35",
       "text": "Thou art a scholar; speak to it, Horatio.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "You are an educated scholar, Horatio—speak to it!"
+      "modern": "You’re an educated man. Speak to it, Horatio."
     },
     {
       "id": "p36",
       "text": "Looks it not like the King? Mark it, Horatio.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "Doesn't it look just like the King? Look closely, Horatio."
+      "modern": "Doesn’t it look like the King? Look at it carefully, Horatio."
     },
     {
       "id": "p37",
       "text": "Most like. It harrows me with fear and wonder.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "Terrifyingly like him. It chills me with fear and amazement."
+      "modern": "Very like him. It fills me with fear and wonder."
     },
     {
       "id": "p38",
@@ -272,28 +272,28 @@
       "text": "What art thou that usurp’st this time of night,\nTogether with that fair and warlike form\nIn which the majesty of buried Denmark\nDid sometimes march? By heaven I charge thee speak.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "What are you, taking over this midnight hour in the very royal armor our dead King of Denmark wore when he marched to war? By heaven, I command you to speak!"
+      "modern": "What are you, that you steal this time of night, and also the noble, warlike shape in which the dead King of Denmark used to march? In heaven’s name, I order you to speak!"
     },
     {
       "id": "p41",
       "text": "It is offended.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Look—it is offended."
+      "modern": "It’s offended."
     },
     {
       "id": "p42",
       "text": "See, it stalks away.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "Wait, it is striding away!"
+      "modern": "Look, it’s walking proudly away."
     },
     {
       "id": "p43",
       "text": "Stay! speak, speak! I charge thee speak!",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "Stop! Speak, speak! I order you to answer me!"
+      "modern": "Stay! Speak, speak! I order you to speak!"
     },
     {
       "id": "p44",
@@ -305,77 +305,77 @@
       "text": "’Tis gone, and will not answer.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "It vanished without answering a word."
+      "modern": "It’s gone, and it won’t answer."
     },
     {
       "id": "p46",
       "text": "How now, Horatio! You tremble and look pale.\nIs not this something more than fantasy?\nWhat think you on’t?",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "What do you say now, Horatio? You are shaking and pale as chalk. Isn't this more than our imagination? What do you make of it?"
+      "modern": "Well, Horatio! You’re trembling, and you look pale. Isn’t this something more than our imagination? What do you think of it?"
     },
     {
       "id": "p47",
       "text": "Before my God, I might not this believe\nWithout the sensible and true avouch\nOf mine own eyes.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "Before God, I could never have believed this without the unmistakable witness of my own eyes."
+      "modern": "I swear to God, I could never have believed this without the clear, true proof of my own eyes."
     },
     {
       "id": "p48",
       "text": "Is it not like the King?",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Didn't it resemble the King?"
+      "modern": "Doesn’t it look like the King?"
     },
     {
       "id": "p49",
       "text": "As thou art to thyself:\nSuch was the very armour he had on\nWhen he th’ambitious Norway combated;\nSo frown’d he once, when in an angry parle\nHe smote the sledded Polacks on the ice.\n’Tis strange.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "As closely as you resemble yourself! That was the exact armor he wore fighting ambitious Norway, and that same fierce frown he had when he struck down the sled-riding Poles on the ice. It is uncanny."
+      "modern": "As much as you look like yourself. That was the very armour he wore when he fought the ambitious King of Norway. He frowned just like that once, when an angry meeting turned to blows and he struck down the Poles in their sledges on the ice. It’s strange."
     },
     {
       "id": "p50",
       "text": "Thus twice before, and jump at this dead hour,\nWith martial stalk hath he gone by our watch.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Twice before, right at this silent hour, it has marched past our guard post like a soldier."
+      "modern": "Twice before, exactly at this dead hour of the night, he has walked past us on our watch like this, marching like a soldier."
     },
     {
       "id": "p51",
       "text": "In what particular thought to work I know not;\nBut in the gross and scope of my opinion,\nThis bodes some strange eruption to our state.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "I don't know what exact crisis this points to, yet broadly speaking I fear it warns of some violent upheaval coming for Denmark."
+      "modern": "I don’t know exactly what to think. But my general opinion is that this is a sign of some strange trouble coming to our country."
     },
     {
       "id": "p52",
       "text": "Good now, sit down, and tell me, he that knows,\nWhy this same strict and most observant watch\nSo nightly toils the subject of the land,\nAnd why such daily cast of brazen cannon\nAnd foreign mart for implements of war;\nWhy such impress of shipwrights, whose sore task\nDoes not divide the Sunday from the week.\nWhat might be toward, that this sweaty haste\nDoth make the night joint-labourer with the day:\nWho is’t that can inform me?",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Sit down a moment and tell me, if anyone knows: why is this exhausting night watch pushed so hard, why are bronze cannon forged daily and foreign arms bought up, and why are shipbuilders forced to work straight through Sundays? Why is the whole country working feverishly day and night? Who can explain it?"
+      "modern": "Well then, sit down, and let anyone who knows tell me this. Why does this strict, careful guard make the people of this country work so hard every night? Why are bronze cannons made every day, and why are weapons bought from abroad? Why are shipbuilders being forced to work so hard that they can’t tell Sunday from the rest of the week? What’s coming, that this sweaty hurry makes the night work side by side with the day? Who can tell me?"
     },
     {
       "id": "p53",
       "text": "That can I;\nAt least, the whisper goes so. Our last King,\nWhose image even but now appear’d to us,\nWas, as you know, by Fortinbras of Norway,\nThereto prick’d on by a most emulate pride,\nDar’d to the combat; in which our valiant Hamlet,\nFor so this side of our known world esteem’d him,\nDid slay this Fortinbras; who by a seal’d compact,\nWell ratified by law and heraldry,\nDid forfeit, with his life, all those his lands\nWhich he stood seiz’d of, to the conqueror;\nAgainst the which, a moiety competent\nWas gaged by our King; which had return’d\nTo the inheritance of Fortinbras,\nHad he been vanquisher; as by the same cov’nant\nAnd carriage of the article design’d,\nHis fell to Hamlet. Now, sir, young Fortinbras,\nOf unimproved mettle, hot and full,\nHath in the skirts of Norway, here and there,\nShark’d up a list of lawless resolutes,\nFor food and diet, to some enterprise\nThat hath a stomach in’t; which is no other,\nAs it doth well appear unto our state,\nBut to recover of us by strong hand\nAnd terms compulsatory, those foresaid lands\nSo by his father lost. And this, I take it,\nIs the main motive of our preparations,\nThe source of this our watch, and the chief head\nOf this post-haste and rummage in the land.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "I can—or at least repeat the rumors at court. As you know, our late King Hamlet was challenged to single combat out of fierce rivalry by King Fortinbras of Norway. Our valiant Hamlet slew him, and under a sealed legal treaty Fortinbras forfeited his life and his lands to Denmark—just as Hamlet had pledged equal lands of his own had he lost. Now Fortinbras's reckless, hot-blooded young son has scraped together bands of lawless mercenaries along Norway's border for a bold raid meant to seize back his father's lost lands by force. Everyone at court sees this threat as the real cause of our war preparations and restless night watches."
+      "modern": "I can. At least, this is what people are whispering. Our last king, whose shape appeared to us just now, was, as you know, challenged to fight by Fortinbras of Norway, who was driven on by jealous pride. In that fight our brave Hamlet (that’s what everyone in our part of the world thought of him) killed this Fortinbras. By a sealed agreement, fully approved by law and by the rules of knights, Fortinbras lost not only his life, but also all the lands he owned, and they went to the winner. Our king had risked an equal share of land against them, and it would have gone to Fortinbras if he had won. In the same way, by that same agreement and what was written in it, his land went to Hamlet. Now, sir, there’s his son, young Fortinbras, who’s full of wild courage that has never been tested. Here and there, around the edges of Norway, he has quickly gathered a band of lawless, desperate men, who’ll work for food, for some plan that needs courage. And that plan, as our government sees very well, is nothing else than to take back from us, by strength and by force, those lands that his father lost. And this, I believe, is the main reason for our preparations, the cause of this watch of ours, and the chief source of all this rush and activity in the country."
     },
     {
       "id": "p54",
       "text": "I think it be no other but e’en so:\nWell may it sort that this portentous figure\nComes armed through our watch so like the King\nThat was and is the question of these wars.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "That must be the whole truth—and explains why this ominous figure walks through our post dressed for war just like the King at the center of this quarrel."
+      "modern": "I think it’s just as you say. It fits very well that this frightening figure comes in armour through our watch, looking so like the King who was, and still is, the cause of these wars."
     },
     {
       "id": "p55",
       "text": "A mote it is to trouble the mind’s eye.\nIn the most high and palmy state of Rome,\nA little ere the mightiest Julius fell,\nThe graves stood tenantless and the sheeted dead\nDid squeak and gibber in the Roman streets;\nAs stars with trains of fire and dews of blood,\nDisasters in the sun; and the moist star,\nUpon whose influence Neptune’s empire stands,\nWas sick almost to doomsday with eclipse.\nAnd even the like precurse of fierce events,\nAs harbingers preceding still the fates\nAnd prologue to the omen coming on,\nHave heaven and earth together demonstrated\nUnto our climatures and countrymen.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "It weighs darkly on the mind. Just before mighty Julius Caesar fell in glorious Rome, graves yawned open and shrouded corpses shrieked in the streets; blazing comets, bloody rain, and a dimmed sun appeared, and even the moon commanding Neptune's tides darkened in eclipse. Heaven and earth alike are flashing the same grim omens to our northern skies and people now."
+      "modern": "It’s like a speck of dust that troubles the mind’s eye. When Rome was at its greatest and most successful, a little before the mighty Julius Caesar was killed, the graves stood empty, and the dead, wrapped in their burial sheets, squeaked and chattered in the Roman streets. There were stars with tails of fire, dew made of blood, and evil signs in the sun. And the wet moon, which controls Neptune’s kingdom, the sea, was so dark that it looked sick, almost as if it were the end of the world. Now heaven and earth together have shown our own country and our people the same kind of warnings of terrible events, like messengers that always run ahead of fate and announce the disaster that’s coming."
     },
     {
       "id": "p56",
@@ -387,7 +387,7 @@
       "text": "But, soft, behold! Lo, where it comes again!\nI’ll cross it, though it blast me. Stay, illusion!\nIf thou hast any sound, or use of voice,\nSpeak to me.\nIf there be any good thing to be done,\nThat may to thee do ease, and grace to me,\nSpeak to me.\nIf thou art privy to thy country’s fate,\nWhich, happily, foreknowing may avoid,\nO speak!\nOr if thou hast uphoarded in thy life\nExtorted treasure in the womb of earth,\nFor which, they say, you spirits oft walk in death,\nSpeak of it. Stay, and speak!",
       "kind": "speech",
       "speaker": "Horatio",
-      "modern": "Wait—look! There it is again! I will step across its path even if it strikes me dead. Halt, apparition! If you have any voice or speech, talk to me! If some unfinished good deed can bring you peace and grant me grace, speak! If you foresee danger to our country that early warning might prevent—or if you buried stolen treasure in the earth while alive, which ghosts are said to haunt—speak of it! Stay and answer!"
+      "modern": "But quiet, look! See, here it comes again! I’ll stand in its way, even if it destroys me. Stop, ghost! If you can make any sound or use a voice, speak to me. If there’s any good thing to be done that may give you peace and bring me God’s blessing, speak to me. If you know some secret about your country’s fate, which perhaps we could avoid if we knew it first, oh, speak! Or if in your life you hid stolen treasure deep in the earth, which, they say, often makes you spirits walk after death, tell us about it. Stay, and speak!"
     },
     {
       "id": "p58",
@@ -406,28 +406,28 @@
       "text": "Shall I strike at it with my partisan?",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Should I thrust at it with my halberd spear?"
+      "modern": "Shall I hit it with my spear?"
     },
     {
       "id": "p61",
       "text": "Do, if it will not stand.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "Strike, if it refuses to stop!"
+      "modern": "Yes, if it won’t stand still."
     },
     {
       "id": "p62",
       "text": "’Tis here!",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "It's right here!"
+      "modern": "It’s here!"
     },
     {
       "id": "p63",
       "text": "’Tis here!",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "No, here!"
+      "modern": "It’s here!"
     },
     {
       "id": "p64",
@@ -439,42 +439,42 @@
       "text": "’Tis gone!\nWe do it wrong, being so majestical,\nTo offer it the show of violence,\nFor it is as the air, invulnerable,\nAnd our vain blows malicious mockery.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "It is gone! We insult something so kingly by waving weapons at it—it passes through blows as cleanly as empty air, making our swings look foolish."
+      "modern": "It’s gone! It’s so royal that we do it wrong when we threaten it with violence. It’s like the air, and nothing can hurt it. Our useless blows are only a cruel joke."
     },
     {
       "id": "p66",
       "text": "It was about to speak, when the cock crew.",
       "speaker": "Barnardo",
       "kind": "speech",
-      "modern": "It seemed on the verge of speaking the moment the rooster crowed."
+      "modern": "It was about to speak when the cock crowed."
     },
     {
       "id": "p67",
       "text": "And then it started, like a guilty thing\nUpon a fearful summons. I have heard\nThe cock, that is the trumpet to the morn,\nDoth with his lofty and shrill-sounding throat\nAwake the god of day; and at his warning,\nWhether in sea or fire, in earth or air,\nTh’extravagant and erring spirit hies\nTo his confine. And of the truth herein\nThis present object made probation.",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "And then it flinched like a guilty creature answering a dread summons. They say the rooster, herald of morning, wakes the sun god with his shrill cry—and at that sound any wandering spirit rushes back to its resting place in sea, fire, earth, or air. We just saw that proved before our eyes."
+      "modern": "And then it jumped, like a guilty person who hears a frightening order to appear in court. I’ve heard that the cock, the trumpet of the morning, wakes the god of day with his high, sharp voice. At his warning, every spirit that’s wandering where it shouldn’t be, whether in sea or fire, in earth or air, hurries back to its prison. And what we’ve just seen proves that this is true."
     },
     {
       "id": "p68",
       "text": "It faded on the crowing of the cock.\nSome say that ever ’gainst that season comes\nWherein our Saviour’s birth is celebrated,\nThe bird of dawning singeth all night long;\nAnd then, they say, no spirit dare stir abroad,\nThe nights are wholesome, then no planets strike,\nNo fairy takes, nor witch hath power to charm;\nSo hallow’d and so gracious is the time.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Yes, it dissolved at the cockcrow. Folks say that around Christmas, when our Savior's birth approaches, the dawn-bird sings all night long—then no ghost dares walk, nights grow pure, no evil planets strike, no fairy or witch has power to harm, so sacred and gentle is that season."
+      "modern": "It faded away when the cock crowed. Some people say that when the season comes in which we celebrate the birth of our Saviour, the bird of dawn sings all night long. And then, they say, no spirit dares to walk about, the nights are healthy, no planets do us harm, no fairy puts a spell on anyone, and no witch has the power to use her magic. That’s how holy and blessed that time is."
     },
     {
       "id": "p69",
       "text": "So have I heard, and do in part believe it.\nBut look, the morn in russet mantle clad,\nWalks o’er the dew of yon high eastward hill.\nBreak we our watch up, and by my advice,\nLet us impart what we have seen tonight\nUnto young Hamlet; for upon my life,\nThis spirit, dumb to us, will speak to him.\nDo you consent we shall acquaint him with it,\nAs needful in our loves, fitting our duty?",
       "speaker": "Horatio",
       "kind": "speech",
-      "modern": "So I have heard, and partly believe. Look, though—dawn in her russet cloak is stepping across the dewy eastern hill. Let us end our watch, and take my advice: tell young Prince Hamlet everything we saw tonight. I swear this spirit, silent with us, will speak openly to him. Do you agree this fits our loyalty and duty?"
+      "modern": "I’ve heard that too, and I partly believe it. But look, the morning, dressed in a reddish cloak, is walking over the dew on that high hill in the east. Let’s end our watch, and my advice is that we should tell young Hamlet what we’ve seen tonight. I’d bet my life that this spirit, which won’t speak to us, will speak to him. Do you agree that we should tell him about it, because our love for him demands it and it’s our duty?"
     },
     {
       "id": "p70",
       "text": "Let’s do’t, I pray, and I this morning know\nWhere we shall find him most conveniently.",
       "speaker": "Marcellus",
       "kind": "speech",
-      "modern": "Let us go right away—and I know just where we can find him easily this morning."
+      "modern": "Let’s do it, please. I know where we’ll find him most easily this morning."
     },
     {
       "id": "p71",
@@ -482,34 +482,100 @@
       "kind": "stage"
     }
   ],
-  "recap": "At midnight on the freezing battlements of Elsinore Castle, sentries Barnardo and Marcellus bring skeptical scholar Horatio to witness a silent ghost wearing the exact battle armor of Denmark's dead King Hamlet. Horatio warns it bodes war with young Fortinbras of Norway, and they resolve to inform Prince Hamlet at dawn.",
+  "recap": "It is midnight at Elsinore, the royal castle of Denmark. The guards have twice seen a ghost, and they have brought Horatio to see it. The ghost comes, dressed in armour and looking exactly like the dead king, but it will not speak. Horatio explains that young Fortinbras of Norway wants to take back land that his father lost, and that Denmark is preparing for war. The ghost comes again, but disappears when the cock crows. They decide to tell Prince Hamlet, the dead king's son.",
   "characters": [
     {
       "name": "Horatio",
-      "note": "Prince Hamlet's calm, educated friend who shifts from skepticism to awe upon seeing the Ghost."
+      "note": "An educated friend of Prince Hamlet. At first he does not believe in the ghost."
     },
     {
       "name": "Barnardo",
-      "note": "A castle sentry who relieves Francisco and recounts twice seeing the midnight apparition."
+      "note": "A guard who has already seen the ghost twice."
     },
     {
       "name": "Marcellus",
-      "note": "A loyal officer on guard who urges Horatio to question the silent spirit."
+      "note": "Another guard, who brought Horatio to see the ghost."
+    },
+    {
+      "name": "Francisco",
+      "note": "The guard who goes off to bed at the beginning."
+    },
+    {
+      "name": "The Ghost",
+      "note": "A silent figure in armour who looks like the dead king."
+    },
+    {
+      "name": "Young Fortinbras",
+      "note": "A prince of Norway. We only hear about him in this scene."
     }
   ],
   "glossary": {
-    "unfold": "declare or reveal your identity.",
-    "liegemen": "sworn feudal subjects loyal to a king.",
-    "reliev’d": "replaced at the end of a guard shift.",
-    "rivals": "partners sharing the same watch or duty.",
-    "fantasy": "imagination or hallucination.",
-    "apparition": "a ghost or sudden supernatural figure.",
-    "approve": "prove true or confirm by firsthand witness.",
-    "usurp’st": "unlawfully seize or occupy.",
-    "avouch": "certain proof or trustworthy witness.",
-    "moiety": "a portion or equal share under legal agreement.",
-    "portentous": "ominous; foretelling disaster or momentous change.",
-    "harrows": "distresses deeply; pierces with fear and awe."
+    "unfold": "here, show who you are.",
+    "rivals": "here, partners.",
+    "liegemen": "loyal servants of a king.",
+    "the dane": "the King of Denmark.",
+    "reliev’d": "took over from.",
+    "fantasy": "here, imagination.",
+    "entreated": "begged.",
+    "apparition": "a ghost.",
+    "approve": "here, confirm.",
+    "assail": "attack.",
+    "fortified": "made strong against attack.",
+    "t’illume": "light up.",
+    "harrows": "upsets deeply.",
+    "usurp’st": "take without any right.",
+    "sometimes": "here, in the past.",
+    "charge": "here, order.",
+    "stalks": "walks in a stiff, proud way.",
+    "avouch": "proof.",
+    "norway": "here, the King of Norway.",
+    "parle": "a meeting between enemies.",
+    "smote": "hit hard.",
+    "polacks": "people from Poland (an old word, rude today).",
+    "jump": "here, exactly.",
+    "martial": "like a soldier.",
+    "bodes": "is a sign of.",
+    "eruption": "here, sudden trouble.",
+    "toils": "makes work hard.",
+    "brazen": "made of brass.",
+    "mart": "trade.",
+    "impress": "here, forcing people to work.",
+    "emulate": "here, jealous, wanting to be equal.",
+    "compact": "an agreement.",
+    "ratified": "made official.",
+    "heraldry": "here, the rules of knights.",
+    "forfeit": "lose as a punishment.",
+    "moiety": "a share.",
+    "gaged": "risked, bet.",
+    "vanquisher": "a winner.",
+    "cov’nant": "an agreement.",
+    "mettle": "courage, spirit.",
+    "resolutes": "desperate, bold men.",
+    "rummage": "here, busy activity.",
+    "portentous": "being a sign of something bad.",
+    "mote": "a tiny piece of dust.",
+    "palmy": "successful and glorious.",
+    "tenantless": "empty.",
+    "sheeted": "wrapped in burial sheets.",
+    "gibber": "talk nonsense very fast.",
+    "moist star": "here, the moon, which controls the tides.",
+    "neptune": "the Roman god of the sea.",
+    "harbingers": "messengers that announce something.",
+    "prologue": "an introduction.",
+    "omen": "a sign of the future.",
+    "climatures": "regions.",
+    "privy to": "knowing a secret about.",
+    "extorted": "taken by force or threats.",
+    "partisan": "here, a long spear.",
+    "invulnerable": "impossible to hurt.",
+    "malicious": "cruel.",
+    "th’extravagant": "here, wandering out of its place.",
+    "hies": "hurries.",
+    "confine": "here, a prison.",
+    "probation": "here, proof.",
+    "hallow’d": "holy.",
+    "russet": "reddish-brown.",
+    "impart": "tell."
   },
   "difficulty": "hard"
 }

@@ -1,6 +1,9 @@
 import type { Chapter, Character, Difficulty } from '../../types'
 import { cleanWord, parseOfflineEntry, variants } from './dictionary'
 
+/** A paragraph that is only a printed rule, such as "-----" or "* * *" */
+export const isSceneBreak = (text: string): boolean => /^\s*(?:[-–—*_]\s*){3,}$/.test(text)
+
 export interface ChapterKeyWord {
   word: string
   meaning: string

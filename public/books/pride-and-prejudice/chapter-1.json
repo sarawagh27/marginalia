@@ -216,6 +216,7 @@
     }
   ],
   "glossary": {
+    "fortune": "wealth; a large amount of money and property.",
     "netherfield park": "a large estate or country house newly rented by a wealthy bachelor in the neighborhood.",
     "chaise and four": "a light, horse-drawn carriage pulled by four horses, used for fast or wealthy travel.",
     "michaelmas": "a traditional christian festival and legal quarter day celebrated on september twenty-ninth.",
@@ -223,7 +224,14 @@
     "over scrupulous": "being excessively or unnecessarily careful and hesitant about what is proper or correct.",
     "parts": "natural abilities, intelligence, or talents belonging to a person.",
     "caprice": "a sudden and unaccountable change of mood or behavior.",
-    "develope": "to uncover, reveal, or understand the true nature of someone's character."
+    "develope": "to uncover, reveal, or understand the true nature of someone's character.",
+    "acknowledged": "accepted by everyone.",
+    "in want of": "needing.",
+    "let": "here, rented.",
+    "good-humoured": "cheerful and friendly.",
+    "vexing": "annoying.",
+    "compassion": "pity and kindness.",
+    "solace": "comfort."
   },
   "difficulty": "medium"
 }

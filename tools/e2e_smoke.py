@@ -101,6 +101,11 @@ with sync_playwright() as p:
     expect(page).to_have_url(re.compile(r"/read/pride-and-prejudice/1$"))
     expect(page.get_by_text("min read")).to_be_visible()
 
+    # the recap gives the chapter away, so it must come after the last paragraph
+    recap = page.locator("summary", has_text="Recap: Chapter I")
+    expect(recap).to_have_count(1)
+    assert recap.bounding_box()["y"] > page.locator(".word").last.bounding_box()["y"], "Recap shown before the text"
+
     # open Contents & guide drawer and check Characters + Recap tabs
     page.get_by_role("button", name="Contents and guide").click()
     drawer = page.locator("dialog[open]")
@@ -111,11 +116,16 @@ with sync_playwright() as p:
     expect(drawer.get_by_text("Chapter I · Recap")).to_be_visible()
     drawer.get_by_role("button", name="Close contents drawer").click()
 
-    # tap a word -> multi-sense offline dictionary meaning, then save it
-    page.locator(".word", has_text="fortune").first.click()
+    # tap a word outside the glossary -> offline dictionary meaning
+    page.locator(".word", has_text="truth").first.click()
     dlg = page.locator("dialog[open]")
     expect(dlg).to_contain_text("General dictionary meaning")
-    expect(dlg).to_contain_text("wealth or prosperity")
+    dlg.get_by_role("button", name="Close").click()
+
+    # tap a glossary word -> its meaning in this passage, then save it
+    page.locator(".word", has_text="fortune").first.click()
+    expect(dlg).to_contain_text("Meaning in this passage")
+    expect(dlg).to_contain_text("a large amount of money")
     dlg.get_by_role("button", name="Save word").click()
     expect(dlg.get_by_role("button", name="Saved")).to_be_visible()
     page.screenshot(path=f"{OUT_DIR}/word.png")
@@ -230,7 +240,7 @@ with sync_playwright() as p:
     d.locator(".word", has_text="fortune").first.click()
     margin_def = d.get_by_role("region", name="Margin definition for fortune")
     expect(margin_def).to_be_visible()
-    expect(margin_def).to_contain_text("wealth or prosperity")
+    expect(margin_def).to_contain_text("a large amount of money")
     expect(d.locator("dialog[open]")).to_have_count(0)
     d.wait_for_timeout(150)
     d.screenshot(path=f"{OUT_DIR}/desktop-margin.png")

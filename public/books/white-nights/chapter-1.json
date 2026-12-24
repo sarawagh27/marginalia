@@ -287,36 +287,90 @@
       "modern": "And we separated. I walked around the whole night; I couldn't bring myself to go home. I was so happy.... Tomorrow!"
     }
   ],
-  "recap": "A lonely, imaginative young man living in St. Petersburg wanders the city in a dejected mood because all his usual acquaintances have left for summer villas. Late at night by a canal, he encounters a weeping young woman in a yellow hat. He rescues her from an intoxicated, aggressive man, and the two strike up a warm, confiding conversation as he walks her toward her home.",
+  "recap": "A lonely young man in St. Petersburg feels that the whole city is leaving him behind, because everyone is going to the country for the summer. One night, walking home by a canal, he sees a young woman crying. When a drunk man follows her, he comes to help. They walk and talk together, and he admits that he has never really known a woman. She agrees to see him again the next night, but he must promise not to fall in love with her.",
   "characters": [
     {
       "name": "The narrator",
-      "note": "A shy, romantic, and lonely young man who has lived in St. Petersburg for eight years and amuses himself by observing strangers and buildings."
-    },
-    {
-      "name": "Matrona",
-      "note": "The narrator's domestic worker or landlady, who encourages spiders and webs in his room."
-    },
-    {
-      "name": "The old man in Fontanka",
-      "note": "An elderly, pensive stranger whom the narrator regularly meets and nearly bows to each day."
+      "note": "A shy, lonely dreamer of twenty-six, who has lived in St. Petersburg for eight years."
     },
     {
       "name": "The young woman",
-      "note": "A dark-haired, charming young woman wearing a yellow hat and black mantle whom the narrator rescues and befriends."
+      "note": "A dark-haired girl in a yellow hat, whom he meets by the canal."
+    },
+    {
+      "name": "Matrona",
+      "note": "The woman who looks after the narrator's rooms, but not very well."
+    },
+    {
+      "name": "The old man in Fontanka",
+      "note": "A stranger whom the narrator sees on his walk every day."
     }
   ],
   "glossary": {
-    "capricious": "Given to sudden and unaccountable changes of mood or behavior, being unpredictable and hard to please.",
-    "despondency": "A state of low spirits caused by loss of hope or courage, resulting in profound sadness.",
-    "nevsky": "A famous central avenue in St. Petersburg, Russia, often used for strolling and socializing.",
-    "fontanka": "A river and canal running through St. Petersburg, known for its embankments.",
-    "cornices": "Decorative moldings running along the top of a building's wall or the junction of a wall and ceiling.",
-    "celestial empire": "A historical Western term for China, used here as a humorous reference to a yellowish color.",
-    "sluttishness": "Untidiness, uncleanliness, or slovenliness in one's personal habits or living quarters.",
-    "ottomans": "Upholstered seats or couches usually without backs or arms, used for resting furniture.",
-    "consumptive": "Affected with a wasting disease, specifically pulmonary tuberculosis, which causes pale skin and a frail appearance.",
-    "bated breath": "Holding one's breath in suspense, excitement, or fear while trying to remain very quiet."
+    "ill-humoured": "bad-tempered.",
+    "capricious": "changing mood suddenly.",
+    "oppressed": "here, weighed down by a bad feeling.",
+    "despondency": "deep sadness without hope.",
+    "forsaking": "leaving forever.",
+    "acquaintance": "someone you know slightly.",
+    "villa": "here, a house in the country.",
+    "dejection": "sadness.",
+    "nevsky": "the main street of St. Petersburg.",
+    "sauntered": "walked slowly for pleasure.",
+    "embankment": "a wall or road along a river or canal.",
+    "downcast": "sad.",
+    "fontanka": "a river in St. Petersburg with streets beside it.",
+    "pensive": "thinking deeply.",
+    "countenance": "a face.",
+    "brandishing": "waving something in the air.",
+    "gnarled": "twisted and full of knots.",
+    "ungainly": "clumsy, not graceful.",
+    "plaintive": "sad.",
+    "barbarians": "cruel people without culture.",
+    "cornices": "decorated edges at the top of a wall.",
+    "bilious": "sick with anger.",
+    "celestial empire": "an old name for China; yellow was its emperor's colour.",
+    "amiss": "wrong.",
+    "perplexity": "confusion.",
+    "grimy": "covered with dirt.",
+    "admonitions": "warnings or gentle scoldings.",
+    "sluttishness": "an old word for being dirty and untidy.",
+    "triviality": "something small and unimportant.",
+    "irrepressible": "impossible to hold back.",
+    "ottomans": "low seats without a back.",
+    "utensils": "tools used in the house.",
+    "decrepit": "old and weak.",
+    "astir": "moving, active.",
+    "mortified": "very ashamed or embarrassed.",
+    "cultivated": "here, used for growing crops.",
+    "fatigue": "tiredness.",
+    "stifling": "unable to breathe.",
+    "bestowed": "given.",
+    "spangles": "decorates with small bright things.",
+    "consumptive": "ill with a serious disease of the lungs.",
+    "compassion": "pity and kindness.",
+    "exquisite": "very beautiful.",
+    "wan": "pale.",
+    "conjecture": "guess.",
+    "remorse": "deep regret.",
+    "anguish": "great pain of the mind.",
+    "fleeting": "lasting only a very short time.",
+    "lodgings": "rented rooms.",
+    "jaunty": "cheerful and stylish.",
+    "mantle": "a loose cloak.",
+    "bated breath": "holding your breath with excitement or fear.",
+    "petrified": "turned to stone.",
+    "divining": "here, guessing.",
+    "staggering": "walking as if about to fall.",
+    "obtrusive": "unpleasantly pushing himself forward.",
+    "timidity": "shyness.",
+    "repulse": "push away, refuse.",
+    "solitude": "being alone.",
+    "vexed": "annoyed.",
+    "insolent": "very rude.",
+    "involuntary": "done without meaning to.",
+    "compact": "an agreement.",
+    "reconciled": "here, made peaceful with."
   },
   "difficulty": "medium"
 }

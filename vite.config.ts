@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from 'node:fs'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
@@ -13,6 +14,62 @@ function excludeOnnxWasm(): Plugin {
           delete bundle[fileName]
         }
       }
+    },
+  }
+}
+
+/**
+ * Write a copy of index.html for every book and chapter, so shared links show that book's title,
+ * blurb and card. Vercel serves these before the catch-all rewrite. The app itself is unchanged.
+ */
+function bookLinkPreviews(): Plugin {
+  const site = 'https://read-marginalia.vercel.app'
+  const escape = (text: string) =>
+    text.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+  return {
+    name: 'book-link-previews',
+    apply: 'build',
+    generateBundle: {
+      order: 'post',
+      handler(_, bundle) {
+        const index = bundle['index.html']
+        if (index?.type !== 'asset') return this.error('index.html is missing from the bundle')
+        const { books } = JSON.parse(readFileSync('public/books/index.json', 'utf8')) as {
+          books: { id: string; title: string; author: string; blurb: string; chapters: { title: string }[] }[]
+        }
+        const page = (path: string, docTitle: string, tags: Record<string, string>) => {
+          let html = String(index.source).replace(/<title>.*?<\/title>/, () => `<title>${escape(docTitle)}</title>`)
+          for (const [key, value] of Object.entries(tags)) {
+            const tag = new RegExp(`(<meta\\s+(?:name|property)="${key}"\\s+content=")[^"]*`)
+            if (!tag.test(html)) this.error(`index.html has no ${key} tag`)
+            html = html.replace(tag, (_match, start: string) => start + escape(value))
+          }
+          this.emitFile({ type: 'asset', fileName: `${path}/index.html`, source: html })
+        }
+        for (const book of books) {
+          const card = `covers/cards/${book.id}.jpg`
+          if (!existsSync(`public/${card}`)) this.error(`${card} is missing: run tools/scripts/build_link_cards.py`)
+          const title = `${book.title} by ${book.author}`
+          const description = `${book.blurb} Read it free, with help in the margins.`
+          const tags = {
+            description,
+            'og:title': title,
+            'og:description': description,
+            'og:image': `${site}/${card}`,
+            'twitter:title': title,
+            'twitter:description': description,
+            'twitter:image': `${site}/${card}`,
+          }
+          const path = `read/${book.id}`
+          page(path, `${title} — Marginalia`, { ...tags, 'og:url': `${site}/${path}` })
+          book.chapters.forEach((chapter, i) =>
+            page(`${path}/${i + 1}`, `${book.title} · ${chapter.title} — Marginalia`, {
+              ...tags,
+              'og:url': `${site}/${path}/${i + 1}`,
+            }),
+          )
+        }
+      },
     },
   }
 }
@@ -41,6 +98,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     excludeOnnxWasm(),
+    bookLinkPreviews(),
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'textures/grain.webp'],
@@ -61,7 +119,7 @@ export default defineConfig({
       workbox: {
         navigateFallbackDenylist: [/^\/api\//, /^\/_vercel\//, /^\/__\//],
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
-        globIgnores: ['dictionary.json', 'books/*/*.json', 'assets/kokoro*', 'og-card.png', 'brand/**'],
+        globIgnores: ['dictionary.json', 'books/*/*.json', 'assets/kokoro*', 'brand/**', 'read/**'],
         runtimeCaching: [
           {
             urlPattern: /\/assets\/kokoro[^/]*$/,

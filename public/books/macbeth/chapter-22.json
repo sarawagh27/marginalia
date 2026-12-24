@@ -11,66 +11,119 @@
       "id": "p2",
       "text": "The English power is near, led on by Malcolm,\nHis uncle Siward, and the good Macduff.\nRevenges burn in them; for their dear causes\nWould to the bleeding and the grim alarm\nExcite the mortified man.",
       "speaker": "Menteith",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The English army is near, led by Malcolm, his uncle Siward and good Macduff. They are burning for revenge, and their reasons are so strong that they would wake even a dead man to join the bloody battle."
     },
     {
       "id": "p3",
       "text": "Near Birnam wood\nShall we well meet them. That way are they coming.",
       "speaker": "Angus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ll probably meet them near Birnam wood. They’re coming that way."
     },
     {
       "id": "p4",
       "text": "Who knows if Donalbain be with his brother?",
       "speaker": "Caithness",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Does anyone know if Donalbain is with his brother?"
     },
     {
       "id": "p5",
       "text": "For certain, sir, he is not. I have a file\nOf all the gentry: there is Siward’s son\nAnd many unrough youths, that even now\nProtest their first of manhood.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He certainly isn’t, sir. I have a list of all the nobles. Siward’s son is there, and many boys too young to shave, who are fighting as men for the first time."
     },
     {
       "id": "p6",
       "text": "What does the tyrant?",
       "speaker": "Menteith",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is the tyrant doing?"
     },
     {
       "id": "p7",
       "text": "Great Dunsinane he strongly fortifies.\nSome say he’s mad; others, that lesser hate him,\nDo call it valiant fury: but, for certain,\nHe cannot buckle his distemper’d cause\nWithin the belt of rule.",
       "speaker": "Caithness",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He is making the great castle of Dunsinane very strong. Some say he’s mad. Others, who hate him less, call it brave fury. But it’s certain that he can’t keep his diseased cause under control, like a man too swollen to fasten his belt."
     },
     {
       "id": "p8",
       "text": "Now does he feel\nHis secret murders sticking on his hands;\nNow minutely revolts upbraid his faith-breach;\nThose he commands move only in command,\nNothing in love: now does he feel his title\nHang loose about him, like a giant’s robe\nUpon a dwarfish thief.",
       "speaker": "Angus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Now he feels his secret murders sticking to his hands. Every minute there is a new revolt that blames him for breaking faith. The men he commands follow only because of orders, not love. Now he feels his title hanging loose on him, like a giant’s robe on a dwarf who stole it."
     },
     {
       "id": "p9",
       "text": "Who, then, shall blame\nHis pester’d senses to recoil and start,\nWhen all that is within him does condemn\nItself for being there?",
       "speaker": "Menteith",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then who can blame his tortured nerves for jumping, when everything inside him hates itself for being there?"
     },
     {
       "id": "p10",
       "text": "Well, march we on,\nTo give obedience where ’tis truly ow’d:\nMeet we the med’cine of the sickly weal;\nAnd with him pour we, in our country’s purge,\nEach drop of us.",
       "speaker": "Caithness",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, let’s march on and give our obedience to the man who really deserves it. Let’s meet Malcolm, the medicine for our sick country, and with him pour out every drop of our blood to cleanse it."
     },
     {
       "id": "p11",
       "text": "Or so much as it needs\nTo dew the sovereign flower, and drown the weeds.\nMake we our march towards Birnam.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Or as much as it takes to water the royal flower and drown the weeds. Let’s march towards Birnam."
     },
     {
       "id": "p12",
       "text": "Exeunt, marching.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Scottish lords who have turned against Macbeth march to join Malcolm’s English army near Birnam wood. They have heard that Macbeth is strengthening Dunsinane castle and may be going mad. His men obey him only because they are ordered to, and his title no longer seems to fit him.",
+  "characters": [
+    {
+      "name": "Menteith and Caithness",
+      "note": "Scottish thanes who have turned against Macbeth."
+    },
+    {
+      "name": "Angus",
+      "note": "The nobleman who once helped bring Macbeth the title of Cawdor."
+    },
+    {
+      "name": "Lennox",
+      "note": "A Scottish nobleman who no longer hides his feelings about Macbeth."
+    },
+    {
+      "name": "Malcolm",
+      "note": "Duncan’s son, marching from England with an army."
+    },
+    {
+      "name": "Siward",
+      "note": "The English commander, called Malcolm’s uncle here."
+    }
+  ],
+  "glossary": {
+    "colours": "here, the flags of an army.",
+    "grim": "harsh and frightening.",
+    "excite": "here, stir up or wake.",
+    "mortified": "here, dead.",
+    "gentry": "here, people of noble birth.",
+    "unrough": "here, too young to have a beard.",
+    "fortifies": "makes stronger against attack.",
+    "valiant": "very brave.",
+    "distemper’d": "diseased; here, also swollen.",
+    "revolts": "rebellions.",
+    "upbraid": "blame or scold.",
+    "pester’d": "here, troubled and tormented.",
+    "recoil": "jump back.",
+    "condemn": "say that something is very wrong.",
+    "weal": "here, society or the state.",
+    "purge": "a cleansing, as by strong medicine.",
+    "sovereign": "royal; here, also healing."
+  },
+  "difficulty": "hard"
 }

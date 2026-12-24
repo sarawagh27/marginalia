@@ -5,13 +5,14 @@
     {
       "id": "p1",
       "text": "Hautboys and torches. Enter, and pass over, a Sewer and divers\nServants with dishes and service. Then enter Macbeth.",
-      "kind": "speech"
+      "kind": "stage"
     },
     {
       "id": "p2",
       "text": "If it were done when ’tis done, then ’twere well\nIt were done quickly. If th’ assassination\nCould trammel up the consequence, and catch\nWith his surcease success; that but this blow\nMight be the be-all and the end-all—here,\nBut here, upon this bank and shoal of time,\nWe’d jump the life to come. But in these cases\nWe still have judgement here; that we but teach\nBloody instructions, which being taught, return\nTo plague th’ inventor. This even-handed justice\nCommends th’ ingredience of our poison’d chalice\nTo our own lips. He’s here in double trust:\nFirst, as I am his kinsman and his subject,\nStrong both against the deed; then, as his host,\nWho should against his murderer shut the door,\nNot bear the knife myself. Besides, this Duncan\nHath borne his faculties so meek, hath been\nSo clear in his great office, that his virtues\nWill plead like angels, trumpet-tongued, against\nThe deep damnation of his taking-off;\nAnd pity, like a naked new-born babe,\nStriding the blast, or heaven’s cherubin, hors’d\nUpon the sightless couriers of the air,\nShall blow the horrid deed in every eye,\nThat tears shall drown the wind.—I have no spur\nTo prick the sides of my intent, but only\nVaulting ambition, which o’erleaps itself\nAnd falls on th’ other—",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If it were really over once it was done, then it would be best to do it quickly. If the murder could catch all its own consequences in a net, and his death could bring success, so that this one blow ended everything here, just here, on this small sandbank in the sea of time, then I would risk the life to come. But for crimes like this we are always judged here too. We teach others lessons in bloodshed, and once taught, those lessons come back to hurt the teacher. Fair-handed justice makes us drink from the cup we poisoned ourselves. He is here trusting me twice over. First, I am his relative and his subject, both strong reasons not to do it. Then I am his host, and I should shut the door against his murderer, not carry the knife myself. Besides, this Duncan has used his power so gently, and has been so blameless as king, that his goodness will cry out like angels with voices like trumpets against the terrible sin of killing him. And pity, like a naked newborn baby riding the storm, or like heaven’s angels on the invisible horses of the wind, will blow the horrible deed into every eye, until tears drown the wind.—I have nothing to spur me on except ambition, which jumps too high into the saddle and falls down on the other side—"
     },
     {
       "id": "p3",
@@ -21,84 +22,145 @@
     {
       "id": "p4",
       "text": "How now! what news?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "What is it? What’s the news?"
     },
     {
       "id": "p5",
       "text": "He has almost supp’d. Why have you left the chamber?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He has almost finished supper. Why did you leave the room?"
     },
     {
       "id": "p6",
       "text": "Hath he ask’d for me?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Has he asked for me?"
     },
     {
       "id": "p7",
       "text": "Know you not he has?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t you know that he has?"
     },
     {
       "id": "p8",
       "text": "We will proceed no further in this business:\nHe hath honour’d me of late; and I have bought\nGolden opinions from all sorts of people,\nWhich would be worn now in their newest gloss,\nNot cast aside so soon.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ll go no further with this business. He has just honoured me, and I have won golden praise from all kinds of people. I should wear it now, while it is new and shining, not throw it away so soon."
     },
     {
       "id": "p9",
       "text": "Was the hope drunk\nWherein you dress’d yourself? Hath it slept since?\nAnd wakes it now, to look so green and pale\nAt what it did so freely? From this time\nSuch I account thy love. Art thou afeard\nTo be the same in thine own act and valour\nAs thou art in desire? Wouldst thou have that\nWhich thou esteem’st the ornament of life,\nAnd live a coward in thine own esteem,\nLetting “I dare not” wait upon “I would,”\nLike the poor cat i’ th’ adage?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Was the hope you dressed yourself in drunk? Has it been asleep since then, and does it now wake up looking green and pale at what it did so boldly? From now on, I’ll think of your love the same way. Are you afraid to be the same man in your actions and courage as you are in your desires? Do you want the crown, which you think is life’s finest ornament, and yet live as a coward in your own eyes? Will you let “I don’t dare” follow “I want to,” like the poor cat in the proverb, who wanted the fish but wouldn’t get her feet wet?"
     },
     {
       "id": "p10",
       "text": "Pr’ythee, peace!\nI dare do all that may become a man;\nWho dares do more is none.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please, stop! I dare to do everything that is right for a man to do. Anyone who dares to do more is not a man at all."
     },
     {
       "id": "p11",
       "text": "What beast was’t, then,\nThat made you break this enterprise to me?\nWhen you durst do it, then you were a man;\nAnd, to be more than what you were, you would\nBe so much more the man. Nor time nor place\nDid then adhere, and yet you would make both:\nThey have made themselves, and that their fitness now\nDoes unmake you. I have given suck, and know\nHow tender ’tis to love the babe that milks me:\nI would, while it was smiling in my face,\nHave pluck’d my nipple from his boneless gums\nAnd dash’d the brains out, had I so sworn as you\nHave done to this.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then what kind of beast made you tell me about this plan? When you dared to do it, then you were a man, and if you became more than you were, you would be so much more of a man. Back then neither the time nor the place was right, yet you wanted to make them right. Now they have come right by themselves, and that makes you fall apart. I have breastfed a baby, and I know how tender it is to love the child who drinks my milk. Yet while it was smiling up at me, I would have pulled my nipple from its toothless gums and smashed its brains out, if I had sworn to do it as you have sworn to do this."
     },
     {
       "id": "p12",
       "text": "If we should fail?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What if we fail?"
     },
     {
       "id": "p13",
       "text": "We fail?\nBut screw your courage to the sticking-place,\nAnd we’ll not fail. When Duncan is asleep\n(Whereto the rather shall his day’s hard journey\nSoundly invite him), his two chamberlains\nWill I with wine and wassail so convince\nThat memory, the warder of the brain,\nShall be a fume, and the receipt of reason\nA limbeck only: when in swinish sleep\nTheir drenched natures lie as in a death,\nWhat cannot you and I perform upon\nTh’ unguarded Duncan? what not put upon\nHis spongy officers; who shall bear the guilt\nOf our great quell?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We, fail? Just tighten your courage as far as it will go, and we won’t fail. When Duncan is asleep (and after his hard day’s journey he will sleep soundly), I’ll give his two bedroom servants so much wine that their memory, the guard of the brain, will turn to smoke, and their reason will be nothing but a still full of fumes. When they are lying in a drunken, piggish sleep, as if they were dead, what can’t you and I do to the unguarded Duncan? What can’t we blame on his wine-soaked officers, who will take the guilt for our great murder?"
     },
     {
       "id": "p14",
       "text": "Bring forth men-children only;\nFor thy undaunted mettle should compose\nNothing but males. Will it not be receiv’d,\nWhen we have mark’d with blood those sleepy two\nOf his own chamber, and us’d their very daggers,\nThat they have done’t?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You should give birth only to sons, because your fearless spirit is fit to make nothing but men! When we have smeared blood on those two sleeping men from his own room, and used their own daggers, won’t everyone believe that they did it?"
     },
     {
       "id": "p15",
       "text": "Who dares receive it other,\nAs we shall make our griefs and clamour roar\nUpon his death?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who will dare to believe anything else, when we cry and wail so loudly over his death?"
     },
     {
       "id": "p16",
       "text": "I am settled, and bend up\nEach corporal agent to this terrible feat.\nAway, and mock the time with fairest show:\nFalse face must hide what the false heart doth know.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have decided. I’ll use every part of my body for this terrible act. Let’s go, and fool everyone with our friendliest faces. A false face must hide what a false heart knows."
     },
     {
       "id": "p17",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "While Duncan eats supper, Macbeth weighs up the murder. The King is his relative, his guest and a good ruler, and only ambition drives him on. He tells his wife he won’t do it. She calls him a coward and explains her plan: get the King’s two servants drunk, kill Duncan with their daggers and let them take the blame. Macbeth agrees, and they return to their guests with false smiles.",
+  "characters": [
+    {
+      "name": "Macbeth",
+      "note": "The King’s host and relative, who has slipped away from supper to think."
+    },
+    {
+      "name": "Lady Macbeth",
+      "note": "Macbeth’s wife, who comes to find out why he left the table."
+    },
+    {
+      "name": "Duncan",
+      "note": "The King, eating supper in another room."
+    }
+  ],
+  "glossary": {
+    "hautboys": "early wooden wind instruments, like oboes.",
+    "sewer": "here, the chief servant in charge of serving a meal.",
+    "divers": "here, several or various.",
+    "assassination": "the murder of an important person.",
+    "trammel": "catch, as if in a net.",
+    "surcease": "end; here, death.",
+    "shoal": "a shallow place or sandbank in the sea.",
+    "chalice": "a large cup or goblet.",
+    "kinsman": "a male relative.",
+    "faculties": "here, royal powers.",
+    "meek": "gentle and humble.",
+    "damnation": "being sent to hell; terrible sin.",
+    "cherubin": "angels, often pictured as children.",
+    "couriers": "messengers; here, the winds.",
+    "vaulting": "leaping.",
+    "gloss": "shine, as on something new.",
+    "esteem": "respect or opinion.",
+    "adage": "an old saying or proverb.",
+    "enterprise": "a bold plan.",
+    "durst": "dared.",
+    "adhere": "here, fit together or suit.",
+    "chamberlains": "servants who look after a king’s bedroom.",
+    "wassail": "drinking and merrymaking.",
+    "warder": "a guard.",
+    "limbeck": "a piece of equipment for distilling alcohol.",
+    "quell": "here, a killing.",
+    "mettle": "spirit and courage.",
+    "clamour": "loud, confused noise.",
+    "feat": "here, a deed that takes daring."
+  },
+  "difficulty": "hard"
 }

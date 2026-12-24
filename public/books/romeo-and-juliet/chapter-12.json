@@ -1,5 +1,5 @@
 {
-  "title": "Act II · Scene VI. Friar Lawrence’S Cell",
+  "title": "Act II · Scene VI. Friar Lawrence’s Cell",
   "format": "play",
   "paragraphs": [
     {
@@ -11,19 +11,22 @@
       "id": "p2",
       "text": "So smile the heavens upon this holy act\nThat after-hours with sorrow chide us not.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "May heaven smile on this holy marriage, and not punish us with sorrow afterwards!"
     },
     {
       "id": "p3",
       "text": "Amen, amen, but come what sorrow can,\nIt cannot countervail the exchange of joy\nThat one short minute gives me in her sight.\nDo thou but close our hands with holy words,\nThen love-devouring death do what he dare,\nIt is enough I may but call her mine.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Amen, amen! But whatever sorrow comes, it can’t outweigh the joy that one short minute with her gives me. Just join our hands with holy words, and then let death, which devours love, do whatever it dares. It’s enough that I can call her mine."
     },
     {
       "id": "p4",
       "text": "These violent delights have violent ends,\nAnd in their triumph die; like fire and powder,\nWhich as they kiss consume. The sweetest honey\nIs loathsome in his own deliciousness,\nAnd in the taste confounds the appetite.\nTherefore love moderately: long love doth so;\nToo swift arrives as tardy as too slow.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "These violent joys have violent ends. They die at their height, like fire and gunpowder, which destroy each other as they kiss. Even the sweetest honey becomes sickening because it’s so sweet, and tasting it spoils the appetite. So love in moderation. That’s how love lasts. Going too fast makes you as late as going too slowly."
     },
     {
       "id": "p5",
@@ -33,48 +36,90 @@
     {
       "id": "p6",
       "text": "Here comes the lady. O, so light a foot\nWill ne’er wear out the everlasting flint.\nA lover may bestride the gossamers\nThat idles in the wanton summer air\nAnd yet not fall; so light is vanity.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Friar Lawrence",
+      "modern": "Here comes the lady. Oh, such a light foot will never wear out the hard stone! A lover could walk on the spider’s threads that float in the playful summer air and still not fall, because earthly joy is so light."
     },
     {
       "id": "p7",
       "text": "Good even to my ghostly confessor.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good evening, my holy confessor."
     },
     {
       "id": "p8",
       "text": "Romeo shall thank thee, daughter, for us both.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Romeo will thank you, daughter, for both of us."
     },
     {
       "id": "p9",
       "text": "As much to him, else is his thanks too much.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then I’ll greet him just as warmly, or he’ll be thanking me too much."
     },
     {
       "id": "p10",
       "text": "Ah, Juliet, if the measure of thy joy\nBe heap’d like mine, and that thy skill be more\nTo blazon it, then sweeten with thy breath\nThis neighbour air, and let rich music’s tongue\nUnfold the imagin’d happiness that both\nReceive in either by this dear encounter.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Ah, Juliet, if you’re as full of joy as I am, and have more skill to describe it, then sweeten the air around us with your breath. Let the rich music of your voice tell of the happiness we each feel in this dear meeting."
     },
     {
       "id": "p11",
       "text": "Conceit more rich in matter than in words,\nBrags of his substance, not of ornament.\nThey are but beggars that can count their worth;\nBut my true love is grown to such excess,\nI cannot sum up sum of half my wealth.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "True feeling has more in it than words. It’s proud of what it is, not of decoration. Only beggars can count what they’re worth. My true love has grown so great that I can’t add up even half my wealth."
     },
     {
       "id": "p12",
       "text": "Come, come with me, and we will make short work,\nFor, by your leaves, you shall not stay alone\nTill holy church incorporate two in one.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come, come with me, and we’ll do this quickly. With your permission, I won’t leave you two alone until the holy church has made you one."
     },
     {
       "id": "p13",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Romeo waits with Friar Lawrence, so happy that he says he doesn’t care what happens afterwards. The friar warns him that such violent joy can end violently, and tells him to love more calmly. Juliet arrives, the two greet each other lovingly, and the friar takes them away to be married at once.",
+  "characters": [
+    {
+      "name": "Friar Lawrence",
+      "note": "The holy man who has agreed to marry the couple."
+    },
+    {
+      "name": "Romeo",
+      "note": "Waiting impatiently for his bride."
+    },
+    {
+      "name": "Juliet",
+      "note": "Coming in secret to be married."
+    }
+  ],
+  "glossary": {
+    "chide": "scold.",
+    "countervail": "equal or outweigh.",
+    "devouring": "eating greedily.",
+    "consume": "here, burn up and destroy.",
+    "loathsome": "disgusting.",
+    "confounds": "here, spoils.",
+    "moderately": "not too much.",
+    "tardy": "late.",
+    "flint": "very hard stone.",
+    "gossamers": "fine threads made by spiders.",
+    "vanity": "here, empty worldly pleasure.",
+    "confessor": "a priest who hears confessions.",
+    "blazon": "here, describe in beautiful words.",
+    "conceit": "here, imagination or understanding.",
+    "excess": "more than is usual.",
+    "incorporate": "join into one body."
+  },
+  "difficulty": "hard"
 }

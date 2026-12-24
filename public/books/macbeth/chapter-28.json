@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "Why should I play the Roman fool, and die\nOn mine own sword? whiles I see lives, the gashes\nDo better upon them.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why should I act like a foolish Roman and die on my own sword? As long as I see living enemies, the wounds look better on them."
     },
     {
       "id": "p3",
@@ -22,19 +23,22 @@
       "id": "p4",
       "text": "Turn, hell-hound, turn!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Turn around, you dog from hell, turn around!"
     },
     {
       "id": "p5",
       "text": "Of all men else I have avoided thee:\nBut get thee back; my soul is too much charg’d\nWith blood of thine already.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re the one man I have avoided. Go back. My soul already carries too much of your family’s blood."
     },
     {
       "id": "p6",
       "text": "I have no words;\nMy voice is in my sword: thou bloodier villain\nThan terms can give thee out!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have no words. My voice is in my sword, you villain, bloodier than words can say!"
     },
     {
       "id": "p7",
@@ -45,31 +49,36 @@
       "id": "p8",
       "text": "Thou losest labour:\nAs easy mayst thou the intrenchant air\nWith thy keen sword impress, as make me bleed:\nLet fall thy blade on vulnerable crests;\nI bear a charmed life, which must not yield\nTo one of woman born.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re wasting your effort. You could cut the air with your sharp sword as easily as make me bleed. Use your blade on heads that can be hurt. My life is protected by magic, and it can’t be taken by anyone born from a woman."
     },
     {
       "id": "p9",
       "text": "Despair thy charm;\nAnd let the angel whom thou still hast serv’d\nTell thee, Macduff was from his mother’s womb\nUntimely ripp’d.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Give up hope in your magic. Let the evil angel you have always served tell you this: Macduff was cut from his mother’s womb before his time."
     },
     {
       "id": "p10",
       "text": "Accursed be that tongue that tells me so,\nFor it hath cow’d my better part of man!\nAnd be these juggling fiends no more believ’d,\nThat palter with us in a double sense;\nThat keep the word of promise to our ear,\nAnd break it to our hope!—I’ll not fight with thee.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A curse on the tongue that tells me so, because it has taken away my courage! Nobody should believe these cheating devils any more. They trick us with double meanings, keeping their promise in words but breaking it when we hope for it.—I won’t fight you."
     },
     {
       "id": "p11",
       "text": "Then yield thee, coward,\nAnd live to be the show and gaze o’ th’ time.\nWe’ll have thee, as our rarer monsters are,\nPainted upon a pole, and underwrit,\n“Here may you see the tyrant.”",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then surrender, coward, and live to be a show for people to stare at. We’ll have your picture painted on a pole, as we do with our rarer monsters, and write underneath, “Here you can see the tyrant.”"
     },
     {
       "id": "p12",
       "text": "I will not yield,\nTo kiss the ground before young Malcolm’s feet,\nAnd to be baited with the rabble’s curse.\nThough Birnam wood be come to Dunsinane,\nAnd thou oppos’d, being of no woman born,\nYet I will try the last. Before my body\nI throw my warlike shield: lay on, Macduff;\nAnd damn’d be him that first cries, “Hold, enough!”",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I won’t surrender, to kiss the ground at young Malcolm’s feet and be tormented by the curses of the crowd. Though Birnam wood has come to Dunsinane, and though you, my enemy, weren’t born from a woman, I’ll still fight to the end. I hold my battle shield in front of my body. Attack, Macduff, and damn the first man who cries, “Stop, enough!”"
     },
     {
       "id": "p13",
@@ -79,73 +88,84 @@
     {
       "id": "p14",
       "text": "Retreat. Flourish. Enter, with drum and colours, Malcolm, old Siward,\nRoss, Thanes and Soldiers.",
-      "kind": "speech"
+      "kind": "stage"
     },
     {
       "id": "p15",
       "text": "I would the friends we miss were safe arriv’d.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I wish the friends we’re missing had arrived safely."
     },
     {
       "id": "p16",
       "text": "Some must go off; and yet, by these I see,\nSo great a day as this is cheaply bought.",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Some must die in battle. And yet, from the men I see here, such a great victory has cost us little."
     },
     {
       "id": "p17",
       "text": "Macduff is missing, and your noble son.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Macduff is missing, and so is your noble son."
     },
     {
       "id": "p18",
       "text": "Your son, my lord, has paid a soldier’s debt:\nHe only liv’d but till he was a man;\nThe which no sooner had his prowess confirm’d\nIn the unshrinking station where he fought,\nBut like a man he died.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your son, my lord, has paid a soldier’s debt. He lived only long enough to become a man. As soon as his courage had proved it, in the place where he fought without stepping back, he died like a man."
     },
     {
       "id": "p19",
       "text": "Then he is dead?",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then he is dead?"
     },
     {
       "id": "p20",
       "text": "Ay, and brought off the field. Your cause of sorrow\nMust not be measur’d by his worth, for then\nIt hath no end.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, and he has been carried off the field. Don’t measure your sorrow by how much he was worth, because then it would never end."
     },
     {
       "id": "p21",
       "text": "Had he his hurts before?",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Were his wounds in front?"
     },
     {
       "id": "p22",
       "text": "Ay, on the front.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, on the front."
     },
     {
       "id": "p23",
       "text": "Why then, God’s soldier be he!\nHad I as many sons as I have hairs,\nI would not wish them to a fairer death:\nAnd so his knell is knoll’d.",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well then, let him be God’s soldier! If I had as many sons as I have hairs, I couldn’t wish them a better death. And that is his funeral bell."
     },
     {
       "id": "p24",
       "text": "He’s worth more sorrow,\nAnd that I’ll spend for him.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He deserves more sorrow than that, and I’ll give it to him."
     },
     {
       "id": "p25",
       "text": "He’s worth no more.\nThey say he parted well and paid his score:\nAnd so, God be with him!—Here comes newer comfort.",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He deserves no more. They say he died well and paid what he owed. So God be with him!—Here comes better news."
     },
     {
       "id": "p26",
@@ -156,13 +176,15 @@
       "id": "p27",
       "text": "Hail, King, for so thou art. Behold, where stands\nTh’ usurper’s cursed head: the time is free.\nI see thee compass’d with thy kingdom’s pearl,\nThat speak my salutation in their minds;\nWhose voices I desire aloud with mine,—\nHail, King of Scotland!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hail, King, because that’s what you are! Look, here is the cursed head of the man who stole your throne. The world is free. Around you I see the finest people of your kingdom, all saying my greeting in their minds. I ask them to say it aloud with me: hail, King of Scotland!"
     },
     {
       "id": "p28",
       "text": "Hail, King of Scotland!",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hail, King of Scotland!"
     },
     {
       "id": "p29",
@@ -173,12 +195,65 @@
       "id": "p30",
       "text": "We shall not spend a large expense of time\nBefore we reckon with your several loves,\nAnd make us even with you. My thanes and kinsmen,\nHenceforth be earls, the first that ever Scotland\nIn such an honour nam’d. What’s more to do,\nWhich would be planted newly with the time,—\nAs calling home our exil’d friends abroad,\nThat fled the snares of watchful tyranny;\nProducing forth the cruel ministers\nOf this dead butcher, and his fiend-like queen,\nWho, as ’tis thought, by self and violent hands\nTook off her life;—this, and what needful else\nThat calls upon us, by the grace of Grace,\nWe will perform in measure, time, and place.\nSo thanks to all at once, and to each one,\nWhom we invite to see us crown’d at Scone.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It won’t be long before I count up what I owe each of you for your love, and repay you. My thanes and relatives, from now on you are earls, the first that Scotland has ever named. There is more to do, and it should be planted fresh in this new time. We must call home our friends who fled abroad from the traps of a watchful tyrant. We must bring to justice the cruel servants of this dead butcher and his devilish queen, who, it is thought, violently took her own life. With God’s help, I’ll do all this, and whatever else is needed, in the right way, at the right time and in the right place. So thank you, all of you together and each of you separately. I invite you to see me crowned at Scone."
     },
     {
       "id": "p31",
       "text": "Flourish. Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Macduff finds Macbeth, who says no one born from a woman can kill him. Macduff answers that he was cut from his mother’s womb. Macbeth finally understands that the spirits tricked him, but he refuses to surrender and dies fighting. Siward accepts his son’s brave death. Macduff brings in Macbeth’s head and hails Malcolm as King. Malcolm rewards his thanes, promises to put Scotland right and invites everyone to his crowning at Scone.",
+  "characters": [
+    {
+      "name": "Macbeth",
+      "note": "The King, still fighting although his castle is lost."
+    },
+    {
+      "name": "Macduff",
+      "note": "The Thane of Fife, who has been searching for Macbeth."
+    },
+    {
+      "name": "Malcolm",
+      "note": "Duncan’s son, the rightful heir."
+    },
+    {
+      "name": "Siward",
+      "note": "The English commander."
+    },
+    {
+      "name": "Ross",
+      "note": "The nobleman who brings Siward news of his son."
+    }
+  ],
+  "glossary": {
+    "gashes": "long, deep cuts.",
+    "intrenchant": "unable to be cut.",
+    "keen": "here, sharp.",
+    "vulnerable": "able to be hurt.",
+    "crests": "here, helmets or heads.",
+    "untimely": "too early.",
+    "cow’d": "frightened into weakness.",
+    "juggling": "here, cheating or tricking.",
+    "palter": "play tricks with words.",
+    "yield": "give up, surrender.",
+    "underwrit": "written underneath.",
+    "baited": "attacked and tormented for sport.",
+    "rabble’s": "belonging to a noisy crowd of common people.",
+    "oppos’d": "here, facing me as an enemy.",
+    "prowess": "great skill and courage.",
+    "knell": "the sound of a bell rung for a death or funeral.",
+    "usurper’s": "belonging to someone who took a throne wrongly.",
+    "compass’d": "here, surrounded.",
+    "salutation": "a greeting.",
+    "reckon": "here, count up.",
+    "kinsmen": "relatives.",
+    "exil’d": "forced to live away from home.",
+    "snares": "traps.",
+    "tyranny": "cruel and unfair rule.",
+    "fiend": "a devil or very evil person.",
+    "scone": "the place where Scottish kings were crowned."
+  },
+  "difficulty": "hard"
 }

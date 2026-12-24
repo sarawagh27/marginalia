@@ -11,19 +11,22 @@
       "id": "p2",
       "text": "What are they that would speak with me?",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who are the people who want to speak to me?"
     },
     {
       "id": "p3",
       "text": "Sailors, sir. They say they have letters for you.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Sailors, sir. They say they have letters for you."
     },
     {
       "id": "p4",
       "text": "Let them come in.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let them come in."
     },
     {
       "id": "p5",
@@ -34,7 +37,8 @@
       "id": "p6",
       "text": "I do not know from what part of the world\nI should be greeted, if not from Lord Hamlet.",
       "kind": "speech",
-      "speaker": "Horatio"
+      "speaker": "Horatio",
+      "modern": "I don’t know who in any part of the world would send me greetings, except Lord Hamlet."
     },
     {
       "id": "p7",
@@ -45,36 +49,65 @@
       "id": "p8",
       "text": "God bless you, sir.",
       "speaker": "First Sailor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God bless you, sir."
     },
     {
       "id": "p9",
       "text": "Let him bless thee too.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "May he bless you too."
     },
     {
       "id": "p10",
       "text": "He shall, sir, and’t please him. There’s a letter for you, sir. It\ncomes from th’ambassador that was bound for England; if your name be\nHoratio, as I am let to know it is.",
       "speaker": "First Sailor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He will, sir, if it pleases him. Here’s a letter for you, sir. It comes from the ambassador who was travelling to England, if your name is Horatio, as I’m told it is."
     },
     {
       "id": "p11",
       "text": "[Reads.] ‘Horatio, when thou shalt have overlooked this, give these\nfellows some means to the King. They have letters for him. Ere we were\ntwo days old at sea, a pirate of very warlike appointment gave us\nchase. Finding ourselves too slow of sail, we put on a compelled\nvalour, and in the grapple I boarded them. On the instant they got\nclear of our ship, so I alone became their prisoner. They have dealt\nwith me like thieves of mercy. But they knew what they did; I am to do\na good turn for them. Let the King have the letters I have sent, and\nrepair thou to me with as much haste as thou wouldst fly death. I have\nwords to speak in thine ear will make thee dumb; yet are they much too\nlight for the bore of the matter. These good fellows will bring thee\nwhere I am. Rosencrantz and Guildenstern hold their course for England:\nof them I have much to tell thee. Farewell.\nHe that thou knowest thine,\nHAMLET.’",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(He reads) “Horatio, when you’ve looked through this, find a way for these fellows to get to the King. They have letters for him. Before we’d been two days at sea, a pirate ship, very well armed, chased us. When we found that we were too slow to escape, we were forced to be brave, and when the ships came together, I climbed onto theirs. At that very moment they got clear of our ship, so I alone became their prisoner. They’ve treated me like thieves with mercy, but they knew what they were doing: I’m to do them a good turn. Let the King have the letters I’ve sent, and come to me as fast as if you were running from death. I have words to say in your ear that will make you speechless, and yet they’re much too light for the weight of this matter. These good fellows will bring you to where I am. Rosencrantz and Guildenstern are still on their way to England. I have a lot to tell you about them. Goodbye. The man you know is yours, HAMLET.”"
     },
     {
       "id": "p12",
       "text": "Come, I will give you way for these your letters,\nAnd do’t the speedier, that you may direct me\nTo him from whom you brought them.",
       "kind": "speech",
-      "speaker": "Horatio"
+      "speaker": "Horatio",
+      "modern": "Come, I’ll help you to deliver these letters of yours, and I’ll do it all the faster so that you can take me to the man who gave them to you."
     },
     {
       "id": "p13",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Sailors bring Horatio a letter from Hamlet. Pirates attacked the ship to England, and Hamlet became their prisoner. They treated him well, and he is back in Denmark. Rosencrantz and Guildenstern are still sailing to England. Hamlet asks Horatio to come to him quickly, because he has something shocking to tell him.",
+  "characters": [
+    {
+      "name": "Horatio",
+      "note": "Hamlet's loyal friend."
+    },
+    {
+      "name": "The sailors",
+      "note": "They bring the letters, and can lead Horatio to Hamlet."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "overlooked": "here, read through.",
+    "means": "here, a way to reach someone.",
+    "pirate": "a robber at sea.",
+    "appointment": "here, equipment for war.",
+    "valour": "courage.",
+    "grapple": "here, a fight with the ships hooked together.",
+    "boarded": "got onto a ship.",
+    "repair": "here, come.",
+    "dumb": "unable to speak.",
+    "bore": "here, the size of a gun; the weight of a matter."
+  }
 }

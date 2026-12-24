@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "Bring me no more reports; let them fly all:\nTill Birnam wood remove to Dunsinane\nI cannot taint with fear. What’s the boy Malcolm?\nWas he not born of woman? The spirits that know\nAll mortal consequences have pronounc’d me thus:\n“Fear not, Macbeth; no man that’s born of woman\nShall e’er have power upon thee.”—Then fly, false thanes,\nAnd mingle with the English epicures:\nThe mind I sway by, and the heart I bear,\nShall never sag with doubt nor shake with fear.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t bring me any more reports. Let all the thanes desert me! Until Birnam wood moves to Dunsinane, fear can’t touch me. What’s that boy Malcolm? Wasn’t he born from a woman? The spirits who know the future of all human beings told me this: “Don’t be afraid, Macbeth. No man born from a woman will ever have power over you.”—So run away, false thanes, and join the soft, greedy English. The mind that guides me and the heart I carry will never sink with doubt or shake with fear."
     },
     {
       "id": "p3",
@@ -21,43 +22,51 @@
     {
       "id": "p4",
       "text": "The devil damn thee black, thou cream-fac’d loon!\nWhere gott’st thou that goose look?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "May the devil turn you black, you pale-faced fool! Where did you get that frightened goose look?"
     },
     {
       "id": "p5",
       "text": "There is ten thousand—",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There are ten thousand—"
     },
     {
       "id": "p6",
       "text": "Geese, villain?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Geese, you villain?"
     },
     {
       "id": "p7",
       "text": "Soldiers, sir.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Soldiers, sir."
     },
     {
       "id": "p8",
       "text": "Go prick thy face and over-red thy fear,\nThou lily-liver’d boy. What soldiers, patch?\nDeath of thy soul! those linen cheeks of thine\nAre counsellors to fear. What soldiers, whey-face?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go and prick your face, and cover your fear with red, you cowardly boy. What soldiers, fool? Damn your soul! Those cheeks of yours, as white as linen, teach others to be afraid. What soldiers, milk-face?"
     },
     {
       "id": "p9",
       "text": "The English force, so please you.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The English army, if you please."
     },
     {
       "id": "p10",
       "text": "Take thy face hence.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Take your face away from here."
     },
     {
       "id": "p11",
@@ -67,7 +76,9 @@
     {
       "id": "p12",
       "text": "Seyton!—I am sick at heart,\nWhen I behold—Seyton, I say!—This push\nWill cheer me ever or disseat me now.\nI have liv’d long enough: my way of life\nIs fall’n into the sere, the yellow leaf;\nAnd that which should accompany old age,\nAs honour, love, obedience, troops of friends,\nI must not look to have; but, in their stead,\nCurses, not loud but deep, mouth-honour, breath,\nWhich the poor heart would fain deny, and dare not.\nSeyton!—",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "Seyton!—I feel sick at heart when I see—Seyton, I say!—This battle will either make me happy forever or throw me off the throne now. I have lived long enough. My life has withered like a yellow leaf in autumn. The things that should come with old age, such as honour, love, obedience and crowds of friends, I can’t expect to have. Instead I’ll have curses, not loud but deep, and empty words of respect, which people’s poor hearts would like to hold back but don’t dare to. Seyton!—"
     },
     {
       "id": "p13",
@@ -78,73 +89,85 @@
       "id": "p14",
       "text": "What’s your gracious pleasure?",
       "speaker": "Seyton",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What would your Majesty like?"
     },
     {
       "id": "p15",
       "text": "What news more?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is there any more news?"
     },
     {
       "id": "p16",
       "text": "All is confirm’d, my lord, which was reported.",
       "speaker": "Seyton",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Everything that was reported has been confirmed, my lord."
     },
     {
       "id": "p17",
       "text": "I’ll fight till from my bones my flesh be hack’d.\nGive me my armour.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll fight until the flesh is hacked from my bones. Give me my armour."
     },
     {
       "id": "p18",
       "text": "’Tis not needed yet.",
       "speaker": "Seyton",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You don’t need it yet."
     },
     {
       "id": "p19",
       "text": "I’ll put it on.\nSend out more horses, skirr the country round;\nHang those that talk of fear. Give me mine armour.—\nHow does your patient, doctor?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll put it on. Send out more horsemen to search the whole country. Hang anyone who talks about fear. Give me my armour.—How is your patient, doctor?"
     },
     {
       "id": "p20",
       "text": "Not so sick, my lord,\nAs she is troubled with thick-coming fancies,\nThat keep her from her rest.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She isn’t so much sick, my lord, as troubled by one vision after another, which keep her from resting."
     },
     {
       "id": "p21",
       "text": "Cure her of that:\nCanst thou not minister to a mind diseas’d,\nPluck from the memory a rooted sorrow,\nRaze out the written troubles of the brain,\nAnd with some sweet oblivious antidote\nCleanse the stuff’d bosom of that perilous stuff\nWhich weighs upon the heart?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Cure her of that. Can’t you treat a sick mind, pull a deep-rooted sorrow out of the memory, rub out the troubles written in the brain, and use some sweet medicine of forgetting to clean out the dangerous stuff that weighs on her heart?"
     },
     {
       "id": "p22",
       "text": "Therein the patient\nMust minister to himself.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "In that case the patient must cure himself."
     },
     {
       "id": "p23",
       "text": "Throw physic to the dogs, I’ll none of it.\nCome, put mine armour on; give me my staff:\nSeyton, send out.—Doctor, the Thanes fly from me.—\nCome, sir, despatch.—If thou couldst, doctor, cast\nThe water of my land, find her disease,\nAnd purge it to a sound and pristine health,\nI would applaud thee to the very echo,\nThat should applaud again.—Pull’t off, I say.—\nWhat rhubarb, senna, or what purgative drug,\nWould scour these English hence? Hear’st thou of them?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then throw medicine to the dogs, I don’t want any of it.—Come, put my armour on me. Give me my staff. Seyton, send the horsemen out.—Doctor, the thanes are deserting me.—(To an Attendant) Come on, man, hurry.—If you could test my country’s urine, doctor, find out its disease and cleanse it back to perfect health, I’d applaud you until the echo applauded you too.—(To an Attendant) Pull it off, I say.—What rhubarb, senna or other strong laxative would flush these English out of here? Have you heard about them?"
     },
     {
       "id": "p24",
       "text": "Ay, my good lord. Your royal preparation\nMakes us hear something.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my good lord. Your preparations for war tell us something."
     },
     {
       "id": "p25",
       "text": "Bring it after me.—\nI will not be afraid of death and bane,\nTill Birnam forest come to Dunsinane.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Bring the armour after me.—I won’t be afraid of death or ruin until Birnam forest comes to Dunsinane."
     },
     {
       "id": "p26",
@@ -155,12 +178,64 @@
       "id": "p27",
       "text": "Were I from Dunsinane away and clear,\nProfit again should hardly draw me here.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If I were safely away from Dunsinane, no amount of money would bring me back."
     },
     {
       "id": "p28",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Macbeth trusts the spirits’ promises and says he isn’t afraid of the ten thousand English soldiers coming towards him. But he is also tired of life and knows he will never have love, honour or friends in his old age. The doctor says he can’t cure the Queen’s troubled mind. Macbeth has his armour put on before he needs it, and the doctor secretly wishes he could get away.",
+  "characters": [
+    {
+      "name": "Macbeth",
+      "note": "The King, preparing Dunsinane castle for an attack."
+    },
+    {
+      "name": "Seyton",
+      "note": "An officer who serves Macbeth."
+    },
+    {
+      "name": "The Doctor",
+      "note": "The doctor who is looking after the Queen."
+    },
+    {
+      "name": "A Servant",
+      "note": "A frightened boy who brings news."
+    }
+  ],
+  "glossary": {
+    "taint": "here, become weak or spoiled.",
+    "mortal": "here, human.",
+    "epicures": "people who love fine food and comfort.",
+    "sway": "here, rule or control.",
+    "sag": "hang down; weaken.",
+    "loon": "a stupid or worthless person.",
+    "lily": "a white flower. ‘Lily-liver’d’ means cowardly.",
+    "patch": "here, a fool.",
+    "whey": "the pale, watery part of milk.",
+    "disseat": "remove from a seat or throne.",
+    "sere": "dry and withered.",
+    "stead": "here, place.",
+    "fain": "gladly.",
+    "hack’d": "cut roughly.",
+    "skirr": "ride quickly through.",
+    "fancies": "here, imaginings or visions.",
+    "minister": "here, give treatment.",
+    "raze": "here, rub out.",
+    "oblivious": "here, causing forgetfulness.",
+    "antidote": "a medicine that works against a poison.",
+    "perilous": "dangerous.",
+    "staff": "here, a stick or spear carried by a commander.",
+    "despatch": "here, hurry.",
+    "purge": "cleanse with strong medicine.",
+    "pristine": "perfect, as if new.",
+    "senna": "a plant used as a laxative.",
+    "purgative": "making the bowels empty.",
+    "scour": "clean by hard rubbing or flushing.",
+    "bane": "ruin or destruction."
+  },
+  "difficulty": "hard"
 }

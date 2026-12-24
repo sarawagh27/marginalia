@@ -1,5 +1,5 @@
 {
-  "title": "Act IV · Scene II. Fife. A Room In Macduff’S Castle",
+  "title": "Act IV · Scene II. Fife. A Room In Macduff’s Castle",
   "format": "play",
   "paragraphs": [
     {
@@ -11,49 +11,57 @@
       "id": "p2",
       "text": "What had he done, to make him fly the land?",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What had he done that made him run away from the country?"
     },
     {
       "id": "p3",
       "text": "You must have patience, madam.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You must be patient, madam."
     },
     {
       "id": "p4",
       "text": "He had none:\nHis flight was madness: when our actions do not,\nOur fears do make us traitors.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He wasn’t patient. It was madness to run. Even when we have done nothing disloyal, our fears make us look like traitors."
     },
     {
       "id": "p5",
       "text": "You know not\nWhether it was his wisdom or his fear.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You don’t know if it was wisdom or fear."
     },
     {
       "id": "p6",
       "text": "Wisdom! to leave his wife, to leave his babes,\nHis mansion, and his titles, in a place\nFrom whence himself does fly? He loves us not:\nHe wants the natural touch; for the poor wren,\nThe most diminutive of birds, will fight,\nHer young ones in her nest, against the owl.\nAll is the fear, and nothing is the love;\nAs little is the wisdom, where the flight\nSo runs against all reason.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Wisdom! To leave his wife, his babies, his home and his property in a place he runs away from himself? He doesn’t love us. He has no natural feeling. Even the poor wren, the tiniest of birds, will fight the owl to protect the young ones in her nest. It’s all fear, and no love. And there’s just as little wisdom in it, when running away goes so much against all reason."
     },
     {
       "id": "p7",
       "text": "My dearest coz,\nI pray you, school yourself: but, for your husband,\nHe is noble, wise, judicious, and best knows\nThe fits o’ th’ season. I dare not speak much further:\nBut cruel are the times, when we are traitors,\nAnd do not know ourselves; when we hold rumour\nFrom what we fear, yet know not what we fear,\nBut float upon a wild and violent sea\nEach way and move—I take my leave of you:\nShall not be long but I’ll be here again.\nThings at the worst will cease, or else climb upward\nTo what they were before.—My pretty cousin,\nBlessing upon you!",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My dearest cousin, please control yourself. As for your husband, he is noble, wise and sensible, and he understands best how dangerous these times are. I don’t dare say much more. But times are cruel when we are called traitors and don’t know why, when our fears make us believe rumours and we don’t even know what we’re afraid of, but are tossed in every direction on a wild and violent sea.—I must leave you now. It won’t be long before I’m here again. When things are at their worst, they either end or climb back to what they were before.—My dear little cousin, God bless you!"
     },
     {
       "id": "p8",
       "text": "Father’d he is, and yet he’s fatherless.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He has a father, and yet he’s fatherless."
     },
     {
       "id": "p9",
       "text": "I am so much a fool, should I stay longer,\nIt would be my disgrace and your discomfort:\nI take my leave at once.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If I stayed longer, I’d be foolish enough to weep, which would shame me and upset you. I’ll go at once."
     },
     {
       "id": "p10",
@@ -64,151 +72,176 @@
       "id": "p11",
       "text": "Sirrah, your father’s dead.\nAnd what will you do now? How will you live?",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My boy, your father is dead. What will you do now? How will you live?"
     },
     {
       "id": "p12",
       "text": "As birds do, mother.",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "As birds do, mother."
     },
     {
       "id": "p13",
       "text": "What, with worms and flies?",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, on worms and flies?"
     },
     {
       "id": "p14",
       "text": "With what I get, I mean; and so do they.",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I mean on whatever I can get. That’s what they do."
     },
     {
       "id": "p15",
       "text": "Poor bird! thou’dst never fear the net nor lime,\nThe pit-fall nor the gin.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Poor bird! You’d never be afraid of the net, the sticky branch, the pit or the snare."
     },
     {
       "id": "p16",
       "text": "Why should I, mother? Poor birds they are not set for.\nMy father is not dead, for all your saying.",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why should I be, mother? Nobody sets traps for poor little birds. My father isn’t dead, whatever you say."
     },
     {
       "id": "p17",
       "text": "Yes, he is dead: how wilt thou do for a father?",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, he is dead. What will you do for a father?"
     },
     {
       "id": "p18",
       "text": "Nay, how will you do for a husband?",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, what will you do for a husband?"
     },
     {
       "id": "p19",
       "text": "Why, I can buy me twenty at any market.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, I can buy twenty at any market."
     },
     {
       "id": "p20",
       "text": "Then you’ll buy ’em to sell again.",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then you’ll be buying them to sell again."
     },
     {
       "id": "p21",
       "text": "Thou speak’st with all thy wit;\nAnd yet, i’ faith, with wit enough for thee.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re using all the cleverness you have, and really, it’s quite enough for a child."
     },
     {
       "id": "p22",
       "text": "Was my father a traitor, mother?",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Was my father a traitor, mother?"
     },
     {
       "id": "p23",
       "text": "Ay, that he was.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, he was."
     },
     {
       "id": "p24",
       "text": "What is a traitor?",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is a traitor?"
     },
     {
       "id": "p25",
       "text": "Why, one that swears and lies.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, someone who swears an oath and breaks it."
     },
     {
       "id": "p26",
       "text": "And be all traitors that do so?",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And is everyone who does that a traitor?"
     },
     {
       "id": "p27",
       "text": "Every one that does so is a traitor, and must be hanged.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Everyone who does that is a traitor and must be hanged."
     },
     {
       "id": "p28",
       "text": "And must they all be hanged that swear and lie?",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And must they all be hanged, everyone who swears and lies?"
     },
     {
       "id": "p29",
       "text": "Every one.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Every one."
     },
     {
       "id": "p30",
       "text": "Who must hang them?",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who has to hang them?"
     },
     {
       "id": "p31",
       "text": "Why, the honest men.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, the honest men."
     },
     {
       "id": "p32",
       "text": "Then the liars and swearers are fools: for there are liars and swearers\nenow to beat the honest men and hang up them.",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then the liars and swearers are fools, because there are enough of them to beat the honest men and hang them instead."
     },
     {
       "id": "p33",
       "text": "Now, God help thee, poor monkey! But how wilt thou do for a father?",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God help you, you poor little monkey! But what will you do for a father?"
     },
     {
       "id": "p34",
       "text": "If he were dead, you’ld weep for him: if you would not, it were a good\nsign that I should quickly have a new father.",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If he were dead, you’d be crying for him. If you weren’t crying, it would be a good sign that I’d soon have a new father."
     },
     {
       "id": "p35",
       "text": "Poor prattler, how thou talk’st!",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You poor little chatterbox, how you talk!"
     },
     {
       "id": "p36",
@@ -219,7 +252,8 @@
       "id": "p37",
       "text": "Bless you, fair dame! I am not to you known,\nThough in your state of honour I am perfect.\nI doubt some danger does approach you nearly:\nIf you will take a homely man’s advice,\nBe not found here; hence, with your little ones.\nTo fright you thus, methinks, I am too savage;\nTo do worse to you were fell cruelty,\nWhich is too nigh your person. Heaven preserve you!\nI dare abide no longer.",
       "speaker": "Messenger",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Bless you, fair lady! You don’t know me, but I know very well who you are and how honoured you are. I’m afraid that some danger is coming very close to you. If you’ll take a plain man’s advice, don’t be found here. Get away, with your little ones. I feel cruel for frightening you like this, but to do worse would be savage cruelty, and that is already too near you. Heaven protect you! I don’t dare stay any longer."
     },
     {
       "id": "p38",
@@ -230,7 +264,8 @@
       "id": "p39",
       "text": "Whither should I fly?\nI have done no harm. But I remember now\nI am in this earthly world, where to do harm\nIs often laudable; to do good sometime\nAccounted dangerous folly:  why then, alas,\nDo I put up that womanly defence,\nTo say I have done no harm? What are these faces?",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where should I run? I haven’t done any harm. But now I remember that I’m in this world, where doing harm is often praised, and doing good is sometimes thought to be dangerous foolishness. So why, oh why, do I use that woman’s defence and say I have done no harm? Who are these men?"
     },
     {
       "id": "p40",
@@ -241,31 +276,36 @@
       "id": "p41",
       "text": "Where is your husband?",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where is your husband?"
     },
     {
       "id": "p42",
       "text": "I hope, in no place so unsanctified\nWhere such as thou mayst find him.",
       "speaker": "Lady Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I hope he’s nowhere so unholy that someone like you could find him."
     },
     {
       "id": "p43",
       "text": "He’s a traitor.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He’s a traitor."
     },
     {
       "id": "p44",
       "text": "Thou liest, thou shag-ear’d villain!",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re lying, you shaggy-eared villain!"
     },
     {
       "id": "p45",
       "text": "What, you egg!",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, you little egg!"
     },
     {
       "id": "p46",
@@ -275,18 +315,72 @@
     {
       "id": "p47",
       "text": "Young fry of treachery!",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "First Murderer",
+      "modern": "You young spawn of a traitor!"
     },
     {
       "id": "p48",
       "text": "He has kill’d me, mother:\nRun away, I pray you!",
       "speaker": "Son",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He has killed me, mother. Run away, please!"
     },
     {
       "id": "p49",
       "text": "Dies. Exit Lady Macduff, crying “Murder!” and pursued by the Murderers.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Lady Macduff is hurt and angry that her husband has fled to England and left his family without protection. Ross defends him and leaves. She jokes sadly with her clever young son about traitors. A stranger warns her to run, but it is too late. Macbeth’s murderers break in, kill the boy and chase his mother as she screams.",
+  "characters": [
+    {
+      "name": "Lady Macduff",
+      "note": "Macduff’s wife, left behind in their castle at Fife."
+    },
+    {
+      "name": "Her Son",
+      "note": "A clever, brave little boy."
+    },
+    {
+      "name": "Ross",
+      "note": "Lady Macduff’s cousin, who has come to visit."
+    },
+    {
+      "name": "Macduff",
+      "note": "The Thane of Fife, who has gone to England."
+    },
+    {
+      "name": "The Messenger",
+      "note": "A stranger with a warning."
+    }
+  ],
+  "glossary": {
+    "mansion": "here, home or castle.",
+    "wren": "a very small bird.",
+    "diminutive": "very small.",
+    "coz": "short for ‘cousin’.",
+    "judicious": "sensible, having good judgement.",
+    "rumour": "a story that may not be true.",
+    "sirrah": "here, a playful way of speaking to a boy.",
+    "lime": "here, a sticky paste spread on branches to catch birds.",
+    "gin": "here, a trap or snare.",
+    "wit": "here, cleverness.",
+    "enow": "enough.",
+    "prattler": "someone who chatters.",
+    "dame": "here, a lady.",
+    "homely": "here, plain and simple.",
+    "savage": "cruel and violent.",
+    "fell": "here, cruel and deadly.",
+    "nigh": "near.",
+    "abide": "here, stay.",
+    "whither": "to where.",
+    "laudable": "deserving praise.",
+    "folly": "foolishness.",
+    "unsanctified": "unholy.",
+    "shag": "here, rough and shaggy.",
+    "fry": "here, young fish; children.",
+    "treachery": "betraying someone’s trust."
+  },
+  "difficulty": "hard"
 }

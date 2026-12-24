@@ -4,22 +4,22 @@
     {
       "id": "p1",
       "text": "To-day was a gloomy, rainy day without a glimmer of sunlight, like the old age before me. I am oppressed by such strange thoughts, such gloomy sensations; questions still so obscure to me are crowding into my brain--and I seem to have neither power nor will to settle them. It's not for me to settle all this!",
-      "modern": "Today was a dreary, rainy day without a single ray of sunlight—just like the lonely old age I see ahead of me. Strange thoughts and bleak feelings weigh me down; tangled questions keep crowding my mind, yet I have neither the strength nor the will to solve them. None of this is mine to settle."
+      "modern": "Today was a sad, rainy day without a ray of light, like the old age that is waiting for me. Such strange thoughts and such gloomy feelings are weighing on me. So many questions that I still do not understand are crowding into my head, and I seem to have neither the strength nor the wish to answer them. It is not for me to settle all this!"
     },
     {
       "id": "p2",
       "text": "To-day we shall not meet. Yesterday, when we said good-bye, the clouds began gathering over the sky and a mist rose. I said that to-morrow it would be a bad day; she made no answer, she did not want to speak against her wishes; for her that day was bright and clear, not one cloud should obscure her happiness.",
-      "modern": "We will not see each other today. Last night when we said goodbye, clouds were already gathering and a mist rose over the canal. When I warned that today would bring bad weather, she stayed silent rather than speak against her own wishes; in her eyes, today had to be bright and cloudless so nothing could dim her happiness."
+      "modern": "We will not see each other today. Yesterday, when we said goodbye, clouds were beginning to cover the sky and a mist was rising. I said that the next day would be bad. She did not answer, because she did not want to say anything that went against her own hopes. For her the day was bright and clear, and not one little cloud would cover her happiness."
     },
     {
       "id": "p3",
       "text": "\"If it rains we shall not see each other,\" she said, \"I shall not come.\"",
-      "modern": "\"If it rains, we won't meet,\" she had said. \"I won't come out.\""
+      "modern": "\"If it rains, we won't see each other,\" she said. \"I won't come.\""
     },
     {
       "id": "p4",
       "text": "I thought that she would not notice to-day's rain, and yet she has not come.",
-      "modern": "I had half-hoped she wouldn't even notice today's rain—yet she never came."
+      "modern": "I thought that she would not even notice today's rain, but she did not come."
     },
     {
       "id": "p5",
@@ -29,280 +29,298 @@
     {
       "id": "p6",
       "text": "But how fine joy and happiness makes any one! How brimming over with love the heart is! One seems longing to pour out one's whole heart; one wants everything to be gay, everything to be laughing. And how infectious that joy is! There was such a softness in her words, such a kindly feeling in her heart towards me yesterday.... How solicitous and friendly she was; how tenderly she tried to give me courage! Oh, the coquetry of happiness! While I ... I took it all for the genuine thing, I thought that she....",
-      "modern": "Yet how generous and radiant happiness makes a person! How overflowing with affection the heart becomes—longing to pour itself out and make everyone around it joyful and laughing! How contagious her happiness was yesterday! Her words were so gentle, her heart toward me so warm, solicitous, and encouraging—the unconscious flirtation of pure joy! And I... I mistook all of it for love meant for me."
+      "modern": "But how beautiful joy and happiness make a person! How the heart boils over with love! You want to pour your whole heart into someone else's. You want everything to be cheerful and everyone to laugh. And how easily that joy spreads! Yesterday there was so much tenderness in her words, and so much kindness towards me in her heart... How she looked after me, how sweet she was to me, how gently she cheered me and gave me courage! Oh, how playful and charming happiness can be! And I... I believed it all was real. I thought that she..."
     },
     {
       "id": "p7",
       "text": "But, my God, how could I have thought it? How could I have been so blind, when everything had been taken by another already, when nothing was mine; when, in fact, her very tenderness to me, her anxiety, her love ... yes, love for me, was nothing else but joy at the thought of seeing another man so soon, desire to include me, too, in her happiness?... When he did not come, when we waited in vain, she frowned, she grew timid and discouraged. Her movements, her words, were no longer so light, so playful, so gay; and, strange to say, she redoubled her attentiveness to me, as though instinctively desiring to lavish on me what she desired for herself so anxiously, if her wishes were not accomplished. My Nastenka was so downcast, so dismayed, that I think she realized at last that I loved her, and was sorry for my poor love. So when we are unhappy we feel the unhappiness of others more; feeling is not destroyed but concentrated....",
-      "modern": "God, how could I have been so blind? Everything in her heart already belonged to another man; nothing was mine. Even her tenderness, worry, and affection toward me came purely from excitement at seeing him again and wanting to sweep me into her happiness. When he failed to appear and we waited in vain, her face clouded; she grew shy, quiet, and downcast, no longer light or playful. Strangely enough, she only grew more attentive to me then, instinctively trying to give me the warmth she longed to receive if her own hopes fell through. My poor Nastenka looked so crushed that I think she finally realized I loved her—and pitied me for it. When we suffer ourselves, we notice others' pain far more sharply."
+      "modern": "But, my God, how could I have thought that? How could I have been so blind, when everything already belonged to someone else and nothing was mine? Even her tenderness, her care, her love... yes, her love for me was nothing but joy that she would soon see another man, and a wish to share her happiness with me as well. When he did not come, and we had waited for nothing, she frowned, lost her courage and became afraid. Her movements and her words were no longer so light, so playful and so cheerful. And, strangely, she became twice as kind to me, as if, without knowing it, she wanted to give me what she wished for herself and was afraid she would not get. My Nastenka became so shy and so frightened that I think she understood at last that I loved her, and felt sorry for my poor love. It is true that when we are unhappy ourselves, we feel other people's unhappiness more strongly. The feeling is not broken up, but grows deeper..."
     },
     {
       "id": "p8",
       "text": "I went to meet her with a full heart, and was all impatience. I had no presentiment that I should feel as I do now, that it would not all end happily. She was beaming with pleasure; she was expecting an answer. The answer was himself. He was to come, to run at her call. She arrived a whole hour before I did. At first she giggled at everything, laughed at every word I said. I began talking, but relapsed into silence.",
-      "modern": "I had gone to meet her with an overflowing heart, impatient and hopeful, never suspecting things would turn sour. She stood beaming, expecting an answer—in fact, expecting him in person to come running at her letter. She had arrived a full hour early, giggling at every word I said until my own chatter faded into silence."
+      "modern": "I came to her with a full heart, and could hardly wait to see her. I had no idea that I would feel as I do now, or that it would all end differently. She was shining with joy. She was waiting for an answer, and the answer was the man himself. He was supposed to come, to run to her when she called. She had arrived a whole hour before me. At first she laughed at everything, at every word I said. I began to speak, and then fell silent."
     },
     {
       "id": "p9",
       "text": "\"Do you know why I am so glad,\" she said, \"so glad to look at you?--why I like you so much to-day?\"",
-      "modern": "\"Do you know why I'm so happy to see you today,\" she asked, \"and why I like you so much?\""
+      "modern": "\"Do you know why I'm so glad,\" she said, \"so glad to look at you? Why I love you so much today?\""
     },
     {
       "id": "p10",
       "text": "\"Well?\" I asked, and my heart began throbbing.",
-      "modern": "\"Why?\" I asked, my heart suddenly pounding."
+      "modern": "\"Well?\" I asked, and my heart began to tremble."
     },
     {
       "id": "p11",
       "text": "\"I like you because you have not fallen in love with me. You know that some men in your place would have been pestering and worrying me, would have been sighing and miserable, while you are so nice!\"",
-      "modern": "\"Because you haven't fallen in love with me! Some men in your shoes would have been clinging, sighing, and making themselves miserable—whereas you're so easy and kind!\""
+      "modern": "\"I love you because you haven't fallen in love with me. Another man in your place would have started bothering me and annoying me. He'd have sighed and made himself miserable, but you're so nice!\""
     },
     {
       "id": "p12",
       "text": "Then she wrung my hand so hard that I almost cried out. She laughed.",
-      "modern": "Laughing, she squeezed my hand so hard I nearly cried out."
+      "modern": "Then she squeezed my hand so hard that I almost cried out. She laughed."
     },
     {
       "id": "p13",
       "text": "\"Goodness, what a friend you are!\" she began gravely a minute later. \"God sent you to me. What would have happened to me if you had not been with me now? How disinterested you are! How truly you care for me! When I am married we will be great friends, more than brother and sister; I shall care almost as I do for him....\"",
-      "modern": "\"Goodness, what a true friend you are!\" she added earnestly a moment later. \"God sent you to me. What would I have done without you tonight? You're so selfless and genuinely kind! Once I'm married, we'll be closer than brother and sister—I'll care for you almost as much as him...\""
+      "modern": "\"My God, what a friend you are!\" she began a minute later, very seriously. \"God himself sent you to me! What would become of me if you weren't with me now? How unselfish you are! How well you love me! When I'm married, we'll be great friends, closer than brother and sister. I'll love you almost as much as I love him...\""
     },
     {
       "id": "p14",
       "text": "I felt horribly sad at that moment, yet something like laughter was stirring in my soul.",
-      "modern": "I felt terribly sad hearing that, yet an odd impulse to laugh stirred inside me."
+      "modern": "At that moment I felt terribly sad, and yet something like laughter stirred in my soul."
     },
     {
       "id": "p15",
       "text": "\"You are very much upset,\" I said; \"you are frightened; you think he won't come.\"",
-      "modern": "\"You're anxious,\" I said gently. \"You're scared he won't come.\""
+      "modern": "\"You're very nervous,\" I said. \"You're afraid. You think that he won't come.\""
     },
     {
       "id": "p16",
       "text": "\"Oh dear!\" she answered; \"if I were less happy, I believe I should cry at your lack of faith, at your reproaches. However, you have made me think and have given me a lot to think about; but I shall think later, and now I will own that you are right. Yes, I am somehow not myself; I am all suspense, and feel everything as it were too lightly. But hush! that's enough about feelings....\"",
-      "modern": "\"Oh hush!\" she answered. \"If I weren't so happy, I'd scold you for doubting and nagging! Still, you've given me something to think about later—and honestly, you're right. I'm completely on edge, waiting in suspense. Enough about feelings for now...\""
+      "modern": "\"Goodness!\" she answered. \"If I weren't so happy, I think your lack of faith and your scolding would make me cry. But you've given me an idea, and a lot to think about. I'll think about it later, though. For now I'll admit that you're right. Yes, I'm not quite myself. I'm waiting so hard, and I feel everything a little too easily. But that's enough, let's not talk about feelings...\""
     },
     {
       "id": "p17",
       "text": "At that moment we heard footsteps, and in the darkness we saw a figure coming towards us. We both started; she almost cried out; I dropped her hand and made a movement as though to walk away. But we were mistaken, it was not he.",
-      "modern": "Just then footsteps echoed out of the darkness and a figure approached. Both of us jumped; she nearly cried out, and I dropped her hand to step aside. False alarm—it wasn't him."
+      "modern": "At that moment we heard footsteps, and someone appeared in the darkness, walking towards us. We both jumped, and she almost cried out. I let go of her hand and moved as if I were going to walk away. But we were wrong. It was not him."
     },
     {
       "id": "p18",
       "text": "\"What are you afraid of? Why did you let go of my hand?\" she said, giving it to me again. \"Come, what is it? We will meet him together; I want him to see how fond we are of each other.\"",
-      "modern": "\"Why did you pull your hand away?\" she asked, taking mine again. \"Don't be silly—we'll meet him together! I want him to see how fond we are of each other.\""
+      "modern": "\"What are you afraid of? Why did you let go of my hand?\" she said, giving it to me again. \"What does it matter? We'll meet him together. I want him to see how much we love each other.\""
     },
     {
       "id": "p19",
       "text": "\"How fond we are of each other!\" I cried. (\"Oh, Nastenka, Nastenka,\" I thought, \"how much you have told me in that saying! Such fondness at certain moments makes the heart cold and the soul heavy. Your hand is cold, mine burns like fire. How blind you are, Nastenka!... Oh, how unbearable a happy person is sometimes! But I could not be angry with you!\")",
-      "modern": "\"How fond we are of each other!\" I echoed, thinking silently: \"Oh Nastenka, that kind of fondness freezes the heart while my hand burns and yours feels cold as ice. How blind you are—yet I could never stay angry with you.\""
+      "modern": "\"How much we love each other!\" I cried. (\"Oh, Nastenka, Nastenka,\" I thought, \"how much you've told me with those words! Love like that, Nastenka, can sometimes turn the heart cold and make the soul heavy. Your hand is cold, and mine is as hot as fire. How blind you are, Nastenka! Oh, how unbearable a happy person can sometimes be! But I couldn't be angry with you!\")"
     },
     {
       "id": "p20",
       "text": "At last my heart was too full.",
-      "modern": "At last my heart grew too full to stay quiet."
+      "modern": "At last my heart was too full."
     },
     {
       "id": "p21",
       "text": "\"Listen, Nastenka!\" I cried. \"Do you know how it has been with me all day.\"",
-      "modern": "\"Listen, Nastenka,\" I said, \"do you want to know what my whole day was like?\""
+      "modern": "\"Listen, Nastenka!\" I cried. \"Do you know what's been happening to me all day?\""
     },
     {
       "id": "p22",
       "text": "\"Why, how, how? Tell me quickly! Why have you said nothing all this time?\"",
-      "modern": "\"Yes—tell me quickly! Why didn't you say anything earlier?\""
+      "modern": "\"Why, what, what is it? Tell me quickly! Why haven't you said anything until now?\""
     },
     {
       "id": "p23",
       "text": "\"To begin with, Nastenka, when I had carried out all your commissions, given the letter, gone to see your good friends, then ... then I went home and went to bed.\"",
-      "modern": "\"First, after delivering your letter and visiting your friends, I went straight home and lay down to sleep.\""
+      "modern": "\"First of all, Nastenka, when I'd done everything you asked me to do, delivered the letter and visited your kind friends, then... then I came home and went to bed.\""
     },
     {
       "id": "p24",
       "text": "\"Is that all?\" she interrupted, laughing.",
-      "modern": "\"Is that it?\" she interrupted, laughing."
+      "modern": "\"Is that all?\" she interrupted, laughing."
     },
     {
       "id": "p25",
       "text": "\"Yes, almost all,\" I answered restraining myself, for foolish tears were already starting into my eyes. \"I woke an hour before our appointment, and yet, as it were, I had not been asleep. I don't know what happened to me. I came to tell you all about it, feeling as though time were standing still, feeling as though one sensation, one feeling must remain with me from that time for ever; feeling as though one minute must go on for all eternity, and as though all life had come to a standstill for me.... When I woke up it seemed as though some musical motive long familiar, heard somewhere in the past, forgotten and voluptuously sweet, had come back to me now. It seemed to me that it had been clamouring at my heart all my life, and only now....\"",
-      "modern": "\"Almost,\" I answered, holding back foolish tears. \"I woke an hour before meeting you, feeling as if I hadn't slept at all—like time had frozen and a single feeling would last forever. On waking, an old forgotten melody seemed to ring sweetly in my heart, as though it had been waiting my whole life for this moment...\""
+      "modern": "\"Yes, almost all,\" I answered, holding myself back, because silly tears were already coming into my eyes. \"I woke up an hour before we were going to meet, but it was as if I hadn't slept. I don't know what was wrong with me. I was coming to tell you all this, and it was as if time had stopped for me, as if one sensation, one feeling, had to stay with me from then on, forever, as if one minute had to last for all eternity, and all of life had stopped for me... When I woke up, I seemed to remember some piece of music that I'd known for a long time, that I'd heard somewhere before and forgotten, something very sweet. It seemed to me that it had been trying to break out of my soul all my life, and only now...\""
     },
     {
       "id": "p26",
       "text": "\"Oh my goodness, my goodness,\" Nastenka interrupted, \"what does all that mean? I don't understand a word.\"",
-      "modern": "\"Goodness, Nastenka interrupted, what does all that poetic talk mean? I don't understand a word!\""
+      "modern": "\"Oh, my God, my God!\" Nastenka interrupted. \"What does all this mean? I don't understand a word.\""
     },
     {
       "id": "p27",
       "text": "\"Ah, Nastenka, I wanted somehow to convey to you that strange impression....\" I began in a plaintive voice, in which there still lay hid a hope, though a very faint one.",
-      "modern": "\"I only wanted to share that strange feeling with you...\" I murmured wistfully, a faint spark of hope still lingering in my voice."
+      "modern": "\"Ah, Nastenka, I wanted to find some way to share this strange feeling with you...\" I began in a sad, pleading voice, in which some hope was still hidden, though it was a very distant one."
     },
     {
       "id": "p28",
       "text": "\"Leave off. Hush!\" she said, and in one instant the sly puss had guessed.",
-      "modern": "\"Stop—hush!\" she replied quickly; in an instant, sharp girl that she was, she understood everything."
+      "modern": "\"Stop, that's enough, enough!\" she said, and in one moment the clever girl had guessed!"
     },
     {
       "id": "p29",
       "text": "Suddenly she became extraordinarily talkative, gay, mischievous; she took my arm, laughed, wanted me to laugh too, and every confused word I uttered evoked from her prolonged ringing laughter.... I began to feel angry, she had suddenly begun flirting.",
-      "modern": "Immediately she turned playful, chatty, and teasing, taking my arm and laughing aloud at every stammered word I said until I grew hurt—she had begun flirting to deflect my seriousness."
+      "modern": "Suddenly she became unusually talkative, cheerful and playful. She took my arm, laughed, and wanted me to laugh too, and every confused word I said made her burst into long, ringing laughter... I began to get angry. She had suddenly started flirting with me."
     },
     {
       "id": "p30",
       "text": "\"Do you know,\" she began, \"I feel a little vexed that you are not in love with me? There's no understanding human nature! But all the same, Mr. Unapproachable, you cannot blame me for being so simple; I tell you everything, everything, whatever foolish thought comes into my head.\"",
-      "modern": "\"Do you know,\" she teased, \"it almost annoys me that you aren't in love with me? Human nature makes no sense! Still, Mr. Unreachable, you have to admit I'm completely open with you—I blurt out every foolish thought.\""
+      "modern": "\"Listen,\" she began, \"you know, it annoys me a little that you haven't fallen in love with me. Who can understand people after that? But still, Mr. Unbending, you can't help praising me for being so open. I tell you everything, everything, whatever silly thing flashes through my head.\""
     },
     {
       "id": "p31",
       "text": "\"Listen! That's eleven, I believe,\" I said as the slow chime of a bell rang out from a distant tower. She suddenly stopped, left off laughing and began to count.",
-      "modern": "\"Listen—that's eleven o'clock,\" I said as a distant bell tolled slowly. She froze, stopped laughing, and counted the chimes."
+      "modern": "\"Listen! I think that's eleven o'clock,\" I said, as a bell in a distant city tower began to ring slowly and evenly. She suddenly stopped, gave up laughing and began to count."
     },
     {
       "id": "p32",
       "text": "\"Yes, it's eleven,\" she said at last in a timid, uncertain voice.",
-      "modern": "\"Yes... eleven,\" she whispered, suddenly timid and unsure."
+      "modern": "\"Yes, eleven,\" she said at last in a shy, uncertain voice."
     },
     {
       "id": "p33",
       "text": "I regretted at once that I had frightened her, making her count the strokes, and I cursed myself for my spiteful impulse; I felt sorry for her, and did not know how to atone for what I had done.",
-      "modern": "Instantly I regretted scaring her with the clock and hated myself for that petty impulse; feeling sorry for her, I searched frantically for ways to cheer her up."
+      "modern": "I was sorry at once that I had frightened her and made her count the strokes, and I cursed myself for that moment of spite. I felt sad for her, and I did not know how to make up for what I had done."
     },
     {
       "id": "p34",
       "text": "I began comforting her, seeking for reasons for his not coming, advancing various arguments, proofs. No one could have been easier to deceive than she was at that moment; and, indeed, any one at such a moment listens gladly to any consolation, whatever it may be, and is overjoyed if a shadow of excuse can be found.",
-      "modern": "I poured out excuses and logical proofs explaining why he hadn't come yet—and at a moment like that, anyone welcomes even the flimsiest comforting excuse."
+      "modern": "I began to comfort her, to look for reasons why he had not come, and to give her all sorts of arguments and proofs. No one could have been easier to fool than she was at that moment. But then, at a moment like that, anyone is glad to hear any comfort at all, and is overjoyed if there is even the shadow of an excuse."
     },
     {
       "id": "p35",
       "text": "\"And indeed it's an absurd thing,\" I began, warming to my task and admiring the extraordinary clearness of my argument, \"why, he could not have come; you have muddled and confused me, Nastenka, so that I too, have lost count of the time.... Only think: he can scarcely have received the letter; suppose he is not able to come, suppose he is going to answer the letter, could not come before to-morrow. I will go for it as soon as it's light to-morrow and let you know at once. Consider, there are thousands of possibilities; perhaps he was not at home when the letter came, and may not have read it even now! Anything may happen, you know.\"",
-      "modern": "\"Really, it's silly to worry,\" I argued warmly, admiring my own reasoning. \"You had me mixed up on the time too! He could barely have received your letter yet—maybe he wasn't home when it arrived, or couldn't get away tonight and plans to write or come first thing tomorrow. I'll go check for an answer at dawn and bring word straight to you.\""
+      "modern": "\"And really, it's ridiculous,\" I began, getting more and more excited and admiring how wonderfully clear my arguments were. \"He couldn't have come. You've confused me and mixed me up too, Nastenka, so that I've lost track of the time... Just think, he can hardly have received the letter yet. Suppose he can't come. Suppose he's going to write an answer. Then the letter can't get here before tomorrow. I'll go for it first thing in the morning, and let you know at once. After all, there are a thousand possibilities. Perhaps he wasn't at home when the letter came, and perhaps he still hasn't read it. Anything can happen, you know.\""
     },
     {
       "id": "p36",
       "text": "\"Yes, yes!\" said Nastenka. \"I did not think of that. Of course anything may happen?\" she went on in a tone that offered no opposition, though some other far-away thought could be heard like a vexatious discord in it. \"I tell you what you must do,\" she said, \"you go as early as possible to-morrow morning, and if you get anything let me know at once. You know where I live, don't you?\"",
-      "modern": "\"Yes, yes—I didn't think of that!\" Nastenka agreed, though a distracted note lingered under her relief. \"Please go first thing tomorrow morning and bring any message straight to my house—you remember my address?\""
+      "modern": "\"Yes, yes!\" said Nastenka. \"I didn't think of that. Of course, anything can happen,\" she went on in a voice that seemed to agree completely, but in which you could hear some other, distant thought, like an unpleasant wrong note. \"This is what you must do,\" she said. \"Go tomorrow, as early as you can, and if you get anything, let me know at once. You know where I live, don't you?\""
     },
     {
       "id": "p37",
       "text": "And she began repeating her address to me.",
-      "modern": "And she repeated her address carefully."
+      "modern": "And she began to tell me her address again."
     },
     {
       "id": "p38",
       "text": "Then she suddenly became so tender, so solicitous with me. She seemed to listen attentively to what I told her; but when I asked her some question she was silent, was confused, and turned her head away. I looked into her eyes--yes, she was crying.",
-      "modern": "Then she turned deeply gentle and attentive toward me, though whenever I asked a question she fell silent and turned her head away. Peering into her eyes, I saw she was crying."
+      "modern": "Then she suddenly became so gentle and so shy with me... She seemed to listen carefully to what I was saying. But when I asked her a question, she said nothing, became confused, and turned her head away from me. I looked into her eyes, and yes, she was crying."
     },
     {
       "id": "p39",
       "text": "\"How can you? How can you? Oh, what a baby you are! what childishness!... Come, come!\"",
-      "modern": "\"Now stop, don't cry—what childishness!\" I urged softly."
+      "modern": "\"Now, how can you, how can you? Oh, what a child you are! How childish! Come on, that's enough!\""
     },
     {
       "id": "p40",
       "text": "She tried to smile, to calm herself, but her chin was quivering and her bosom was still heaving.",
-      "modern": "She tried to smile and steady herself, though her chin trembled and her chest heaved."
+      "modern": "She tried to smile and calm down, but her chin was trembling and her chest was still rising and falling."
     },
     {
       "id": "p41",
       "text": "\"I was thinking about you,\" she said after a minute's silence. \"You are so kind that I should be a stone if I did not feel it. Do you know what has occurred to me now? I was comparing you two. Why isn't he you? Why isn't he like you? He is not as good as you, though I love him more than you.\"",
-      "modern": "\"I was thinking about you,\" she said quietly after a pause. \"You're so good that I'd be heartless not to feel it. Just now I found myself comparing you two: why isn't he more like you? He isn't half as good as you—yet I still love him more.\""
+      "modern": "\"I'm thinking about you,\" she said after a moment's silence. \"You're so kind that I'd have to be made of stone not to feel it. Do you know what came into my head just now? I was comparing the two of you. Why isn't he you? Why isn't he like you? He isn't as good as you are, even though I love him more than you.\""
     },
     {
       "id": "p42",
       "text": "I made no answer. She seemed to expect me to say something.",
-      "modern": "I kept silent, even though she seemed to wait for my reply."
+      "modern": "I did not answer. She seemed to be waiting for me to say something."
     },
     {
       "id": "p43",
       "text": "\"Of course, it may be that I don't understand him fully yet. You know I was always as it were afraid of him; he was always so grave, as it were so proud. Of course I know it's only that he seems like that, I know there is more tenderness in his heart than in mine.... I remember how he looked at me when I went in to him--do you remember?--with my bundle; but yet I respect him too much, and doesn't that show that we are not equals?\"",
-      "modern": "\"Maybe I still don't understand him fully,\" she went on. \"He always seemed intimidating—so serious and proud, though I'm sure he hides deep tenderness beneath it. Still, looking up to him with so much awe—doesn't that mean we aren't equals?\""
+      "modern": "\"Of course, perhaps I don't quite understand him yet, or know him completely. You know, I always seemed to be afraid of him. He was always so serious, and he seemed so proud. Of course, I know that he only looks like that, and that there's more tenderness in his heart than in mine... I remember how he looked at me when, you remember, I came to him with my bundle. But all the same, I respect him too much somehow, and doesn't that mean that we aren't equals?\""
     },
     {
       "id": "p44",
       "text": "\"No, Nastenka, no,\" I answered, \"it shows that you love him more than anything in the world, and far more than yourself.\"",
-      "modern": "\"No, Nastenka,\" I answered quietly. \"It only means you love him more than anything in the world—far more than yourself.\""
+      "modern": "\"No, Nastenka, no,\" I answered. \"It means that you love him more than anything in the world, and much more than you love yourself.\""
     },
     {
       "id": "p45",
       "text": "\"Yes, supposing that is so,\" answered Nastenka naïvely. \"But do you know what strikes me now? Only I am not talking about him now, but speaking generally; all this came into my mind some time ago. Tell me, how is it that we can't all be like brothers together? Why is it that even the best of men always seem to hide something from other people and to keep something back? Why not say straight out what is in one's heart, when one knows that one is not speaking idly? As it is every one seems harsher than he really is, as though all were afraid of doing injustice to their feelings, by being too quick to express them.\"",
-      "modern": "\"Perhaps,\" she agreed innocently. \"Tell me though—not about him, just in general—why can't people simply be open like brothers? Why do even good people hide their real feelings and pretend to be colder than they are, as if showing warmth too soon were a weakness?\""
+      "modern": "\"Yes, let's suppose that's true,\" answered Nastenka innocently. \"But do you know what came into my head just now? Only I'm not going to talk about him now, but about everyone. I've been thinking about it for a long time. Listen, why aren't we all like brothers with each other? Why does even the best person always seem to hide something from other people and keep something back? Why not say straight out what's in your heart, when you know that your words won't be wasted? But everyone tries to look harsher than he really is, as if people were afraid of hurting their own feelings by showing them too soon...\""
     },
     {
       "id": "p46",
       "text": "\"Oh, Nastenka, what you say is true; but there are many reasons for that,\" I broke in suppressing my own feelings at that moment more than ever.",
-      "modern": "\"That's painfully true, Nastenka, though life makes people cautious,\" I replied, biting back my own feelings."
+      "modern": "\"Ah, Nastenka, what you say is true! But there are many reasons for it,\" I broke in, and at that moment I was holding back my own feelings more than ever."
     },
     {
       "id": "p47",
       "text": "\"No, no!\" she answered with deep feeling. \"Here you, for instance, are not like other people! I really don't know how to tell you what I feel; but it seems to me that you, for instance ... at the present moment ... it seems to me that you are sacrificing something for me,\" she added timidly, with a fleeting glance at me. \"Forgive me for saying so, I am a simple girl you know. I have seen very little of life, and I really sometimes don't know how to say things,\" she added in a voice that quivered with some hidden feeling, while she tried to smile; \"but I only wanted to tell you that I am grateful, that I feel it all too.... Oh, may God give you happiness for it! What you told me about your dreamer is quite untrue now--that is, I mean, it's not true of you. You are recovering, you are quite a different man from what you described. If you ever fall in love with some one, God give you happiness with her! I won't wish anything for her, for she will be happy with you. I know, I am a woman myself, so you must believe me when I tell you so.\"",
-      "modern": "\"Well, you aren't like everyone else!\" she declared warmly. \"I'm a simple girl without much worldly experience, so I struggle to put things into words—but I can see you are making a quiet sacrifice for me right now. Thank you from my heart. What you told me about being a lonely dreamer isn't true anymore; you're healing and becoming someone wonderful. Whoever you fall in love with someday will be truly lucky—believe me, I know a woman's heart.\""
+      "modern": "\"No, no!\" she answered with deep feeling. \"You, for example, aren't like the others! I really don't know how to tell you what I feel, but it seems to me that you, for example... even now... it seems to me that you're giving something up for me,\" she added shyly, with a quick glance at me. \"Forgive me for saying that to you. I'm a simple girl. I haven't seen much of the world yet, and sometimes I really don't know how to say things,\" she added, in a voice that shook with some hidden feeling, though she was trying to smile. \"But I only wanted to tell you that I'm grateful, and that I feel all this too... Oh, may God make you happy for it! What you told me about your dreamer isn't true at all. I mean, it has nothing to do with you. You're getting better. You really are a completely different man from the one you described. If you ever fall in love with someone, may God make you happy with her! I won't wish her anything, because she'll be happy with you. I know, I'm a woman myself, so you must believe me when I tell you so...\""
     },
     {
       "id": "p48",
       "text": "She ceased speaking, and pressed my hand warmly. I too could not speak without emotion. Some minutes passed.",
-      "modern": "She fell silent and squeezed my hand warmly; my throat was too tight to answer for several moments."
+      "modern": "She stopped speaking and squeezed my hand tightly. I could not speak either, because I was too moved. A few minutes passed."
     },
     {
       "id": "p49",
       "text": "\"Yes, it's clear he won't come to-night,\" she said at last raising her head. \"It's late.\"",
-      "modern": "\"Clearly he isn't coming tonight,\" she said at last, lifting her head. \"It's too late.\""
+      "modern": "\"Yes, it's clear that he won't come tonight,\" she said at last, raising her head. \"It's late!\""
     },
     {
       "id": "p50",
       "text": "\"He will come to-morrow,\" I said in the most firm and convincing tone.",
-      "modern": "\"He'll come tomorrow,\" I promised firmly."
+      "modern": "\"He'll come tomorrow,\" I said in my firmest and most certain voice."
     },
     {
       "id": "p51",
       "text": "\"Yes,\" she added with no sign of her former depression. \"I see for myself now that he could not come till to-morrow. Well, good-bye, till to-morrow. If it rains perhaps I shall not come. But the day after to-morrow, I shall come. I shall come for certain, whatever happens; be sure to be here, I want to see you, I will tell you everything.\"",
-      "modern": "\"Yes—he couldn't make it until tomorrow,\" she agreed, her gloom lifting. \"Wait for me the day after tomorrow at the very latest, rain or shine—I'll tell you everything.\""
+      "modern": "\"Yes,\" she added, cheering up. \"Now I can see for myself that he won't come until tomorrow. Well, goodbye, then! Until tomorrow! If it rains, perhaps I won't come. But I'll come the day after tomorrow. I'll certainly come, whatever happens. Be sure to be here. I want to see you, and I'll tell you everything.\""
     },
     {
       "id": "p52",
       "text": "And then when we parted she gave me her hand and said, looking at me candidly: \"We shall always be together, shan't we?\"",
-      "modern": "Taking my hand as we parted, she looked straight into my eyes: \"We'll always stay together as friends, won't we?\""
+      "modern": "And then, when we were saying goodbye, she gave me her hand, looked at me openly and said, \"We'll always be together now, won't we?\""
     },
     {
       "id": "p53",
       "text": "Oh, Nastenka, Nastenka! If only you knew how lonely I am now!",
-      "modern": "Oh Nastenka, if only you knew how crushed and lonely I feel right now!"
+      "modern": "Oh, Nastenka, Nastenka! If you only knew how lonely I am now!"
     },
     {
       "id": "p54",
       "text": "As soon as it struck nine o'clock I could not stay indoors, but put on my things, and went out in spite of the weather. I was there, sitting on our seat. I went to her street, but I felt ashamed, and turned back without looking at their windows, when I was two steps from her door. I went home more depressed than I had ever been before. What a damp, dreary day! If it had been fine I should have walked about all night....",
-      "modern": "By nine o'clock tonight I couldn't bear staying indoors, so I walked out into the rain to sit on our bench, then wandered near her street before turning away in shame two steps from her door. What a bleak, wet evening—if the sky had been clear I would have walked until dawn."
+      "modern": "When the clock struck nine, I could not stay in my room any longer. I got dressed and went out, in spite of the bad weather. I was there. I sat on our bench. I went to her street, but I felt ashamed, and turned back without looking at their windows, when I was only two steps from her house. I came home sadder than I had ever been. What a damp, dreary day! If the weather had been good, I would have walked around there all night..."
     },
     {
       "id": "p55",
       "text": "But to-morrow, to-morrow! To-morrow she will tell me everything. The letter has not come to-day, however. But that was to be expected. They are together by now....",
-      "modern": "Tomorrow she will tell me everything—though no letter arrived today. Of course not; by now, they are probably already back together..."
+      "modern": "But until tomorrow, until tomorrow! Tomorrow she will tell me everything. There was no letter today, though. But that was to be expected. They are already together..."
     }
   ],
   "difficulty": "medium",
-  "recap": "On the third rainy day, the narrator reflects sadly on the previous night—his third meeting with Nastenka. As they waited in vain for her former lodger to answer her letter, Nastenka grew anxious and tearful while thanking the narrator for being a selfless, brotherly confidant.",
+  "recap": "On a rainy day, the narrator remembers the night before, his third meeting with Nastenka. She was full of joy because she expected the man she loves to come. She told the narrator that she liked him because he had not fallen in love with her. But eleven o'clock came, and there was no sign of the other man. The narrator hid his own feelings and comforted her. The next evening he waits on their bench in the rain, but she does not come.",
   "characters": [
     {
       "name": "The narrator",
-      "note": "Quietly falling in love with Nastenka while concealing his feelings to comfort her."
+      "note": "Finding it harder and harder to hide what he feels."
     },
     {
       "name": "Nastenka",
-      "note": "Radiant with hope early in the evening, then tearfully anxious when 11 o'clock passes without her lover."
+      "note": "Excited, and waiting for an answer to her letter."
     },
     {
       "name": "The former lodger",
-      "note": "Still absent; Nastenka wonders whether he received her letter."
+      "note": "The man Nastenka loves, who has come back to the city."
     }
   ],
   "glossary": {
-    "solicitous": "Showing anxious, attentive care and concern for someone.",
-    "coquetry": "Playful, teasing charm or light flirtation.",
-    "presentiment": "A quiet inner feeling that something—often bad—is about to happen.",
-    "disinterested": "Unbiased and selfless; acting without selfish personal gain.",
-    "voluptuously": "In a deeply lush, intensely pleasurable way.",
-    "plaintive": "Sounding wistful, sad, and sorrowful.",
-    "vexed": "Annoyed, frustrated, or slightly irritated.",
-    "atone": "Make amends or apologize for hurting someone.",
-    "discord": "A jarring clash or disagreement beneath the surface.",
-    "candidly": "Truthfully, openly, and directly."
+    "oppressed": "Here, weighed down with worry or sadness.",
+    "obscure": "Not clear, hard to understand; also to cover or hide.",
+    "solicitous": "Kind and caring.",
+    "coquetry": "Playful, flirting behaviour.",
+    "redoubled": "Made much greater.",
+    "lavish": "Here, give a lot of something.",
+    "downcast": "Sad and without hope.",
+    "presentiment": "A feeling that something is going to happen.",
+    "relapsed": "Went back to how things were before.",
+    "pestering": "Annoying someone again and again.",
+    "wrung": "Here, squeezed hard.",
+    "disinterested": "Here, unselfish; helping without wanting anything back.",
+    "reproaches": "Words that blame someone.",
+    "commissions": "Here, jobs you are asked to do.",
+    "motive": "Here, a short tune; also spelled \"motif\".",
+    "voluptuously": "In a way that gives deep pleasure.",
+    "clamouring": "Here, trying loudly to be heard.",
+    "plaintive": "Sad and pleading.",
+    "vexed": "Annoyed.",
+    "impulse": "A sudden wish to do something.",
+    "atone": "Make up for something wrong you have done.",
+    "consolation": "Comfort in a time of sadness.",
+    "vexatious": "Annoying.",
+    "discord": "Here, a wrong note in music.",
+    "heaving": "Rising and falling strongly.",
+    "naïvely": "In a simple, innocent way.",
+    "candidly": "Openly and honestly.",
+    "dreary": "Dull and sad."
   }
 }

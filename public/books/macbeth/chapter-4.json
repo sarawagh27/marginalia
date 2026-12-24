@@ -11,19 +11,22 @@
       "id": "p2",
       "text": "Is execution done on Cawdor? Are not\nThose in commission yet return’d?",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Has Cawdor been executed? Haven’t the men in charge of it come back yet?"
     },
     {
       "id": "p3",
       "text": "My liege,\nThey are not yet come back. But I have spoke\nWith one that saw him die, who did report,\nThat very frankly he confess’d his treasons,\nImplor’d your Highness’ pardon, and set forth\nA deep repentance. Nothing in his life\nBecame him like the leaving it; he died\nAs one that had been studied in his death,\nTo throw away the dearest thing he ow’d\nAs ’twere a careless trifle.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, they’re not back yet. But I have spoken to someone who saw him die. He said that Cawdor openly confessed his treason, begged your Highness to forgive him and showed that he was deeply sorry. Nothing in his life did him as much credit as the way he left it. He died like a man who had practised his own death, throwing away the most precious thing he owned as if it were a worthless trifle."
     },
     {
       "id": "p4",
       "text": "There’s no art\nTo find the mind’s construction in the face:\nHe was a gentleman on whom I built\nAn absolute trust.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There is no way to read a person’s mind in their face. He was a gentleman I trusted completely."
     },
     {
       "id": "p5",
@@ -33,49 +36,58 @@
     {
       "id": "p6",
       "text": "O worthiest cousin!\nThe sin of my ingratitude even now\nWas heavy on me. Thou art so far before,\nThat swiftest wing of recompense is slow\nTo overtake thee. Would thou hadst less deserv’d;\nThat the proportion both of thanks and payment\nMight have been mine! only I have left to say,\nMore is thy due than more than all can pay.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Duncan",
+      "modern": "My noblest cousin! Just now I was feeling how heavily my sin of ingratitude weighs on me. You have run so far ahead that even the fastest reward is too slow to catch up with you. I wish you had deserved less, so that I could have thanked and paid you as much as you earned! All I can say is that I owe you more than everything I have could ever repay."
     },
     {
       "id": "p7",
       "text": "The service and the loyalty I owe,\nIn doing it, pays itself. Your Highness’ part\nIs to receive our duties: and our duties\nAre to your throne and state, children and servants;\nWhich do but what they should, by doing everything\nSafe toward your love and honour.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I owe you my service and loyalty, and giving them is its own reward. Your Highness’s part is to accept our duty. We owe it to your throne and country as children and servants do, and we only do what we should when we do everything we can to protect your love and honour."
     },
     {
       "id": "p8",
       "text": "Welcome hither:\nI have begun to plant thee, and will labour\nTo make thee full of growing.—Noble Banquo,\nThat hast no less deserv’d, nor must be known\nNo less to have done so, let me infold thee\nAnd hold thee to my heart.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You are welcome here. I have begun to plant you, and I’ll work to make you grow tall.—Noble Banquo, you have deserved just as much, and everyone must know it. Let me hug you and hold you to my heart."
     },
     {
       "id": "p9",
       "text": "There if I grow,\nThe harvest is your own.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If I grow there, the harvest is yours."
     },
     {
       "id": "p10",
       "text": "My plenteous joys,\nWanton in fulness, seek to hide themselves\nIn drops of sorrow.—Sons, kinsmen, thanes,\nAnd you whose places are the nearest, know,\nWe will establish our estate upon\nOur eldest, Malcolm; whom we name hereafter\nThe Prince of Cumberland: which honour must\nNot unaccompanied invest him only,\nBut signs of nobleness, like stars, shall shine\nOn all deservers.—From hence to Inverness,\nAnd bind us further to you.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My joy is so great that it overflows and tries to hide in tears.—Sons, relatives, thanes and all of you closest to me, know this: I name my eldest son, Malcolm, as heir to my throne. From now on he will be called the Prince of Cumberland. He won’t be the only one to be honoured, because signs of nobility will shine like stars on everyone who deserves them.—Now let’s go to Macbeth’s castle at Inverness, and I’ll owe you even more."
     },
     {
       "id": "p11",
       "text": "The rest is labour, which is not us’d for you:\nI’ll be myself the harbinger, and make joyful\nThe hearing of my wife with your approach;\nSo, humbly take my leave.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Any rest that isn’t spent serving you feels like work. I’ll be the messenger myself and make my wife happy with the news that you are coming. So I humbly take my leave."
     },
     {
       "id": "p12",
       "text": "My worthy Cawdor!",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My noble Cawdor!"
     },
     {
       "id": "p13",
       "text": "[Aside.] The Prince of Cumberland!—That is a step\nOn which I must fall down, or else o’erleap,\nFor in my way it lies. Stars, hide your fires!\nLet not light see my black and deep desires.\nThe eye wink at the hand, yet let that be,\nWhich the eye fears, when it is done, to see.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(Aside) The Prince of Cumberland! That’s a step I must either trip over or jump over, because it lies in my way. Stars, hide your fires! Don’t let any light see my dark, deep desires. Let my eye not look at what my hand is doing, and yet let it be done, the thing my eye will be afraid to see once it is finished."
     },
     {
       "id": "p14",
@@ -86,12 +98,51 @@
       "id": "p15",
       "text": "True, worthy Banquo! He is full so valiant;\nAnd in his commendations I am fed.\nIt is a banquet to me. Let’s after him,\nWhose care is gone before to bid us welcome:\nIt is a peerless kinsman.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re right, noble Banquo! He is every bit as brave as you say, and hearing him praised is like food to me. It’s a feast. Let’s follow him. He has kindly gone ahead to prepare our welcome. No one has a finer kinsman."
     },
     {
       "id": "p16",
       "text": "Flourish. Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Malcolm reports that the traitor Cawdor died with dignity, and Duncan admits he had trusted him completely. The King thanks Macbeth and Banquo warmly, then names Malcolm as his heir and announces a visit to Macbeth’s castle at Inverness. Macbeth sees that Malcolm now stands between him and the crown, and asks the stars to hide his dark desires.",
+  "characters": [
+    {
+      "name": "Duncan",
+      "note": "The grateful King of Scotland, generous and trusting."
+    },
+    {
+      "name": "Malcolm",
+      "note": "Duncan’s eldest son, who reports how Cawdor died."
+    },
+    {
+      "name": "Macbeth",
+      "note": "The King’s cousin and the new Thane of Cawdor."
+    },
+    {
+      "name": "Banquo",
+      "note": "The other hero of the battle, thanked beside Macbeth."
+    }
+  ],
+  "glossary": {
+    "liege": "a lord or king to whom loyalty is owed.",
+    "implor’d": "begged.",
+    "repentance": "being truly sorry for what you have done.",
+    "trifle": "something of little value.",
+    "recompense": "reward or payment.",
+    "hither": "to this place; here.",
+    "infold": "wrap in your arms; hug.",
+    "plenteous": "plentiful, more than enough.",
+    "wanton": "here, unrestrained, overflowing.",
+    "kinsmen": "relatives.",
+    "invest": "here, formally give a rank or honour.",
+    "harbinger": "someone sent ahead to announce or prepare for a visitor.",
+    "o’erleap": "jump over.",
+    "commendations": "praises.",
+    "peerless": "without equal.",
+    "flourish": "here, a burst of trumpets announcing the King."
+  },
+  "difficulty": "hard"
 }

@@ -11,163 +11,190 @@
       "id": "p2",
       "text": "Give him this money and these notes, Reynaldo.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Give him this money and these letters, Reynaldo."
     },
     {
       "id": "p3",
       "text": "I will, my lord.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I will, my lord."
     },
     {
       "id": "p4",
       "text": "You shall do marvellous wisely, good Reynaldo,\nBefore you visit him, to make inquiry\nOf his behaviour.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It would be very wise of you, good Reynaldo, to ask some questions about how he behaves before you visit him."
     },
     {
       "id": "p5",
       "text": "My lord, I did intend it.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, I was planning to do that."
     },
     {
       "id": "p6",
       "text": "Marry, well said; very well said. Look you, sir,\nEnquire me first what Danskers are in Paris;\nAnd how, and who, what means, and where they keep,\nWhat company, at what expense; and finding\nBy this encompassment and drift of question,\nThat they do know my son, come you more nearer\nThan your particular demands will touch it.\nTake you as ’twere some distant knowledge of him,\nAs thus, ‘I know his father and his friends,\nAnd in part him’—do you mark this, Reynaldo?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good, well said, very well said. Look, sir, first find out for me what Danes there are in Paris, and how they live, and who they are, how much money they have, where they stay, who their friends are, and what they spend. And when you find out, by going around the subject with questions like these, that they do know my son, you’ll get closer to the truth than if you asked about him directly. Pretend that you know him slightly, like this: “I know his father and his friends, and I know him a little.” Are you following this, Reynaldo?"
     },
     {
       "id": "p7",
       "text": "Ay, very well, my lord.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, very well, my lord."
     },
     {
       "id": "p8",
       "text": "‘And in part him, but,’ you may say, ‘not well;\nBut if’t be he I mean, he’s very wild;\nAddicted so and so;’ and there put on him\nWhat forgeries you please; marry, none so rank\nAs may dishonour him; take heed of that;\nBut, sir, such wanton, wild, and usual slips\nAs are companions noted and most known\nTo youth and liberty.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "“And I know him a little, but,” you may say, “not well. But if it’s the man I mean, he’s very wild, and has this bad habit and that one.” And then invent any faults for him that you please, but nothing so bad that it would bring shame on him. Be careful about that. Only the wild, playful, ordinary mistakes, sir, that everyone knows go together with youth and freedom."
     },
     {
       "id": "p9",
       "text": "As gaming, my lord?",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Like gambling, my lord?"
     },
     {
       "id": "p10",
       "text": "Ay, or drinking, fencing, swearing,\nQuarrelling, drabbing. You may go so far.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, or drinking, fencing, swearing, quarrelling, going to bad women. You may go that far."
     },
     {
       "id": "p11",
       "text": "My lord, that would dishonour him.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, that would bring shame on him!"
     },
     {
       "id": "p12",
       "text": "Faith no, as you may season it in the charge.\nYou must not put another scandal on him,\nThat he is open to incontinency;\nThat’s not my meaning: but breathe his faults so quaintly\nThat they may seem the taints of liberty;\nThe flash and outbreak of a fiery mind,\nA savageness in unreclaimed blood,\nOf general assault.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, indeed, because you can make it sound milder when you say it. You mustn’t add another scandal, and say that he can’t control himself at all. That’s not what I mean. But hint at his faults so cleverly that they seem like the small stains of freedom, the flash and explosion of a fiery mind, a wildness in untamed blood that attacks all young men."
     },
     {
       "id": "p13",
       "text": "But my good lord—",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But, my good lord—"
     },
     {
       "id": "p14",
       "text": "Wherefore should you do this?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why should you do this?"
     },
     {
       "id": "p15",
       "text": "Ay, my lord, I would know that.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my lord, I’d like to know that."
     },
     {
       "id": "p16",
       "text": "Marry, sir, here’s my drift,\nAnd I believe it is a fetch of warrant.\nYou laying these slight sullies on my son,\nAs ’twere a thing a little soil’d i’ th’ working,\nMark you,\nYour party in converse, him you would sound,\nHaving ever seen in the prenominate crimes\nThe youth you breathe of guilty, be assur’d\nHe closes with you in this consequence;\n‘Good sir,’ or so; or ‘friend,’ or ‘gentleman’—\nAccording to the phrase or the addition\nOf man and country.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, sir, this is my plan, and I believe that it’s a fair trick. You put these little stains on my son, as if he were something that had got slightly dirty while it was being used. Listen carefully. If the man you’re talking to, the one you want to test, has ever seen the young man you mention do any of these wrong things, you can be sure that he’ll agree with you like this: “Good sir,” or something like it, or “friend,” or “gentleman,” depending on the way people talk and the titles they use in his country."
     },
     {
       "id": "p17",
       "text": "Very good, my lord.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Very good, my lord."
     },
     {
       "id": "p18",
       "text": "And then, sir, does he this,—\nHe does—What was I about to say?\nBy the mass, I was about to say something. Where did I leave?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And then, sir, he does this... he does... What was I going to say? By God, I was going to say something. Where did I stop?"
     },
     {
       "id": "p19",
       "text": "At ‘closes in the consequence.’\nAt ‘friend or so,’ and ‘gentleman.’",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "At “he’ll agree with you like this,” at “friend, or something like it,” and “gentleman.”"
     },
     {
       "id": "p20",
       "text": "At ‘closes in the consequence’ ay, marry!\nHe closes with you thus: ‘I know the gentleman,\nI saw him yesterday, or t’other day,\nOr then, or then, with such and such; and, as you say,\nThere was he gaming, there o’ertook in’s rouse,\nThere falling out at tennis’: or perchance,\n‘I saw him enter such a house of sale’—\nVidelicet, a brothel, or so forth. See you now;\nYour bait of falsehood takes this carp of truth;\nAnd thus do we of wisdom and of reach,\nWith windlasses, and with assays of bias,\nBy indirections find directions out.\nSo by my former lecture and advice\nShall you my son. You have me, have you not?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "At “he’ll agree with you like this.” Yes, that’s it! He agrees with you like this: “I know the gentleman. I saw him yesterday, or the other day, or at this time or that time, with this man or that man, and, as you say, there he was gambling, there he was drunk, there he was quarrelling over tennis.” Or perhaps, “I saw him go into a certain house of business,” which means a brothel, and so on. You see now. Your little lie is the bait, and it catches this big fish of truth. And this is how we wise and clever people, by winding paths and by coming at things from the side, use indirect ways to find the direct way. So, by following the lesson and advice I’ve just given you, you’ll find out about my son. You understand me, don’t you?"
     },
     {
       "id": "p21",
       "text": "My lord, I have.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I do, my lord."
     },
     {
       "id": "p22",
       "text": "God b’ wi’ you, fare you well.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God be with you. Goodbye."
     },
     {
       "id": "p23",
       "text": "Good my lord.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My good lord."
     },
     {
       "id": "p24",
       "text": "Observe his inclination in yourself.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Watch his behaviour with your own eyes too."
     },
     {
       "id": "p25",
       "text": "I shall, my lord.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I will, my lord."
     },
     {
       "id": "p26",
       "text": "And let him ply his music.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And let him practise his music."
     },
     {
       "id": "p27",
       "text": "Well, my lord.",
       "speaker": "Reynaldo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my lord."
     },
     {
       "id": "p28",
       "text": "Farewell.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Goodbye."
     },
     {
       "id": "p29",
@@ -183,72 +210,162 @@
       "id": "p31",
       "text": "How now, Ophelia, what’s the matter?",
       "kind": "speech",
-      "speaker": "Polonius"
+      "speaker": "Polonius",
+      "modern": "Well, Ophelia, what’s the matter?"
     },
     {
       "id": "p32",
       "text": "Alas, my lord, I have been so affrighted.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, my lord, I’ve been so frightened!"
     },
     {
       "id": "p33",
       "text": "With what, in the name of God?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "By what, in God’s name?"
     },
     {
       "id": "p34",
       "text": "My lord, as I was sewing in my chamber,\nLord Hamlet, with his doublet all unbrac’d,\nNo hat upon his head, his stockings foul’d,\nUngart’red, and down-gyved to his ankle,\nPale as his shirt, his knees knocking each other,\nAnd with a look so piteous in purport\nAs if he had been loosed out of hell\nTo speak of horrors, he comes before me.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, I was sewing in my room when Lord Hamlet came in to me. His jacket was all undone, he had no hat on his head, and his stockings were dirty and had fallen down around his ankles like chains. He was as pale as his shirt, his knees were knocking together, and the look on his face was so pitiful that it was as if he’d been let out of hell to speak of its horrors."
     },
     {
       "id": "p35",
       "text": "Mad for thy love?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Mad with love for you?"
     },
     {
       "id": "p36",
       "text": "My lord, I do not know, but truly I do fear it.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, I don’t know, but I’m really afraid so."
     },
     {
       "id": "p37",
       "text": "What said he?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What did he say?"
     },
     {
       "id": "p38",
       "text": "He took me by the wrist and held me hard;\nThen goes he to the length of all his arm;\nAnd with his other hand thus o’er his brow,\nHe falls to such perusal of my face\nAs he would draw it. Long stay’d he so,\nAt last,—a little shaking of mine arm,\nAnd thrice his head thus waving up and down,\nHe rais’d a sigh so piteous and profound\nAs it did seem to shatter all his bulk\nAnd end his being. That done, he lets me go,\nAnd with his head over his shoulder turn’d\nHe seem’d to find his way without his eyes,\nFor out o’ doors he went without their help,\nAnd to the last bended their light on me.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He took me by the wrist and held me hard. Then he stepped back to the full length of his arm, and with his other hand over his forehead, like this, he began to study my face as if he wanted to draw it. He stayed like that for a long time. At last, he shook my arm a little, moved his head up and down like this three times, and gave a sigh so sad and deep that it seemed to break his whole body and end his life. When he’d done that, he let me go, and with his head turned over his shoulder, he seemed to find his way without his eyes, because he went out of the door without their help, and kept their light on me until the last moment."
     },
     {
       "id": "p39",
       "text": "Come, go with me. I will go seek the King.\nThis is the very ecstasy of love,\nWhose violent property fordoes itself,\nAnd leads the will to desperate undertakings,\nAs oft as any passion under heaven\nThat does afflict our natures. I am sorry,—\nWhat, have you given him any hard words of late?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come, come with me. I’ll go and find the King. This is the real madness of love, which is so violent that it destroys itself, and leads people to do desperate things, as often as any other strong feeling under heaven that makes us suffer. I’m sorry. Tell me, have you said anything unkind to him lately?"
     },
     {
       "id": "p40",
       "text": "No, my good lord; but as you did command,\nI did repel his letters and denied\nHis access to me.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, my good lord. But as you ordered, I sent back his letters and wouldn’t let him come near me."
     },
     {
       "id": "p41",
       "text": "That hath made him mad.\nI am sorry that with better heed and judgement\nI had not quoted him. I fear’d he did but trifle,\nAnd meant to wreck thee. But beshrew my jealousy!\nIt seems it is as proper to our age\nTo cast beyond ourselves in our opinions\nAs it is common for the younger sort\nTo lack discretion. Come, go we to the King.\nThis must be known, which, being kept close, might move\nMore grief to hide than hate to utter love.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That has driven him mad. I’m sorry that I didn’t watch him with better care and judgement. I was afraid that he was only playing with you, and meant to ruin you. Curse my suspicions! It seems that it’s as natural for people of my age to be too clever in our opinions as it is for younger people to have too little sense. Come, let’s go to the King. He must know about this. If we keep this love secret, hiding it may cause more trouble than telling him may cause anger."
     },
     {
       "id": "p42",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Polonius sends his servant Reynaldo to Paris to spy on Laertes. Reynaldo must tell small lies about Laertes and see whether people agree. Then Ophelia runs in, frightened. Hamlet came to her room with his clothes untidy, held her wrist, stared at her face and left without a word. She has obeyed her father and refused to see Hamlet or take his letters. Polonius decides that Hamlet has gone mad with love, and hurries to tell the King.",
+  "characters": [
+    {
+      "name": "Polonius",
+      "note": "The King's adviser, who loves clever tricks and secret plans."
+    },
+    {
+      "name": "Reynaldo",
+      "note": "Polonius's servant, who is going to Paris."
+    },
+    {
+      "name": "Ophelia",
+      "note": "Polonius's daughter, who has been frightened by Hamlet."
+    },
+    {
+      "name": "Laertes",
+      "note": "Polonius's son, now in Paris. We only hear about him in this scene."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "danskers": "Danes, people from Denmark.",
+    "keep": "here, live.",
+    "encompassment": "going around something.",
+    "drift": "here, a purpose or plan.",
+    "forgeries": "here, invented stories.",
+    "rank": "here, very bad.",
+    "heed": "care, attention.",
+    "wanton": "here, wild and playful.",
+    "slips": "small mistakes.",
+    "gaming": "gambling.",
+    "drabbing": "going with paid women.",
+    "scandal": "something that shocks people.",
+    "incontinency": "lack of self-control, especially with women.",
+    "quaintly": "here, cleverly.",
+    "taints": "small stains or faults.",
+    "unreclaimed": "here, not tamed.",
+    "wherefore": "why.",
+    "fetch of warrant": "here, a fair trick.",
+    "sullies": "stains.",
+    "converse": "conversation.",
+    "sound": "here, test with questions.",
+    "prenominate": "already mentioned.",
+    "addition": "here, a title.",
+    "rouse": "here, heavy drinking.",
+    "falling out": "quarrelling.",
+    "perchance": "perhaps.",
+    "videlicet": "Latin for \"that is to say\".",
+    "brothel": "a house where people pay for sex.",
+    "bait": "food used to catch fish.",
+    "carp": "a large fish.",
+    "windlasses": "here, indirect ways.",
+    "assays of bias": "here, attempts that curve around, like a ball that does not roll straight.",
+    "ply": "work hard at.",
+    "affrighted": "frightened.",
+    "chamber": "a private room.",
+    "doublet": "a man's short, tight jacket.",
+    "unbrac’d": "undone.",
+    "foul’d": "dirty.",
+    "ungart’red": "with nothing to hold up the stockings.",
+    "down-gyved": "fallen down like chains around the ankles.",
+    "piteous": "making people feel pity.",
+    "purport": "meaning.",
+    "loosed": "set free.",
+    "brow": "a forehead.",
+    "perusal": "careful study.",
+    "profound": "very deep.",
+    "ecstasy": "here, madness.",
+    "fordoes": "destroys.",
+    "undertakings": "here, actions.",
+    "afflict": "cause suffering to.",
+    "repel": "here, send back.",
+    "quoted": "here, watched.",
+    "trifle": "here, play without being serious.",
+    "beshrew": "curse.",
+    "jealousy": "here, suspicion.",
+    "discretion": "good sense.",
+    "close": "here, secret."
+  }
 }

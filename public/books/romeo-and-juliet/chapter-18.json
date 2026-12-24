@@ -1,5 +1,5 @@
 {
-  "title": "Act IV · Scene I. Friar Lawrence’S Cell",
+  "title": "Act IV · Scene I. Friar Lawrence’s Cell",
   "format": "play",
   "paragraphs": [
     {
@@ -11,31 +11,36 @@
       "id": "p2",
       "text": "On Thursday, sir? The time is very short.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "On Thursday, sir? That’s very soon."
     },
     {
       "id": "p3",
       "text": "My father Capulet will have it so;\nAnd I am nothing slow to slack his haste.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My father-in-law Capulet wants it that way, and I’m in no mood to slow him down."
     },
     {
       "id": "p4",
       "text": "You say you do not know the lady’s mind.\nUneven is the course; I like it not.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You say you don’t know how the lady feels. This isn’t being done properly. I don’t like it."
     },
     {
       "id": "p5",
       "text": "Immoderately she weeps for Tybalt’s death,\nAnd therefore have I little talk’d of love;\nFor Venus smiles not in a house of tears.\nNow, sir, her father counts it dangerous\nThat she do give her sorrow so much sway;\nAnd in his wisdom, hastes our marriage,\nTo stop the inundation of her tears,\nWhich, too much minded by herself alone,\nMay be put from her by society.\nNow do you know the reason of this haste.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She’s crying far too much over Tybalt’s death, so I haven’t talked much about love, because Venus, the goddess of love, doesn’t smile in a house of tears. Now, sir, her father thinks it’s dangerous for her to let her sorrow control her so much. He wisely wants to hurry our marriage to stop her flood of tears. She thinks about it too much when she’s alone, and company may help her forget. Now you know the reason for this hurry."
     },
     {
       "id": "p6",
       "text": "[Aside.] I would I knew not why it should be slow’d.—\nLook, sir, here comes the lady toward my cell.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(Aside) I wish I didn’t know why it should be slowed down.—(Aloud) Look, sir, here comes the lady towards my room."
     },
     {
       "id": "p7",
@@ -46,115 +51,134 @@
       "id": "p8",
       "text": "Happily met, my lady and my wife!",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How lucky to meet you, my lady and my wife!"
     },
     {
       "id": "p9",
       "text": "That may be, sir, when I may be a wife.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That may be, sir, when I may be a wife."
     },
     {
       "id": "p10",
       "text": "That may be, must be, love, on Thursday next.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That “may be” must be, love, next Thursday."
     },
     {
       "id": "p11",
       "text": "What must be shall be.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What must be, will be."
     },
     {
       "id": "p12",
       "text": "That’s a certain text.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s certainly true."
     },
     {
       "id": "p13",
       "text": "Come you to make confession to this father?",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Have you come to confess to this father?"
     },
     {
       "id": "p14",
       "text": "To answer that, I should confess to you.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If I answered that, I’d be confessing to you."
     },
     {
       "id": "p15",
       "text": "Do not deny to him that you love me.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t deny to him that you love me."
     },
     {
       "id": "p16",
       "text": "I will confess to you that I love him.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll confess to you that I love him."
     },
     {
       "id": "p17",
       "text": "So will ye, I am sure, that you love me.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m sure you’ll also confess that you love me."
     },
     {
       "id": "p18",
       "text": "If I do so, it will be of more price,\nBeing spoke behind your back than to your face.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If I do, it’ll be worth more said behind your back than to your face."
     },
     {
       "id": "p19",
       "text": "Poor soul, thy face is much abus’d with tears.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Poor soul, your face is badly spoiled by tears."
     },
     {
       "id": "p20",
       "text": "The tears have got small victory by that;\nFor it was bad enough before their spite.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The tears haven’t won much by that. It was bad enough before they attacked it."
     },
     {
       "id": "p21",
       "text": "Thou wrong’st it more than tears with that report.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You do your face more harm than the tears do by saying that."
     },
     {
       "id": "p22",
       "text": "That is no slander, sir, which is a truth,\nAnd what I spake, I spake it to my face.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It isn’t an insult, sir, if it’s true. And what I said, I said to my own face."
     },
     {
       "id": "p23",
       "text": "Thy face is mine, and thou hast slander’d it.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your face is mine, and you’ve insulted it."
     },
     {
       "id": "p24",
       "text": "It may be so, for it is not mine own.\nAre you at leisure, holy father, now,\nOr shall I come to you at evening mass?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That may be so, because it isn’t my own.—Are you free now, holy father, or shall I come to you at evening mass?"
     },
     {
       "id": "p25",
       "text": "My leisure serves me, pensive daughter, now.—\nMy lord, we must entreat the time alone.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m free now, my sad daughter.—My lord, we must ask you to leave us alone."
     },
     {
       "id": "p26",
       "text": "God shield I should disturb devotion!—\nJuliet, on Thursday early will I rouse ye,\nTill then, adieu; and keep this holy kiss.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God forbid that I should disturb your prayers! Juliet, I’ll wake you early on Thursday. Until then, goodbye, and keep this holy kiss."
     },
     {
       "id": "p27",
@@ -165,60 +189,122 @@
       "id": "p28",
       "text": "O shut the door, and when thou hast done so,\nCome weep with me, past hope, past cure, past help!",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, shut the door, and when you’ve done that, come and cry with me. I’m past hope, past cure, past help!"
     },
     {
       "id": "p29",
       "text": "O Juliet, I already know thy grief;\nIt strains me past the compass of my wits.\nI hear thou must, and nothing may prorogue it,\nOn Thursday next be married to this County.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh Juliet, I already know your grief. It’s more than my mind can deal with. I hear that you must marry this Count next Thursday, and that nothing can delay it."
     },
     {
       "id": "p30",
       "text": "Tell me not, Friar, that thou hear’st of this,\nUnless thou tell me how I may prevent it.\nIf in thy wisdom, thou canst give no help,\nDo thou but call my resolution wise,\nAnd with this knife I’ll help it presently.\nGod join’d my heart and Romeo’s, thou our hands;\nAnd ere this hand, by thee to Romeo’s seal’d,\nShall be the label to another deed,\nOr my true heart with treacherous revolt\nTurn to another, this shall slay them both.\nTherefore, out of thy long-experienc’d time,\nGive me some present counsel, or behold\n’Twixt my extremes and me this bloody knife\nShall play the empire, arbitrating that\nWhich the commission of thy years and art\nCould to no issue of true honour bring.\nBe not so long to speak. I long to die,\nIf what thou speak’st speak not of remedy.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t tell me you’ve heard about it, Friar, unless you can tell me how to stop it. If all your wisdom can’t help me, then just say that my decision is wise, and I’ll end it at once with this knife. God joined my heart to Romeo’s, and you joined our hands. Before this hand, which you gave to Romeo, is given to anyone else, or my true heart betrays him and turns to another man, this will put an end to both. So use your long experience and give me some advice now. Or else watch this knife be the judge between me and my troubles, and decide what all your years and skill couldn’t settle with honour. Don’t take so long to speak. I want to die, if what you say isn’t a way out."
     },
     {
       "id": "p31",
       "text": "Hold, daughter. I do spy a kind of hope,\nWhich craves as desperate an execution\nAs that is desperate which we would prevent.\nIf, rather than to marry County Paris\nThou hast the strength of will to slay thyself,\nThen is it likely thou wilt undertake\nA thing like death to chide away this shame,\nThat cop’st with death himself to scape from it.\nAnd if thou dar’st, I’ll give thee remedy.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Stop, daughter! I see a kind of hope, but it needs an act as desperate as the thing we want to prevent. If you’re strong enough to die rather than marry Count Paris, then you may be willing to try something like death to escape this shame. If you dare, I’ll give you a way out."
     },
     {
       "id": "p32",
       "text": "O, bid me leap, rather than marry Paris,\nFrom off the battlements of yonder tower,\nOr walk in thievish ways, or bid me lurk\nWhere serpents are. Chain me with roaring bears;\nOr hide me nightly in a charnel-house,\nO’er-cover’d quite with dead men’s rattling bones,\nWith reeky shanks and yellow chapless skulls.\nOr bid me go into a new-made grave,\nAnd hide me with a dead man in his shroud;\nThings that, to hear them told, have made me tremble,\nAnd I will do it without fear or doubt,\nTo live an unstain’d wife to my sweet love.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, tell me to jump from the top of that tower rather than marry Paris! Or tell me to walk where thieves wait, or hide where there are snakes. Chain me up with roaring bears, or shut me every night in a house full of dead men’s rattling bones, stinking legs and yellow, jawless skulls. Or tell me to climb into a newly dug grave and hide with a dead man in his burial sheet. Just hearing about such things has made me tremble, but I’ll do them without fear or doubt, to stay a faithful wife to my sweet love."
     },
     {
       "id": "p33",
       "text": "Hold then. Go home, be merry, give consent\nTo marry Paris. Wednesday is tomorrow;\nTomorrow night look that thou lie alone,\nLet not thy Nurse lie with thee in thy chamber.\nTake thou this vial, being then in bed,\nAnd this distilled liquor drink thou off,\nWhen presently through all thy veins shall run\nA cold and drowsy humour; for no pulse\nShall keep his native progress, but surcease.\nNo warmth, no breath shall testify thou livest,\nThe roses in thy lips and cheeks shall fade\nTo paly ashes; thy eyes’ windows fall,\nLike death when he shuts up the day of life.\nEach part depriv’d of supple government,\nShall stiff and stark and cold appear like death.\nAnd in this borrow’d likeness of shrunk death\nThou shalt continue two and forty hours,\nAnd then awake as from a pleasant sleep.\nNow when the bridegroom in the morning comes\nTo rouse thee from thy bed, there art thou dead.\nThen as the manner of our country is,\nIn thy best robes, uncover’d, on the bier,\nThou shalt be borne to that same ancient vault\nWhere all the kindred of the Capulets lie.\nIn the meantime, against thou shalt awake,\nShall Romeo by my letters know our drift,\nAnd hither shall he come, and he and I\nWill watch thy waking, and that very night\nShall Romeo bear thee hence to Mantua.\nAnd this shall free thee from this present shame,\nIf no inconstant toy nor womanish fear\nAbate thy valour in the acting it.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Listen, then. Go home, be cheerful, and agree to marry Paris. Tomorrow is Wednesday. Tomorrow night, make sure you sleep alone. Don’t let your Nurse sleep in your room. When you’re in bed, take this little bottle and drink the liquid in it. At once a cold, sleepy feeling will run through your veins. Your pulse will stop beating as it should. No warmth and no breath will show that you’re alive. The roses in your lips and cheeks will fade to pale ashes, and your eyelids will close as they do when death shuts out the day of life. Every part of your body will lose its movement and seem stiff, rigid and cold, like death. You’ll stay in this false death for forty-two hours, and then wake as if from a pleasant sleep. When the bridegroom comes in the morning to wake you, you’ll seem to be dead. Then, as is our country’s custom, you’ll be carried in your best clothes, uncovered, to the old vault where all the Capulet family lie. Meanwhile, before you wake, I’ll send letters to tell Romeo our plan. He’ll come here, and he and I will watch for you to wake. That same night Romeo will take you away to Mantua. This will save you from your present shame, as long as no change of heart or fear weakens your courage when you do it."
     },
     {
       "id": "p34",
       "text": "Give me, give me! O tell not me of fear!",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Give it to me, give it to me! Oh, don’t talk to me about fear!"
     },
     {
       "id": "p35",
       "text": "Hold; get you gone, be strong and prosperous\nIn this resolve. I’ll send a friar with speed\nTo Mantua, with my letters to thy lord.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here. Now go, and be strong and lucky in this decision. I’ll quickly send a friar to Mantua with my letters to your husband."
     },
     {
       "id": "p36",
       "text": "Love give me strength, and strength shall help afford.\nFarewell, dear father.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Love, give me strength, and strength will help me through! Goodbye, dear father."
     },
     {
       "id": "p37",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "At Friar Lawrence’s room, Juliet has to talk politely with Paris. When he leaves, she tells the friar that she would rather die than marry him. The friar offers a dangerous plan. She must pretend to agree to the wedding, then take a drug that will make her seem dead for forty-two hours. She will be put in the family tomb, and Romeo, told by letter, will be there when she wakes and take her to Mantua.",
+  "characters": [
+    {
+      "name": "Friar Lawrence",
+      "note": "The holy man who secretly married Romeo and Juliet."
+    },
+    {
+      "name": "Paris",
+      "note": "The count who thinks he will marry Juliet on Thursday."
+    },
+    {
+      "name": "Juliet",
+      "note": "Looking for any way out of the marriage."
+    }
+  ],
+  "glossary": {
+    "slack": "here, slow down.",
+    "immoderately": "too much.",
+    "sway": "here, power or control.",
+    "inundation": "a flood.",
+    "slander": "a false, damaging statement.",
+    "pensive": "sad and thoughtful.",
+    "entreat": "ask or beg.",
+    "devotion": "here, prayer.",
+    "rouse": "wake up.",
+    "adieu": "goodbye.",
+    "compass": "here, range or limit.",
+    "prorogue": "delay.",
+    "resolution": "a firm decision.",
+    "treacherous": "disloyal.",
+    "arbitrating": "judging or settling.",
+    "craves": "here, needs.",
+    "battlements": "the low walls with gaps along the top of a castle.",
+    "lurk": "hide and wait.",
+    "charnel": "a ‘charnel-house’ is a building for old bones.",
+    "reeky": "smelly.",
+    "shanks": "legs.",
+    "shroud": "a cloth wrapped around a dead body.",
+    "vial": "a small bottle.",
+    "distilled": "made pure and strong by heating and cooling.",
+    "humour": "here, a liquid or feeling in the body.",
+    "surcease": "stop.",
+    "testify": "show, prove.",
+    "supple": "bending easily.",
+    "stark": "here, stiff.",
+    "bier": "a stand for a coffin or dead body.",
+    "vault": "an underground burial room.",
+    "kindred": "family, relatives.",
+    "inconstant": "changeable.",
+    "abate": "make weaker.",
+    "valour": "courage."
+  },
+  "difficulty": "hard"
 }

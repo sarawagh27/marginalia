@@ -4,6 +4,7 @@ import type { Theme } from '../../lib/sync/storage'
 import HardcoverArtwork from './HardcoverArtwork'
 import LowerEditorialShowcase, { type SpecimenExcerpt } from './LowerEditorialShowcase'
 import OpenBookSpread from './OpenBookSpread'
+import { isSceneBreak } from '../../lib/reader/literaryGuide'
 import SpineColophon from './SpineColophon'
 import { HARDCOVER_PALETTES as SPINES, type SpreadPage } from './hardcoverPalettes'
 
@@ -180,7 +181,7 @@ function toSpreadPages(data: ChapterData): SpreadPage[] {
   const pages: SpreadPage[] = []
   const chapterTitle = data.title || 'Chapter I'
   const glossaryEntries = Object.entries(data.glossary ?? {})
-  const usable = (data.paragraphs ?? []).filter((p) => p.kind !== 'stage' && p.text.trim())
+  const usable = (data.paragraphs ?? []).filter((p) => p.kind !== 'stage' && p.text.trim() && !isSceneBreak(p.text))
 
   let bucket: string[] = []
   let bucketChars = 0

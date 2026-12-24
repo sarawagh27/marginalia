@@ -11,37 +11,43 @@
       "id": "p2",
       "text": "The air bites shrewdly; it is very cold.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The air bites hard. It’s very cold."
     },
     {
       "id": "p3",
       "text": "It is a nipping and an eager air.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s a sharp, biting air."
     },
     {
       "id": "p4",
       "text": "What hour now?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What time is it now?"
     },
     {
       "id": "p5",
       "text": "I think it lacks of twelve.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I think it’s a little before twelve."
     },
     {
       "id": "p6",
       "text": "No, it is struck.",
       "speaker": "Marcellus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, it has struck."
     },
     {
       "id": "p7",
       "text": "Indeed? I heard it not. It then draws near the season\nWherein the spirit held his wont to walk.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Really? I didn’t hear it. Then it’s getting near the time when the spirit usually walks."
     },
     {
       "id": "p8",
@@ -52,31 +58,36 @@
       "id": "p9",
       "text": "What does this mean, my lord?",
       "kind": "speech",
-      "speaker": "Horatio"
+      "speaker": "Horatio",
+      "modern": "What does this mean, my lord?"
     },
     {
       "id": "p10",
       "text": "The King doth wake tonight and takes his rouse,\nKeeps wassail, and the swaggering upspring reels;\nAnd as he drains his draughts of Rhenish down,\nThe kettle-drum and trumpet thus bray out\nThe triumph of his pledge.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The King is staying up tonight and drinking deeply. He’s having a noisy party, with wild, swaggering dances. And each time he empties a cup of his German wine, the drum and the trumpet blare out like this to celebrate his toast."
     },
     {
       "id": "p11",
       "text": "Is it a custom?",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is it a custom?"
     },
     {
       "id": "p12",
       "text": "Ay marry is’t;\nAnd to my mind, though I am native here,\nAnd to the manner born, it is a custom\nMore honour’d in the breach than the observance.\nThis heavy-headed revel east and west\nMakes us traduc’d and tax’d of other nations:\nThey clepe us drunkards, and with swinish phrase\nSoil our addition; and indeed it takes\nFrom our achievements, though perform’d at height,\nThe pith and marrow of our attribute.\nSo oft it chances in particular men\nThat for some vicious mole of nature in them,\nAs in their birth, wherein they are not guilty,\nSince nature cannot choose his origin,\nBy their o’ergrowth of some complexion,\nOft breaking down the pales and forts of reason;\nOr by some habit, that too much o’erleavens\nThe form of plausive manners;—that these men,\nCarrying, I say, the stamp of one defect,\nBeing Nature’s livery or Fortune’s star,—\nHis virtues else,—be they as pure as grace,\nAs infinite as man may undergo,\nShall in the general censure take corruption\nFrom that particular fault. The dram of evil\nDoth all the noble substance of a doubt\nTo his own scandal.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, it is. But to my mind, although I was born here and grew up with it, it’s a custom that’s better broken than kept. These drunken parties make other nations everywhere speak badly of us and blame us. They call us drunkards, and dirty our name by calling us pigs. And it really does take away the best and most important part of our good name from the things we’ve achieved, however great they are. The same thing often happens to single men. Perhaps they have some ugly natural fault that they were born with. They’re not guilty of that, because no one can choose where he comes from. Perhaps one part of their nature grows too strong and often breaks down the walls of good sense. Or perhaps they have some habit that spoils their pleasing manners, as too much yeast spoils bread. These men, I say, carry the mark of one fault, whether nature dressed them in it or bad luck gave it to them. And even if all their other qualities are as pure as goodness itself, and as endless as a man’s can be, people will think that they’re rotten all through because of that one fault. One small drop of evil often puts the whole noble thing in doubt, and brings shame on it."
     },
     {
       "id": "p13",
       "text": "Look, my lord, it comes!",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look, my lord, it’s coming!"
     },
     {
       "id": "p14",
@@ -87,7 +98,8 @@
       "id": "p15",
       "text": "Angels and ministers of grace defend us!\nBe thou a spirit of health or goblin damn’d,\nBring with thee airs from heaven or blasts from hell,\nBe thy intents wicked or charitable,\nThou com’st in such a questionable shape\nThat I will speak to thee. I’ll call thee Hamlet,\nKing, father, royal Dane. O, answer me!\nLet me not burst in ignorance; but tell\nWhy thy canoniz’d bones, hearsed in death,\nHave burst their cerements; why the sepulchre,\nWherein we saw thee quietly inurn’d,\nHath op’d his ponderous and marble jaws\nTo cast thee up again! What may this mean,\nThat thou, dead corse, again in complete steel,\nRevisit’st thus the glimpses of the moon,\nMaking night hideous, and we fools of nature\nSo horridly to shake our disposition\nWith thoughts beyond the reaches of our souls?\nSay, why is this? Wherefore? What should we do?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Angels and messengers of God, protect us! Whether you’re a good spirit or a devil from hell, whether you bring air from heaven or storms from hell, whether you mean to do evil or good, you come in a shape that makes me want to question you so much that I will speak to you. I’ll call you Hamlet, King, father, royal Dane. Oh, answer me! Don’t let me burst because I don’t know. Tell me why your holy bones, which were laid in their coffin, have burst out of their burial clothes. Why has the tomb, where we saw you laid quietly to rest, opened its heavy marble jaws to throw you out again? What can this mean, that you, a dead body, come back like this in full armour to see the moonlight again? You make the night terrible, and you make us, nature’s fools, shake with horror at thoughts that our souls can’t reach. Tell us, why is this? What’s it for? What should we do?"
     },
     {
       "id": "p16",
@@ -98,73 +110,85 @@
       "id": "p17",
       "text": "It beckons you to go away with it,\nAs if it some impartment did desire\nTo you alone.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s calling you to go away with it, as if it wanted to tell something to you alone."
     },
     {
       "id": "p18",
       "text": "Look with what courteous action\nIt waves you to a more removed ground.\nBut do not go with it.",
       "speaker": "Marcellus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look how politely it waves you to a place further off. But don’t go with it."
     },
     {
       "id": "p19",
       "text": "No, by no means.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, you mustn’t."
     },
     {
       "id": "p20",
       "text": "It will not speak; then will I follow it.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It won’t speak. Then I’ll follow it."
     },
     {
       "id": "p21",
       "text": "Do not, my lord.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t, my lord."
     },
     {
       "id": "p22",
       "text": "Why, what should be the fear?\nI do not set my life at a pin’s fee;\nAnd for my soul, what can it do to that,\nBeing a thing immortal as itself?\nIt waves me forth again. I’ll follow it.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, what’s there to be afraid of? I don’t think my life is worth a pin. And as for my soul, what can it do to that, when my soul can never die, just like the ghost itself? It’s waving me on again. I’ll follow it."
     },
     {
       "id": "p23",
       "text": "What if it tempt you toward the flood, my lord,\nOr to the dreadful summit of the cliff\nThat beetles o’er his base into the sea,\nAnd there assume some other horrible form\nWhich might deprive your sovereignty of reason,\nAnd draw you into madness? Think of it.\nThe very place puts toys of desperation,\nWithout more motive, into every brain\nThat looks so many fathoms to the sea\nAnd hears it roar beneath.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What if it leads you towards the sea, my lord, or to the terrible top of the cliff that hangs out over its base into the water? What if it takes some other horrible shape there, which might rob you of your reason and drive you mad? Think about it. The place alone, for no other reason, puts wild, desperate ideas into the mind of anyone who looks so far down to the sea and hears it roaring below."
     },
     {
       "id": "p24",
       "text": "It waves me still.\nGo on, I’ll follow thee.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s still waving to me. Go on, I’ll follow you."
     },
     {
       "id": "p25",
       "text": "You shall not go, my lord.",
       "speaker": "Marcellus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You won’t go, my lord."
     },
     {
       "id": "p26",
       "text": "Hold off your hands.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Take your hands off me."
     },
     {
       "id": "p27",
       "text": "Be rul’d; you shall not go.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Listen to us. You mustn’t go."
     },
     {
       "id": "p28",
       "text": "My fate cries out,\nAnd makes each petty artery in this body\nAs hardy as the Nemean lion’s nerve.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My fate is calling me, and it makes every tiny vein in my body as strong as the muscles of the lion that Hercules fought."
     },
     {
       "id": "p29",
@@ -175,7 +199,8 @@
       "id": "p30",
       "text": "Still am I call’d. Unhand me, gentlemen.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "It’s still calling me. Let go of me, gentlemen."
     },
     {
       "id": "p31",
@@ -186,7 +211,8 @@
       "id": "p32",
       "text": "By heaven, I’ll make a ghost of him that lets me.\nI say, away!—Go on, I’ll follow thee.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "By heaven, I’ll make a ghost of anyone who stops me! Get away, I say! Go on, I’ll follow you."
     },
     {
       "id": "p33",
@@ -197,42 +223,127 @@
       "id": "p34",
       "text": "He waxes desperate with imagination.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "His imagination is making him wild and desperate."
     },
     {
       "id": "p35",
       "text": "Let’s follow; ’tis not fit thus to obey him.",
       "speaker": "Marcellus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let’s follow. It isn’t right to obey him now."
     },
     {
       "id": "p36",
       "text": "Have after. To what issue will this come?",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let’s go after him. How will this end?"
     },
     {
       "id": "p37",
       "text": "Something is rotten in the state of Denmark.",
       "speaker": "Marcellus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Something is rotten in the state of Denmark."
     },
     {
       "id": "p38",
       "text": "Heaven will direct it.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Heaven will guide it."
     },
     {
       "id": "p39",
       "text": "Nay, let’s follow him.",
       "speaker": "Marcellus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, let’s follow him."
     },
     {
       "id": "p40",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Around midnight, Hamlet waits in the cold with Horatio and Marcellus. They hear the King's noisy drinking party, and Hamlet says that one fault can spoil a good name. Then the ghost comes and waves to Hamlet to follow it. His friends are afraid that it may drive him mad or lead him to his death, and they try to hold him back. Hamlet breaks free and goes after it. They decide to follow him.",
+  "characters": [
+    {
+      "name": "Hamlet",
+      "note": "The Prince, who wants to speak to the ghost at any price."
+    },
+    {
+      "name": "Horatio",
+      "note": "Hamlet's friend, who is afraid for him."
+    },
+    {
+      "name": "Marcellus",
+      "note": "The guard who feels that something is badly wrong in Denmark."
+    },
+    {
+      "name": "The Ghost",
+      "note": "It looks like Hamlet's dead father, and calls him away without a word."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "shrewdly": "here, sharply.",
+    "nipping": "biting cold.",
+    "eager": "here, sharp.",
+    "wont": "habit.",
+    "flourish": "here, a short piece of music on trumpets.",
+    "ordnance": "big guns.",
+    "wassail": "noisy drinking.",
+    "swaggering": "moving in a proud, showy way.",
+    "upspring": "here, a wild dance.",
+    "draughts": "here, large drinks.",
+    "rhenish": "white wine from Germany.",
+    "bray": "make a loud, ugly sound.",
+    "to the manner born": "used to something since birth.",
+    "breach": "here, breaking a custom.",
+    "revel": "a wild party.",
+    "traduc’d": "spoken of badly.",
+    "clepe": "call.",
+    "swinish": "like pigs.",
+    "addition": "here, title or good name.",
+    "pith and marrow": "the most important part.",
+    "attribute": "here, good name.",
+    "mole": "here, a mark or fault.",
+    "complexion": "here, a part of someone's nature.",
+    "pales": "fences.",
+    "o’erleavens": "spoils by adding too much, like yeast in bread.",
+    "plausive": "pleasing.",
+    "livery": "here, clothes that show who you belong to.",
+    "dram": "a tiny amount.",
+    "ministers": "here, messengers.",
+    "goblin": "here, an evil spirit.",
+    "questionable": "here, making someone want to ask questions.",
+    "canoniz’d": "here, buried with holy ceremonies.",
+    "hearsed": "put in a coffin.",
+    "cerements": "burial clothes.",
+    "sepulchre": "a tomb.",
+    "inurn’d": "laid in a tomb.",
+    "ponderous": "very heavy.",
+    "hideous": "here, terrifying.",
+    "disposition": "here, a person's mind.",
+    "wherefore": "why.",
+    "beckons": "calls someone with a wave of the hand.",
+    "impartment": "something to tell.",
+    "courteous": "polite.",
+    "fee": "here, value.",
+    "immortal": "never dying.",
+    "flood": "here, the sea.",
+    "summit": "the top.",
+    "beetles": "here, hangs over.",
+    "sovereignty": "here, control.",
+    "fathoms": "a measure of depth; one is about 1.8 metres.",
+    "petty": "small.",
+    "artery": "a tube that carries blood from the heart.",
+    "hardy": "strong and brave.",
+    "nemean lion": "a lion that Hercules fought.",
+    "unhand": "let go of.",
+    "lets": "here, stops.",
+    "issue": "here, a result, an end."
+  }
 }

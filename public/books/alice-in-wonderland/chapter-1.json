@@ -49,7 +49,7 @@
     {
       "id": "p10",
       "text": "Presently she began again. “I wonder if I shall fall right through the earth! How funny it’ll seem to come out among the people that walk with their heads downward! The Antipathies, I think—” (she was rather glad there was no one listening, this time, as it didn’t sound at all the right word) “—but I shall have to ask them what the name of the country is, you know. Please, Ma’am, is this New Zealand or Australia?” (and she tried to curtsey as she spoke—fancy curtseying as you’re falling through the air! Do you think you could manage it?) “And what an ignorant little girl she’ll think me for asking! No, it’ll never do to ask: perhaps I shall see it written up somewhere.”",
-      "modern": "After a moment, she started again. “I wonder if I’ll fall straight through the earth! How funny it will come out among people who walk upside down! The Antipathies, I think—” (she was rather glad no one was listening this time, since that was completely the wrong word) “—but I’ll have to ask them the name of their country, you know. Excuse me, Ma’am, is this New Zealand or Australia?” (and she tried to curtsey as she spoke—imagine trying to curtsey while falling through the air! Do you think you could do it?) “And what an ignorant little girl she’ll think I am for asking! No, asking will never work: maybe I’ll see the name written somewhere.”"
+      "modern": "After a moment, she started again. “I wonder if I’ll fall straight through the earth! How funny it will seem to come out among people who walk upside down! The Antipathies, I think—” (she was rather glad no one was listening this time, since that was completely the wrong word) “—but I’ll have to ask them the name of their country, you know. Excuse me, Ma’am, is this New Zealand or Australia?” (and she tried to curtsey as she spoke—imagine trying to curtsey while falling through the air! Do you think you could do it?) “And what an ignorant little girl she’ll think I am for asking! No, asking will never work: maybe I’ll see the name written somewhere.”"
     },
     {
       "id": "p11",
@@ -124,7 +124,7 @@
     {
       "id": "p25",
       "text": "So she set to work, and very soon finished off the cake.",
-      "modern": "So she got to work, and very quickly finished baking the cake."
+      "modern": "So she set to work, and very soon finished eating the cake."
     }
   ],
   "recap": "A bored young girl named Alice follows a talking, waistcoat-wearing White Rabbit down a deep rabbit-hole and finds herself in a strange hall with locked doors and a tiny key. After discovering a hidden doorway to a lovely garden, she drinks from a mysterious bottle that shrinks her down to ten inches tall, though she then realizes she forgot the key on a table she can no longer reach.",
@@ -152,7 +152,23 @@
     "longitude": "an imaginary geographic line running north and south around the earth",
     "antipathies": "alice's mistaken word for antipodes, meaning people or places on the opposite side of the earth",
     "curtsey": "a polite bow made by bending the knees and lowering the body, traditionally done by girls and women",
-    "poker": "a heavy metal rod used for stirring up a coal or wood fire"
+    "poker": "a heavy metal rod used for stirring up a coal or wood fire",
+    "daisy-chain": "a string made of daisies.",
+    "burning with curiosity": "wanting very much to know.",
+    "hedge": "a row of bushes.",
+    "dipped": "here, went down.",
+    "pegs": "small hooks for hanging things.",
+    "marmalade": "a jam made from oranges.",
+    "ignorant": "knowing very little.",
+    "dreamy": "half asleep.",
+    "solid": "here, all through, completely.",
+    "telescope": "a tube you look through to see far away; it slides shut and gets shorter.",
+    "toffee": "a hard, sticky sweet.",
+    "generally": "usually.",
+    "severely": "very strictly.",
+    "croquet": "a game in which you hit balls through hoops.",
+    "currants": "small dried grapes.",
+    "sticks and dry leaves": "thin pieces of wood and old leaves."
   },
   "difficulty": "easy"
 }

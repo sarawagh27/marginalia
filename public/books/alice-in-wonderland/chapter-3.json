@@ -3,199 +3,318 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "A Caucus-Race and a Long Tale"
+      "text": "A Caucus-Race and a Long Tale",
+      "modern": "A Caucus-Race and a Long Tale"
     },
     {
       "id": "p2",
-      "text": "They were indeed a queer-looking party that assembled on the bank—the birds with draggled feathers, the animals with their fur clinging close to them, and all dripping wet, cross, and uncomfortable."
+      "text": "They were indeed a queer-looking party that assembled on the bank—the birds with draggled feathers, the animals with their fur clinging close to them, and all dripping wet, cross, and uncomfortable.",
+      "modern": "They were certainly a strange-looking group who gathered on the bank: the birds with wet, dirty feathers, the animals with their fur sticking close to them, and all of them dripping wet, bad-tempered and uncomfortable."
     },
     {
       "id": "p3",
-      "text": "The first question of course was, how to get dry again: they had a consultation about this, and after a few minutes it seemed quite natural to Alice to find herself talking familiarly with them, as if she had known them all her life. Indeed, she had quite a long argument with the Lory, who at last turned sulky, and would only say, “I am older than you, and must know better;” and this Alice would not allow without knowing how old it was, and, as the Lory positively refused to tell its age, there was no more to be said."
+      "text": "The first question of course was, how to get dry again: they had a consultation about this, and after a few minutes it seemed quite natural to Alice to find herself talking familiarly with them, as if she had known them all her life. Indeed, she had quite a long argument with the Lory, who at last turned sulky, and would only say, “I am older than you, and must know better;” and this Alice would not allow without knowing how old it was, and, as the Lory positively refused to tell its age, there was no more to be said.",
+      "modern": "The first question, of course, was how to get dry again. They talked about this together, and after a few minutes it seemed quite natural to Alice to find herself chatting with them as if she had known them all her life. In fact, she had quite a long argument with the Lory, who in the end became sulky, and would only say, “I’m older than you, and I must know better.” Alice would not accept this without knowing how old it was, and as the Lory firmly refused to tell its age, there was nothing more to say."
     },
     {
       "id": "p4",
-      "text": "At last the Mouse, who seemed to be a person of authority among them, called out, “Sit down, all of you, and listen to me! I’ll soon make you dry enough!” They all sat down at once, in a large ring, with the Mouse in the middle. Alice kept her eyes anxiously fixed on it, for she felt sure she would catch a bad cold if she did not get dry very soon."
+      "text": "At last the Mouse, who seemed to be a person of authority among them, called out, “Sit down, all of you, and listen to me! I’ll soon make you dry enough!” They all sat down at once, in a large ring, with the Mouse in the middle. Alice kept her eyes anxiously fixed on it, for she felt sure she would catch a bad cold if she did not get dry very soon.",
+      "modern": "At last the Mouse, who seemed to be someone important among them, called out, “Sit down, all of you, and listen to me! I’ll soon make you dry enough!” They all sat down at once in a large ring, with the Mouse in the middle. Alice kept her eyes on it anxiously, because she felt sure that she would catch a bad cold if she did not get dry very soon."
     },
     {
       "id": "p5",
-      "text": "“Ahem!” said the Mouse with an important air, “are you all ready? This is the driest thing I know. Silence all round, if you please! ‘William the Conqueror, whose cause was favoured by the pope, was soon submitted to by the English, who wanted leaders, and had been of late much accustomed to usurpation and conquest. Edwin and Morcar, the earls of Mercia and Northumbria—’”"
+      "text": "“Ahem!” said the Mouse with an important air, “are you all ready? This is the driest thing I know. Silence all round, if you please! ‘William the Conqueror, whose cause was favoured by the pope, was soon submitted to by the English, who wanted leaders, and had been of late much accustomed to usurpation and conquest. Edwin and Morcar, the earls of Mercia and Northumbria—’”",
+      "modern": "“Ahem!” said the Mouse, looking important. “Are you all ready? This is the driest thing I know. Silence, everyone, please! ‘William the Conqueror, whose cause the pope supported, was soon accepted by the English, who needed leaders, and who had lately become very used to having their throne stolen and their land conquered. Edwin and Morcar, the earls of Mercia and Northumbria—’”"
     },
     {
       "id": "p6",
-      "text": "“Ugh!” said the Lory, with a shiver."
+      "text": "“Ugh!” said the Lory, with a shiver.",
+      "modern": "“Ugh!” said the Lory, shivering."
     },
     {
       "id": "p7",
-      "text": "“I beg your pardon!” said the Mouse, frowning, but very politely: “Did you speak?”"
+      "text": "“I beg your pardon!” said the Mouse, frowning, but very politely: “Did you speak?”",
+      "modern": "“I beg your pardon!” said the Mouse, frowning, but very politely. “Did you speak?”"
     },
     {
       "id": "p8",
-      "text": "“Not I!” said the Lory hastily."
+      "text": "“Not I!” said the Lory hastily.",
+      "modern": "“Not me!” said the Lory quickly."
     },
     {
       "id": "p9",
-      "text": "“I thought you did,” said the Mouse. “—I proceed. ‘Edwin and Morcar, the earls of Mercia and Northumbria, declared for him: and even Stigand, the patriotic archbishop of Canterbury, found it advisable—’”"
+      "text": "“I thought you did,” said the Mouse. “—I proceed. ‘Edwin and Morcar, the earls of Mercia and Northumbria, declared for him: and even Stigand, the patriotic archbishop of Canterbury, found it advisable—’”",
+      "modern": "“I thought you did,” said the Mouse. “I’ll go on. ‘Edwin and Morcar, the earls of Mercia and Northumbria, said that they were on his side. And even Stigand, the patriotic archbishop of Canterbury, found it wise—’”"
     },
     {
       "id": "p10",
-      "text": "“Found what?” said the Duck."
+      "text": "“Found what?” said the Duck.",
+      "modern": "“Found what?” said the Duck."
     },
     {
       "id": "p11",
-      "text": "“Found it,” the Mouse replied rather crossly: “of course you know what ‘it’ means.”"
+      "text": "“Found it,” the Mouse replied rather crossly: “of course you know what ‘it’ means.”",
+      "modern": "“Found it,” the Mouse answered rather crossly. “Of course you know what ‘it’ means.”"
     },
     {
       "id": "p12",
-      "text": "“I know what ‘it’ means well enough, when I find a thing,” said the Duck: “it’s generally a frog or a worm. The question is, what did the archbishop find?”"
+      "text": "“I know what ‘it’ means well enough, when I find a thing,” said the Duck: “it’s generally a frog or a worm. The question is, what did the archbishop find?”",
+      "modern": "“I know what ‘it’ means well enough when I find a thing,” said the Duck. “It’s usually a frog or a worm. The question is, what did the archbishop find?”"
     },
     {
       "id": "p13",
-      "text": "The Mouse did not notice this question, but hurriedly went on, “‘—found it advisable to go with Edgar Atheling to meet William and offer him the crown. William’s conduct at first was moderate. But the insolence of his Normans—’ How are you getting on now, my dear?” it continued, turning to Alice as it spoke."
+      "text": "The Mouse did not notice this question, but hurriedly went on, “‘—found it advisable to go with Edgar Atheling to meet William and offer him the crown. William’s conduct at first was moderate. But the insolence of his Normans—’ How are you getting on now, my dear?” it continued, turning to Alice as it spoke.",
+      "modern": "The Mouse took no notice of this question, but quickly went on, “‘—found it wise to go with Edgar Atheling to meet William and offer him the crown. At first William behaved reasonably. But the rudeness of his Normans—’ How are you getting on now, my dear?” it went on, turning to Alice as it spoke."
     },
     {
       "id": "p14",
-      "text": "“As wet as ever,” said Alice in a melancholy tone: “it doesn’t seem to dry me at all.”"
+      "text": "“As wet as ever,” said Alice in a melancholy tone: “it doesn’t seem to dry me at all.”",
+      "modern": "“As wet as ever,” said Alice sadly. “It doesn’t seem to dry me at all.”"
     },
     {
       "id": "p15",
-      "text": "“In that case,” said the Dodo solemnly, rising to its feet, “I move that the meeting adjourn, for the immediate adoption of more energetic remedies—”"
+      "text": "“In that case,” said the Dodo solemnly, rising to its feet, “I move that the meeting adjourn, for the immediate adoption of more energetic remedies—”",
+      "modern": "“In that case,” said the Dodo seriously, getting to its feet, “I propose that the meeting be closed for a time, for the immediate adoption of more energetic remedies—”"
     },
     {
       "id": "p16",
-      "text": "“Speak English!” said the Eaglet. “I don’t know the meaning of half those long words, and, what’s more, I don’t believe you do either!” And the Eaglet bent down its head to hide a smile: some of the other birds tittered audibly."
+      "text": "“Speak English!” said the Eaglet. “I don’t know the meaning of half those long words, and, what’s more, I don’t believe you do either!” And the Eaglet bent down its head to hide a smile: some of the other birds tittered audibly.",
+      "modern": "“Speak English!” said the Eaglet. “I don’t know the meaning of half those long words, and what’s more, I don’t believe you do either!” And the Eaglet bent down its head to hide a smile. Some of the other birds giggled so that everyone could hear."
     },
     {
       "id": "p17",
-      "text": "“What I was going to say,” said the Dodo in an offended tone, “was, that the best thing to get us dry would be a Caucus-race.”"
+      "text": "“What I was going to say,” said the Dodo in an offended tone, “was, that the best thing to get us dry would be a Caucus-race.”",
+      "modern": "“What I was going to say,” said the Dodo in an offended voice, “was that the best thing to get us dry would be a Caucus-race.”"
     },
     {
       "id": "p18",
-      "text": "“What is a Caucus-race?” said Alice; not that she wanted much to know, but the Dodo had paused as if it thought that somebody ought to speak, and no one else seemed inclined to say anything."
+      "text": "“What is a Caucus-race?” said Alice; not that she wanted much to know, but the Dodo had paused as if it thought that somebody ought to speak, and no one else seemed inclined to say anything.",
+      "modern": "“What is a Caucus-race?” said Alice. She did not much want to know, but the Dodo had stopped as if it thought that somebody should speak, and no one else seemed to want to say anything."
     },
     {
       "id": "p19",
-      "text": "“Why,” said the Dodo, “the best way to explain it is to do it.” (And, as you might like to try the thing yourself, some winter day, I will tell you how the Dodo managed it.)"
+      "text": "“Why,” said the Dodo, “the best way to explain it is to do it.” (And, as you might like to try the thing yourself, some winter day, I will tell you how the Dodo managed it.)",
+      "modern": "“Why,” said the Dodo, “the best way to explain it is to do it.” (And as you might like to try it yourself one winter day, I will tell you how the Dodo did it.)"
     },
     {
       "id": "p20",
-      "text": "First it marked out a race-course, in a sort of circle, (“the exact shape doesn’t matter,” it said,) and then all the party were placed along the course, here and there. There was no “One, two, three, and away,” but they began running when they liked, and left off when they liked, so that it was not easy to know when the race was over. However, when they had been running half an hour or so, and were quite dry again, the Dodo suddenly called out “The race is over!” and they all crowded round it, panting, and asking, “But who has won?”"
+      "text": "First it marked out a race-course, in a sort of circle, (“the exact shape doesn’t matter,” it said,) and then all the party were placed along the course, here and there. There was no “One, two, three, and away,” but they began running when they liked, and left off when they liked, so that it was not easy to know when the race was over. However, when they had been running half an hour or so, and were quite dry again, the Dodo suddenly called out “The race is over!” and they all crowded round it, panting, and asking, “But who has won?”",
+      "modern": "First it marked out a race-course, in a sort of circle (“The exact shape doesn’t matter,” it said), and then the whole group were placed here and there along the course. There was no “One, two, three, go!” They began running when they liked and stopped when they liked, so it was not easy to know when the race was over. However, when they had been running for about half an hour, and were quite dry again, the Dodo suddenly called out, “The race is over!” and they all crowded around it, breathing hard and asking, “But who has won?”"
     },
     {
       "id": "p21",
-      "text": "This question the Dodo could not answer without a great deal of thought, and it sat for a long time with one finger pressed upon its forehead (the position in which you usually see Shakespeare, in the pictures of him), while the rest waited in silence. At last the Dodo said, “Everybody has won, and all must have prizes.”"
+      "text": "This question the Dodo could not answer without a great deal of thought, and it sat for a long time with one finger pressed upon its forehead (the position in which you usually see Shakespeare, in the pictures of him), while the rest waited in silence. At last the Dodo said, “Everybody has won, and all must have prizes.”",
+      "modern": "The Dodo could not answer this question without a great deal of thought, and it sat for a long time with one finger pressed against its forehead (the position in which you usually see Shakespeare in pictures of him), while the rest waited in silence. At last the Dodo said, “Everybody has won, and all must have prizes.”"
     },
     {
       "id": "p22",
-      "text": "“But who is to give the prizes?” quite a chorus of voices asked."
+      "text": "“But who is to give the prizes?” quite a chorus of voices asked.",
+      "modern": "“But who’s going to give the prizes?” asked a whole chorus of voices."
     },
     {
       "id": "p23",
-      "text": "“Why, she, of course,” said the Dodo, pointing to Alice with one finger; and the whole party at once crowded round her, calling out in a confused way, “Prizes! Prizes!”"
+      "text": "“Why, she, of course,” said the Dodo, pointing to Alice with one finger; and the whole party at once crowded round her, calling out in a confused way, “Prizes! Prizes!”",
+      "modern": "“Why, she is, of course,” said the Dodo, pointing to Alice with one finger. And the whole group at once crowded around her, all calling out together, “Prizes! Prizes!”"
     },
     {
       "id": "p24",
-      "text": "Alice had no idea what to do, and in despair she put her hand in her pocket, and pulled out a box of comfits, (luckily the salt water had not got into it), and handed them round as prizes. There was exactly one a-piece, all round."
+      "text": "Alice had no idea what to do, and in despair she put her hand in her pocket, and pulled out a box of comfits, (luckily the salt water had not got into it), and handed them round as prizes. There was exactly one a-piece, all round.",
+      "modern": "Alice had no idea what to do, and in despair she put her hand in her pocket and pulled out a box of small sweets (luckily the salt water had not got into it), and handed them around as prizes. There was exactly one for each of them."
     },
     {
       "id": "p25",
-      "text": "“But she must have a prize herself, you know,” said the Mouse."
+      "text": "“But she must have a prize herself, you know,” said the Mouse.",
+      "modern": "“But she must have a prize herself, you know,” said the Mouse."
     },
     {
       "id": "p26",
-      "text": "“Of course,” the Dodo replied very gravely. “What else have you got in your pocket?” he went on, turning to Alice."
+      "text": "“Of course,” the Dodo replied very gravely. “What else have you got in your pocket?” he went on, turning to Alice.",
+      "modern": "“Of course,” the Dodo answered very seriously. “What else have you got in your pocket?” he went on, turning to Alice."
     },
     {
       "id": "p27",
-      "text": "“Only a thimble,” said Alice sadly."
+      "text": "“Only a thimble,” said Alice sadly.",
+      "modern": "“Only a thimble,” said Alice sadly."
     },
     {
       "id": "p28",
-      "text": "“Hand it over here,” said the Dodo."
+      "text": "“Hand it over here,” said the Dodo.",
+      "modern": "“Give it to me,” said the Dodo."
     },
     {
       "id": "p29",
-      "text": "Then they all crowded round her once more, while the Dodo solemnly presented the thimble, saying “We beg your acceptance of this elegant thimble;” and, when it had finished this short speech, they all cheered."
+      "text": "Then they all crowded round her once more, while the Dodo solemnly presented the thimble, saying “We beg your acceptance of this elegant thimble;” and, when it had finished this short speech, they all cheered.",
+      "modern": "Then they all crowded around her once more, while the Dodo solemnly gave her the thimble, saying, “We beg you to accept this elegant thimble.” And when it had finished this short speech, they all cheered."
     },
     {
       "id": "p30",
-      "text": "Alice thought the whole thing very absurd, but they all looked so grave that she did not dare to laugh; and, as she could not think of anything to say, she simply bowed, and took the thimble, looking as solemn as she could."
+      "text": "Alice thought the whole thing very absurd, but they all looked so grave that she did not dare to laugh; and, as she could not think of anything to say, she simply bowed, and took the thimble, looking as solemn as she could.",
+      "modern": "Alice thought that the whole thing was quite ridiculous, but they all looked so serious that she did not dare to laugh. And as she could not think of anything to say, she simply bowed and took the thimble, looking as solemn as she could."
     },
     {
       "id": "p31",
-      "text": "The next thing was to eat the comfits: this caused some noise and confusion, as the large birds complained that they could not taste theirs, and the small ones choked and had to be patted on the back. However, it was over at last, and they sat down again in a ring, and begged the Mouse to tell them something more."
+      "text": "The next thing was to eat the comfits: this caused some noise and confusion, as the large birds complained that they could not taste theirs, and the small ones choked and had to be patted on the back. However, it was over at last, and they sat down again in a ring, and begged the Mouse to tell them something more.",
+      "modern": "The next thing was to eat the sweets. This caused some noise and confusion, because the large birds complained that they could not taste theirs, and the small ones choked and had to be patted on the back. However, it was over at last, and they sat down again in a ring and begged the Mouse to tell them something more."
     },
     {
       "id": "p32",
-      "text": "“You promised to tell me your history, you know,” said Alice, “and why it is you hate—C and D,” she added in a whisper, half afraid that it would be offended again."
+      "text": "“You promised to tell me your history, you know,” said Alice, “and why it is you hate—C and D,” she added in a whisper, half afraid that it would be offended again.",
+      "modern": "“You promised to tell me your history, you know,” said Alice, “and why you hate... C and D,” she added in a whisper, half afraid that it would be offended again."
     },
     {
       "id": "p33",
-      "text": "“Mine is a long and a sad tale!” said the Mouse, turning to Alice, and sighing."
+      "text": "“Mine is a long and a sad tale!” said the Mouse, turning to Alice, and sighing.",
+      "modern": "“Mine is a long and sad tale!” said the Mouse, turning to Alice and sighing."
     },
     {
       "id": "p34",
-      "text": "“It is a long tail, certainly,” said Alice, looking down with wonder at the Mouse’s tail; “but why do you call it sad?” And she kept on puzzling about it while the Mouse was speaking, so that her idea of the tale was something like this:—"
+      "text": "“It is a long tail, certainly,” said Alice, looking down with wonder at the Mouse’s tail; “but why do you call it sad?” And she kept on puzzling about it while the Mouse was speaking, so that her idea of the tale was something like this:—",
+      "modern": "“It certainly is a long tail,” said Alice, looking down in wonder at the Mouse’s tail, “but why do you call it sad?” And she kept on puzzling about it while the Mouse was speaking, so that her idea of the tale was something like this:"
     },
     {
       "id": "p35",
-      "text": "“Fury said to a mouse, That he met in the house, ‘Let us both go to law: I will prosecute you.—Come, I’ll take no denial; We must have a trial: For really this morning I’ve nothing to do.’ Said the mouse to the cur, ‘Such a trial, dear sir, With no jury or judge, would be wasting our breath.’ ‘I’ll be judge, I’ll be jury,’ Said cunning old Fury: ‘I’ll try the whole cause, and condemn you to death.’”"
+      "text": "“Fury said to a mouse, That he met in the house, ‘Let us both go to law: I will prosecute you.—Come, I’ll take no denial; We must have a trial: For really this morning I’ve nothing to do.’ Said the mouse to the cur, ‘Such a trial, dear sir, With no jury or judge, would be wasting our breath.’ ‘I’ll be judge, I’ll be jury,’ Said cunning old Fury: ‘I’ll try the whole cause, and condemn you to death.’”",
+      "modern": "“Fury said to a mouse that he met in the house, ‘Let’s both go to court. I’ll accuse you. Come, I won’t let you say no. We must have a trial, because really, this morning I’ve nothing to do.’ The mouse said to the dog, ‘A trial like that, dear sir, with no jury or judge, would be a waste of our breath.’ ‘I’ll be the judge, I’ll be the jury,’ said clever old Fury. ‘I’ll try the whole case myself, and condemn you to death.’”"
     },
     {
       "id": "p36",
-      "text": "“You are not attending!” said the Mouse to Alice severely. “What are you thinking of?”"
+      "text": "“You are not attending!” said the Mouse to Alice severely. “What are you thinking of?”",
+      "modern": "“You’re not listening!” said the Mouse to Alice sternly. “What are you thinking about?”"
     },
     {
       "id": "p37",
-      "text": "“I beg your pardon,” said Alice very humbly: “you had got to the fifth bend, I think?”"
+      "text": "“I beg your pardon,” said Alice very humbly: “you had got to the fifth bend, I think?”",
+      "modern": "“I’m so sorry,” said Alice very humbly. “You’d got to the fifth bend, I think?”"
     },
     {
       "id": "p38",
-      "text": "“I had not!” cried the Mouse, sharply and very angrily."
+      "text": "“I had not!” cried the Mouse, sharply and very angrily.",
+      "modern": "“I had not!” cried the Mouse, sharply and very angrily."
     },
     {
       "id": "p39",
-      "text": "“A knot!” said Alice, always ready to make herself useful, and looking anxiously about her. “Oh, do let me help to undo it!”"
+      "text": "“A knot!” said Alice, always ready to make herself useful, and looking anxiously about her. “Oh, do let me help to undo it!”",
+      "modern": "“A knot!” said Alice, who was always ready to be useful, and she looked around her anxiously. “Oh, do let me help you to undo it!”"
     },
     {
       "id": "p40",
-      "text": "“I shall do nothing of the sort,” said the Mouse, getting up and walking away. “You insult me by talking such nonsense!”"
+      "text": "“I shall do nothing of the sort,” said the Mouse, getting up and walking away. “You insult me by talking such nonsense!”",
+      "modern": "“I’ll do nothing of the kind,” said the Mouse, getting up and walking away. “You insult me by talking such nonsense!”"
     },
     {
       "id": "p41",
-      "text": "“I didn’t mean it!” pleaded poor Alice. “But you’re so easily offended, you know!”"
+      "text": "“I didn’t mean it!” pleaded poor Alice. “But you’re so easily offended, you know!”",
+      "modern": "“I didn’t mean to!” begged poor Alice. “But you’re so easily offended, you know!”"
     },
     {
       "id": "p42",
-      "text": "The Mouse only growled in reply."
+      "text": "The Mouse only growled in reply.",
+      "modern": "The Mouse only growled in reply."
     },
     {
       "id": "p43",
-      "text": "“Please come back and finish your story!” Alice called after it; and the others all joined in chorus, “Yes, please do!” but the Mouse only shook its head impatiently, and walked a little quicker."
+      "text": "“Please come back and finish your story!” Alice called after it; and the others all joined in chorus, “Yes, please do!” but the Mouse only shook its head impatiently, and walked a little quicker.",
+      "modern": "“Please come back and finish your story!” Alice called after it. And the others all joined in together, “Yes, please do!” But the Mouse only shook its head impatiently, and walked a little faster."
     },
     {
       "id": "p44",
-      "text": "“What a pity it wouldn’t stay!” sighed the Lory, as soon as it was quite out of sight; and an old Crab took the opportunity of saying to her daughter “Ah, my dear! Let this be a lesson to you never to lose your temper!” “Hold your tongue, Ma!” said the young Crab, a little snappishly. “You’re enough to try the patience of an oyster!”"
+      "text": "“What a pity it wouldn’t stay!” sighed the Lory, as soon as it was quite out of sight; and an old Crab took the opportunity of saying to her daughter “Ah, my dear! Let this be a lesson to you never to lose your temper!” “Hold your tongue, Ma!” said the young Crab, a little snappishly. “You’re enough to try the patience of an oyster!”",
+      "modern": "“What a pity it wouldn’t stay!” sighed the Lory, as soon as it was quite out of sight. And an old Crab took the chance to say to her daughter, “Ah, my dear! Let this be a lesson to you never to lose your temper!” “Be quiet, Ma!” said the young Crab, a little sharply. “You’d make even an oyster lose its patience!”"
     },
     {
       "id": "p45",
-      "text": "“I wish I had our Dinah here, I know I do!” said Alice aloud, addressing nobody in particular. “She’d soon fetch it back!”"
+      "text": "“I wish I had our Dinah here, I know I do!” said Alice aloud, addressing nobody in particular. “She’d soon fetch it back!”",
+      "modern": "“I wish I had our Dinah here, I really do!” said Alice aloud, talking to nobody in particular. “She’d soon bring it back!”"
     },
     {
       "id": "p46",
-      "text": "“And who is Dinah, if I might venture to ask the question?” said the Lory."
+      "text": "“And who is Dinah, if I might venture to ask the question?” said the Lory.",
+      "modern": "“And who is Dinah, if I may dare to ask?” said the Lory."
     },
     {
       "id": "p47",
-      "text": "Alice replied eagerly, for she was always ready to talk about her pet: “Dinah’s our cat. And she’s such a capital one for catching mice you can’t think! And oh, I wish you could see her after the birds! Why, she’ll eat a little bird as soon as look at it!”"
+      "text": "Alice replied eagerly, for she was always ready to talk about her pet: “Dinah’s our cat. And she’s such a capital one for catching mice you can’t think! And oh, I wish you could see her after the birds! Why, she’ll eat a little bird as soon as look at it!”",
+      "modern": "Alice answered eagerly, because she was always ready to talk about her pet. “Dinah’s our cat. And she’s so wonderful at catching mice, you can’t imagine! And oh, I wish you could see her chasing the birds! Why, she’ll eat a little bird as soon as she looks at it!”"
     },
     {
       "id": "p48",
-      "text": "This speech caused a remarkable sensation among the party. Some of the birds hurried off at once: one old Magpie began wrapping itself up very carefully, remarking, “I really must be getting home; the night-air doesn’t suit my throat!” and a Canary called out in a trembling voice to its children, “Come away, my dears! It’s high time you were all in bed!” On various pretexts they all moved off, and Alice was soon left alone."
+      "text": "This speech caused a remarkable sensation among the party. Some of the birds hurried off at once: one old Magpie began wrapping itself up very carefully, remarking, “I really must be getting home; the night-air doesn’t suit my throat!” and a Canary called out in a trembling voice to its children, “Come away, my dears! It’s high time you were all in bed!” On various pretexts they all moved off, and Alice was soon left alone.",
+      "modern": "This speech caused great excitement in the group. Some of the birds hurried off at once. One old Magpie began wrapping itself up very carefully, saying, “I really must be getting home. The night air is bad for my throat!” And a Canary called out to its children in a trembling voice, “Come away, my dears! It’s high time you were all in bed!” With different excuses they all went away, and Alice was soon left alone."
     },
     {
       "id": "p49",
-      "text": "“I wish I hadn’t mentioned Dinah!” she said to herself in a melancholy tone. “Nobody seems to like her, down here, and I’m sure she’s the best cat in the world! Oh, my dear Dinah! I wonder if I shall ever see you any more!” And here poor Alice began to cry again, for she felt very lonely and low-spirited. In a little while, however, she again heard a little pattering of footsteps in the distance, and she looked up eagerly, half hoping that the Mouse had changed his mind, and was coming back to finish his story."
+      "text": "“I wish I hadn’t mentioned Dinah!” she said to herself in a melancholy tone. “Nobody seems to like her, down here, and I’m sure she’s the best cat in the world! Oh, my dear Dinah! I wonder if I shall ever see you any more!” And here poor Alice began to cry again, for she felt very lonely and low-spirited. In a little while, however, she again heard a little pattering of footsteps in the distance, and she looked up eagerly, half hoping that the Mouse had changed his mind, and was coming back to finish his story.",
+      "modern": "“I wish I hadn’t talked about Dinah!” she said to herself sadly. “Nobody down here seems to like her, and I’m sure she’s the best cat in the world! Oh, my dear Dinah! I wonder if I’ll ever see you again!” And here poor Alice began to cry again, because she felt very lonely and unhappy. But in a little while she again heard the soft sound of little feet in the distance, and she looked up eagerly, half hoping that the Mouse had changed his mind and was coming back to finish his story."
     }
-  ]
+  ],
+  "recap": "Everyone is wet. The Mouse tries to dry them with a very \"dry\" piece of history, but it does not work. Then the Dodo starts a Caucus-race, in which people run as they like and everybody wins. Alice must give the prizes. The Mouse tells its sad tale, but Alice thinks about its tail instead, and it walks away angry. When she talks about her cat, all the birds leave too, and she is alone again.",
+  "characters": [
+    {
+      "name": "Alice",
+      "note": "A curious little girl who is lost in a strange, magical world."
+    },
+    {
+      "name": "The Mouse",
+      "note": "It tells the others a dry history lesson and a sad story."
+    },
+    {
+      "name": "The Dodo",
+      "note": "It uses long words, and invents the Caucus-race."
+    },
+    {
+      "name": "The Lory",
+      "note": "A parrot who thinks that it knows best because it is older."
+    },
+    {
+      "name": "The Duck and the Eaglet",
+      "note": "Birds who want the others to speak plainly."
+    }
+  ],
+  "difficulty": "easy",
+  "glossary": {
+    "caucus": "a political meeting; here, a joke about people who run in circles and get nowhere.",
+    "draggled": "wet and dirty.",
+    "cross": "here, bad-tempered.",
+    "consultation": "a meeting to discuss something.",
+    "sulky": "silent and bad-tempered.",
+    "positively": "here, firmly.",
+    "authority": "power, importance.",
+    "driest": "here, both the least wet and the most boring.",
+    "usurpation": "taking a throne without any right.",
+    "earls": "noblemen of high rank.",
+    "patriotic": "loving one's country.",
+    "archbishop": "a very important church leader.",
+    "advisable": "wise, a good idea.",
+    "insolence": "rudeness.",
+    "melancholy": "sad.",
+    "adjourn": "stop a meeting until later.",
+    "adoption": "here, starting to use something.",
+    "remedies": "cures.",
+    "tittered": "laughed quietly.",
+    "audibly": "so that it can be heard.",
+    "panting": "breathing hard.",
+    "despair": "loss of all hope.",
+    "comfits": "small sweets with a hard sugar coat.",
+    "thimble": "a small metal cap that protects the finger when sewing.",
+    "solemnly": "very seriously.",
+    "absurd": "ridiculous.",
+    "grave": "here, serious.",
+    "tale": "a story; it sounds the same as \"tail\".",
+    "fury": "here, the name of a dog.",
+    "prosecute": "accuse in a court.",
+    "denial": "here, a refusal.",
+    "cur": "a bad-tempered dog.",
+    "jury": "a group of people who decide in court if someone is guilty.",
+    "cunning": "clever in a dishonest way.",
+    "condemn": "say that someone must be punished.",
+    "knot": "a tie in a string; it sounds the same as \"not\".",
+    "pleaded": "begged.",
+    "snappishly": "in a sharp, angry way.",
+    "oyster": "a sea animal in a shell; it never speaks.",
+    "sensation": "here, great excitement.",
+    "magpie": "a black and white bird.",
+    "canary": "a small yellow bird.",
+    "pretexts": "false reasons, excuses.",
+    "low-spirited": "sad."
+  }
 }

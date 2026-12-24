@@ -11,31 +11,36 @@
       "id": "p2",
       "text": "Speak the speech, I pray you, as I pronounced it to you, trippingly on\nthe tongue. But if you mouth it, as many of your players do, I had as\nlief the town-crier spoke my lines. Nor do not saw the air too much\nwith your hand, thus, but use all gently; for in the very torrent,\ntempest, and, as I may say, whirlwind of passion, you must acquire and\nbeget a temperance that may give it smoothness. O, it offends me to the\nsoul to hear a robustious periwig-pated fellow tear a passion to\ntatters, to very rags, to split the ears of the groundlings, who, for\nthe most part, are capable of nothing but inexplicable dumb shows and\nnoise. I would have such a fellow whipped for o’erdoing Termagant. It\nout-Herods Herod. Pray you avoid it.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please, speak the lines as I spoke them to you, lightly and easily. If you shout them, as many of your actors do, I’d rather have the town crier speak my lines. And don’t cut the air too much with your hand, like this, but do everything gently. Because in the very flood, storm and, I might say, whirlwind of your feeling, you must learn to have a control that makes it smooth. Oh, it hurts me to the soul to hear a noisy fellow in a wig tear a feeling to pieces, to rags, just to split the ears of the people in the cheap places, most of whom understand nothing except silent shows that mean nothing, and noise. I’d have a fellow like that whipped for shouting louder than the giants and tyrants in the old plays. Please avoid it."
     },
     {
       "id": "p3",
       "text": "I warrant your honour.",
       "speaker": "First Player",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I promise you we will, your honour."
     },
     {
       "id": "p4",
       "text": "Be not too tame neither; but let your own discretion be your tutor.\nSuit the action to the word, the word to the action, with this special\nobservance, that you o’erstep not the modesty of nature; for anything\nso overdone is from the purpose of playing, whose end, both at the\nfirst and now, was and is, to hold as ’twere the mirror up to nature;\nto show virtue her own feature, scorn her own image, and the very age\nand body of the time his form and pressure. Now, this overdone, or come\ntardy off, though it make the unskilful laugh, cannot but make the\njudicious grieve; the censure of the which one must in your allowance\no’erweigh a whole theatre of others. O, there be players that I have\nseen play—and heard others praise, and that highly—not to speak it\nprofanely, that, neither having the accent of Christians, nor the gait\nof Christian, pagan, nor man, have so strutted and bellowed that I have\nthought some of Nature’s journeymen had made men, and not made them\nwell, they imitated humanity so abominably.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t be too tame either, but let your own good sense be your teacher. Fit the action to the word, and the word to the action, and take special care that you never go beyond what’s natural. Anything overdone like that goes against the purpose of acting. From the beginning until now, its purpose was and is to hold up a mirror to nature, to show goodness her own face, scorn her own picture, and the very age we live in its own shape and mark. Now if this is overdone, or done badly, it may make ignorant people laugh, but it can only make people with good judgement sad. And the opinion of one of those must matter more to you than a whole theatre full of the others. Oh, there are actors that I’ve seen, and heard others praise, and praise highly, who (I hope God will forgive me for saying it) didn’t speak or walk like Christians, or like pagans, or like men at all. They marched about and roared so much that I thought some of Nature’s poorest workmen had made them, and made them badly, because they copied human beings so horribly."
     },
     {
       "id": "p5",
       "text": "I hope we have reform’d that indifferently with us, sir.",
       "speaker": "First Player",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I hope we’ve improved that fairly well in our company, sir."
     },
     {
       "id": "p6",
       "text": "O reform it altogether. And let those that play your clowns speak no\nmore than is set down for them. For there be of them that will\nthemselves laugh, to set on some quantity of barren spectators to laugh\ntoo, though in the meantime some necessary question of the play be then\nto be considered. That’s villainous, and shows a most pitiful ambition\nin the fool that uses it. Go make you ready.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, get rid of it completely! And don’t let your clowns say any more than is written for them. Some of them will laugh themselves, to make some of the stupid people in the audience laugh too, even when there’s some important point in the play that people should be thinking about. That’s wicked, and it shows a very pitiful ambition in the fool who does it. Go and get ready."
     },
     {
       "id": "p7",
@@ -51,19 +56,22 @@
       "id": "p9",
       "text": "How now, my lord?\nWill the King hear this piece of work?",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "Well, my lord? Will the King hear this play?"
     },
     {
       "id": "p10",
       "text": "And the Queen too, and that presently.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And the Queen too, and at once."
     },
     {
       "id": "p11",
       "text": "Bid the players make haste.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tell the actors to hurry."
     },
     {
       "id": "p12",
@@ -74,13 +82,15 @@
       "id": "p13",
       "text": "Will you two help to hasten them?",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "Will you two help to hurry them?"
     },
     {
       "id": "p14",
-      "text": "ROSENCRANTZ and GUILDENSTERN.\nWe will, my lord.",
+      "text": "We will, my lord.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Rosencrantz and Guildenstern",
+      "modern": "We will, my lord."
     },
     {
       "id": "p15",
@@ -91,7 +101,8 @@
       "id": "p16",
       "text": "What ho, Horatio!",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hello, Horatio!"
     },
     {
       "id": "p17",
@@ -102,121 +113,139 @@
       "id": "p18",
       "text": "Here, sweet lord, at your service.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here, my dear lord, at your service."
     },
     {
       "id": "p19",
       "text": "Horatio, thou art e’en as just a man\nAs e’er my conversation cop’d withal.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Horatio, you’re as good and fair a man as any I’ve ever met."
     },
     {
       "id": "p20",
       "text": "O my dear lord.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, my dear lord—"
     },
     {
       "id": "p21",
       "text": "Nay, do not think I flatter;\nFor what advancement may I hope from thee,\nThat no revenue hast, but thy good spirits\nTo feed and clothe thee? Why should the poor be flatter’d?\nNo, let the candied tongue lick absurd pomp,\nAnd crook the pregnant hinges of the knee\nWhere thrift may follow fawning. Dost thou hear?\nSince my dear soul was mistress of her choice,\nAnd could of men distinguish, her election\nHath seal’d thee for herself. For thou hast been\nAs one, in suffering all, that suffers nothing,\nA man that Fortune’s buffets and rewards\nHast ta’en with equal thanks. And blessed are those\nWhose blood and judgement are so well co-mingled\nThat they are not a pipe for Fortune’s finger\nTo sound what stop she please. Give me that man\nThat is not passion’s slave, and I will wear him\nIn my heart’s core, ay, in my heart of heart,\nAs I do thee. Something too much of this.\nThere is a play tonight before the King.\nOne scene of it comes near the circumstance\nWhich I have told thee, of my father’s death.\nI prithee, when thou see’st that act a-foot,\nEven with the very comment of thy soul\nObserve mine uncle. If his occulted guilt\nDo not itself unkennel in one speech,\nIt is a damned ghost that we have seen;\nAnd my imaginations are as foul\nAs Vulcan’s stithy. Give him heedful note;\nFor I mine eyes will rivet to his face;\nAnd after we will both our judgements join\nIn censure of his seeming.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, don’t think that I’m flattering you. What could I hope to get from you, when you have no money except your good spirits to feed and clothe you? Why should anyone flatter a poor man? No, let sweet tongues lick the hands of foolish, great people, and let willing knees bend where flattery will bring in money. Are you listening? Ever since my dear soul could choose for herself and tell one man from another, she has marked you as her own. Because you’ve suffered everything as if you suffered nothing. You’ve taken the blows and the gifts of luck with equal thanks. And blessed are those whose feelings and judgement are so well mixed that they’re not a pipe for Lady Luck to play any note on that she likes. Give me a man who isn’t a slave to his feelings, and I’ll wear him in the centre of my heart, yes, in my heart of hearts, as I wear you. But that’s enough of this. There’s a play tonight for the King. One scene in it is close to what I told you about my father’s death. Please, when you see that part begin, watch my uncle with the full power of your soul. If his hidden guilt doesn’t come out of its hole at one speech, then it’s an evil ghost that we’ve seen, and my imagination is as black as a blacksmith’s workshop. Watch him carefully. I’ll fix my eyes on his face, and afterwards we’ll put our opinions together and judge how he looked."
     },
     {
       "id": "p22",
       "text": "Well, my lord.\nIf he steal aught the whilst this play is playing,\nAnd ’scape detecting, I will pay the theft.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good, my lord. If he hides anything while this play is going on, and I don’t catch him, I’ll pay for what’s stolen."
     },
     {
       "id": "p23",
       "text": "They are coming to the play. I must be idle.\nGet you a place.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They’re coming to the play. I must act mad. Find yourself a place."
     },
     {
       "id": "p24",
       "text": "Danish march. A flourish. Enter King, Queen, Polonius, Ophelia,\nRosencrantz, Guildenstern and others.",
-      "kind": "speech",
-      "speaker": "Hamlet"
+      "kind": "stage"
     },
     {
       "id": "p25",
       "text": "How fares our cousin Hamlet?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How are you, my nephew Hamlet?"
     },
     {
       "id": "p26",
       "text": "Excellent, i’ faith; of the chameleon’s dish: I eat the air,\npromise-crammed: you cannot feed capons so.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Excellent, really. I eat what the lizard eats, the air, stuffed full of promises. You can’t feed chickens like that."
     },
     {
       "id": "p27",
       "text": "I have nothing with this answer, Hamlet; these words are not mine.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This answer has nothing to do with me, Hamlet. These words aren’t mine."
     },
     {
       "id": "p28",
       "text": "No, nor mine now. [To Polonius.] My lord, you play’d once i’\nth’university, you say?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, and they’re not mine now. (To Polonius) My lord, you say that you once acted at the university?"
     },
     {
       "id": "p29",
       "text": "That did I, my lord, and was accounted a good actor.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I did, my lord, and people thought I was a good actor."
     },
     {
       "id": "p30",
       "text": "What did you enact?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What part did you play?"
     },
     {
       "id": "p31",
       "text": "I did enact Julius Caesar. I was kill’d i’ th’ Capitol. Brutus killed\nme.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I played Julius Caesar. I was killed in the Capitol. Brutus killed me."
     },
     {
       "id": "p32",
       "text": "It was a brute part of him to kill so capital a calf there. Be the\nplayers ready?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It was brutal of him to kill such a capital fool there. Are the actors ready?"
     },
     {
       "id": "p33",
       "text": "Ay, my lord; they stay upon your patience.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my lord. They’re waiting until you’re ready."
     },
     {
       "id": "p34",
       "text": "Come hither, my dear Hamlet, sit by me.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come here, my dear Hamlet, sit beside me."
     },
     {
       "id": "p35",
       "text": "No, good mother, here’s metal more attractive.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, good mother. There’s a stronger magnet here."
     },
     {
       "id": "p36",
       "text": "[To the King.] O ho! do you mark that?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(To the King) Oh ho! Did you notice that?"
     },
     {
       "id": "p37",
       "text": "Lady, shall I lie in your lap?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Lady, shall I lie in your lap?"
     },
     {
       "id": "p38",
@@ -227,97 +256,109 @@
       "id": "p39",
       "text": "No, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, my lord."
     },
     {
       "id": "p40",
       "text": "I mean, my head upon your lap?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I mean, with my head on your lap?"
     },
     {
       "id": "p41",
       "text": "Ay, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my lord."
     },
     {
       "id": "p42",
       "text": "Do you think I meant country matters?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Did you think that I meant something dirty?"
     },
     {
       "id": "p43",
       "text": "I think nothing, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I think nothing, my lord."
     },
     {
       "id": "p44",
       "text": "That’s a fair thought to lie between maids’ legs.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s a nice thought to lie between a girl’s legs."
     },
     {
       "id": "p45",
       "text": "What is, my lord?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is, my lord?"
     },
     {
       "id": "p46",
       "text": "Nothing.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Nothing."
     },
     {
       "id": "p47",
       "text": "You are merry, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re cheerful, my lord."
     },
     {
       "id": "p48",
       "text": "Who, I?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who, me?"
     },
     {
       "id": "p49",
       "text": "Ay, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my lord."
     },
     {
       "id": "p50",
       "text": "O God, your only jig-maker! What should a man do but be merry? For look\nyou how cheerfully my mother looks, and my father died within’s two\nhours.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh God, I’m the best clown you’ll ever see! What should a man do but be cheerful? Look how happy my mother looks, and my father died less than two hours ago."
     },
     {
       "id": "p51",
       "text": "Nay, ’tis twice two months, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, it’s twice two months, my lord."
     },
     {
       "id": "p52",
       "text": "So long? Nay then, let the devil wear black, for I’ll have a suit of\nsables. O heavens! die two months ago, and not forgotten yet? Then\nthere’s hope a great man’s memory may outlive his life half a year. But\nby’r lady, he must build churches then; or else shall he suffer not\nthinking on, with the hobby-horse, whose epitaph is ‘For, O, for O, the\nhobby-horse is forgot!’",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "As long as that? Well then, let the devil wear black, and I’ll have a suit of fine furs. Oh heavens! He died two months ago, and he isn’t forgotten yet? Then there’s hope that a great man may be remembered for half a year after his death. But by our Lady, he must build churches, then, or else no one will think of him, like the toy horse in the old dances, whose grave says, “Oh, oh, the toy horse is forgotten!”"
     },
     {
       "id": "p53",
       "text": "Trumpets sound. The dumb show enters.",
-      "kind": "speech",
-      "speaker": "Hamlet"
+      "kind": "stage"
     },
     {
       "id": "p54",
-      "text": "_Enter a King and a Queen very lovingly; the Queen embracing him and he\nher. She kneels, and makes show of protestation unto him. He takes her\nup, and declines his head upon her neck. Lays him down upon a bank of\nflowers. She, seeing him asleep, leaves him. Anon comes in a fellow,\ntakes off his crown, kisses it, pours poison in the King’s ears, and\nexits. The Queen returns, finds the King dead, and makes passionate\naction. The Poisoner with some three or four Mutes, comes in again,\nseeming to lament with her. The dead body is carried away. The Poisoner\nwoos the Queen with gifts. She seems loth and unwilling awhile, but in\nthe end accepts his love._",
-      "kind": "speech",
-      "speaker": "Hamlet"
+      "text": "Enter a King and a Queen very lovingly; the Queen embracing him and he\nher. She kneels, and makes show of protestation unto him. He takes her\nup, and declines his head upon her neck. Lays him down upon a bank of\nflowers. She, seeing him asleep, leaves him. Anon comes in a fellow,\ntakes off his crown, kisses it, pours poison in the King’s ears, and\nexits. The Queen returns, finds the King dead, and makes passionate\naction. The Poisoner with some three or four Mutes, comes in again,\nseeming to lament with her. The dead body is carried away. The Poisoner\nwoos the Queen with gifts. She seems loth and unwilling awhile, but in\nthe end accepts his love.",
+      "kind": "stage"
     },
     {
       "id": "p55",
@@ -328,19 +369,22 @@
       "id": "p56",
       "text": "What means this, my lord?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What does this mean, my lord?"
     },
     {
       "id": "p57",
       "text": "Marry, this is miching mallecho; it means mischief.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, it’s secret wickedness. It means trouble."
     },
     {
       "id": "p58",
       "text": "Belike this show imports the argument of the play.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Perhaps this show tells us the story of the play."
     },
     {
       "id": "p59",
@@ -351,49 +395,57 @@
       "id": "p60",
       "text": "We shall know by this fellow: the players cannot keep counsel; they’ll\ntell all.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This fellow will tell us. Actors can’t keep a secret. They’ll tell everything."
     },
     {
       "id": "p61",
       "text": "Will they tell us what this show meant?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Will he tell us what that show meant?"
     },
     {
       "id": "p62",
       "text": "Ay, or any show that you’ll show him. Be not you ashamed to show, he’ll\nnot shame to tell you what it means.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, or any show that you’ll show him. If you’re not ashamed to show it, he won’t be ashamed to tell you what it means."
     },
     {
       "id": "p63",
       "text": "You are naught, you are naught: I’ll mark the play.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re bad, you’re bad. I’ll watch the play."
     },
     {
       "id": "p64",
-      "text": "_For us, and for our tragedy,\nHere stooping to your clemency,\nWe beg your hearing patiently._",
+      "text": "For us, and for our tragedy,\nHere stooping to your clemency,\nWe beg your hearing patiently.",
       "speaker": "Prologue",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "For us and for our sad play, we bow to your kindness here, and beg you to listen patiently."
     },
     {
       "id": "p65",
       "text": "Is this a prologue, or the posy of a ring?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is this the beginning of a play, or the little poem inside a ring?"
     },
     {
       "id": "p66",
       "text": "’Tis brief, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s short, my lord."
     },
     {
       "id": "p67",
       "text": "As woman’s love.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Like a woman’s love."
     },
     {
       "id": "p68",
@@ -404,67 +456,78 @@
       "id": "p69",
       "text": "Full thirty times hath Phoebus’ cart gone round\nNeptune’s salt wash and Tellus’ orbed ground,\nAnd thirty dozen moons with borrow’d sheen\nAbout the world have times twelve thirties been,\nSince love our hearts, and Hymen did our hands\nUnite commutual in most sacred bands.",
       "speaker": "Player King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Full thirty times the sun’s bright carriage has gone round the salt sea and the round earth, and thirty times twelve moons, with their borrowed light, have gone round the world, since love joined our hearts, and marriage joined our hands, in the most holy bond."
     },
     {
       "id": "p70",
       "text": "So many journeys may the sun and moon\nMake us again count o’er ere love be done.\nBut, woe is me, you are so sick of late,\nSo far from cheer and from your former state,\nThat I distrust you. Yet, though I distrust,\nDiscomfort you, my lord, it nothing must:\nFor women’s fear and love holds quantity,\nIn neither aught, or in extremity.\nNow what my love is, proof hath made you know,\nAnd as my love is siz’d, my fear is so.\nWhere love is great, the littlest doubts are fear;\nWhere little fears grow great, great love grows there.",
       "speaker": "Player Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "May the sun and moon make us count as many journeys again before our love ends! But how sad I am! You’ve been so ill lately, so far from cheerful, and so unlike what you were, that I’m afraid for you. But though I’m afraid, my lord, it mustn’t worry you at all. Because a woman’s fear and love are always equal: either there’s nothing of them, or there’s too much. You know from experience how great my love is, and my fear is just as great as my love. Where love is great, the smallest doubts turn into fear, and where little fears grow great, great love is growing there."
     },
     {
       "id": "p71",
       "text": "Faith, I must leave thee, love, and shortly too:\nMy operant powers their functions leave to do:\nAnd thou shalt live in this fair world behind,\nHonour’d, belov’d, and haply one as kind\nFor husband shalt thou—",
       "speaker": "Player King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Truly, I must leave you, my love, and soon. My strength is no longer doing its work. And you’ll live on in this beautiful world after me, honoured and loved, and perhaps you’ll find another man as kind for a husband—"
     },
     {
       "id": "p72",
       "text": "O confound the rest.\nSuch love must needs be treason in my breast.\nIn second husband let me be accurst!\nNone wed the second but who kill’d the first.",
       "speaker": "Player Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, don’t say the rest! A love like that would be treason in my heart. If I take a second husband, let me be cursed! No woman marries a second unless she killed the first."
     },
     {
       "id": "p73",
       "text": "[Aside.] Wormwood, wormwood.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(Aside) That’s bitter, bitter."
     },
     {
       "id": "p74",
       "text": "The instances that second marriage move\nAre base respects of thrift, but none of love.\nA second time I kill my husband dead,\nWhen second husband kisses me in bed.",
       "speaker": "Player Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The reasons that make people marry a second time are low thoughts of money, and never love. I kill my dead husband a second time when a second husband kisses me in bed."
     },
     {
       "id": "p75",
       "text": "I do believe you think what now you speak;\nBut what we do determine, oft we break.\nPurpose is but the slave to memory,\nOf violent birth, but poor validity:\nWhich now, like fruit unripe, sticks on the tree,\nBut fall unshaken when they mellow be.\nMost necessary ’tis that we forget\nTo pay ourselves what to ourselves is debt.\nWhat to ourselves in passion we propose,\nThe passion ending, doth the purpose lose.\nThe violence of either grief or joy\nTheir own enactures with themselves destroy.\nWhere joy most revels, grief doth most lament;\nGrief joys, joy grieves, on slender accident.\nThis world is not for aye; nor ’tis not strange\nThat even our loves should with our fortunes change,\nFor ’tis a question left us yet to prove,\nWhether love lead fortune, or else fortune love.\nThe great man down, you mark his favourite flies,\nThe poor advanc’d makes friends of enemies;\nAnd hitherto doth love on fortune tend:\nFor who not needs shall never lack a friend,\nAnd who in want a hollow friend doth try,\nDirectly seasons him his enemy.\nBut orderly to end where I begun,\nOur wills and fates do so contrary run\nThat our devices still are overthrown.\nOur thoughts are ours, their ends none of our own.\nSo think thou wilt no second husband wed,\nBut die thy thoughts when thy first lord is dead.",
       "speaker": "Player King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I believe that you think what you say now, but we often break what we’ve decided. A plan is only the slave of memory. It’s strong when it’s born, but it doesn’t last. Now it holds on to the tree like fruit that isn’t ripe, but when it’s soft it falls without being shaken. We have to forget to pay ourselves the debts that we owe ourselves. What we promise ourselves in strong feeling, we lose when the feeling ends. When grief or joy is violent, it destroys itself and its own plans together. Where joy is wildest, grief weeps most, and for the smallest reason grief turns to joy and joy to grief. This world doesn’t last for ever, and it isn’t strange that even our loves should change when our luck changes. It’s a question we still have to answer, whether love leads luck, or luck leads love. When a great man falls, you see his best friends run away. When a poor man rises, his enemies become his friends. So far, love has always followed luck, because a man who needs nothing will never lack a friend, and a man in need who tries a false friend turns him into an enemy at once. But to end properly where I began, what we want and what happens to us run in such opposite directions that our plans are always overturned. Our thoughts are our own, but how they end is not. So you may think that you’ll never marry a second husband, but your thoughts will die when your first lord is dead."
     },
     {
       "id": "p76",
       "text": "Nor earth to me give food, nor heaven light,\nSport and repose lock from me day and night,\nTo desperation turn my trust and hope,\nAn anchor’s cheer in prison be my scope,\nEach opposite that blanks the face of joy,\nMeet what I would have well, and it destroy!\nBoth here and hence pursue me lasting strife,\nIf, once a widow, ever I be wife.",
       "speaker": "Player Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "May the earth give me no food, and heaven no light! May day and night lock me away from play and rest! May my trust and hope turn to despair, and may the poor life of a prisoner in his cell be all I have! May everything that turns the face of joy pale meet everything that I wish well, and destroy it! May endless trouble follow me, both here and after death, if I’m ever a wife again once I’m a widow!"
     },
     {
       "id": "p77",
       "text": "[To Ophelia.] If she should break it now.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(To Ophelia) What if she breaks that promise now?"
     },
     {
       "id": "p78",
       "text": "’Tis deeply sworn. Sweet, leave me here awhile.\nMy spirits grow dull, and fain I would beguile\nThe tedious day with sleep.\n[Sleeps.]",
       "speaker": "Player King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s a serious promise. My sweet, leave me here for a while. I’m growing tired, and I’d like to pass the long, dull day in sleep. (He sleeps)"
     },
     {
       "id": "p79",
       "text": "Sleep rock thy brain,\nAnd never come mischance between us twain.",
       "speaker": "Player Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "May sleep rock your brain, and may no bad luck ever come between us two!"
     },
     {
       "id": "p80",
@@ -475,43 +538,50 @@
       "id": "p81",
       "text": "Madam, how like you this play?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Madam, how do you like this play?"
     },
     {
       "id": "p82",
       "text": "The lady protests too much, methinks.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I think the lady promises too much."
     },
     {
       "id": "p83",
       "text": "O, but she’ll keep her word.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, but she’ll keep her word."
     },
     {
       "id": "p84",
       "text": "Have you heard the argument? Is there no offence in’t?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you know the story? Is there anything in it that could offend?"
     },
     {
       "id": "p85",
       "text": "No, no, they do but jest, poison in jest; no offence i’ th’ world.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, no, they’re only joking. They poison for fun. There’s nothing in the world to offend anyone."
     },
     {
       "id": "p86",
       "text": "What do you call the play?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What do you call the play?"
     },
     {
       "id": "p87",
       "text": "The Mousetrap. Marry, how? Tropically. This play is the image of a\nmurder done in Vienna. Gonzago is the Duke’s name, his wife Baptista:\nyou shall see anon; ’tis a knavish piece of work: but what o’ that?\nYour majesty, and we that have free souls, it touches us not. Let the\ngall’d jade wince; our withers are unwrung.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "“The Mousetrap.” Why? It’s a figure of speech. This play shows a murder that happened in Vienna. The Duke’s name is Gonzago, and his wife is Baptista. You’ll see soon. It’s a wicked piece of work, but what does that matter? It doesn’t touch your Majesty, or us, who have clear consciences. Let the horse with a sore back jump. Our own backs aren’t hurting."
     },
     {
       "id": "p88",
@@ -522,49 +592,57 @@
       "id": "p89",
       "text": "This is one Lucianus, nephew to the King.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "This is a man called Lucianus, the King’s nephew."
     },
     {
       "id": "p90",
       "text": "You are a good chorus, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You explain everything very well, my lord."
     },
     {
       "id": "p91",
       "text": "I could interpret between you and your love, if I could see the puppets\ndallying.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I could explain what goes on between you and your lover, if I could see the puppets playing."
     },
     {
       "id": "p92",
       "text": "You are keen, my lord, you are keen.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re sharp, my lord, you’re sharp."
     },
     {
       "id": "p93",
       "text": "It would cost you a groaning to take off my edge.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’d have to groan a little to take away my sharpness."
     },
     {
       "id": "p94",
       "text": "Still better, and worse.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Better and better, and worse and worse."
     },
     {
       "id": "p95",
       "text": "So you mistake your husbands.—Begin, murderer. Pox, leave thy damnable\nfaces, and begin. Come, the croaking raven doth bellow for revenge.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "For better and for worse, that’s how you women trick your husbands. Begin, murderer. Damn you, stop making horrible faces and begin. Come on, “The croaking raven is screaming for revenge.”"
     },
     {
       "id": "p96",
       "text": "Thoughts black, hands apt, drugs fit, and time agreeing,\nConfederate season, else no creature seeing;\nThou mixture rank, of midnight weeds collected,\nWith Hecate’s ban thrice blasted, thrice infected,\nThy natural magic and dire property\nOn wholesome life usurp immediately.",
       "speaker": "Lucianus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Black thoughts, ready hands, the right poison and the right time. The hour helps me, and no living thing can see me. You evil mixture, made of weeds picked at midnight, three times cursed and three times poisoned by the queen of witches, let your natural magic and terrible power steal this healthy life at once."
     },
     {
       "id": "p97",
@@ -575,43 +653,50 @@
       "id": "p98",
       "text": "He poisons him i’ th’garden for’s estate. His name’s Gonzago. The story\nis extant, and written in very choice Italian. You shall see anon how\nthe murderer gets the love of Gonzago’s wife.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He poisons him in the garden to get his kingdom. His name’s Gonzago. The story still exists, and it’s written in very fine Italian. Soon you’ll see how the murderer wins the love of Gonzago’s wife."
     },
     {
       "id": "p99",
       "text": "The King rises.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The King is standing up."
     },
     {
       "id": "p100",
       "text": "What, frighted with false fire?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, frightened by a gun with no bullet?"
     },
     {
       "id": "p101",
       "text": "How fares my lord?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How are you, my lord?"
     },
     {
       "id": "p102",
       "text": "Give o’er the play.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Stop the play."
     },
     {
       "id": "p103",
       "text": "Give me some light. Away.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Give me some light! Let’s go!"
     },
     {
       "id": "p104",
-      "text": "All.\nLights, lights, lights.",
+      "text": "Lights, lights, lights.",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "All",
+      "modern": "Lights, lights, lights!"
     },
     {
       "id": "p105",
@@ -622,55 +707,64 @@
       "id": "p106",
       "text": "Why, let the strucken deer go weep,\nThe hart ungalled play;\nFor some must watch, while some must sleep,\nSo runs the world away.\nWould not this, sir, and a forest of feathers, if the rest of my\nfortunes turn Turk with me; with two Provincial roses on my razed\nshoes, get me a fellowship in a cry of players, sir?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, let the wounded deer go and weep, and let the unhurt one play. Some must stay awake while some must sleep, and that’s the way the world goes. Sir, if the rest of my luck turned against me, wouldn’t this, with a forest of feathers on my hat and two big roses on my fancy shoes, get me a place in a company of actors?"
     },
     {
       "id": "p107",
       "text": "Half a share.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Half a place."
     },
     {
       "id": "p108",
       "text": "A whole one, I.\nFor thou dost know, O Damon dear,\nThis realm dismantled was\nOf Jove himself, and now reigns here\nA very, very—pajock.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A whole one, I say! “For you know, oh dear Damon, that this kingdom lost great Jove himself, and now the one who rules here is a very, very... peacock.”"
     },
     {
       "id": "p109",
       "text": "You might have rhymed.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You could have made it rhyme."
     },
     {
       "id": "p110",
       "text": "O good Horatio, I’ll take the ghost’s word for a thousand pound. Didst\nperceive?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, good Horatio, I’d bet a thousand pounds that the ghost told the truth. Did you see?"
     },
     {
       "id": "p111",
       "text": "Very well, my lord.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Very well, my lord."
     },
     {
       "id": "p112",
       "text": "Upon the talk of the poisoning?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "When they talked about the poisoning?"
     },
     {
       "id": "p113",
       "text": "I did very well note him.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I watched him very closely."
     },
     {
       "id": "p114",
       "text": "Ah, ha! Come, some music. Come, the recorders.\nFor if the king like not the comedy,\nWhy then, belike he likes it not, perdie.\nCome, some music.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Ah, ha! Come, let’s have some music. Come, the recorders. “Because if the King doesn’t like the play, why, then perhaps he just doesn’t like it.” Come, some music!"
     },
     {
       "id": "p115",
@@ -681,157 +775,183 @@
       "id": "p116",
       "text": "Good my lord, vouchsafe me a word with you.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My good lord, may I have a word with you?"
     },
     {
       "id": "p117",
       "text": "Sir, a whole history.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Sir, you may have a whole history."
     },
     {
       "id": "p118",
       "text": "The King, sir—",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The King, sir—"
     },
     {
       "id": "p119",
       "text": "Ay, sir, what of him?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, sir, what about him?"
     },
     {
       "id": "p120",
       "text": "Is in his retirement, marvellous distempered.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He’s in his room, and he’s terribly upset."
     },
     {
       "id": "p121",
       "text": "With drink, sir?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "From drinking, sir?"
     },
     {
       "id": "p122",
       "text": "No, my lord; rather with choler.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, my lord, from anger."
     },
     {
       "id": "p123",
       "text": "Your wisdom should show itself more richer to signify this to the\ndoctor, for me to put him to his purgation would perhaps plunge him\ninto far more choler.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’d show more wisdom if you told this to his doctor. If I gave him medicine to clean out his system, it would perhaps throw him into even more anger."
     },
     {
       "id": "p124",
       "text": "Good my lord, put your discourse into some frame, and start not so\nwildly from my affair.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My good lord, please talk sensibly, and don’t run away so wildly from what I’ve come to say."
     },
     {
       "id": "p125",
       "text": "I am tame, sir, pronounce.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m tame, sir. Speak."
     },
     {
       "id": "p126",
       "text": "The Queen your mother, in most great affliction of spirit, hath sent me\nto you.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The Queen, your mother, is very deeply upset, and has sent me to you."
     },
     {
       "id": "p127",
       "text": "You are welcome.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re welcome."
     },
     {
       "id": "p128",
       "text": "Nay, good my lord, this courtesy is not of the right breed. If it shall\nplease you to make me a wholesome answer, I will do your mother’s\ncommandment; if not, your pardon and my return shall be the end of my\nbusiness.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, my good lord, this isn’t the right kind of politeness. If you’ll be kind enough to give me a sensible answer, I’ll do what your mother ordered. If not, I’ll ask you to excuse me, and go back, and that will be the end of my business."
     },
     {
       "id": "p129",
       "text": "Sir, I cannot.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Sir, I can’t."
     },
     {
       "id": "p130",
       "text": "What, my lord?",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Can’t what, my lord?"
     },
     {
       "id": "p131",
       "text": "Make you a wholesome answer. My wit’s diseased. But, sir, such answer\nas I can make, you shall command; or rather, as you say, my mother.\nTherefore no more, but to the matter. My mother, you say,—",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Give you a sensible answer. My mind is sick. But, sir, any answer that I can give is yours to order, or rather, as you say, my mother’s. So no more of that, but to the point. My mother, you say—"
     },
     {
       "id": "p132",
       "text": "Then thus she says: your behaviour hath struck her into amazement and\nadmiration.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This is what she says: the way you’ve behaved has shocked and amazed her."
     },
     {
       "id": "p133",
       "text": "O wonderful son, that can so stonish a mother! But is there no sequel\nat the heels of this mother’s admiration?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what a wonderful son, who can amaze his mother like that! But isn’t anything following along behind this mother’s amazement?"
     },
     {
       "id": "p134",
       "text": "She desires to speak with you in her closet ere you go to bed.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She wants to speak with you in her room before you go to bed."
     },
     {
       "id": "p135",
       "text": "We shall obey, were she ten times our mother. Have you any further\ntrade with us?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ll obey, even if she were our mother ten times over. Do you have any other business with us?"
     },
     {
       "id": "p136",
       "text": "My lord, you once did love me.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, you used to love me."
     },
     {
       "id": "p137",
       "text": "And so I do still, by these pickers and stealers.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And I still do, I swear by these thieving hands."
     },
     {
       "id": "p138",
       "text": "Good my lord, what is your cause of distemper? You do surely bar the\ndoor upon your own liberty if you deny your griefs to your friend.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My good lord, why are you so upset? You’re surely locking the door on your own freedom if you won’t tell your troubles to your friend."
     },
     {
       "id": "p139",
       "text": "Sir, I lack advancement.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Sir, I have no hope of rising any higher."
     },
     {
       "id": "p140",
       "text": "How can that be, when you have the voice of the King himself for your\nsuccession in Denmark?",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How can that be, when the King himself has said that you’ll be the next King of Denmark?"
     },
     {
       "id": "p141",
       "text": "Ay, sir, but while the grass grows—the proverb is something musty.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, sir, but “while the grass grows...” The saying is a little old."
     },
     {
       "id": "p142",
@@ -842,67 +962,78 @@
       "id": "p143",
       "text": "O, the recorders. Let me see one.—To withdraw with you, why do you go\nabout to recover the wind of me, as if you would drive me into a toil?",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "Oh, the recorders! Let me see one. (To Guildenstern) A word in private. Why do you keep trying to get round behind me, as if you wanted to drive me into a net?"
     },
     {
       "id": "p144",
       "text": "O my lord, if my duty be too bold, my love is too unmannerly.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, my lord, if I’m too bold in my duty, it’s because my love makes me forget my manners."
     },
     {
       "id": "p145",
       "text": "I do not well understand that. Will you play upon this pipe?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I don’t quite understand that. Will you play this pipe?"
     },
     {
       "id": "p146",
       "text": "My lord, I cannot.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, I can’t."
     },
     {
       "id": "p147",
       "text": "I pray you.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please."
     },
     {
       "id": "p148",
       "text": "Believe me, I cannot.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Believe me, I can’t."
     },
     {
       "id": "p149",
       "text": "I do beseech you.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I beg you."
     },
     {
       "id": "p150",
       "text": "I know no touch of it, my lord.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I don’t know how to touch it, my lord."
     },
     {
       "id": "p151",
       "text": "’Tis as easy as lying: govern these ventages with your finger and\nthumb, give it breath with your mouth, and it will discourse most\neloquent music. Look you, these are the stops.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s as easy as lying. Cover these holes with your fingers and thumb, blow into it with your mouth, and it’ll speak the most beautiful music. Look, these are the holes."
     },
     {
       "id": "p152",
       "text": "But these cannot I command to any utterance of harmony. I have not the\nskill.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But I can’t make them play any harmony. I don’t have the skill."
     },
     {
       "id": "p153",
       "text": "Why, look you now, how unworthy a thing you make of me! You would play\nupon me; you would seem to know my stops; you would pluck out the heart\nof my mystery; you would sound me from my lowest note to the top of my\ncompass; and there is much music, excellent voice, in this little\norgan, yet cannot you make it speak. ’Sblood, do you think I am easier\nto be played on than a pipe? Call me what instrument you will, though\nyou can fret me, you cannot play upon me.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, look now, what a worthless thing you make of me! You want to play on me. You want people to think that you know which holes to press. You want to pull out the heart of my secret. You want to make me sound from my lowest note to the very top of my range. And there’s a great deal of music, an excellent voice, in this little instrument, but you can’t make it speak. By God, do you think I’m easier to play on than a pipe? Call me any instrument you like. You can annoy my strings, but you can’t play on me."
     },
     {
       "id": "p154",
@@ -913,61 +1044,71 @@
       "id": "p155",
       "text": "God bless you, sir.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "God bless you, sir."
     },
     {
       "id": "p156",
       "text": "My lord, the Queen would speak with you, and presently.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, the Queen wants to speak with you, and at once."
     },
     {
       "id": "p157",
       "text": "Do you see yonder cloud that’s almost in shape of a camel?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you see that cloud over there that’s almost the shape of a camel?"
     },
     {
       "id": "p158",
       "text": "By the mass, and ’tis like a camel indeed.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "By God, it really is like a camel."
     },
     {
       "id": "p159",
       "text": "Methinks it is like a weasel.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I think it’s like a weasel."
     },
     {
       "id": "p160",
       "text": "It is backed like a weasel.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It has a back like a weasel."
     },
     {
       "id": "p161",
       "text": "Or like a whale.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Or like a whale?"
     },
     {
       "id": "p162",
       "text": "Very like a whale.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Very like a whale."
     },
     {
       "id": "p163",
       "text": "Then will I come to my mother by and by.—They fool me to the top of my\nbent.—I will come by and by.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then I’ll come to my mother soon. (Aside) They’re making me play the fool as far as I can go. (To Polonius) I’ll come soon."
     },
     {
       "id": "p164",
       "text": "I will say so.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll tell her that."
     },
     {
       "id": "p165",
@@ -978,7 +1119,8 @@
       "id": "p166",
       "text": "By and by is easily said. Leave me, friends.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "“Soon” is easily said. Leave me, friends."
     },
     {
       "id": "p167",
@@ -989,12 +1131,195 @@
       "id": "p168",
       "text": "’Tis now the very witching time of night,\nWhen churchyards yawn, and hell itself breathes out\nContagion to this world. Now could I drink hot blood,\nAnd do such bitter business as the day\nWould quake to look on. Soft now, to my mother.\nO heart, lose not thy nature; let not ever\nThe soul of Nero enter this firm bosom:\nLet me be cruel, not unnatural.\nI will speak daggers to her, but use none;\nMy tongue and soul in this be hypocrites.\nHow in my words somever she be shent,\nTo give them seals never, my soul, consent.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "Now it’s the time of night when witches are about, when graveyards open their mouths, and hell itself breathes out sickness into this world. Now I could drink hot blood, and do such bitter things that the day would shake to see them. But quiet, now to my mother. Oh heart, don’t lose your natural feeling. Never let the soul of Nero, who killed his mother, enter this strong breast. Let me be cruel, but not unnatural. I’ll speak daggers to her, but I won’t use any. In this, my tongue and my soul must be false to each other. However much my words hurt her, my soul must never agree to turn them into actions."
     },
     {
       "id": "p169",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Hamlet tells the actors how to act naturally. He asks Horatio to watch the King during the play. The play shows a man who poisons a sleeping king and wins his wife, just as the ghost described. When the poison is poured, the King jumps up, calls for light and leaves. Hamlet is now sure that he is guilty. Rosencrantz and Guildenstern bring a message that his mother wants to see him. Hamlet tells them that they cannot play on him like a pipe, and goes to his mother, promising to hurt her only with words.",
+  "characters": [
+    {
+      "name": "Hamlet",
+      "note": "The Prince, who has planned the play as a trap."
+    },
+    {
+      "name": "Horatio",
+      "note": "The friend Hamlet trusts most."
+    },
+    {
+      "name": "The King (Claudius)",
+      "note": "The man the trap is meant for."
+    },
+    {
+      "name": "The Queen (Gertrude)",
+      "note": "Hamlet's mother, who watches the play beside the King."
+    },
+    {
+      "name": "Ophelia",
+      "note": "Hamlet sits beside her and makes rude jokes."
+    },
+    {
+      "name": "Polonius",
+      "note": "The King's adviser, who brings the Queen's message."
+    },
+    {
+      "name": "Rosencrantz and Guildenstern",
+      "note": "The friends whom Hamlet no longer trusts."
+    },
+    {
+      "name": "The players",
+      "note": "The actors. They play a king, a queen and Lucianus, the murderer."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "trippingly": "lightly and easily.",
+    "mouth": "here, speak too loudly.",
+    "lief": "here, gladly.",
+    "town-crier": "a man who shouted news in the streets.",
+    "torrent": "a fast, strong flood.",
+    "tempest": "a violent storm.",
+    "beget": "here, produce.",
+    "temperance": "self-control.",
+    "robustious": "loud and rough.",
+    "periwig-pated": "wearing a wig.",
+    "tatters": "torn pieces.",
+    "groundlings": "people who stood in the cheapest places in the theatre.",
+    "inexplicable": "impossible to explain.",
+    "termagant": "a noisy, violent god in old plays.",
+    "herod": "a cruel king who shouted a lot in old religious plays.",
+    "warrant": "here, promise.",
+    "discretion": "good sense.",
+    "tutor": "a teacher.",
+    "observance": "here, care.",
+    "pressure": "here, a mark pressed into something.",
+    "tardy off": "here, done badly.",
+    "judicious": "having good judgement.",
+    "censure": "here, a judgement, an opinion.",
+    "profanely": "without respect for God.",
+    "gait": "a way of walking.",
+    "pagan": "someone who is not a Christian, in the language of the time.",
+    "strutted": "walked in a proud way.",
+    "bellowed": "shouted loudly.",
+    "journeymen": "here, workers who are not masters.",
+    "abominably": "very badly.",
+    "indifferently": "here, fairly well.",
+    "barren": "here, stupid, empty.",
+    "cop’d withal": "met with.",
+    "advancement": "a rise to a better position.",
+    "revenue": "income, money.",
+    "candied": "covered with sugar.",
+    "pomp": "splendid show.",
+    "fawning": "flattering someone to gain something.",
+    "election": "here, a choice.",
+    "buffets": "blows.",
+    "co-mingled": "mixed together.",
+    "occulted": "hidden.",
+    "unkennel": "here, come out, like a fox from its hole.",
+    "vulcan": "the Roman god of fire and metalwork.",
+    "stithy": "a blacksmith's workshop.",
+    "rivet": "fix firmly.",
+    "aught": "anything.",
+    "idle": "here, foolish or mad.",
+    "chameleon": "a lizard that changes colour; people thought it lived on air.",
+    "capons": "male chickens fattened for eating.",
+    "enact": "act a part.",
+    "capitol": "an important building in ancient Rome.",
+    "brute": "cruel, like an animal; a joke on the name Brutus.",
+    "sables": "expensive dark furs.",
+    "hobby-horse": "here, a man dressed as a horse in old dances.",
+    "epitaph": "words on a grave.",
+    "miching mallecho": "secret wickedness.",
+    "belike": "perhaps.",
+    "argument": "here, the story of a play.",
+    "prologue": "an introduction to a play.",
+    "counsel": "here, a secret.",
+    "naught": "here, naughty, rude.",
+    "tragedy": "a serious play with a sad ending.",
+    "clemency": "mercy, kindness.",
+    "posy": "here, a short poem carved in a ring.",
+    "phoebus": "the sun god.",
+    "neptune": "the god of the sea.",
+    "tellus": "the goddess of the earth.",
+    "sheen": "shining light.",
+    "hymen": "the god of marriage.",
+    "sacred": "holy.",
+    "operant": "working.",
+    "haply": "perhaps.",
+    "treason": "the crime of betraying a king or country.",
+    "wormwood": "a very bitter plant.",
+    "base": "here, low, not noble.",
+    "thrift": "here, money, profit.",
+    "validity": "here, strength.",
+    "lament": "weep, show sorrow.",
+    "slender": "here, very small.",
+    "for aye": "for ever.",
+    "hollow": "here, false.",
+    "devices": "here, plans.",
+    "repose": "rest.",
+    "desperation": "complete loss of hope.",
+    "anchor": "here, a religious person who lives alone in a cell.",
+    "strife": "trouble, fighting.",
+    "fain": "gladly.",
+    "beguile": "here, pass pleasantly.",
+    "mischance": "bad luck.",
+    "twain": "two.",
+    "protests": "here, promises strongly.",
+    "methinks": "it seems to me.",
+    "jest": "a joke.",
+    "tropically": "here, as a figure of speech.",
+    "knavish": "wicked.",
+    "gall’d jade": "a worn-out horse with sores.",
+    "wince": "jump or show pain.",
+    "withers": "the top of a horse's shoulders.",
+    "chorus": "here, an actor who explains the play.",
+    "dallying": "here, playing at love.",
+    "pox": "a disease; here, a curse.",
+    "raven": "a large black bird.",
+    "confederate": "here, helping.",
+    "hecate": "the goddess of witches.",
+    "ban": "here, a curse.",
+    "dire": "terrible.",
+    "usurp": "take without any right.",
+    "extant": "still existing.",
+    "false fire": "a gun fired without a bullet.",
+    "hart": "a male deer.",
+    "ungalled": "not hurt.",
+    "turn turk": "here, change completely, turn against.",
+    "provincial roses": "here, large ribbon roses on shoes.",
+    "cry": "here, a company or pack.",
+    "damon": "a shepherd's name in old poems; a true friend.",
+    "jove": "the king of the gods.",
+    "pajock": "probably a peacock, a proud, showy bird.",
+    "recorders": "simple wooden pipes for playing music.",
+    "perdie": "by God (from French).",
+    "vouchsafe": "kindly give.",
+    "distempered": "upset or ill.",
+    "choler": "anger.",
+    "purgation": "here, a medical cleaning of the body.",
+    "affliction": "suffering.",
+    "admiration": "here, amazement.",
+    "sequel": "something that follows.",
+    "closet": "here, a private room.",
+    "pickers and stealers": "hands.",
+    "succession": "here, the right to be the next king.",
+    "proverb": "a wise old saying; this one says that while the grass grows, the horse starves.",
+    "musty": "old and stale.",
+    "toil": "here, a net or trap.",
+    "ventages": "the holes in a pipe.",
+    "eloquent": "speaking beautifully.",
+    "compass": "here, the range of notes.",
+    "fret": "here, both annoy and press the strings of an instrument.",
+    "weasel": "a small, thin wild animal.",
+    "bent": "here, the furthest I can go.",
+    "contagion": "disease that spreads.",
+    "quake": "shake.",
+    "nero": "a cruel Roman emperor who had his mother killed.",
+    "hypocrites": "people who pretend to be better than they are.",
+    "shent": "here, hurt by words."
+  }
 }

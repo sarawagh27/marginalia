@@ -11,55 +11,64 @@
       "id": "p2",
       "text": "But who did bid thee join with us?",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But who told you to join us?"
     },
     {
       "id": "p3",
       "text": "Macbeth.",
       "speaker": "Third Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Macbeth."
     },
     {
       "id": "p4",
       "text": "He needs not our mistrust; since he delivers\nOur offices and what we have to do\nTo the direction just.",
       "speaker": "Second Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We don’t need to distrust him, because he knows our job and tells us what we have to do exactly as Macbeth instructed."
     },
     {
       "id": "p5",
       "text": "Then stand with us.\nThe west yet glimmers with some streaks of day.\nNow spurs the lated traveller apace,\nTo gain the timely inn; and near approaches\nThe subject of our watch.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then stay with us. There are still a few streaks of daylight in the west. Now the late traveller rides hard to reach an inn in time, and the man we’re waiting for is getting close."
     },
     {
       "id": "p6",
       "text": "Hark! I hear horses.",
       "speaker": "Third Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Listen! I hear horses."
     },
     {
       "id": "p7",
       "text": "[Within.] Give us a light there, ho!",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(From off stage) Hey, bring us a light there!"
     },
     {
       "id": "p8",
       "text": "Then ’tis he; the rest\nThat are within the note of expectation\nAlready are i’ th’ court.",
       "speaker": "Second Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then it’s him. Everyone else on the guest list is already at the palace."
     },
     {
       "id": "p9",
       "text": "His horses go about.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "His horses are being taken the long way around."
     },
     {
       "id": "p10",
       "text": "Almost a mile; but he does usually,\nSo all men do, from hence to the palace gate\nMake it their walk.",
       "speaker": "Third Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s almost a mile. But, like everyone else, he usually walks from here to the palace gate."
     },
     {
       "id": "p11",
@@ -70,31 +79,36 @@
       "id": "p12",
       "text": "A light, a light!",
       "speaker": "Second Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A light, a light!"
     },
     {
       "id": "p13",
       "text": "’Tis he.",
       "speaker": "Third Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s him."
     },
     {
       "id": "p14",
       "text": "Stand to’t.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Get ready."
     },
     {
       "id": "p15",
       "text": "It will be rain tonight.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s going to rain tonight."
     },
     {
       "id": "p16",
       "text": "Let it come down.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then let it pour."
     },
     {
       "id": "p17",
@@ -105,7 +119,8 @@
       "id": "p18",
       "text": "O, treachery! Fly, good Fleance, fly, fly, fly!\nThou mayst revenge—O slave!",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, treachery! Run, good Fleance, run, run, run! You may live to take revenge—Oh, you villain!"
     },
     {
       "id": "p19",
@@ -116,36 +131,73 @@
       "id": "p20",
       "text": "Who did strike out the light?",
       "speaker": "Third Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who put out the light?"
     },
     {
       "id": "p21",
       "text": "Was’t not the way?",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Wasn’t that the plan?"
     },
     {
       "id": "p22",
       "text": "There’s but one down: the son is fled.",
       "speaker": "Third Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There’s only one down. The son has got away."
     },
     {
       "id": "p23",
       "text": "We have lost best half of our affair.",
       "speaker": "Second Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ve lost the more important half of the job."
     },
     {
       "id": "p24",
       "text": "Well, let’s away, and say how much is done.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, let’s go and report how much we’ve done."
     },
     {
       "id": "p25",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "A third murderer, sent by Macbeth, joins the other two outside the palace. When Banquo and Fleance arrive on foot with a torch, the men attack. Banquo is killed, but he shouts to his son to run, and Fleance escapes in the dark. The murderers know that they have done only half the job.",
+  "characters": [
+    {
+      "name": "First and Second Murderers",
+      "note": "The two men Macbeth hired."
+    },
+    {
+      "name": "Third Murderer",
+      "note": "A stranger who says Macbeth sent him too."
+    },
+    {
+      "name": "Banquo",
+      "note": "On his way back to the palace for the feast."
+    },
+    {
+      "name": "Fleance",
+      "note": "Banquo’s son, walking with him."
+    }
+  ],
+  "glossary": {
+    "bid": "here, told or ordered.",
+    "mistrust": "lack of trust; suspicion.",
+    "offices": "here, duties or tasks.",
+    "glimmers": "shines faintly.",
+    "lated": "delayed; out late.",
+    "apace": "quickly.",
+    "hark": "listen.",
+    "hence": "from here.",
+    "treachery": "betraying someone’s trust.",
+    "mayst": "may, used with ‘thou’."
+  },
+  "difficulty": "hard"
 }

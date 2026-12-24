@@ -11,174 +11,253 @@
       "id": "p2",
       "text": "What, shall this speech be spoke for our excuse?\nOr shall we on without apology?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, shall we give the usual speech to excuse ourselves? Or shall we just go in without an apology?"
     },
     {
       "id": "p3",
       "text": "The date is out of such prolixity:\nWe’ll have no Cupid hoodwink’d with a scarf,\nBearing a Tartar’s painted bow of lath,\nScaring the ladies like a crow-keeper;\nNor no without-book prologue, faintly spoke\nAfter the prompter, for our entrance:\nBut let them measure us by what they will,\nWe’ll measure them a measure, and be gone.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Long speeches like that are out of fashion. We won’t have anyone dressed as a blindfolded Cupid, carrying a painted toy bow and scaring the ladies like a scarecrow. And we won’t have a speech half remembered and whispered after a prompter as we come in. Let them judge us however they like. We’ll dance one dance with them and leave."
     },
     {
       "id": "p4",
       "text": "Give me a torch, I am not for this ambling;\nBeing but heavy I will bear the light.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Give me a torch. I’m not in the mood for dancing. I feel so dark and heavy that I’ll carry the light."
     },
     {
       "id": "p5",
       "text": "Nay, gentle Romeo, we must have you dance.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, dear Romeo, we must have you dance."
     },
     {
       "id": "p6",
       "text": "Not I, believe me, you have dancing shoes,\nWith nimble soles, I have a soul of lead\nSo stakes me to the ground I cannot move.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not me, believe me. You have dancing shoes with light soles. I have a soul of lead that pins me to the ground so that I can’t move."
     },
     {
       "id": "p7",
       "text": "You are a lover, borrow Cupid’s wings,\nAnd soar with them above a common bound.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re a lover. Borrow Cupid’s wings and fly higher than an ordinary jump."
     },
     {
       "id": "p8",
       "text": "I am too sore enpierced with his shaft\nTo soar with his light feathers, and so bound,\nI cannot bound a pitch above dull woe.\nUnder love’s heavy burden do I sink.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Cupid’s arrow has wounded me too badly for me to fly with his light feathers. I’m so tied down that I can’t rise above my dull sadness. I’m sinking under love’s heavy weight."
     },
     {
       "id": "p9",
       "text": "And, to sink in it, should you burden love;\nToo great oppression for a tender thing.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If you sink into love, you’ll weigh it down. You’re too heavy for such a tender thing."
     },
     {
       "id": "p10",
       "text": "Is love a tender thing? It is too rough,\nToo rude, too boisterous; and it pricks like thorn.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is love a tender thing? It’s too rough, too rude, too wild, and it pricks like a thorn."
     },
     {
       "id": "p11",
       "text": "If love be rough with you, be rough with love;\nPrick love for pricking, and you beat love down.\nGive me a case to put my visage in: [Putting on a mask.]\nA visor for a visor. What care I\nWhat curious eye doth quote deformities?\nHere are the beetle-brows shall blush for me.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If love is rough with you, be rough with love. Prick it back when it pricks you, and you’ll beat it. Give me a mask to put my face in, a mask to cover a mask! (He puts it on) What do I care if curious eyes notice how ugly I am? This mask with its heavy eyebrows can blush for me."
     },
     {
       "id": "p12",
       "text": "Come, knock and enter; and no sooner in\nBut every man betake him to his legs.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come on, knock and go in. And as soon as we’re inside, everyone start dancing."
     },
     {
       "id": "p13",
       "text": "A torch for me: let wantons, light of heart,\nTickle the senseless rushes with their heels;\nFor I am proverb’d with a grandsire phrase,\nI’ll be a candle-holder and look on,\nThe game was ne’er so fair, and I am done.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A torch for me. Let cheerful people with light hearts tickle the floor with their heels. I’ll follow an old saying, hold the candle and watch. The game was never so good, but I’m finished with it."
     },
     {
       "id": "p14",
       "text": "Tut, dun’s the mouse, the constable’s own word:\nIf thou art dun, we’ll draw thee from the mire\nOr save your reverence love, wherein thou stickest\nUp to the ears. Come, we burn daylight, ho.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, be as quiet as a mouse, as the policeman says! If you’re a horse stuck in the mud, we’ll pull you out of this—excuse me—love, which you’re stuck in up to your ears. Come on, we’re wasting daylight!"
     },
     {
       "id": "p15",
       "text": "Nay, that’s not so.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, we’re not, it’s night."
     },
     {
       "id": "p16",
       "text": "I mean sir, in delay\nWe waste our lights in vain, light lights by day.\nTake our good meaning, for our judgment sits\nFive times in that ere once in our five wits.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I mean, sir, that by waiting we waste our torches, like lamps burning in the daytime. Take what we mean, because there’s five times more sense in that than in our five senses."
     },
     {
       "id": "p17",
       "text": "And we mean well in going to this mask;\nBut ’tis no wit to go.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We mean well by going to this party, but it isn’t sensible to go."
     },
     {
       "id": "p18",
       "text": "Why, may one ask?",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, may I ask?"
     },
     {
       "id": "p19",
       "text": "I dreamt a dream tonight.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I had a dream last night."
     },
     {
       "id": "p20",
       "text": "And so did I.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "So did I."
     },
     {
       "id": "p21",
       "text": "Well what was yours?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, what was yours?"
     },
     {
       "id": "p22",
       "text": "That dreamers often lie.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That dreamers often lie."
     },
     {
       "id": "p23",
       "text": "In bed asleep, while they do dream things true.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "In bed, asleep, while they dream things that are true."
     },
     {
       "id": "p24",
       "text": "O, then, I see Queen Mab hath been with you.\nShe is the fairies’ midwife, and she comes\nIn shape no bigger than an agate-stone\nOn the fore-finger of an alderman,\nDrawn with a team of little atomies\nOver men’s noses as they lie asleep:\nHer waggon-spokes made of long spinners’ legs;\nThe cover, of the wings of grasshoppers;\nHer traces, of the smallest spider’s web;\nThe collars, of the moonshine’s watery beams;\nHer whip of cricket’s bone; the lash, of film;\nHer waggoner, a small grey-coated gnat,\nNot half so big as a round little worm\nPrick’d from the lazy finger of a maid:\nHer chariot is an empty hazelnut,\nMade by the joiner squirrel or old grub,\nTime out o’ mind the fairies’ coachmakers.\nAnd in this state she gallops night by night\nThrough lovers’ brains, and then they dream of love;\nO’er courtiers’ knees, that dream on curtsies straight;\nO’er lawyers’ fingers, who straight dream on fees;\nO’er ladies’ lips, who straight on kisses dream,\nWhich oft the angry Mab with blisters plagues,\nBecause their breaths with sweetmeats tainted are:\nSometime she gallops o’er a courtier’s nose,\nAnd then dreams he of smelling out a suit;\nAnd sometime comes she with a tithe-pig’s tail,\nTickling a parson’s nose as a lies asleep,\nThen dreams he of another benefice:\nSometime she driveth o’er a soldier’s neck,\nAnd then dreams he of cutting foreign throats,\nOf breaches, ambuscados, Spanish blades,\nOf healths five fathom deep; and then anon\nDrums in his ear, at which he starts and wakes;\nAnd, being thus frighted, swears a prayer or two,\nAnd sleeps again. This is that very Mab\nThat plats the manes of horses in the night;\nAnd bakes the elf-locks in foul sluttish hairs,\nWhich, once untangled, much misfortune bodes:\nThis is the hag, when maids lie on their backs,\nThat presses them, and learns them first to bear,\nMaking them women of good carriage:\nThis is she,—",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, then I see Queen Mab has been with you. She’s the fairies’ midwife, who brings people’s dreams to birth. She comes in a shape no bigger than the stone in a councillor’s ring, pulled by a team of tiny creatures over men’s noses as they lie asleep. Her wheel spokes are made from the legs of long spiders, the cover from grasshoppers’ wings, the reins from the finest spider’s web, and the collars from watery moonbeams. Her whip is a cricket’s bone with a lash of thread, and her driver is a small gnat in a grey coat, not half as big as the little round worm pricked out of a lazy girl’s finger. Her carriage is an empty hazelnut, made by the squirrel or the old grub, who have been the fairies’ coachmakers for longer than anyone can remember. Like this she gallops night after night through lovers’ brains, and then they dream of love; over courtiers’ knees, and they dream at once of bowing; over lawyers’ fingers, and they dream of fees; over ladies’ lips, and they dream of kisses, though Mab often gets angry and gives them blisters because their breath smells of sweets. Sometimes she gallops over a courtier’s nose, and he dreams he has smelled out a chance to make money. Sometimes she comes with the tail of a pig given to the church, and tickles a parson’s nose as he sleeps, and he dreams of another well-paid job. Sometimes she drives over a soldier’s neck, and he dreams of cutting enemy throats, of broken walls, ambushes, Spanish swords and drinks five fathoms deep. Then suddenly she drums in his ear. He jumps, wakes up frightened, swears a prayer or two and goes back to sleep. This is the same Mab who tangles horses’ manes in the night and knots dirty hair into lumps, which bring bad luck if you untangle them. This is the hag who gives girls dreams that weigh on them as they lie asleep, and teaches them to carry burdens. This is the one who—"
     },
     {
       "id": "p25",
       "text": "Peace, peace, Mercutio, peace,\nThou talk’st of nothing.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Quiet, quiet, Mercutio, quiet! You’re talking about nothing."
     },
     {
       "id": "p26",
       "text": "True, I talk of dreams,\nWhich are the children of an idle brain,\nBegot of nothing but vain fantasy,\nWhich is as thin of substance as the air,\nAnd more inconstant than the wind, who woos\nEven now the frozen bosom of the north,\nAnd, being anger’d, puffs away from thence,\nTurning his side to the dew-dropping south.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "True, I’m talking about dreams, which are the children of an idle brain, born from nothing but empty imagination. They’re as thin as air and more changeable than the wind, which courts the frozen north one moment, then gets angry, blows away from there and turns towards the dewy south."
     },
     {
       "id": "p27",
       "text": "This wind you talk of blows us from ourselves:\nSupper is done, and we shall come too late.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This wind you’re talking about is blowing us off course. Supper is over, and we’ll get there too late."
     },
     {
       "id": "p28",
       "text": "I fear too early: for my mind misgives\nSome consequence yet hanging in the stars,\nShall bitterly begin his fearful date\nWith this night’s revels; and expire the term\nOf a despised life, clos’d in my breast\nBy some vile forfeit of untimely death.\nBut he that hath the steerage of my course\nDirect my suit. On, lusty gentlemen!",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Too early, I’m afraid. I have a feeling that something still hanging in the stars will begin its bitter, fearful course with tonight’s party, and will end my worthless life with a cruel, early death. But let him who steers my ship guide my sails! Come on, cheerful gentlemen!"
     },
     {
       "id": "p29",
       "text": "Strike, drum.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Beat the drum."
     },
     {
       "id": "p30",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Romeo, Benvolio and Romeo’s friend Mercutio walk to the Capulet feast wearing masks. Romeo is too sad to dance and says he had a dream that worries him. Mercutio laughs at dreams with a wild, brilliant speech about Queen Mab, the tiny fairy who gives them to people. Romeo still fears that tonight will start something that ends in his early death, but he goes on anyway.",
+  "characters": [
+    {
+      "name": "Romeo",
+      "note": "Montague’s son, sad and uneasy about going to the feast."
+    },
+    {
+      "name": "Mercutio",
+      "note": "Romeo’s witty, wild friend, and a relative of the Prince."
+    },
+    {
+      "name": "Benvolio",
+      "note": "Romeo’s cousin, who wants to get to the party."
+    }
+  ],
+  "glossary": {
+    "maskers": "people wearing masks for a party.",
+    "prolixity": "using too many words.",
+    "hoodwink’d": "here, blindfolded.",
+    "lath": "thin wood.",
+    "prologue": "an introduction to a play or speech.",
+    "ambling": "here, dancing.",
+    "nimble": "quick and light.",
+    "soar": "fly high.",
+    "shaft": "here, an arrow.",
+    "woe": "great sadness.",
+    "boisterous": "rough and noisy.",
+    "visage": "a face.",
+    "visor": "a mask.",
+    "deformities": "here, ugly features.",
+    "rushes": "here, plants laid on floors like a carpet.",
+    "mire": "deep mud.",
+    "midwife": "a person who helps at a birth.",
+    "agate": "a hard stone used in rings.",
+    "alderman": "a town councillor.",
+    "atomies": "tiny creatures.",
+    "gnat": "a small flying insect.",
+    "joiner": "here, a carpenter.",
+    "sweetmeats": "sweets.",
+    "tithe": "a tenth of what people earned, given to the church.",
+    "benefice": "a paid job in the church.",
+    "ambuscados": "ambushes, surprise attacks.",
+    "fathom": "a unit of depth, about 1.8 metres.",
+    "anon": "here, soon after.",
+    "bodes": "is a sign of something to come.",
+    "inconstant": "always changing.",
+    "misgives": "here, has a feeling that something is wrong.",
+    "revels": "parties and celebrations.",
+    "untimely": "too early."
+  },
+  "difficulty": "hard"
 }

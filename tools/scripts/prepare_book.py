@@ -47,7 +47,7 @@ def smart_title(raw: str) -> str:
             }:
                 words.append(f"{pre}{core.upper()}{post}")
                 continue
-        words.append(w.title())
+        words.append(re.sub(r"(?<=[A-Za-z])(['’])S\b", r"\1s", w.title()))  # title() gives "Macbeth’S"
     return " ".join(words)
 
 
@@ -129,6 +129,8 @@ def to_paragraphs(body: str):
 
 STAGE_RE = re.compile(r"^(?:\[.*\]|Enter\b.*|Re-enter\b.*|Exeunt\b.*|Exit\b.*|Aside\b.*|Alarum\b.*|Flourish\b.*|Dies\b.*)$", re.I)
 SPEAKER_LINE_RE = re.compile(r"^([1-9]?\s*[A-Z][A-Z\s'\-]{1,28})\.\s*(.*)$")
+# A name alone on its line, including joint speakers: "HORATIO and MARCELLUS.", "Both."
+SPEAKER_ONLY_RE = re.compile(r"^(?:(?:[1-9]\s+)?[A-Z](?:[A-Z\s'’,\-]| and ){1,45}\.?|(?:Both|All)\.)$")
 
 
 def to_play_blocks(body: str):
@@ -151,8 +153,8 @@ def to_play_blocks(body: str):
             blocks.append({"text": joined.strip("[]"), "kind": "stage"})
             continue
         # Handle standalone speaker on one line followed by speech
-        if len(lines) >= 2 and re.match(r"^(?:[1-9]\s+)?[A-Z][A-Z\s'\-]{1,28}\.?$", lines[0]):
-            speaker = smart_title(lines[0].rstrip("."))
+        if len(lines) >= 2 and SPEAKER_ONLY_RE.match(lines[0]):
+            speaker = smart_title(lines[0].rstrip(".")).replace(" And ", " and ")
             blocks.append({"speaker": speaker, "text": "\n".join(lines[1:]), "kind": "speech"})
             continue
         m = SPEAKER_LINE_RE.match(lines[0])

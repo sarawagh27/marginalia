@@ -11,19 +11,22 @@
       "id": "p2",
       "text": "That which hath made them drunk hath made me bold:\nWhat hath quench’d them hath given me fire.—Hark!—Peace!\nIt was the owl that shriek’d, the fatal bellman,\nWhich gives the stern’st good night. He is about it.\nThe doors are open; and the surfeited grooms\nDo mock their charge with snores: I have drugg’d their possets,\nThat death and nature do contend about them,\nWhether they live or die.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The drink that made the servants drunk has made me brave. What put out their fire has lit mine.—Listen!—Quiet! It was the owl that screeched, the bellman of death, who gives the grimmest good night. Macbeth is doing it now. The doors are open, and the overfed, drunken servants make a joke of their duty by snoring. I put drugs in their bedtime drinks, so that death and nature are fighting over whether they live or die."
     },
     {
       "id": "p3",
       "text": "[Within.] Who’s there?—what, ho!",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(From inside) Who’s there? Hey, what’s that?"
     },
     {
       "id": "p4",
       "text": "Alack! I am afraid they have awak’d,\nAnd ’tis not done. Th’ attempt and not the deed\nConfounds us.—Hark!—I laid their daggers ready;\nHe could not miss ’em.—Had he not resembled\nMy father as he slept, I had done’t.—My husband!",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh no! I’m afraid they have woken up and it isn’t done. If we try and fail, we are ruined.—Listen!—I put their daggers out ready. He couldn’t have missed them.—If he hadn’t looked like my father as he slept, I would have done it myself.—My husband!"
     },
     {
       "id": "p5",
@@ -34,55 +37,64 @@
       "id": "p6",
       "text": "I have done the deed.—Didst thou not hear a noise?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have done it.—Didn’t you hear a noise?"
     },
     {
       "id": "p7",
       "text": "I heard the owl scream and the crickets cry.\nDid not you speak?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I heard the owl screech and the crickets chirp. Didn’t you say something?"
     },
     {
       "id": "p8",
       "text": "When?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "When?"
     },
     {
       "id": "p9",
       "text": "Now.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Just now."
     },
     {
       "id": "p10",
       "text": "As I descended?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "As I came down?"
     },
     {
       "id": "p11",
       "text": "Ay.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes."
     },
     {
       "id": "p12",
       "text": "Hark!—Who lies i’ th’ second chamber?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Listen!—Who is sleeping in the second bedroom?"
     },
     {
       "id": "p13",
       "text": "Donalbain.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Donalbain."
     },
     {
       "id": "p14",
       "text": "This is a sorry sight.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This is a miserable sight."
     },
     {
       "id": "p15",
@@ -93,79 +105,92 @@
       "id": "p16",
       "text": "A foolish thought, to say a sorry sight.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s a foolish thing to say, a miserable sight."
     },
     {
       "id": "p17",
       "text": "There’s one did laugh in’s sleep, and one cried, “Murder!”\nThat they did wake each other: I stood and heard them.\nBut they did say their prayers, and address’d them\nAgain to sleep.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "One of them laughed in his sleep, and one cried, “Murder!” and they woke each other up. I stood and listened to them. But they said their prayers and settled down to sleep again."
     },
     {
       "id": "p18",
       "text": "There are two lodg’d together.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Two of them are sharing that room."
     },
     {
       "id": "p19",
       "text": "One cried, “God bless us!” and, “Amen,” the other,\nAs they had seen me with these hangman’s hands.\nList’ning their fear, I could not say “Amen,”\nWhen they did say, “God bless us.”",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "One cried, “God bless us!” and the other, “Amen,” as if they had seen me with these executioner’s hands. I heard the fear in their voices, but I couldn’t say “Amen” when they said, “God bless us.”"
     },
     {
       "id": "p20",
       "text": "Consider it not so deeply.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t think about it so deeply."
     },
     {
       "id": "p21",
       "text": "But wherefore could not I pronounce “Amen”?\nI had most need of blessing, and “Amen”\nStuck in my throat.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But why couldn’t I say “Amen”? I needed a blessing more than anyone, and “Amen” stuck in my throat."
     },
     {
       "id": "p22",
       "text": "These deeds must not be thought\nAfter these ways; so, it will make us mad.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We mustn’t think about these things in that way. If we do, it will drive us mad."
     },
     {
       "id": "p23",
       "text": "Methought I heard a voice cry, “Sleep no more!\nMacbeth does murder sleep,”—the innocent sleep;\nSleep that knits up the ravell’d sleave of care,\nThe death of each day’s life, sore labour’s bath,\nBalm of hurt minds, great nature’s second course,\nChief nourisher in life’s feast.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I thought I heard a voice cry, “Sleep no more! Macbeth is murdering sleep.” Innocent sleep, which knits up the tangled threads of our worries, the death that ends each day’s life, the bath that eases hard work, the ointment for hurt minds, the main course at nature’s table, the best food in the feast of life."
     },
     {
       "id": "p24",
       "text": "What do you mean?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What do you mean?"
     },
     {
       "id": "p25",
       "text": "Still it cried, “Sleep no more!” to all the house:\n“Glamis hath murder’d sleep, and therefore Cawdor\nShall sleep no more. Macbeth shall sleep no more!”",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It went on crying, “Sleep no more!” to the whole house. “Glamis has murdered sleep, and so Cawdor will sleep no more. Macbeth will sleep no more!”"
     },
     {
       "id": "p26",
       "text": "Who was it that thus cried? Why, worthy thane,\nYou do unbend your noble strength to think\nSo brainsickly of things. Go get some water,\nAnd wash this filthy witness from your hand.—\nWhy did you bring these daggers from the place?\nThey must lie there: go carry them, and smear\nThe sleepy grooms with blood.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who was it that cried out like that? Noble thane, you weaken your own great strength when you think about things in such a sick way. Go and get some water, and wash this filthy evidence off your hands.—Why did you bring these daggers away from the room? They must stay there. Go and take them back, and smear the sleeping servants with blood."
     },
     {
       "id": "p27",
       "text": "I’ll go no more:\nI am afraid to think what I have done;\nLook on’t again I dare not.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I won’t go back. I’m afraid to think about what I have done, and I don’t dare look at it again."
     },
     {
       "id": "p28",
       "text": "Infirm of purpose!\nGive me the daggers. The sleeping and the dead\nAre but as pictures. ’Tis the eye of childhood\nThat fears a painted devil. If he do bleed,\nI’ll gild the faces of the grooms withal,\nFor it must seem their guilt.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How weak you are! Give me the daggers. Sleeping people and dead people are only like pictures. Only a child is afraid of a painting of a devil. If he is still bleeding, I’ll paint the servants’ faces with his blood, because it must look as if they are guilty."
     },
     {
       "id": "p29",
@@ -176,7 +201,8 @@
       "id": "p30",
       "text": "Whence is that knocking?\nHow is’t with me, when every noise appals me?\nWhat hands are here? Ha, they pluck out mine eyes!\nWill all great Neptune’s ocean wash this blood\nClean from my hand? No, this my hand will rather\nThe multitudinous seas incarnadine,\nMaking the green one red.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where is that knocking coming from? What is wrong with me, when every noise terrifies me? Whose hands are these? Ha, they are tearing out my eyes! Will all the water in the great sea god Neptune’s ocean wash this blood off my hand? No, my hand will turn all the countless seas blood-red instead, making the green water red all over."
     },
     {
       "id": "p31",
@@ -187,18 +213,62 @@
       "id": "p32",
       "text": "My hands are of your color, but I shame\nTo wear a heart so white. [Knocking within.] I hear knocking\nAt the south entry:—retire we to our chamber.\nA little water clears us of this deed:\nHow easy is it then! Your constancy\nHath left you unattended.—[Knocking within.] Hark, more knocking.\nGet on your nightgown, lest occasion call us\nAnd show us to be watchers. Be not lost\nSo poorly in your thoughts.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My hands are the same colour as yours, but I would be ashamed to have a heart as white and cowardly. (Knocking) I hear someone knocking at the south door. Let’s go back to our room. A little water will clean this deed away, so how easy it is! Your firmness has deserted you.—(Knocking) Listen, more knocking. Put on your nightgown, in case we are called and people see that we were still up. Don’t stand there so miserably lost in your thoughts."
     },
     {
       "id": "p33",
       "text": "To know my deed, ’twere best not know myself. [Knocking within.]\nWake Duncan with thy knocking! I would thou couldst!",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If I have to face what I have done, I would rather not know who I am. (Knocking) Wake Duncan with your knocking! I wish you could!"
     },
     {
       "id": "p34",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Lady Macbeth waits while her husband kills Duncan. He comes back shaking, with bloody hands, still carrying the daggers and sure he heard a voice cry that he will never sleep again. He refuses to go back, so she returns the daggers and smears the sleeping servants with blood. Someone knocks at the castle gate, and Macbeth already wishes the knocking could wake Duncan.",
+  "characters": [
+    {
+      "name": "Lady Macbeth",
+      "note": "Macbeth’s wife, waiting in the dark after drugging the King’s servants."
+    },
+    {
+      "name": "Macbeth",
+      "note": "The King’s host, who has gone upstairs."
+    },
+    {
+      "name": "Donalbain",
+      "note": "Duncan’s younger son, asleep in a nearby room."
+    }
+  ],
+  "glossary": {
+    "quench’d": "here, put to sleep. It usually means put out a fire or satisfied a thirst.",
+    "bellman": "a night watchman who rang a bell, also outside prisons before executions.",
+    "surfeited": "having eaten or drunk too much.",
+    "grooms": "here, servants.",
+    "possets": "hot bedtime drinks of milk with wine or ale.",
+    "contend": "fight or compete.",
+    "alack": "a cry of sadness or worry.",
+    "confounds": "here, ruins.",
+    "descended": "came down.",
+    "wherefore": "why.",
+    "methought": "it seemed to me.",
+    "knits": "joins together, as with yarn.",
+    "ravell’d": "tangled.",
+    "sleave": "a loose silk thread.",
+    "balm": "a soothing ointment.",
+    "nourisher": "something that feeds and strengthens.",
+    "infirm": "weak.",
+    "gild": "cover with gold; here, smear with blood.",
+    "withal": "with it; as well.",
+    "appals": "horrifies.",
+    "neptune’s": "belonging to Neptune, the Roman god of the sea.",
+    "multitudinous": "very many; vast.",
+    "incarnadine": "turn blood-red.",
+    "constancy": "here, firmness of mind."
+  },
+  "difficulty": "hard"
 }

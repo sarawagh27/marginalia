@@ -1,57 +1,73 @@
 {
   "title": "The Preface",
   "difficulty": "medium",
-  "recap": "Oscar Wilde opens the novel with twenty-five short epigrams arguing that art exists for beauty rather than moral instruction, and that when critics argue over a book, they reveal more about themselves than about the artist.",
+  "recap": "Before the story begins, Oscar Wilde gives his ideas about art in a list of short, surprising sentences. He says that art exists to be beautiful, not to teach people how to behave, and that books are not moral or immoral, only well or badly written. He also says that what we see in a work of art tells us more about ourselves than about the artist.",
   "characters": [
     {
-      "name": "Oscar Wilde (Authorial voice)",
-      "note": "Speaks directly to readers and critics before Chapter I, defending artistic freedom."
+      "name": "Oscar Wilde",
+      "note": "The author, who speaks directly to the reader here. The story itself begins in the next chapter."
     }
   ],
   "glossary": {
-    "epigram": "A concise, witty, often paradoxical statement.",
-    "cultivated": "Refined and educated in taste, manners, and appreciation of art.",
-    "caliban": "The half-monstrous character from Shakespeare's The Tempest, used here as a symbol of crude outrage.",
-    "romanticism": "An artistic movement emphasizing imagination, intense emotion, and idealized experience.",
-    "morbid": "Showing an unhealthy preoccupation with dark, disturbing, or gloomy subjects.",
-    "unpardonable": "Impossible to excuse or forgive.",
-    "accord": "Agreement or harmony."
+    "conceal": "hide.",
+    "autobiography": "the story of a person's own life.",
+    "corrupt": "here, spoiled or bad inside.",
+    "cultivated": "educated and with good taste.",
+    "the elect": "the chosen few.",
+    "immoral": "morally wrong.",
+    "realism": "art that shows life as it really is.",
+    "caliban": "an ugly, half-human monster in Shakespeare's play The Tempest.",
+    "glass": "here, a mirror.",
+    "romanticism": "art that is full of imagination and strong feelings.",
+    "medium": "here, the material an artist works with, such as paint or words.",
+    "ethical": "about right and wrong.",
+    "unpardonable": "impossible to forgive.",
+    "mannerism": "a habit, often an annoying one.",
+    "morbid": "having an unhealthy interest in dark things.",
+    "vice": "evil or bad behaviour.",
+    "virtue": "goodness.",
+    "craft": "a skill or art.",
+    "peril": "danger.",
+    "spectator": "a person who watches.",
+    "diversity": "variety, difference.",
+    "vital": "here, full of life.",
+    "in accord": "in agreement."
   },
   "paragraphs": [
     {
       "id": "p1",
       "text": "The artist is the creator of beautiful things. To reveal art and conceal the artist is art’s aim. The critic is he who can translate into another manner or a new material his impression of beautiful things.",
-      "modern": "An artist creates beauty, aiming to let the artwork shine while keeping the maker out of the spotlight. A critic puts their personal reaction to that beauty into fresh words or ideas."
+      "modern": "The artist is the person who creates beautiful things. The aim of art is to show the art and to hide the artist. The critic is the person who can take the feeling that beautiful things give, and put it into another form or a new material."
     },
     {
       "id": "p2",
       "text": "The highest as the lowest form of criticism is a mode of autobiography. Those who find ugly meanings in beautiful things are corrupt without being charming. This is a fault.",
-      "modern": "All criticism—great or petty—is really self-portraiture. People who project ugly meanings onto beautiful art are unpleasant without even being witty, which is a failing."
+      "modern": "All criticism, the highest kind and the lowest kind, is really a way of writing about your own life. People who find ugly meanings in beautiful things are spoiled inside, and they are not even charming. This is a fault."
     },
     {
       "id": "p3",
       "text": "Those who find beautiful meanings in beautiful things are the cultivated. For these there is hope. They are the elect to whom beautiful things mean only beauty.",
-      "modern": "People who see beauty in beautiful works have real taste, and there is hope for them—they belong to the rare group for whom beauty needs no extra moral lesson."
+      "modern": "People who find beautiful meanings in beautiful things are the ones with real taste. There is hope for them. They are the chosen few, and for them beautiful things mean only beauty."
     },
     {
       "id": "p4",
       "text": "There is no such thing as a moral or an immoral book. Books are well written, or badly written. That is all.",
-      "modern": "A book cannot be moral or immoral; it can only be written well or written poorly. Nothing else decides its artistic worth."
+      "modern": "There is no such thing as a moral book or an immoral book. Books are well written, or they are badly written. That is all."
     },
     {
       "id": "p5",
       "text": "The nineteenth century dislike of realism is the rage of Caliban seeing his own face in a glass.",
-      "modern": "The nineteenth century's hatred of realism is like the monster Caliban raging when he sees his own reflection in a mirror."
+      "modern": "The nineteenth century hates realism, the art that shows life as it is. This is like the anger of the ugly monster Caliban when he sees his own face in a mirror."
     },
     {
       "id": "p6",
       "text": "The nineteenth century dislike of romanticism is the rage of Caliban not seeing his own face in a glass. The moral life of man forms part of the subject-matter of the artist, but the morality of art consists in the perfect use of an imperfect medium. No artist desires to prove anything. Even things that are true can be proved. No artist has ethical sympathies. An ethical sympathy in an artist is an unpardonable mannerism of style. No artist is ever morbid. The artist can express everything. Thought and language are to the artist instruments of an art. Vice and virtue are to the artist materials for an art. From the point of view of form, the type of all the arts is the art of the musician. From the point of view of feeling, the actor’s craft is the type. All art is at once surface and symbol. Those who go beneath the surface do so at their peril. Those who read the symbol do so at their peril. It is the spectator, and not life, that art really mirrors. Diversity of opinion about a work of art shows that the work is new, complex, and vital. When critics disagree, the artist is in accord with himself. We can forgive a man for making a useful thing as long as he does not admire it. The only excuse for making a useless thing is that one admires it intensely.",
-      "modern": "Yet hating romanticism is just Caliban raging because he cannot find himself in the mirror. Artists can write about human morality, but art's own morality is simply crafting an imperfect medium with mastery. An artist does not try to lecture or prove arguments—even obvious facts can be proved—and should not preach. Nothing human is too dark for expression; ideas, words, good, and evil are simply raw paint and clay. Music shows perfection of form, while acting captures pure feeling. Every artwork is both gleaming surface and hidden symbol, and anyone who digs too recklessly beneath either takes their own risk, because art mirrors the viewer rather than life. Sharp debate proves a work is fresh and alive; when critics argue, the artist knows they stayed true to themselves. Making something practical is fine so long as you don't brag about it—the only reason to create something impractical like pure art is loving it deeply."
+      "modern": "The nineteenth century also hates romanticism, the art of dreams and strong feelings. This is like the anger of Caliban when he does not see his own face in a mirror. People’s moral lives are one of the things that an artist can write about or paint, but the morality of art itself is only the perfect use of tools that are not perfect. No artist wants to prove anything. Even true things can be proved. No artist takes sides about right and wrong. If an artist does, it is an unforgivable bad habit of style. No artist ever has an unhealthy mind. The artist can express everything. For the artist, thought and language are the tools of an art. For the artist, evil and goodness are the materials of an art. If you think about form, the model for all the arts is the art of the musician. If you think about feeling, the model is the art of the actor. All art is both a surface and a symbol. People who look below the surface do so at their own risk. People who try to read the symbol do so at their own risk. What art really shows, like a mirror, is not life, but the person who looks at it. When people have different opinions about a work of art, it shows that the work is new, complex and alive. When the critics disagree with each other, the artist agrees with himself. We can forgive a man for making a useful thing, as long as he does not admire it. The only excuse for making a useless thing is that you admire it very deeply."
     },
     {
       "id": "p7",
       "text": "All art is quite useless.",
-      "modern": "All true art serves no practical purpose beyond beauty."
+      "modern": "All art is completely useless."
     },
     {
       "id": "p8",

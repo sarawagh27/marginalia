@@ -1,5 +1,5 @@
 {
-  "title": "Act II · Scene III. Friar Lawrence’S Cell",
+  "title": "Act II · Scene III. Friar Lawrence’s Cell",
   "format": "play",
   "paragraphs": [
     {
@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "The grey-ey’d morn smiles on the frowning night,\nChequering the eastern clouds with streaks of light;\nAnd fleckled darkness like a drunkard reels\nFrom forth day’s pathway, made by Titan’s fiery wheels\nNow, ere the sun advance his burning eye,\nThe day to cheer, and night’s dank dew to dry,\nI must upfill this osier cage of ours\nWith baleful weeds and precious-juiced flowers.\nThe earth that’s nature’s mother, is her tomb;\nWhat is her burying grave, that is her womb:\nAnd from her womb children of divers kind\nWe sucking on her natural bosom find.\nMany for many virtues excellent,\nNone but for some, and yet all different.\nO, mickle is the powerful grace that lies\nIn plants, herbs, stones, and their true qualities.\nFor naught so vile that on the earth doth live\nBut to the earth some special good doth give;\nNor aught so good but, strain’d from that fair use,\nRevolts from true birth, stumbling on abuse.\nVirtue itself turns vice being misapplied,\nAnd vice sometime’s by action dignified.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The grey-eyed morning smiles at the frowning night and marks the eastern clouds with streaks of light. Spotted darkness staggers like a drunk out of the way of the sun god Titan’s fiery wheels. Now, before the sun raises its burning eye to cheer the day and dry the night’s damp dew, I must fill this willow basket with poisonous weeds and flowers full of precious juice. The earth is nature’s mother and also her grave. The place where she’s buried is also the womb that gives birth to her. From it come children of many kinds, feeding at their mother’s breast. Many have several excellent uses, all have some, and yet every one is different. Oh, there’s great healing power in plants, herbs and stones, and in their true qualities! Nothing on earth is so bad that it doesn’t give the earth some special good. And nothing is so good that it doesn’t turn bad when it’s used in the wrong way. Goodness itself becomes evil when it’s misused, and something evil can sometimes do good."
     },
     {
       "id": "p3",
@@ -21,120 +22,190 @@
     {
       "id": "p4",
       "text": "Within the infant rind of this weak flower\nPoison hath residence, and medicine power:\nFor this, being smelt, with that part cheers each part;\nBeing tasted, slays all senses with the heart.\nTwo such opposed kings encamp them still\nIn man as well as herbs,—grace and rude will;\nAnd where the worser is predominant,\nFull soon the canker death eats up that plant.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Friar Lawrence",
+      "modern": "In the young skin of this weak flower there is both poison and the power to heal. If you smell it, it refreshes your whole body. If you taste it, it stops your heart and kills all your senses. Two enemy kings like these are always camped inside people as well as plants: goodness and selfish desire. Where the worse one is stronger, death, like a worm, soon eats up the plant."
     },
     {
       "id": "p5",
       "text": "Good morrow, father.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good morning, father."
     },
     {
       "id": "p6",
       "text": "Benedicite!\nWhat early tongue so sweet saluteth me?\nYoung son, it argues a distemper’d head\nSo soon to bid good morrow to thy bed.\nCare keeps his watch in every old man’s eye,\nAnd where care lodges sleep will never lie;\nBut where unbruised youth with unstuff’d brain\nDoth couch his limbs, there golden sleep doth reign.\nTherefore thy earliness doth me assure\nThou art uprous’d with some distemperature;\nOr if not so, then here I hit it right,\nOur Romeo hath not been in bed tonight.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God bless you! Whose sweet voice greets me so early? Young man, you must have a troubled mind to leave your bed so soon. Worry keeps every old man awake, and where worry lives, sleep never comes. But where healthy young people with untroubled minds lie down, golden sleep rules. So your being up so early tells me that something is upsetting you. Or if it isn’t that, then I guess right: our Romeo hasn’t been to bed tonight."
     },
     {
       "id": "p7",
       "text": "That last is true; the sweeter rest was mine.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That last guess is true, but I had a sweeter rest."
     },
     {
       "id": "p8",
       "text": "God pardon sin. Wast thou with Rosaline?",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God forgive you! Were you with Rosaline?"
     },
     {
       "id": "p9",
       "text": "With Rosaline, my ghostly father? No.\nI have forgot that name, and that name’s woe.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "With Rosaline, my holy father? No. I’ve forgotten that name, and the sadness it brought."
     },
     {
       "id": "p10",
       "text": "That’s my good son. But where hast thou been then?",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s my good son! But where have you been, then?"
     },
     {
       "id": "p11",
       "text": "I’ll tell thee ere thou ask it me again.\nI have been feasting with mine enemy,\nWhere on a sudden one hath wounded me\nThat’s by me wounded. Both our remedies\nWithin thy help and holy physic lies.\nI bear no hatred, blessed man; for lo,\nMy intercession likewise steads my foe.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll tell you before you ask me again. I’ve been feasting with my enemy. There, all of a sudden, someone wounded me, and I wounded her. Your help and holy medicine can heal us both. I feel no hatred, holy man, because what I’m asking will help my enemy too."
     },
     {
       "id": "p12",
       "text": "Be plain, good son, and homely in thy drift;\nRiddling confession finds but riddling shrift.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Speak clearly, good son, and say plainly what you mean. A confession in riddles only gets forgiveness in riddles."
     },
     {
       "id": "p13",
       "text": "Then plainly know my heart’s dear love is set\nOn the fair daughter of rich Capulet.\nAs mine on hers, so hers is set on mine;\nAnd all combin’d, save what thou must combine\nBy holy marriage. When, and where, and how\nWe met, we woo’d, and made exchange of vow,\nI’ll tell thee as we pass; but this I pray,\nThat thou consent to marry us today.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then let me say plainly that I love rich Capulet’s beautiful daughter. She loves me as I love her, and everything is agreed except what you must join by holy marriage. I’ll tell you as we go when, where and how we met, fell in love and exchanged promises. But I beg you, agree to marry us today."
     },
     {
       "id": "p14",
       "text": "Holy Saint Francis! What a change is here!\nIs Rosaline, that thou didst love so dear,\nSo soon forsaken? Young men’s love then lies\nNot truly in their hearts, but in their eyes.\nJesu Maria, what a deal of brine\nHath wash’d thy sallow cheeks for Rosaline!\nHow much salt water thrown away in waste,\nTo season love, that of it doth not taste.\nThe sun not yet thy sighs from heaven clears,\nThy old groans yet ring in mine ancient ears.\nLo here upon thy cheek the stain doth sit\nOf an old tear that is not wash’d off yet.\nIf ere thou wast thyself, and these woes thine,\nThou and these woes were all for Rosaline,\nAnd art thou chang’d? Pronounce this sentence then,\nWomen may fall, when there’s no strength in men.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Holy Saint Francis! What a change this is! Have you given up Rosaline, whom you loved so dearly, so soon? Then young men’s love isn’t really in their hearts, but in their eyes. Jesus and Mary, how many salty tears have run down your pale cheeks for Rosaline! How much salt water you’ve wasted to flavour a love you never tasted! The sun hasn’t yet cleared your sighs from the sky, and your old groans still ring in my old ears. Look, here on your cheek is the stain of an old tear that hasn’t been washed off yet. If you were ever yourself, and this sadness was yours, then you and your sadness were all for Rosaline. And now you’ve changed? Then repeat this saying: women may be forgiven for falling, when men are so weak."
     },
     {
       "id": "p15",
       "text": "Thou chidd’st me oft for loving Rosaline.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You often scolded me for loving Rosaline."
     },
     {
       "id": "p16",
       "text": "For doting, not for loving, pupil mine.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "For being foolish about her, not for loving her, my pupil."
     },
     {
       "id": "p17",
       "text": "And bad’st me bury love.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And you told me to bury my love."
     },
     {
       "id": "p18",
       "text": "Not in a grave\nTo lay one in, another out to have.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not to put one in the grave and take another out."
     },
     {
       "id": "p19",
       "text": "I pray thee chide me not, her I love now\nDoth grace for grace and love for love allow.\nThe other did not so.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please don’t scold me. The girl I love now returns my kindness and my love. The other one didn’t."
     },
     {
       "id": "p20",
       "text": "O, she knew well\nThy love did read by rote, that could not spell.\nBut come young waverer, come go with me,\nIn one respect I’ll thy assistant be;\nFor this alliance may so happy prove,\nTo turn your households’ rancour to pure love.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, she knew very well that your love was only reciting by heart and couldn’t really read. But come, young man who keeps changing his mind, come with me. I’ll help you, for one reason: this marriage may be lucky enough to turn your families’ hatred into pure love."
     },
     {
       "id": "p21",
       "text": "O let us hence; I stand on sudden haste.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, let’s go! I’m in a great hurry."
     },
     {
       "id": "p22",
       "text": "Wisely and slow; they stumble that run fast.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Wisely and slowly. People who run fast trip over."
     },
     {
       "id": "p23",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Early in the morning, Friar Lawrence gathers plants and thinks about how the same flower can both heal and poison. Romeo arrives and asks him to marry him to Juliet that same day. The friar is shocked that Romeo has forgotten Rosaline so fast, but agrees, because he hopes the marriage will end the feud between the two families. He warns Romeo not to rush.",
+  "characters": [
+    {
+      "name": "Friar Lawrence",
+      "note": "A holy man who knows a lot about plants, and Romeo’s trusted adviser."
+    },
+    {
+      "name": "Romeo",
+      "note": "Newly in love, and in a great hurry."
+    },
+    {
+      "name": "Rosaline",
+      "note": "The woman Romeo loved until last night."
+    }
+  ],
+  "glossary": {
+    "chequering": "marking with patches of light and dark.",
+    "reels": "here, staggers.",
+    "titan’s": "belonging to Titan, a name for the sun god.",
+    "dank": "unpleasantly wet and cold.",
+    "osier": "willow twigs used for baskets.",
+    "baleful": "harmful, poisonous.",
+    "womb": "the place where a baby grows inside its mother.",
+    "divers": "here, various.",
+    "mickle": "great, much.",
+    "vile": "horrible, very bad.",
+    "vice": "evil or bad behaviour.",
+    "infant": "here, very young.",
+    "rind": "skin or outer layer.",
+    "slays": "kills.",
+    "predominant": "strongest, most powerful.",
+    "canker": "a worm that eats plants; a disease.",
+    "benedicite": "‘God bless you’ in Latin.",
+    "saluteth": "greets.",
+    "distemper’d": "disturbed or ill.",
+    "physic": "medicine.",
+    "intercession": "asking for something on behalf of another person.",
+    "homely": "here, plain and simple.",
+    "shrift": "forgiveness after confession.",
+    "forsaken": "abandoned.",
+    "brine": "salty water; here, tears.",
+    "sallow": "pale and yellowish.",
+    "chidd’st": "scolded.",
+    "doting": "loving foolishly.",
+    "rote": "‘by rote’ means from memory, without understanding.",
+    "waverer": "someone who keeps changing their mind.",
+    "alliance": "here, a marriage that joins two families.",
+    "rancour": "bitter hatred."
+  },
+  "difficulty": "hard"
 }

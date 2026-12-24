@@ -11,79 +11,92 @@
       "id": "p2",
       "text": "Where the devil should this Romeo be? Came he not home tonight?",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where the devil is Romeo? Didn’t he come home last night?"
     },
     {
       "id": "p3",
       "text": "Not to his father’s; I spoke with his man.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not to his father’s house. I spoke to his servant."
     },
     {
       "id": "p4",
       "text": "Why, that same pale hard-hearted wench, that Rosaline, torments him so\nthat he will sure run mad.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That pale, hard-hearted girl, that Rosaline, tortures him so much that he’ll surely go mad."
     },
     {
       "id": "p5",
       "text": "Tybalt, the kinsman to old Capulet, hath sent a letter to his father’s\nhouse.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tybalt, old Capulet’s relative, has sent a letter to Romeo’s father’s house."
     },
     {
       "id": "p6",
       "text": "A challenge, on my life.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A challenge to fight, I bet my life."
     },
     {
       "id": "p7",
       "text": "Romeo will answer it.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Romeo will answer it."
     },
     {
       "id": "p8",
       "text": "Any man that can write may answer a letter.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Anyone who can write can answer a letter."
     },
     {
       "id": "p9",
       "text": "Nay, he will answer the letter’s master, how he dares, being dared.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, I mean he’ll answer the man who wrote it and show how brave he is when he’s dared."
     },
     {
       "id": "p10",
       "text": "Alas poor Romeo, he is already dead, stabbed with a white wench’s black\neye; run through the ear with a love song, the very pin of his heart\ncleft with the blind bow-boy’s butt-shaft. And is he a man to encounter\nTybalt?",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, poor Romeo, he’s dead already! Stabbed by a pale girl’s black eye, shot through the ear by a love song, the very centre of his heart split by blind Cupid’s arrow. Is he a man who can face Tybalt?"
     },
     {
       "id": "p11",
       "text": "Why, what is Tybalt?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, what is Tybalt?"
     },
     {
       "id": "p12",
       "text": "More than Prince of cats. O, he’s the courageous captain of\ncompliments. He fights as you sing prick-song, keeps time, distance,\nand proportion. He rests his minim rest, one, two, and the third in\nyour bosom: the very butcher of a silk button, a duellist, a duellist;\na gentleman of the very first house, of the first and second cause. Ah,\nthe immortal passado, the punto reverso, the hay.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "More than the Prince of Cats! Oh, he’s the brave master of all the rules. He fights the way you sing from written music, and keeps time, distance and rhythm. He takes his little rest, one, two, and the third is in your chest. He can cut the silk button off your shirt. He’s a duellist, a duellist, a gentleman from the best school, who knows every proper reason for a quarrel. Ah, the immortal lunge, the backhand stroke, the hit!"
     },
     {
       "id": "p13",
       "text": "The what?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The what?"
     },
     {
       "id": "p14",
       "text": "The pox of such antic lisping, affecting phantasies; these new tuners\nof accent. By Jesu, a very good blade, a very tall man, a very good\nwhore. Why, is not this a lamentable thing, grandsire, that we should\nbe thus afflicted with these strange flies, these fashion-mongers,\nthese pardon-me’s, who stand so much on the new form that they cannot\nsit at ease on the old bench? O their bones, their bones!",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A curse on these silly, lisping, affected show-offs with their new way of talking! “By Jesus, a very good blade! A very brave man! A very good whore!” Isn’t it a sad thing, grandfather, that we should be plagued by these strange flies, these followers of fashion, these “pardon me” people, who care so much about new manners that they can’t sit comfortably on the old bench? Oh, their bones, their bones!"
     },
     {
       "id": "p15",
@@ -94,181 +107,211 @@
       "id": "p16",
       "text": "Here comes Romeo, here comes Romeo!",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here comes Romeo, here comes Romeo!"
     },
     {
       "id": "p17",
       "text": "Without his roe, like a dried herring. O flesh, flesh, how art thou\nfishified! Now is he for the numbers that Petrarch flowed in. Laura, to\nhis lady, was but a kitchen wench,—marry, she had a better love to\nberhyme her: Dido a dowdy; Cleopatra a gypsy; Helen and Hero hildings\nand harlots; Thisbe a grey eye or so, but not to the purpose. Signior\nRomeo, bonjour! There’s a French salutation to your French slop. You\ngave us the counterfeit fairly last night.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He’s as thin as a dried herring without its eggs. Oh flesh, flesh, how you’ve turned to fish! Now he’s in the mood for the love poems that Petrarch wrote. Compared with Romeo’s lady, Petrarch’s Laura was a kitchen maid (though she had a better lover to write rhymes about her), Dido was badly dressed, Cleopatra a gypsy, Helen and Hero worthless women, and Thisbe had pretty eyes but nothing more. Signor Romeo, bonjour! There’s a French greeting for your French trousers. You gave us the counterfeit nicely last night."
     },
     {
       "id": "p18",
       "text": "Good morrow to you both. What counterfeit did I give you?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good morning to you both. What counterfeit did I give you?"
     },
     {
       "id": "p19",
       "text": "The slip sir, the slip; can you not conceive?",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The slip, sir, the slip. Don’t you get it?"
     },
     {
       "id": "p20",
       "text": "Pardon, good Mercutio, my business was great, and in such a case as\nmine a man may strain courtesy.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m sorry, good Mercutio. I had important business, and in a case like mine a man may forget his manners."
     },
     {
       "id": "p21",
       "text": "That’s as much as to say, such a case as yours constrains a man to bow\nin the hams.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s like saying that a case like yours makes a man bend his knees."
     },
     {
       "id": "p22",
       "text": "Meaning, to curtsy.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To bow, you mean."
     },
     {
       "id": "p23",
       "text": "Thou hast most kindly hit it.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’ve got it exactly."
     },
     {
       "id": "p24",
       "text": "A most courteous exposition.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a polite explanation!"
     },
     {
       "id": "p25",
       "text": "Nay, I am the very pink of courtesy.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, I’m the very pink of politeness."
     },
     {
       "id": "p26",
       "text": "Pink for flower.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Pink, as in the flower."
     },
     {
       "id": "p27",
       "text": "Right.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Right."
     },
     {
       "id": "p28",
       "text": "Why, then is my pump well flowered.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, then my shoes are full of flowers too, since they’re covered in patterns."
     },
     {
       "id": "p29",
       "text": "Sure wit, follow me this jest now, till thou hast worn out thy pump,\nthat when the single sole of it is worn, the jest may remain after the\nwearing, solely singular.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Very clever! Follow this joke until you’ve worn out your shoe, so that when its single sole is gone, the joke will be left all on its own."
     },
     {
       "id": "p30",
       "text": "O single-soled jest, solely singular for the singleness!",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what a thin-soled joke, special only for being so weak!"
     },
     {
       "id": "p31",
       "text": "Come between us, good Benvolio; my wits faint.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come between us, good Benvolio. My wits are fading."
     },
     {
       "id": "p32",
       "text": "Swits and spurs, swits and spurs; or I’ll cry a match.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Whip and spur them on, or I’ll say I’ve won!"
     },
     {
       "id": "p33",
       "text": "Nay, if thy wits run the wild-goose chase, I am done. For thou hast\nmore of the wild-goose in one of thy wits, than I am sure, I have in my\nwhole five. Was I with you there for the goose?",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, if your wits lead me on a wild-goose chase, I’m finished. You have more of the wild goose in one of your wits than I have in all five of mine. Was I even with you about the goose?"
     },
     {
       "id": "p34",
       "text": "Thou wast never with me for anything, when thou wast not there for the\ngoose.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You were never with me for anything when you weren’t there to be a goose."
     },
     {
       "id": "p35",
       "text": "I will bite thee by the ear for that jest.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll bite your ear for that joke."
     },
     {
       "id": "p36",
       "text": "Nay, good goose, bite not.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, good goose, don’t bite."
     },
     {
       "id": "p37",
       "text": "Thy wit is a very bitter sweeting, it is a most sharp sauce.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your wit is like a bitter apple. It’s a very sharp sauce."
     },
     {
       "id": "p38",
       "text": "And is it not then well served in to a sweet goose?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then isn’t it just right to serve with a sweet goose?"
     },
     {
       "id": "p39",
       "text": "O here’s a wit of cheveril, that stretches from an inch narrow to an\nell broad.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, your wit is like soft leather, which stretches from an inch to more than a yard wide!"
     },
     {
       "id": "p40",
       "text": "I stretch it out for that word broad, which added to the goose, proves\nthee far and wide a broad goose.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll stretch it to that word “wide,” which, added to “goose,” proves that you’re a goose far and wide."
     },
     {
       "id": "p41",
       "text": "Why, is not this better now than groaning for love? Now art thou\nsociable, now art thou Romeo; now art thou what thou art, by art as\nwell as by nature. For this drivelling love is like a great natural,\nthat runs lolling up and down to hide his bauble in a hole.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, isn’t this better than groaning about love? Now you’re good company, now you’re Romeo. Now you’re what you really are, by skill as well as by nature. This drooling love is like a big fool running up and down, looking for a hole to hide his stick in."
     },
     {
       "id": "p42",
       "text": "Stop there, stop there.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Stop there, stop there!"
     },
     {
       "id": "p43",
       "text": "Thou desirest me to stop in my tale against the hair.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You want me to stop in the middle of my story."
     },
     {
       "id": "p44",
       "text": "Thou wouldst else have made thy tale large.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Otherwise you’d have made your story too long."
     },
     {
       "id": "p45",
       "text": "O, thou art deceived; I would have made it short, for I was come to the\nwhole depth of my tale, and meant indeed to occupy the argument no\nlonger.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, you’re wrong! I’d have made it short. I’d got to the bottom of it, and didn’t mean to go on any longer."
     },
     {
       "id": "p46",
@@ -279,139 +322,162 @@
       "id": "p47",
       "text": "Here’s goodly gear!\nA sail, a sail!",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here’s something good! A sail, a sail!"
     },
     {
       "id": "p48",
       "text": "Two, two; a shirt and a smock.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Two, two! A man’s shirt and a woman’s dress."
     },
     {
       "id": "p49",
       "text": "Peter!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Peter!"
     },
     {
       "id": "p50",
       "text": "Anon.",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Coming."
     },
     {
       "id": "p51",
       "text": "My fan, Peter.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My fan, Peter."
     },
     {
       "id": "p52",
       "text": "Good Peter, to hide her face; for her fan’s the fairer face.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good Peter, it’s to hide her face, because her fan is prettier."
     },
     {
       "id": "p53",
       "text": "God ye good morrow, gentlemen.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good morning, gentlemen."
     },
     {
       "id": "p54",
       "text": "God ye good-den, fair gentlewoman.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good afternoon, fair lady."
     },
     {
       "id": "p55",
       "text": "Is it good-den?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is it afternoon already?"
     },
     {
       "id": "p56",
       "text": "’Tis no less, I tell ye; for the bawdy hand of the dial is now upon the\nprick of noon.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It certainly is, I tell you. The clock’s naughty hand is pointing straight up at noon."
     },
     {
       "id": "p57",
       "text": "Out upon you! What a man are you?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Get away with you! What kind of man are you?"
     },
     {
       "id": "p58",
       "text": "One, gentlewoman, that God hath made for himself to mar.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "One, my lady, that God made and who spoils himself."
     },
     {
       "id": "p59",
       "text": "By my troth, it is well said; for himself to mar, quoth a? Gentlemen,\ncan any of you tell me where I may find the young Romeo?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well said, I swear! “Who spoils himself,” he says! Gentlemen, can any of you tell me where I can find young Romeo?"
     },
     {
       "id": "p60",
       "text": "I can tell you: but young Romeo will be older when you have found him\nthan he was when you sought him. I am the youngest of that name, for\nfault of a worse.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I can tell you, but young Romeo will be older when you’ve found him than he was when you started looking. I’m the youngest of that name, for lack of a worse one."
     },
     {
       "id": "p61",
       "text": "You say well.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You speak well."
     },
     {
       "id": "p62",
       "text": "Yea, is the worst well? Very well took, i’faith; wisely, wisely.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, is the worst well? Very well understood, really, wisely, wisely."
     },
     {
       "id": "p63",
       "text": "If you be he, sir, I desire some confidence with you.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If you’re Romeo, sir, I’d like to have a private word with you."
     },
     {
       "id": "p64",
       "text": "She will endite him to some supper.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She’s going to invite him to some supper."
     },
     {
       "id": "p65",
       "text": "A bawd, a bawd, a bawd! So ho!",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She’s selling women, she’s selling women! Look out!"
     },
     {
       "id": "p66",
       "text": "What hast thou found?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What have you found?"
     },
     {
       "id": "p67",
       "text": "No hare, sir; unless a hare, sir, in a lenten pie, that is something\nstale and hoar ere it be spent.\n[Sings.]\nAn old hare hoar,\nAnd an old hare hoar,\nIs very good meat in Lent;\nBut a hare that is hoar\nIs too much for a score\nWhen it hoars ere it be spent.\nRomeo, will you come to your father’s? We’ll to dinner thither.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not a hare, sir, unless it’s one in an old pie, going stale and mouldy before it’s eaten. (He sings) “An old mouldy hare, an old mouldy hare, is good enough meat when you’re fasting. But a hare gone bad isn’t worth being had, when its mould is the thing that’s lasting.” Romeo, are you coming to your father’s? We’ll have dinner there."
     },
     {
       "id": "p68",
       "text": "I will follow you.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll follow you."
     },
     {
       "id": "p69",
       "text": "Farewell, ancient lady; farewell, lady, lady, lady.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Goodbye, ancient lady. Goodbye, lady, lady, lady."
     },
     {
       "id": "p70",
@@ -422,139 +488,162 @@
       "id": "p71",
       "text": "I pray you, sir, what saucy merchant was this that was so full of his\nropery?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please, sir, who was that rude fellow, so full of his dirty jokes?"
     },
     {
       "id": "p72",
       "text": "A gentleman, Nurse, that loves to hear himself talk, and will speak\nmore in a minute than he will stand to in a month.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A gentleman, Nurse, who loves to hear himself talk. He says more in a minute than he’ll stand by in a month."
     },
     {
       "id": "p73",
       "text": "And a speak anything against me, I’ll take him down, and a were lustier\nthan he is, and twenty such Jacks. And if I cannot, I’ll find those\nthat shall. Scurvy knave! I am none of his flirt-gills; I am none of\nhis skains-mates.—And thou must stand by too and suffer every knave to\nuse me at his pleasure!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If he says anything against me, I’ll put him in his place, even if he were stronger than he is, and twenty more like him. And if I can’t, I’ll find people who can. Nasty rascal! I’m not one of his cheap girls or one of his rough friends!—(To Peter) And you just stand there and let every rascal treat me however he likes!"
     },
     {
       "id": "p74",
       "text": "I saw no man use you at his pleasure; if I had, my weapon should\nquickly have been out. I warrant you, I dare draw as soon as another\nman, if I see occasion in a good quarrel, and the law on my side.",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I didn’t see anyone treat you however he liked. If I had, my weapon would have been out quickly. I promise you, I dare to draw as fast as any man, if there’s a good quarrel and the law is on my side."
     },
     {
       "id": "p75",
       "text": "Now, afore God, I am so vexed that every part about me quivers. Scurvy\nknave. Pray you, sir, a word: and as I told you, my young lady bid me\nenquire you out; what she bade me say, I will keep to myself. But first\nlet me tell ye, if ye should lead her in a fool’s paradise, as they\nsay, it were a very gross kind of behaviour, as they say; for the\ngentlewoman is young. And therefore, if you should deal double with\nher, truly it were an ill thing to be offered to any gentlewoman, and\nvery weak dealing.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I swear to God, I’m so upset that I’m shaking all over. Nasty rascal!—(To Romeo) Please, sir, a word. As I told you, my young lady asked me to find you. What she told me to say, I’ll keep to myself. But first let me tell you, if you’re leading her into a fool’s paradise, as they say, that would be very bad behaviour, as they say, because the lady is young. So if you’re playing a double game with her, it would be a wicked thing to do to any lady, and very mean."
     },
     {
       "id": "p76",
       "text": "Nurse, commend me to thy lady and mistress. I protest unto\nthee,—",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Nurse, give my greetings to your lady. I promise you—"
     },
     {
       "id": "p77",
       "text": "Good heart, and i’faith I will tell her as much. Lord, Lord, she will\nbe a joyful woman.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Bless your heart, I’ll tell her that. Lord, Lord, she’ll be a happy woman!"
     },
     {
       "id": "p78",
       "text": "What wilt thou tell her, Nurse? Thou dost not mark me.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What will you tell her, Nurse? You’re not listening to me."
     },
     {
       "id": "p79",
       "text": "I will tell her, sir, that you do protest, which, as I take it, is a\ngentlemanlike offer.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll tell her, sir, that you promise, which I think is a gentleman’s offer."
     },
     {
       "id": "p80",
       "text": "Bid her devise\nSome means to come to shrift this afternoon,\nAnd there she shall at Friar Lawrence’ cell\nBe shriv’d and married. Here is for thy pains.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tell her to find some way to come to confession this afternoon. There, in Friar Lawrence’s room, she’ll make her confession and be married. Here’s something for your trouble."
     },
     {
       "id": "p81",
       "text": "No truly, sir; not a penny.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, really, sir, not a penny."
     },
     {
       "id": "p82",
       "text": "Go to; I say you shall.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come on, I insist."
     },
     {
       "id": "p83",
       "text": "This afternoon, sir? Well, she shall be there.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This afternoon, sir? Well, she’ll be there."
     },
     {
       "id": "p84",
       "text": "And stay, good Nurse, behind the abbey wall.\nWithin this hour my man shall be with thee,\nAnd bring thee cords made like a tackled stair,\nWhich to the high topgallant of my joy\nMust be my convoy in the secret night.\nFarewell, be trusty, and I’ll quit thy pains;\nFarewell; commend me to thy mistress.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And wait, good Nurse, behind the abbey wall. Within the hour my servant will meet you there and bring you a rope ladder, which will take me in the secret night to the very top of my happiness. Goodbye. Be loyal, and I’ll reward you. Goodbye. Give my greetings to your lady."
     },
     {
       "id": "p85",
       "text": "Now God in heaven bless thee. Hark you, sir.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God in heaven bless you! Listen, sir."
     },
     {
       "id": "p86",
       "text": "What say’st thou, my dear Nurse?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is it, my dear Nurse?"
     },
     {
       "id": "p87",
       "text": "Is your man secret? Did you ne’er hear say,\nTwo may keep counsel, putting one away?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Can your servant keep a secret? Haven’t you heard the saying that two can keep a secret if one of them isn’t there?"
     },
     {
       "id": "p88",
       "text": "I warrant thee my man’s as true as steel.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I promise you, my man is as true as steel."
     },
     {
       "id": "p89",
       "text": "Well, sir, my mistress is the sweetest lady. Lord, Lord! When ’twas a\nlittle prating thing,—O, there is a nobleman in town, one Paris, that\nwould fain lay knife aboard; but she, good soul, had as lief see a\ntoad, a very toad, as see him. I anger her sometimes, and tell her that\nParis is the properer man, but I’ll warrant you, when I say so, she\nlooks as pale as any clout in the versal world. Doth not rosemary and\nRomeo begin both with a letter?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, sir, my lady is the sweetest lady. Lord, Lord, when she was a little chattering thing!—Oh, there’s a nobleman in town called Paris who’d love to have her for himself. But she, good soul, would rather see a toad, a real toad, than see him. I make her angry sometimes by telling her that Paris is the better-looking man. But I promise you, when I say so, she goes as white as any sheet in the world. Don’t “rosemary” and “Romeo” both begin with the same letter?"
     },
     {
       "id": "p90",
       "text": "Ay, Nurse; what of that? Both with an R.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, Nurse, what about it? Both with an R."
     },
     {
       "id": "p91",
       "text": "Ah, mocker! That’s the dog’s name. R is for the—no, I know it begins\nwith some other letter, and she hath the prettiest sententious of it,\nof you and rosemary, that it would do you good to hear it.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, you’re joking! That’s the dog’s letter, because it growls. R is for the—no, I know it begins with some other letter. And she says such pretty things about you and rosemary that it would do you good to hear them."
     },
     {
       "id": "p92",
       "text": "Commend me to thy lady.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Give my greetings to your lady."
     },
     {
       "id": "p93",
       "text": "Ay, a thousand times. Peter!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, a thousand times. Peter!"
     },
     {
       "id": "p94",
@@ -565,18 +654,91 @@
       "id": "p95",
       "text": "Anon.",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Coming."
     },
     {
       "id": "p96",
       "text": "Before and apace.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go in front, and quickly."
     },
     {
       "id": "p97",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Benvolio and Mercutio have heard that Tybalt has sent Romeo a challenge to fight. When Romeo turns up, he is in such a good mood that he wins a battle of jokes with Mercutio. The Nurse arrives to find out if he is serious about Juliet, and Mercutio teases her rudely. Romeo tells the Nurse that Juliet should come to Friar Lawrence that afternoon to be married, and arranges for a rope ladder so that he can visit her at night.",
+  "characters": [
+    {
+      "name": "Mercutio",
+      "note": "Romeo’s friend, who can’t stop making rude jokes."
+    },
+    {
+      "name": "Benvolio",
+      "note": "Romeo’s cousin, more sensible than Mercutio."
+    },
+    {
+      "name": "Romeo",
+      "note": "In love, and suddenly cheerful again."
+    },
+    {
+      "name": "The Nurse",
+      "note": "Juliet’s messenger, easily offended."
+    },
+    {
+      "name": "Peter",
+      "note": "The Nurse’s servant."
+    },
+    {
+      "name": "Tybalt",
+      "note": "Capulet’s nephew, a skilled swordsman."
+    }
+  ],
+  "glossary": {
+    "wench": "an old word for a girl or young woman.",
+    "kinsman": "a male relative.",
+    "cleft": "split.",
+    "minim": "a short musical note.",
+    "duellist": "someone who fights duels.",
+    "passado": "a forward thrust in sword fighting.",
+    "pox": "a disease. ‘The pox of’ is a curse.",
+    "antic": "strange or silly.",
+    "lamentable": "very sad.",
+    "afflicted": "troubled.",
+    "mongers": "‘fashion-mongers’ are people who chase every new fashion.",
+    "roe": "fish eggs.",
+    "dowdy": "a plain, badly dressed woman.",
+    "harlots": "prostitutes.",
+    "salutation": "a greeting.",
+    "slop": "here, wide trousers.",
+    "counterfeit": "a fake. A ‘slip’ was a fake coin, so this is a pun on giving someone the slip.",
+    "constrains": "forces.",
+    "exposition": "an explanation.",
+    "pump": "here, a light shoe.",
+    "jest": "a joke.",
+    "cheveril": "soft, stretchy leather.",
+    "ell": "an old measure of about 114 centimetres.",
+    "drivelling": "drooling; talking nonsense.",
+    "bauble": "a decorated stick carried by a jester.",
+    "smock": "a woman’s undergarment.",
+    "bawdy": "rude, about sex.",
+    "troth": "‘By my troth’ means ‘I swear’.",
+    "bawd": "a woman who arranges sex for money.",
+    "hoar": "grey-white with mould or age.",
+    "lent": "the forty days before Easter, when people ate no meat.",
+    "ropery": "here, rude jokes.",
+    "scurvy": "here, nasty and worthless.",
+    "vexed": "annoyed.",
+    "shriv’d": "forgiven after confession.",
+    "tackled": "made of ropes.",
+    "convoy": "here, a way of getting somewhere.",
+    "prating": "chattering.",
+    "lief": "gladly.",
+    "clout": "here, a piece of cloth.",
+    "apace": "quickly."
+  },
+  "difficulty": "hard"
 }

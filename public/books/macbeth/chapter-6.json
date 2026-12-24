@@ -5,7 +5,7 @@
     {
       "id": "p1",
       "text": "Hautboys. Servants of Macbeth attending.",
-      "kind": "speech"
+      "kind": "stage"
     },
     {
       "id": "p2",
@@ -16,13 +16,15 @@
       "id": "p3",
       "text": "This castle hath a pleasant seat. The air\nNimbly and sweetly recommends itself\nUnto our gentle senses.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This castle is in a pleasant spot. The air is fresh and sweet, and it soothes our senses."
     },
     {
       "id": "p4",
       "text": "This guest of summer,\nThe temple-haunting martlet, does approve,\nBy his loved mansionry, that the heaven’s breath\nSmells wooingly here: no jutty, frieze,\nButtress, nor coign of vantage, but this bird\nhath made his pendant bed and procreant cradle.\nWhere they most breed and haunt, I have observ’d\nThe air is delicate.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The house martin, a summer guest that likes to live around churches, proves by building its beloved home here that heaven’s breath smells sweet and inviting in this place. There is no ledge, carved band, support or handy corner where this bird hasn’t made its hanging bed and a cradle for its young. I have noticed that where they breed and visit most, the air is gentle."
     },
     {
       "id": "p5",
@@ -33,36 +35,78 @@
       "id": "p6",
       "text": "See, see, our honour’d hostess!—\nThe love that follows us sometime is our trouble,\nWhich still we thank as love. Herein I teach you\nHow you shall bid God ’ild us for your pains,\nAnd thank us for your trouble.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look, look, here is our honoured hostess!—The love that follows us around is sometimes a trouble to us, but we are still thankful for it, because it is love. So I’m teaching you to ask God to reward me for the work I cause you, and to thank me for your trouble."
     },
     {
       "id": "p7",
       "text": "All our service,\nIn every point twice done, and then done double,\nWere poor and single business to contend\nAgainst those honours deep and broad wherewith\nYour Majesty loads our house: for those of old,\nAnd the late dignities heap’d up to them,\nWe rest your hermits.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Even if everything we do for you were done twice, and then twice again, it would be poor and small beside the deep, wide honours your Majesty has brought to our house. For the old honours, and the new ones you have piled on top of them, we will always pray for you like holy hermits."
     },
     {
       "id": "p8",
       "text": "Where’s the Thane of Cawdor?\nWe cours’d him at the heels, and had a purpose\nTo be his purveyor: but he rides well;\nAnd his great love, sharp as his spur, hath holp him\nTo his home before us. Fair and noble hostess,\nWe are your guest tonight.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where is the Thane of Cawdor? We chased close behind him and meant to get here first to prepare his welcome. But he rides well, and his great love, as sharp as his spur, helped him reach home before us. Fair and noble hostess, we are your guests tonight."
     },
     {
       "id": "p9",
       "text": "Your servants ever\nHave theirs, themselves, and what is theirs, in compt,\nTo make their audit at your Highness’ pleasure,\nStill to return your own.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We are always your servants. We hold our people, ourselves and everything we own only in trust, ready to account for it whenever your Highness likes and to give back what is yours."
     },
     {
       "id": "p10",
       "text": "Give me your hand;\nConduct me to mine host: we love him highly,\nAnd shall continue our graces towards him.\nBy your leave, hostess.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Give me your hand and take me to my host. I love him dearly, and I’ll go on showing him my favour. With your permission, hostess."
     },
     {
       "id": "p11",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Duncan arrives at Macbeth’s castle and enjoys its sweet air, while Banquo points out the birds nesting in its walls. Lady Macbeth welcomes the King with polite and humble words. He notices that Macbeth is not there to greet him, but suspects nothing, and she leads him inside.",
+  "characters": [
+    {
+      "name": "Duncan",
+      "note": "The King, happy to be a guest at Inverness."
+    },
+    {
+      "name": "Banquo",
+      "note": "Travelling with the King, and quick to notice the birds around the castle."
+    },
+    {
+      "name": "Lady Macbeth",
+      "note": "The hostess, who comes out to greet the King."
+    }
+  ],
+  "glossary": {
+    "hautboys": "early wooden wind instruments, like oboes.",
+    "seat": "here, a location or setting.",
+    "nimbly": "lightly and quickly.",
+    "martlet": "a house martin, a small bird that nests on buildings.",
+    "mansionry": "here, nest-building.",
+    "wooingly": "in an inviting, tempting way.",
+    "jutty": "a part of a building that sticks out.",
+    "frieze": "a decorated band along a wall.",
+    "buttress": "a stone support built against a wall.",
+    "coign": "a corner of a building. A ‘coign of vantage’ is a well-placed corner.",
+    "pendant": "hanging.",
+    "procreant": "for producing young.",
+    "dignities": "here, honours and titles.",
+    "hermits": "people who live alone to pray.",
+    "purveyor": "here, someone sent ahead to prepare for an important person.",
+    "spur": "a sharp point on a rider’s heel, used to urge a horse on.",
+    "holp": "helped.",
+    "audit": "an official check of accounts.",
+    "conduct": "here, lead or guide."
+  },
+  "difficulty": "hard"
 }

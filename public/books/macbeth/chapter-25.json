@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "Hang out our banners on the outward walls;\nThe cry is still, “They come!” Our castle’s strength\nWill laugh a siege to scorn: here let them lie\nTill famine and the ague eat them up.\nWere they not forc’d with those that should be ours,\nWe might have met them dareful, beard to beard,\nAnd beat them backward home.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hang our flags on the outer walls. The cry is still, “They’re coming!” Our castle is so strong that it will laugh at a siege. Let them lie out there until hunger and fever eat them up. If they hadn’t been strengthened by men who should be on our side, we could have gone out boldly to meet them face to face and beaten them back home."
     },
     {
       "id": "p3",
@@ -21,13 +22,16 @@
     {
       "id": "p4",
       "text": "What is that noise?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "What is that noise?"
     },
     {
       "id": "p5",
       "text": "It is the cry of women, my good lord.",
       "speaker": "Seyton",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s women crying, my good lord."
     },
     {
       "id": "p6",
@@ -38,7 +42,8 @@
       "id": "p7",
       "text": "I have almost forgot the taste of fears.\nThe time has been, my senses would have cool’d\nTo hear a night-shriek; and my fell of hair\nWould at a dismal treatise rouse and stir\nAs life were in’t. I have supp’d full with horrors;\nDireness, familiar to my slaughterous thoughts,\nCannot once start me.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have almost forgotten what fear tastes like. There was a time when a scream in the night would have made my blood run cold, and a frightening story would have made my hair stand up as if it were alive. But I have eaten my fill of horrors. Dreadful things are so familiar to my murderous thoughts that they can’t make me jump any more."
     },
     {
       "id": "p8",
@@ -48,19 +53,23 @@
     {
       "id": "p9",
       "text": "Wherefore was that cry?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "What was that cry about?"
     },
     {
       "id": "p10",
       "text": "The Queen, my lord, is dead.",
       "speaker": "Seyton",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The Queen is dead, my lord."
     },
     {
       "id": "p11",
       "text": "She should have died hereafter.\nThere would have been a time for such a word.\nTomorrow, and tomorrow, and tomorrow,\nCreeps in this petty pace from day to day,\nTo the last syllable of recorded time;\nAnd all our yesterdays have lighted fools\nThe way to dusty death. Out, out, brief candle!\nLife’s but a walking shadow; a poor player,\nThat struts and frets his hour upon the stage,\nAnd then is heard no more: it is a tale\nTold by an idiot, full of sound and fury,\nSignifying nothing.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She should have died later. There would have been a time for news like that. Tomorrow, and tomorrow, and tomorrow, each creeps along at this slow, small pace from day to day, until the last word of time’s story. And all our yesterdays have only lit the way for fools to their dusty deaths. Go out, go out, short candle! Life is only a walking shadow, a poor actor who struts and worries through his hour on the stage and then is never heard again. It’s a story told by an idiot, full of noise and passion, and it means nothing."
     },
     {
       "id": "p12",
@@ -70,48 +79,104 @@
     {
       "id": "p13",
       "text": "Thou com’st to use thy tongue; thy story quickly.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "You’ve come to use your tongue. Tell me your story quickly."
     },
     {
       "id": "p14",
       "text": "Gracious my lord,\nI should report that which I say I saw,\nBut know not how to do’t.",
       "speaker": "Messenger",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My gracious lord, I should report what I say I saw, but I don’t know how to do it."
     },
     {
       "id": "p15",
       "text": "Well, say, sir.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, say it, sir."
     },
     {
       "id": "p16",
       "text": "As I did stand my watch upon the hill,\nI look’d toward Birnam, and anon, methought,\nThe wood began to move.",
       "speaker": "Messenger",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "As I stood on guard on the hill, I looked towards Birnam, and suddenly I thought I saw the wood begin to move."
     },
     {
       "id": "p17",
       "text": "Liar, and slave!",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You liar! You slave!"
     },
     {
       "id": "p18",
       "text": "Let me endure your wrath, if’t be not so.\nWithin this three mile may you see it coming;\nI say, a moving grove.",
       "speaker": "Messenger",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Be as angry with me as you like if it isn’t true. You can see it coming, less than three miles away. I tell you, it’s a moving wood."
     },
     {
       "id": "p19",
       "text": "If thou speak’st false,\nUpon the next tree shalt thou hang alive,\nTill famine cling thee: if thy speech be sooth,\nI care not if thou dost for me as much.—\nI pull in resolution; and begin\nTo doubt th’ equivocation of the fiend,\nThat lies like truth. “Fear not, till Birnam wood\nDo come to Dunsinane;” and now a wood\nComes toward Dunsinane.—Arm, arm, and out!—\nIf this which he avouches does appear,\nThere is nor flying hence nor tarrying here.\nI ’gin to be aweary of the sun,\nAnd wish th’ estate o’ th’ world were now undone.—\nRing the alarum bell!—Blow, wind! come, wrack!\nAt least we’ll die with harness on our back.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If you’re lying, you’ll hang alive from the nearest tree until hunger shrivels you up. If what you say is true, I don’t care if you do the same to me.—I’m losing my confidence, and I begin to suspect that the devil was playing with words, telling lies that sound like truth. “Don’t be afraid until Birnam wood comes to Dunsinane.” And now a wood is coming towards Dunsinane.—To arms, to arms, and out we go!—If what he says he saw is really there, it’s no use running away or staying here. I’m beginning to be tired of the sun, and I wish the whole world were destroyed now.—Ring the alarm bell!—Blow, wind! Come, ruin! At least we’ll die with our armour on."
     },
     {
       "id": "p20",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Macbeth is sure his castle can survive a siege. Women cry out, and Seyton brings the news that the Queen is dead. Macbeth answers with his famous speech about life being a meaningless story. Then a messenger reports that Birnam wood is moving towards the castle. Macbeth sees that the spirits may have tricked him, and decides to go out and die fighting.",
+  "characters": [
+    {
+      "name": "Macbeth",
+      "note": "The King, waiting for the attack inside Dunsinane castle."
+    },
+    {
+      "name": "Seyton",
+      "note": "The officer who serves Macbeth."
+    },
+    {
+      "name": "The Messenger",
+      "note": "A soldier who has been on guard on the hill."
+    }
+  ],
+  "glossary": {
+    "siege": "surrounding a castle or town to force it to give up.",
+    "scorn": "a complete lack of respect.",
+    "famine": "extreme hunger.",
+    "ague": "a fever with shaking.",
+    "dareful": "boldly; full of daring.",
+    "fell": "here, a covering of hair or skin.",
+    "dismal": "here, frightening and sad.",
+    "treatise": "here, a story.",
+    "rouse": "here, stand up or wake.",
+    "direness": "horror.",
+    "wherefore": "why.",
+    "hereafter": "at a later time.",
+    "petty": "small and unimportant.",
+    "syllable": "a part of a word; here, the tiniest piece.",
+    "struts": "walks in a proud, showy way.",
+    "frets": "worries; here, also acts out strong feelings.",
+    "signifying": "meaning.",
+    "anon": "here, suddenly or soon.",
+    "methought": "it seemed to me.",
+    "wrath": "great anger.",
+    "grove": "a small wood.",
+    "sooth": "the truth.",
+    "resolution": "here, confidence and determination.",
+    "equivocation": "using words with two meanings to mislead.",
+    "fiend": "a devil or very evil person.",
+    "avouches": "says is true.",
+    "tarrying": "staying; delaying.",
+    "aweary": "tired.",
+    "wrack": "ruin, destruction.",
+    "harness": "here, armour."
+  },
+  "difficulty": "hard"
 }
