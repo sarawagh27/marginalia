@@ -17,12 +17,13 @@ import {
   VolumeX,
   X,
 } from 'lucide-react'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { startTransition, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
 import type { BookMeta, Chapter } from '../../types'
-import type { FontFamily, LineSpacing, PageWidth, Progress, Settings } from '../../lib/sync/storage'
+import type { PageWidth, Progress, Settings } from '../../lib/sync/storage'
 import { saveProgress } from '../../lib/sync/storage'
 import { fetchBookChapter } from '../../lib/books/bookLoader'
 import { appBaseUrl } from '../../lib/sync/routes'
+import { FONT_STACKS, LINE_HEIGHTS } from '../../lib/reader/typography'
 import { cleanWord, loadOfflineDictionary, lookupWord, type Lookup } from '../../lib/reader/dictionary'
 import {
   analyzeChapter,
@@ -30,6 +31,7 @@ import {
   findCharacterMatch,
 } from '../../lib/reader/literaryGuide'
 import { ambientAudio } from '../../lib/reader/ambientAudio'
+import { ROOM_SOUNDS } from '../../lib/reader/roomSounds'
 import { findPageForParagraph, paginateParagraphs } from '../../lib/books/pagination'
 import {
   getEnglishVoices,
@@ -99,18 +101,6 @@ interface Loaded {
 
 const WORDS_PER_MINUTE = 200
 
-const FONT_STACKS: Record<FontFamily, string> = {
-  serif: "'Newsreader', Georgia, 'Iowan Old Style', 'Palatino Linotype', serif",
-  sans: "'Instrument Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
-  dyslexia: "'Atkinson Hyperlegible', system-ui, sans-serif",
-}
-
-const LINE_HEIGHTS: Record<LineSpacing, number> = {
-  compact: 1.5,
-  normal: 1.75,
-  relaxed: 2.05,
-}
-
 const WIDTH_CLASSES: Record<PageWidth, string> = {
   narrow: 'max-w-xl',
   standard: 'max-w-2xl',
@@ -174,6 +164,55 @@ function readSelectionInParagraph(): PendingSelection | null {
   return { paragraphId: startPara.dataset.paraText!, start, end, quote }
 }
 
+function readScrollPct(): number {
+  const max = document.documentElement.scrollHeight - window.innerHeight
+  return max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0
+}
+
+function subscribeScroll(callback: () => void): () => void {
+  window.addEventListener('scroll', callback, { passive: true })
+  return () => window.removeEventListener('scroll', callback)
+}
+
+// These redraw themselves on scroll, so the chapter's thousands of words don't have to
+function MinutesLeft({ minutes }: { minutes: number }) {
+  const text = useSyncExternalStore(subscribeScroll, () => {
+    const pct = readScrollPct()
+    return pct > 5 && pct < 95 ? ` · ~${Math.round(minutes * (1 - pct / 100))} min left` : ''
+  })
+  return <>{text}</>
+}
+
+function ScrollPercent() {
+  return <>{useSyncExternalStore(subscribeScroll, () => Math.round(readScrollPct()))}%</>
+}
+
+function ScrollBar() {
+  const pct = useSyncExternalStore(subscribeScroll, readScrollPct)
+  return <div className="h-full bg-accent" style={{ width: `${pct}%` }} />
+}
+
+/** Thin bar along the top: the page number in page mode, otherwise how far down the chapter is */
+function ChapterProgress({ pagePct }: { pagePct?: number }) {
+  const scrollPct = useSyncExternalStore(subscribeScroll, readScrollPct)
+  const displayPct = pagePct ?? scrollPct
+  return (
+    <div
+      className="fixed inset-x-0 top-0 z-40 h-[2px] bg-transparent"
+      role="progressbar"
+      aria-label="Chapter progress"
+      aria-valuenow={Math.round(displayPct)}
+      aria-valuemin={0}
+      aria-valuemax={100}
+    >
+      <div
+        className="h-full w-full origin-left bg-accent transition-transform duration-150"
+        style={{ transform: `scaleX(${displayPct / 100})` }}
+      />
+    </div>
+  )
+}
+
 export default function Reader({
   book,
   chapterIndex,
@@ -221,7 +260,6 @@ export default function Reader({
   const [editNoteText, setEditNoteText] = useState('')
   const [editColor, setEditColor] = useState<HighlightColor>('yellow')
   const [rulerIdx, setRulerIdx] = useState(0)
-  const [pct, setPct] = useState(0)
   const [prevChapterInfo, setPrevChapterInfo] = useState<{
     key: string
     title: string
@@ -259,9 +297,13 @@ export default function Reader({
   const speechParaIdx = speechState.key === key ? speechState.paraIdx : 0
 
   useEffect(() => {
-    void loadOfflineDictionary().then((d) => {
-      if (d) setOfflineDict(d)
-    })
+    // 1.4 MB: let the chapter appear first. Tapping a word loads it at once.
+    const timer = window.setTimeout(() => {
+      void loadOfflineDictionary().then((d) => {
+        if (d) startTransition(() => setOfflineDict(d))
+      })
+    }, 2500)
+    return () => window.clearTimeout(timer)
   }, [])
 
   // Load chapter JSON (built-in or custom imported)
@@ -566,9 +608,9 @@ export default function Reader({
         artwork: !book.custom
           ? [
               {
-                src: `${appBaseUrl()}covers/${book.id}.webp`,
+                src: `${appBaseUrl()}covers/editions/${book.id}.jpg`,
                 sizes: '400x600',
-                type: 'image/webp',
+                type: 'image/jpeg',
               },
             ]
           : undefined,
@@ -713,19 +755,16 @@ export default function Reader({
     }
   }, [isPaginated, pages.length, currentPage, onFinishChapter, chapterIndex])
 
-  // Save reading progress (debounced) and update progress bar
+  // Save reading progress (debounced) and mark the chapter finished near the end
   useEffect(() => {
     let timer: number | undefined
     let raf = 0
-    const updateBar = () => {
+    const checkFinished = () => {
       raf = 0
-      const max = document.documentElement.scrollHeight - window.innerHeight
-      const nextPct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0
-      setPct(nextPct)
-      if (nextPct >= 95) onFinishChapter(chapterIndex)
+      if (readScrollPct() >= 95) onFinishChapter(chapterIndex)
     }
     const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(updateBar)
+      if (!raf) raf = requestAnimationFrame(checkFinished)
       window.clearTimeout(timer)
       timer = window.setTimeout(() => {
         const nextProgress: Progress = {
@@ -821,8 +860,6 @@ export default function Reader({
     return Math.max(1, Math.round(analysis.wordCount / WORDS_PER_MINUTE))
   }, [analysis])
 
-  const minutesLeft = Math.max(0, Math.round(minutes * (1 - pct / 100)))
-
   const goTo = (i: number) => {
     stopSpeech()
     setSpeechState({ key, open: false, playing: false, paraIdx: 0 })
@@ -903,26 +940,17 @@ export default function Reader({
 
   const widthClass =
     settings.modern === 'always' ? 'max-w-5xl' : WIDTH_CLASSES[settings.pageWidth]
-  const displayPct = isPaginated
-    ? Math.round(((currentPage + 1) / Math.max(1, pages.length)) * 100)
-    : pct
 
   return (
     <main id="main-content" className="mx-auto max-w-6xl px-4 pb-44 pt-6 sm:px-6">
       {!settings.focusMode && (
-        <div
-          className="fixed inset-x-0 top-0 z-40 h-[2px] bg-transparent"
-          role="progressbar"
-          aria-label="Chapter progress"
-          aria-valuenow={Math.round(displayPct)}
-          aria-valuemin={0}
-          aria-valuemax={100}
-        >
-          <div
-            className="h-full w-full origin-left bg-accent transition-transform duration-150"
-            style={{ transform: `scaleX(${displayPct / 100})` }}
-          />
-        </div>
+        <ChapterProgress
+          pagePct={
+            isPaginated
+              ? Math.round(((currentPage + 1) / Math.max(1, pages.length)) * 100)
+              : undefined
+          }
+        />
       )}
 
       {!chapter && !error && (
@@ -962,7 +990,7 @@ export default function Reader({
                         type="button"
                         onClick={() => onSetDrawerOpen(true)}
                         aria-label="Contents and guide"
-                        className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-medium text-ink transition-colors hover:border-accent hover:bg-raised"
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-medium pointer-coarse:min-h-10 text-ink transition-colors hover:border-accent hover:bg-raised"
                       >
                         <List size={14} strokeWidth={1.5} aria-hidden="true" />
                         <span>Guide</span>
@@ -980,7 +1008,7 @@ export default function Reader({
                             }
                           }}
                           aria-pressed={speechOpen}
-                          className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                          className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium pointer-coarse:min-h-10 transition-colors ${
                             speechOpen
                               ? 'border-accent bg-accent text-bg'
                               : 'border-line bg-card text-ink hover:bg-raised'
@@ -1000,7 +1028,7 @@ export default function Reader({
                         onClick={toggleEveningRoutine}
                         aria-pressed={eveningOn}
                         aria-label="Evening routine"
-                        className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                        className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium pointer-coarse:min-h-10 transition-colors ${
                           eveningOn
                             ? 'border-accent bg-accent text-bg'
                             : 'border-line bg-card text-ink hover:border-accent hover:bg-raised'
@@ -1017,14 +1045,14 @@ export default function Reader({
                             onClick={() => setAmbientMuted((v) => !v)}
                             aria-pressed={!ambientMuted}
                             aria-label={ambientMuted ? 'Unmute ambient sound' : 'Mute ambient sound'}
-                            className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-medium capitalize text-muted transition-colors hover:border-accent hover:text-ink"
+                            className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-medium pointer-coarse:min-h-10 capitalize text-muted transition-colors hover:border-accent hover:text-ink"
                           >
                             {ambientMuted ? (
                               <VolumeX size={13} strokeWidth={1.5} aria-hidden="true" />
                             ) : (
                               <AudioBars active className="text-accent" />
                             )}
-                            <span>{ambientMuted ? 'Muted' : settings.ambientSound}</span>
+                            <span>{ambientMuted ? 'Muted' : ROOM_SOUNDS[settings.ambientSound].label}</span>
                           </button>
 
                           {!speechOpen && !ambientMuted && (
@@ -1070,7 +1098,7 @@ export default function Reader({
                       aria-label="Jump to chapter"
                       value={chapterIndex}
                       onChange={(e) => goTo(Number(e.target.value))}
-                      className="max-w-[9.5rem] rounded-lg border border-line bg-card px-2 py-1.5 text-xs text-ink sm:max-w-[13rem]"
+                      className="min-w-0 max-w-[9.5rem] rounded-lg border border-line bg-card px-2 py-1.5 text-xs text-ink pointer-coarse:min-h-10 sm:max-w-[13rem]"
                     >
                       {book.chapters.map((c, i) => (
                         <option key={c.file} value={i}>
@@ -1093,7 +1121,7 @@ export default function Reader({
                   <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
                     <span className="tabular-nums">
                       ~{minutes} min read
-                      {pct > 5 && pct < 95 ? ` · ~${minutesLeft} min left` : ''}
+                      <MinutesLeft minutes={minutes} />
                     </span>
                     <span className="rounded-md border border-line bg-card px-2 py-0.5 capitalize text-ink">
                       {analysis.difficulty}
@@ -1122,7 +1150,7 @@ export default function Reader({
                 <div className={`mx-auto mb-2 space-y-2.5 font-sans text-sm ${widthClass}`}>
                   {prevRecap && (
                     <details className="rounded-2xl border border-line bg-card p-4">
-                      <summary className="cursor-pointer font-medium text-ink">
+                      <summary className="-m-4 cursor-pointer p-4 font-medium text-ink">
                         Previously in {prevRecap.title}
                       </summary>
                       <p className="mt-2 text-sm leading-relaxed text-ink/90">{prevRecap.recap}</p>
@@ -1131,7 +1159,7 @@ export default function Reader({
 
                   {chapter.recap && (
                     <details className="rounded-2xl border border-line bg-card p-4">
-                      <summary className="cursor-pointer font-medium text-accent">
+                      <summary className="-m-4 cursor-pointer p-4 font-medium text-accent">
                         Before you read: what&apos;s going on?
                       </summary>
                       <p className="mt-2 text-sm leading-relaxed text-ink/90">{chapter.recap}</p>
@@ -1140,7 +1168,7 @@ export default function Reader({
 
                   {keyWords.length > 0 && (
                     <details className="rounded-2xl border border-line bg-card p-4 xl:hidden">
-                      <summary className="cursor-pointer font-medium text-ink">
+                      <summary className="-m-4 cursor-pointer p-4 font-medium text-ink">
                         Key words in this chapter ({keyWords.length})
                       </summary>
                       <div className="mt-3 flex flex-wrap gap-1.5">
@@ -1166,10 +1194,10 @@ export default function Reader({
                 <div className="rounded-2xl border border-line bg-card p-4 text-xs">
                   <div className="flex items-center justify-between text-muted">
                     <span className="font-medium text-ink">Reading pace</span>
-                    <span className="tabular-nums">{Math.round(pct)}%</span>
+                    <span className="tabular-nums"><ScrollPercent /></span>
                   </div>
                   <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-raised">
-                    <div className="h-full bg-accent" style={{ width: `${pct}%` }} />
+                    <ScrollBar />
                   </div>
                   {analysis && (
                     <p className="mt-2 text-muted tabular-nums">

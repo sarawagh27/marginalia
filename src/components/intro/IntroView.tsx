@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
+import { startTransition, useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from 'react'
 import type { BookMeta, Chapter } from '../../types'
 import type { Theme } from '../../lib/sync/storage'
 import HardcoverArtwork from './HardcoverArtwork'
@@ -17,9 +17,35 @@ interface Props {
 }
 
 const COVER_WIDTH = 248
-const OPEN_SLOT_PAD = 24
+const OPEN_SLOT_PAD = 38
 const CLOSED_SLOT_PAD = 18
 const DEFAULT_BOOK_ID = 'pride-and-prejudice'
+
+// Left to right along the shelf: brightest books around the middle, where it opens, and dark spines
+// set against light ones. Books not listed here go last.
+const SHELF_ORDER = [
+  'hamlet',
+  'wuthering-heights',
+  'the-metamorphosis',
+  'macbeth',
+  'sherlock-holmes',
+  'jane-eyre',
+  'alice-in-wonderland',
+  'crime-and-punishment',
+  'pride-and-prejudice',
+  'white-nights',
+  'romeo-and-juliet',
+  'the-great-gatsby',
+  'the-awakening',
+  'dorian-gray',
+  'frankenstein',
+  'great-expectations',
+  'the-odyssey',
+  'dracula',
+  'the-brothers-karamazov',
+  'notes-from-underground',
+]
+const shelfPlace = (id: string) => (SHELF_ORDER.indexOf(id) + SHELF_ORDER.length + 1) % (SHELF_ORDER.length + 1)
 
 const ROOM_OPTIONS: { id: Theme; label: string }[] = [
   { id: 'light', label: 'Paper' },
@@ -221,6 +247,14 @@ function toSpreadPages(data: ChapterData): SpreadPage[] {
   return pages
 }
 
+const prefersReducedMotion = () =>
+  window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
+
+const MIN_SLOT_WIDTH =
+  Math.min(...Object.values(SPINES).map((s) => s.width)) + CLOSED_SLOT_PAD
+
+const NO_CHARACTERS: { name: string; note: string }[] = []
+
 export default function IntroView({
   books,
   theme,
@@ -229,13 +263,14 @@ export default function IntroView({
   onStartBook,
   onOpenAbout,
 }: Props) {
-  const shelf = useMemo(() => books.filter((b) => SPINES[b.id]), [books])
+  const shelf = useMemo(
+    () => books.filter((b) => SPINES[b.id]).sort((a, b) => shelfPlace(a.id) - shelfPlace(b.id)),
+    [books],
+  )
   const shelfCount = shelf.length
 
-  const initialIdx = useMemo(() => {
-    const found = shelf.findIndex((b) => b.id === DEFAULT_BOOK_ID)
-    return found >= 0 ? found : 0
-  }, [shelf])
+  // The shelf rises centred, so it opens on its middle book and stays where it landed
+  const initialIdx = Math.max(0, Math.floor((shelfCount - 1) / 2))
 
   const [pickedIdx, setPickedIdx] = useState<number | null>(null)
   const activeIdx =
@@ -273,19 +308,12 @@ export default function IntroView({
   const titleTrackRef = useRef<HTMLDivElement | null>(null)
   const specimenRef = useRef<HTMLElement | null>(null)
   const wheelLockRef = useRef<number>(0)
-  const dragStateRef = useRef<{ startX: number; lastX: number; moved: boolean } | null>(null)
   const didDragRef = useRef(false)
-  const activeIdxRef = useRef(activeIdx)
-  const [isDragging, setIsDragging] = useState(false)
-  const [dragOffsetX, setDragOffsetX] = useState(0)
+  const shelfInViewRef = useRef(true)
   const [openBtnHover, setOpenBtnHover] = useState(false)
 
   const book = activeIdx >= 0 ? shelf[activeIdx] : undefined
   const bookId = book?.id
-
-  useEffect(() => {
-    activeIdxRef.current = activeIdx
-  }, [activeIdx])
 
   useEffect(() => {
     if (shelfCount === 0 || introOpened) return
@@ -362,38 +390,61 @@ export default function IntroView({
     return () => window.removeEventListener('keydown', onKey)
   }, [catalogueOpen])
 
-  // Unified live pointer drag for both the title text strip and the 3D bookshelf.
-  useEffect(() => {
-    if (!isDragging) return
 
-    const onMove = (e: PointerEvent) => {
-      const st = dragStateRef.current
-      if (!st) return
-      st.lastX = e.clientX
-      const dx = e.clientX - st.startX
-      if (Math.abs(dx) > 5) {
-        st.moved = true
-        didDragRef.current = true
-      }
-      setDragOffsetX(dx)
+  const selectIndex = useCallback((idx: number) => {
+    if (shelfCount === 0) return
+    const clamped = Math.max(0, Math.min(shelfCount - 1, idx))
+    shelfInViewRef.current = window.scrollY < 100
+    setIntroOpened(true)
+    setSpreadOpen(false)
+    setOpenBtnHover(false)
+    setPickedIdx(clamped)
+  }, [shelfCount])
+
+  const selectBookById = useCallback((id: string) => {
+    const idx = shelf.findIndex((b) => b.id === id)
+    if (idx >= 0) selectIndex(idx)
+  }, [shelf, selectIndex])
+
+  const openSpreadFromBelow = useCallback(() => {
+    setSpreadOpen(true)
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
+  }, [])
+
+  // Unified live pointer drag for both the title text strip and the 3D bookshelf. Moves the two
+  // tracks directly: React state here would restyle every book on each touch, even a plain scroll.
+  const startDrag = (e: ReactPointerEvent) => {
+    if (e.button !== 0 || spreadOpen) return
+    window.getSelection()?.removeAllRanges()
+    didDragRef.current = false
+    const startX = e.clientX
+    let dx = 0
+    const slide = (el: HTMLElement | null, x: number | null) => {
+      if (!el) return
+      el.style.transition = x === null ? '' : 'none'
+      el.style.translate = x === null ? '' : `${x}px`
+    }
+
+    const onMove = (ev: PointerEvent) => {
+      dx = ev.clientX - startX
+      if (Math.abs(dx) > 5) didDragRef.current = true
+      if (!didDragRef.current) return
+      slide(titleTrackRef.current, dx)
+      slide(trackRef.current, dx * 0.55)
     }
 
     const finishDrag = () => {
-      const st = dragStateRef.current
-      if (!st) return
-      const finalDx = st.lastX - st.startX
-      dragStateRef.current = null
-      setIsDragging(false)
-      setDragOffsetX(0)
+      window.removeEventListener('pointermove', onMove)
+      window.removeEventListener('pointerup', finishDrag)
+      window.removeEventListener('pointercancel', finishDrag)
+      if (!didDragRef.current) return
+      slide(titleTrackRef.current, null)
+      slide(trackRef.current, null)
 
-      if (st.moved && Math.abs(finalDx) >= 30 && shelfCount > 0) {
+      if (Math.abs(dx) >= 30 && shelfCount > 0) {
         const avgStep = Math.max(150, (layout.titleTotalW / shelfCount) * 0.65)
-        const count = Math.max(1, Math.round(Math.abs(finalDx) / avgStep))
-        const delta = finalDx < 0 ? count : -count
-        const clamped = Math.max(0, Math.min(shelfCount - 1, activeIdxRef.current + delta))
-        setIntroOpened(true)
-        setSpreadOpen(false)
-        setPickedIdx(clamped)
+        const count = Math.max(1, Math.round(Math.abs(dx) / avgStep))
+        selectIndex(activeIdx + (dx < 0 ? count : -count))
       }
 
       window.requestAnimationFrame(() => {
@@ -404,23 +455,6 @@ export default function IntroView({
     window.addEventListener('pointermove', onMove)
     window.addEventListener('pointerup', finishDrag)
     window.addEventListener('pointercancel', finishDrag)
-    return () => {
-      window.removeEventListener('pointermove', onMove)
-      window.removeEventListener('pointerup', finishDrag)
-      window.removeEventListener('pointercancel', finishDrag)
-    }
-  }, [isDragging, shelfCount, layout.titleTotalW])
-
-  const prefersReducedMotion = () =>
-    window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-
-  const selectIndex = (idx: number) => {
-    if (shelfCount === 0) return
-    const clamped = Math.max(0, Math.min(shelfCount - 1, idx))
-    setIntroOpened(true)
-    setSpreadOpen(false)
-    setOpenBtnHover(false)
-    setPickedIdx(clamped)
   }
 
   const scrollToElement = (el: Element | null) => {
@@ -438,34 +472,34 @@ export default function IntroView({
   const pad = layout.vw < 640 ? 16 : 36
 
   // Clamped shelf horizontal translation & on-screen center of the active volume.
-  const { shelfTranslateX, activeBookScreenX } = useMemo(() => {
+  const { shelfTranslateX, activeBookScreenX, slotCenters } = useMemo(() => {
     if (activeIdx < 0 || shelf.length === 0) {
-      return { shelfTranslateX: pad, activeBookScreenX: pad }
+      return { shelfTranslateX: pad, activeBookScreenX: pad, slotCenters: [] }
     }
     const activeW = COVER_WIDTH + OPEN_SLOT_PAD
     let totalUnits = 0
-    let activeCenterUnits = 0
+    const slotCenters: number[] = []
     for (let i = 0; i < shelf.length; i++) {
       const b = shelf[i]
       const isSlotOpen = i === activeIdx && introOpened
       const w = isSlotOpen ? activeW : SPINES[b.id].width + CLOSED_SLOT_PAD
-      if (i === activeIdx) activeCenterUnits = totalUnits + w / 2
+      slotCenters.push((totalUnits + w / 2) * scale)
       totalUnits += w
     }
     const totalPx = totalUnits * scale
-    const activeCenterPx = activeCenterUnits * scale
+    const activeCenterPx = slotCenters[activeIdx]
     if (totalPx + pad * 2 <= layout.vw) {
       const x = (layout.vw - totalPx) / 2
-      return { shelfTranslateX: x, activeBookScreenX: x + activeCenterPx }
+      return { shelfTranslateX: x, activeBookScreenX: x + activeCenterPx, slotCenters }
     }
     if (!introOpened) {
       const x = Math.max(layout.vw - pad - totalPx, Math.min(pad, (layout.vw - totalPx) / 2))
-      return { shelfTranslateX: x, activeBookScreenX: x + activeCenterPx }
+      return { shelfTranslateX: x, activeBookScreenX: x + activeCenterPx, slotCenters }
     }
     const ideal = layout.vw / 2 - activeCenterPx
     const minX = layout.vw - pad - totalPx
     const x = Math.max(minX, Math.min(pad, ideal))
-    return { shelfTranslateX: x, activeBookScreenX: x + activeCenterPx }
+    return { shelfTranslateX: x, activeBookScreenX: x + activeCenterPx, slotCenters }
   }, [shelf, activeIdx, introOpened, scale, layout.vw, pad])
 
   // Title strip translation centered over the active book cover and clamped within viewport padding.
@@ -481,8 +515,30 @@ export default function IntroView({
 
   const activeSpec = (bookId && SPINES[bookId]) || SPINES[DEFAULT_BOOK_ID]
   const payload = chapterPayload?.id === bookId ? chapterPayload : null
-  const shown = payload?.specimen ?? null
   const spreadPages = payload?.pages ?? []
+
+  // The page below the shelf is long and out of sight, so it changes book once the slide is over
+  const [below, setBelow] = useState({ book, activeSpec, payload, risenIdx: -1 })
+  useEffect(() => {
+    const timer = window.setTimeout(
+      () => startTransition(() => setBelow({ book, activeSpec, payload, risenIdx: introOpened ? activeIdx : -1 })),
+      shelfInViewRef.current ? 800 : 0,
+    )
+    return () => window.clearTimeout(timer)
+  }, [book, activeSpec, payload, introOpened, activeIdx])
+
+  // Finished entrance animations still cost work on every frame, so drop them after the books land.
+  // will-change (below) keeps each book and shadow as a ready-drawn layer without them.
+  const risen = below.risenIdx >= 0
+  const riseClass = risen ? '' : 'cr-shelf-rise'
+  const settleClass = risen ? '' : 'cr-shadow-settle'
+
+  // How many spines fit beside the open cover. Books further away aren't drawn, which saves a phone
+  // most of the shelf's graphics memory. The spare two on each side are added after a slide ends,
+  // so the next slide starts with everything ready.
+  const reach = Math.ceil((layout.vw / scale - COVER_WIDTH) / MIN_SLOT_WIDTH)
+  const isNearShelfView = (idx: number) =>
+    !risen || Math.abs(idx - activeIdx) <= reach || Math.abs(idx - below.risenIdx) <= reach + 2
 
   const stageIsLight =
     stageTheme === 'day'
@@ -505,7 +561,7 @@ export default function IntroView({
     else if (next === 'night') onChangeTheme('dark')
   }
 
-  const stageVars: CSSProperties =
+  const stageVars: CSSProperties & Record<`--${string}`, string> =
     stageTheme === 'day'
       ? ({
           '--stage-bg-top': '#f7f6f2',
@@ -514,7 +570,7 @@ export default function IntroView({
           '--stage-ink': '#191816',
           '--stage-muted': '#5c5850',
           '--stage-line': 'rgba(25, 24, 22, 0.16)',
-        } as CSSProperties)
+        })
       : stageTheme === 'night'
         ? ({
             '--stage-bg-top': '#080808',
@@ -523,7 +579,7 @@ export default function IntroView({
             '--stage-ink': '#f7f7f5',
             '--stage-muted': '#9e9e9a',
             '--stage-line': 'rgba(255, 255, 255, 0.16)',
-          } as CSSProperties)
+          })
         : ({
             '--stage-bg-top': activeSpec.stage,
             '--stage-bg-mid': stageIsLight
@@ -535,18 +591,33 @@ export default function IntroView({
             '--stage-ink': activeSpec.foil,
             '--stage-muted': `color-mix(in srgb, ${activeSpec.foil} 74%, ${activeSpec.stage})`,
             '--stage-line': `color-mix(in srgb, ${activeSpec.foil} 32%, transparent)`,
-          } as CSSProperties)
+          })
+
+  const stageBg = `linear-gradient(180deg, ${stageVars['--stage-bg-top']} 0%, ${stageVars['--stage-bg-mid']} 68%, ${stageVars['--stage-bg-floor']} 100%)`
+  const [washes, setWashes] = useState([{ id: 0, bg: stageBg }])
+  const topWash = washes[washes.length - 1]
+  if (topWash.bg !== stageBg) setWashes([topWash, { id: topWash.id + 1, bg: stageBg }])
 
   return (
     <div className="cr-no-drag min-h-dvh select-none bg-bg text-ink">
       <section
         aria-label="Curated bookshelf showcase"
         onDragStart={(e) => e.preventDefault()}
-        style={stageVars}
-        className="cr-stage-surface relative flex h-dvh min-h-[620px] flex-col justify-between overflow-hidden"
+        style={{ background: stageVars['--stage-bg-top'], color: stageVars['--stage-ink'] }}
+        className="relative isolate flex h-dvh min-h-[620px] flex-col justify-between overflow-hidden"
       >
-        {/* Top utility bar */}
-        <div className="relative z-30">
+        {washes.map(({ id, bg }) => (
+          <div
+            key={id}
+            aria-hidden="true"
+            style={{ background: bg }}
+            className="cr-stage-wash pointer-events-none absolute inset-0 -z-10"
+          />
+        ))}
+
+        {/* Top utility bar. The colour variables stay off the section: changing them there
+            restyles every element of every book. */}
+        <div style={stageVars} className="relative z-30">
           <header
             style={{ borderColor: 'var(--stage-line)' }}
             className="font-press-mono mx-4 flex h-12 items-center justify-between border-b text-[12px] uppercase tracking-[0.16em] sm:mx-7"
@@ -579,7 +650,7 @@ export default function IntroView({
               type="button"
               aria-expanded={catalogueOpen}
               onClick={() => setCatalogueOpen((prev) => !prev)}
-              className="transition-opacity hover:opacity-75"
+              className="cr-tap transition-opacity hover:opacity-75"
             >
               {catalogueOpen ? '[ × Close Catalogue ]' : '[ Full Catalogue ]'}
             </button>
@@ -596,7 +667,7 @@ export default function IntroView({
                 tabIndex={-1}
                 aria-hidden="true"
                 onClick={() => setThemeTrayOpen(true)}
-                className={`flex h-7 w-7 cursor-pointer items-center justify-center rounded-full transition-all duration-200 group-hover/themes:pointer-events-none group-hover/themes:scale-90 group-hover/themes:opacity-0 group-focus-within/themes:pointer-events-none group-focus-within/themes:opacity-0 ${
+                className={`flex h-7 w-7 cursor-pointer items-center justify-center rounded-full transition-[opacity,scale] duration-200 group-hover/themes:pointer-events-none group-hover/themes:scale-90 group-hover/themes:opacity-0 group-focus-within/themes:pointer-events-none group-focus-within/themes:opacity-0 ${
                   themeTrayOpen ? 'pointer-events-none scale-90 opacity-0' : 'opacity-100'
                 }`}
               >
@@ -610,7 +681,7 @@ export default function IntroView({
 
               {/* Expanded 3-icon horizontal tray sliding left on hover / focus / tap */}
               <div
-                className={`absolute -inset-y-1 right-0 flex items-center gap-1.5 pl-3 transition-all duration-200 ease-out group-hover/themes:pointer-events-auto group-hover/themes:translate-x-0 group-hover/themes:opacity-100 group-focus-within/themes:pointer-events-auto group-focus-within/themes:translate-x-0 group-focus-within/themes:opacity-100 ${
+                className={`absolute -inset-y-1 right-0 flex items-center gap-1.5 pl-3 transition-[opacity,translate] duration-200 ease-out group-hover/themes:pointer-events-auto group-hover/themes:translate-x-0 group-hover/themes:opacity-100 group-focus-within/themes:pointer-events-auto group-focus-within/themes:translate-x-0 group-focus-within/themes:opacity-100 ${
                   themeTrayOpen
                     ? 'pointer-events-auto translate-x-0 opacity-100'
                     : 'pointer-events-none translate-x-2 opacity-0'
@@ -669,6 +740,7 @@ export default function IntroView({
               role="dialog"
               aria-label="Full catalogue index"
               style={{
+                ...stageVars,
                 background: stageTheme === 'night' ? '#121110' : 'color-mix(in srgb, var(--stage-bg-top) 94%, #0f0e0d)',
                 borderColor: 'var(--stage-line)',
                 color: 'var(--stage-ink)',
@@ -849,13 +921,7 @@ export default function IntroView({
           {/* Synchronized condensed serif title strip (drag left/right, scroll, or click) */}
           <div
             aria-label="Browse editions by title. Click or drag left and right to move."
-            onPointerDown={(e) => {
-              if (e.button !== 0 || spreadOpen) return
-              window.getSelection()?.removeAllRanges()
-              didDragRef.current = false
-              dragStateRef.current = { startX: e.clientX, lastX: e.clientX, moved: false }
-              setIsDragging(true)
-            }}
+            onPointerDown={startDrag}
             onWheel={(e) => {
               if (Math.abs(e.deltaX) <= Math.abs(e.deltaY) || Math.abs(e.deltaX) < 12) return
               const now = performance.now()
@@ -863,18 +929,12 @@ export default function IntroView({
               wheelLockRef.current = now
               selectIndex(activeIdx + (e.deltaX > 0 ? 1 : -1))
             }}
-            className={`font-press-serif relative z-0 mb-1.5 w-full touch-pan-y select-none overflow-hidden whitespace-nowrap leading-none tracking-[-0.03em] ${
-              isDragging ? 'cursor-grabbing' : 'cursor-grab'
-            }`}
+            className="font-title relative z-0 mb-0.5 w-full pb-3.5 touch-pan-y select-none overflow-hidden whitespace-nowrap leading-none tracking-[-0.02em] cursor-grab active:cursor-grabbing"
           >
             <div
               ref={titleTrackRef}
-              style={{ transform: `translateX(${titleTranslateX + dragOffsetX}px)` }}
-              className={`flex w-max items-baseline gap-8 md:gap-11 ${
-                isDragging
-                  ? 'transition-none'
-                  : 'motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]'
-              }`}
+              style={{ transform: `translateX(${titleTranslateX}px)` }}
+              className="flex w-max items-baseline gap-8 md:gap-11 motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]"
             >
               {shelf.map((item, idx) => {
                 const active = idx === activeIdx
@@ -888,12 +948,10 @@ export default function IntroView({
                       if (didDragRef.current) return
                       selectIndex(idx)
                     }}
-                    className={`inline-flex shrink-0 items-start text-[clamp(2.85rem,3.6vw+0.95rem,4.75rem)] font-normal tracking-[-0.03em] transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-4 ${
-                      isDragging ? 'cursor-grabbing' : 'cursor-grab'
-                    } ${active ? 'not-italic' : 'italic'}`}
+                    className={`inline-flex shrink-0 items-start text-[clamp(2.8rem,2.64rem+0.845vw,3.7rem)] font-normal tracking-[-1.6px] [-webkit-text-stroke:0.25px] transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-4 cursor-grab active:cursor-grabbing ${active ? 'not-italic' : Math.abs(idx - activeIdx) === 1 ? 'italic opacity-75' : 'italic opacity-50'}`}
                   >
                     <span>{item.title}</span>
-                    <span className="font-press-serif ml-1.5 mt-[0.2em] text-[11px] font-normal leading-none not-italic tracking-normal opacity-80">
+                    <span className="ml-1.5 mt-[0.2em] text-[11px] font-normal leading-none not-italic tracking-normal opacity-80">
                       ({tag})
                     </span>
                   </button>
@@ -908,9 +966,7 @@ export default function IntroView({
             role="group"
             aria-label="Bookshelf. Use left and right arrow keys, click, drag, or horizontal scroll to browse editions."
             style={{ '--s': scale } as CSSProperties}
-            className={`relative z-10 w-full touch-pan-y select-none overflow-x-clip overflow-y-visible pb-[calc(22px*var(--s))] pt-1 [perspective-origin:50%_46%] [perspective:1380px] ${
-              isDragging ? 'cursor-grabbing' : ''
-            }`}
+            className="relative z-10 w-full touch-pan-y text-ink select-none overflow-x-clip overflow-y-visible pb-[calc(22px*var(--s))] pt-1 [perspective-origin:50%_46%] [perspective:1380px]"
             onKeyDown={(e) => {
               const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0
               if (!step || shelfCount === 0 || spreadOpen) return
@@ -929,38 +985,32 @@ export default function IntroView({
               wheelLockRef.current = now
               selectIndex(activeIdx + (e.deltaX > 0 ? 1 : -1))
             }}
-            onPointerDown={(e) => {
-              if (e.button !== 0 || spreadOpen) return
-              window.getSelection()?.removeAllRanges()
-              didDragRef.current = false
-              dragStateRef.current = { startX: e.clientX, lastX: e.clientX, moved: false }
-              setIsDragging(true)
-            }}
+            onPointerDown={startDrag}
           >
             {/* Sliding 3D shelf track */}
             <div
               ref={trackRef}
               style={{
-                transform: `translateX(${shelfTranslateX + dragOffsetX * 0.55}px)`,
+                transform: `translateX(${Math.round(shelfTranslateX)}px)`,
               }}
-              className={`relative flex h-[calc(376px*var(--s))] w-max items-end [transform-style:preserve-3d] ${
-                isDragging
-                  ? 'transition-none'
-                  : 'motion-safe:transition-[transform,opacity] motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]'
-              } ${spreadOpen ? 'pointer-events-none' : ''}`}
+              className={`relative flex h-[calc(376px*var(--s))] w-full [transform-style:preserve-3d] motion-safe:transition-[transform,translate,opacity] motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] ${spreadOpen ? 'pointer-events-none max-md:opacity-0' : ''}`}
             >
               {shelf.map((b, idx) => {
+                if (!isNearShelfView(idx)) return null
                 const open = idx === activeIdx && introOpened
                 const spec = SPINES[b.id]
-                const slotWidth = open
-                  ? COVER_WIDTH + OPEN_SLOT_PAD
-                  : spec.width + CLOSED_SLOT_PAD
-                const apexIdx = shelfCount > 0 ? Math.floor((shelfCount - 1) / 2) : 0
-                const dist = Math.abs(idx - apexIdx)
+                const slotWidth = (spec.width + CLOSED_SLOT_PAD) * scale
+                const dist = Math.abs(idx - initialIdx)
                 const deltaFromActive = idx - activeIdx
                 const shadowSkew = open
                   ? -3
                   : Math.max(-22, Math.min(22, -deltaFromActive * 4.5))
+                // Far-off books, and those almost edge-on near the middle, show plain cloth: artwork
+                // squeezed into a few pixels only looks jagged
+                const plainSide =
+                  !open &&
+                  (Math.abs(deltaFromActive) > 2 ||
+                    Math.abs(shelfTranslateX + slotCenters[idx] - layout.vw / 2) < slotWidth)
                 const riseVars = {
                   '--rise-delay': `${60 + dist * 24}ms`,
                   '--rise-from': `${340 + dist * 46}px`,
@@ -976,17 +1026,19 @@ export default function IntroView({
                         '--h': `${spec.height}px`,
                         '--w': `${spec.width}px`,
                         '--d': `${COVER_WIDTH}px`,
-                        '--slot': `${slotWidth}px`,
-                        '--skew': `${shadowSkew}deg`,
+                        width: slotWidth,
+                        // Slides by transform, not width, so the browser never re-lays out the shelf. Whole pixels keep covers sharp
+                        transform: `translateX(${Math.round(slotCenters[idx] - slotWidth / 2)}px)`,
                         ...riseVars,
                       } as CSSProperties
                     }
-                    className="group relative flex h-[calc(var(--h)*var(--s))] w-[calc(var(--slot)*var(--s))] shrink-0 items-end justify-center [transform-style:preserve-3d] motion-safe:transition-[width] motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]"
+                    className={`${open && spreadOpen ? 'opacity-0' : ''} group absolute bottom-0 left-0 flex h-[calc(var(--h)*var(--s))] items-end justify-center [transform-style:preserve-3d] motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]`}
                   >
                     {/* Tight contact occlusion shadow directly under resting base */}
                     <span
+                      key={open ? 'contact-open' : 'contact-shut'}
                       aria-hidden="true"
-                      className={`cr-shadow-settle pointer-events-none absolute top-[calc(100%-2px)] z-0 h-[calc(10px*var(--s))] rounded-full blur-[3px] motion-safe:transition-all motion-safe:duration-500 ${
+                      className={`${open ? '' : settleClass} pointer-events-none absolute will-change-[transform,opacity] opacity-(--shadow-opacity) starting:opacity-0 top-[calc(100%-2px)] z-0 h-[calc(10px*var(--s))] rounded-full blur-[3px] motion-safe:transition-[transform,scale,opacity] motion-safe:duration-500 ${
                         open
                           ? 'w-[calc(var(--d)*var(--s))] [--shadow-opacity:0.45]'
                           : 'w-[calc(var(--w)*var(--s)+4px)] [--shadow-opacity:0.75] group-hover:scale-90 group-hover:[--shadow-opacity:0.3]'
@@ -1000,26 +1052,30 @@ export default function IntroView({
 
                     {/* Radially fanned overhead studio floor shadow */}
                     <span
+                      key={open ? 'floor-open' : 'floor-shut'}
                       aria-hidden="true"
-                      className={`cr-shadow-settle pointer-events-none absolute top-full z-0 origin-top blur-[10px] motion-safe:transition-all motion-safe:duration-500 ${
+                      className={`${open ? '' : settleClass} pointer-events-none absolute will-change-[transform,opacity] opacity-(--shadow-opacity) starting:opacity-0 top-full z-0 origin-top blur-[10px] motion-safe:transition-[transform,opacity] motion-safe:duration-500 ${
                         open
                           ? 'h-[calc(86px*var(--s))] w-[calc(var(--d)*var(--s))] [transform:translate(calc(4px*var(--s)),calc(6px*var(--s)))_skewX(var(--skew))] [--shadow-opacity:0.72]'
-                          : 'h-[calc(54px*var(--s))] w-[calc(var(--w)*var(--s)+6px)] [transform:skewX(var(--skew))] [--shadow-opacity:0.48] group-hover:h-[calc(84px*var(--s))] group-hover:[transform:translate(calc(2px*var(--s)),calc(5px*var(--s)))_skewX(var(--skew))] group-hover:[--shadow-opacity:0.72]'
+                          : 'h-[calc(54px*var(--s))] w-[calc(var(--w)*var(--s)+6px)] [transform:skewX(var(--skew))] [--shadow-opacity:0.48] group-hover:[transform:translate(calc(2px*var(--s)),calc(5px*var(--s)))_skewX(var(--skew))_scaleY(1.55)] group-hover:[--shadow-opacity:0.72]'
                       }`}
                       style={{
+                        '--skew': `${shadowSkew}deg`,
                         background: stageIsLight
                           ? 'linear-gradient(180deg, rgba(20, 18, 15, 0.28) 0%, rgba(20, 18, 15, 0.1) 52%, transparent 100%)'
                           : 'linear-gradient(180deg, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.26) 54%, transparent 100%)',
-                      }}
+                      } as CSSProperties}
                     />
 
-                    <div className="cr-shelf-rise flex h-full w-full items-end justify-center [transform-style:preserve-3d]">
+                    {/* Shares the shelf's perspective, so each book shows a side that recedes towards the middle.
+                        Anything that flattens (opacity, will-change: opacity) would hide the sides. */}
+                    <div className={`${riseClass} will-change-transform flex h-full w-full items-end justify-center [transform-style:preserve-3d]`}>
                       {/* Real 3D Hardcover Volume */}
                       <div
                         className={`relative h-full w-[calc(var(--w)*var(--s))] [transform-style:preserve-3d] motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)] ${
                             open
                               ? '[transform:translateZ(18px)_rotateY(-90deg)]'
-                              : '[transform:translateZ(calc(-0.5*var(--d)*var(--s)))_rotateY(0deg)] group-hover:[transform:translateZ(calc(-0.5*var(--d)*var(--s)+34px))_translateY(-6px)_rotateY(-1.5deg)]'
+                              : '[transform:translateZ(calc(-0.5*var(--d)*var(--s)))_rotateY(0deg)] group-hover:[transform:translateZ(calc(-0.5*var(--d)*var(--s)+40px))_rotateY(0deg)]'
                           }`}
                         >
                           {/* 1. Spine Face (+Z) */}
@@ -1038,7 +1094,7 @@ export default function IntroView({
                               color: spec.spineInk,
                               background: `linear-gradient(90deg, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0.04) 14%, transparent 32%, rgba(0,0,0,0.1) 78%, rgba(0,0,0,0.28) 100%), linear-gradient(180deg, rgba(255,255,255,0.06) 0%, transparent 10%, transparent 88%, rgba(0,0,0,0.18) 100%), ${spec.spineBg ?? spec.color}`,
                             }}
-                            className="absolute inset-0 flex cursor-pointer flex-col items-center justify-between gap-[calc(10px*var(--s))] overflow-hidden rounded-[1px] px-[calc(6px*var(--s))] py-[calc(16px*var(--s))] shadow-[8px_10px_20px_-4px_rgba(0,0,0,0.44),inset_0_1px_0_rgba(255,255,255,0.08),inset_0_-2px_4px_rgba(0,0,0,0.28)] [backface-visibility:hidden] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current group-hover:shadow-[16px_14px_28px_-4px_rgba(0,0,0,0.62),inset_0_1px_0_rgba(255,255,255,0.12),inset_0_-2px_4px_rgba(0,0,0,0.28)]"
+                            className="absolute inset-0 flex cursor-pointer flex-col items-center justify-between gap-[calc(10px*var(--s))] overflow-hidden rounded-[1px] px-[calc(6px*var(--s))] py-[calc(16px*var(--s))] shadow-[8px_10px_20px_-4px_rgba(0,0,0,0.44),inset_0_1px_0_rgba(255,255,255,0.08),inset_0_-2px_4px_rgba(0,0,0,0.28)] [backface-visibility:hidden] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current motion-safe:transition-shadow motion-safe:duration-500 group-hover:shadow-[0_6px_44px_10px_rgba(0,0,0,0.72),inset_0_1px_0_rgba(255,255,255,0.12),inset_0_-2px_4px_rgba(0,0,0,0.28)]"
                           >
                             <span
                               aria-hidden="true"
@@ -1060,8 +1116,9 @@ export default function IntroView({
                               width: 'calc(var(--d) * var(--s))',
                               left: 'calc(0.5 * (var(--w) - var(--d)) * var(--s))',
                               transform:
-                                'rotateY(-90deg) translateZ(calc(0.5 * var(--w) * var(--s)))',
-                              background: `linear-gradient(180deg, rgba(255,255,255,0.14) 0%, transparent 24%, rgba(0,0,0,0.34) 100%), linear-gradient(90deg, rgba(0,0,0,0.42), rgba(0,0,0,0.18) 22%, rgba(0,0,0,0.36)), ${spec.color}`,
+                                // Tucked 1px behind the spine, so no light shows through the seam
+                                'rotateY(-90deg) translateZ(calc(0.5 * var(--w) * var(--s) - 1px))',
+                              background: `linear-gradient(180deg, rgba(255,255,255,0.1) 0%, transparent 24%, rgba(0,0,0,0.2) 100%), linear-gradient(90deg, rgba(0,0,0,0.6), rgba(0,0,0,0.14)), ${spec.color}`,
                             }}
                             className="pointer-events-none absolute top-0 h-full overflow-hidden [backface-visibility:hidden]"
                           >
@@ -1085,7 +1142,7 @@ export default function IntroView({
                                 background: spec.color,
                                 transform: 'translateZ(-1px)',
                               }}
-                              className="absolute inset-0 overflow-hidden rounded-r-[3px] p-[2px_3px_2px_0] shadow-[8px_12px_24px_-6px_rgba(0,0,0,0.45)]"
+                              className={`${open ? '' : 'invisible'} absolute inset-0 overflow-hidden rounded-r-[3px] p-[2px_3px_2px_0] shadow-[8px_12px_24px_-6px_rgba(0,0,0,0.45)]`}
                             >
                               <div
                                 className="relative h-full w-full overflow-hidden rounded-r-[2px] bg-[#ede7d9]"
@@ -1111,22 +1168,20 @@ export default function IntroView({
                                 transform:
                                   open && openBtnHover && !spreadOpen
                                     ? 'translateZ(2px) rotateY(-18deg)'
-                                    : 'translateZ(2px) rotateY(0deg)',
+                                    : open
+                                      ? 'translateZ(2px) rotateY(0deg)'
+                                      : 'translateZ(-1px) rotateY(0deg)',
                               }}
-                              className="group/cover absolute inset-0 origin-left rounded-r-[3px] shadow-[10px_14px_26px_-6px_rgba(0,0,0,0.48),inset_0_1px_0_rgba(255,255,255,0.16),inset_0_-2px_6px_rgba(0,0,0,0.35)] [backface-visibility:hidden] [transform-style:preserve-3d] motion-safe:transition-transform motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]"
-                              onMouseMove={(e) => {
-                                if (!open) return
-                                const rect = e.currentTarget.getBoundingClientRect()
-                                const mx = ((e.clientX - rect.left) / rect.width) * 100
-                                const my = ((e.clientY - rect.top) / rect.height) * 100
-                                e.currentTarget.style.setProperty('--mx', `${mx.toFixed(1)}%`)
-                                e.currentTarget.style.setProperty('--my', `${my.toFixed(1)}%`)
-                              }}
+                              className="absolute inset-0 origin-left rounded-r-[3px] shadow-[10px_14px_26px_-6px_rgba(0,0,0,0.48),inset_0_1px_0_rgba(255,255,255,0.16),inset_0_-2px_6px_rgba(0,0,0,0.35)] group-hover:shadow-[0_8px_52px_10px_rgba(0,0,0,0.66),inset_0_1px_0_rgba(255,255,255,0.16),inset_0_-2px_6px_rgba(0,0,0,0.35)] [backface-visibility:hidden] [transform-style:preserve-3d] motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:ease-[cubic-bezier(0.22,1,0.36,1)]"
                             >
                               {/* Clipped cover plate, cloth grain, hinge groove, sheen & colophon tab */}
                               <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-r-[3px]">
-                                <div className="h-full w-full">
-                                  <HardcoverArtwork book={b} palette={spec} />
+                                <div className={`h-full w-full ${plainSide ? 'invisible' : ''}`}>
+                                  <HardcoverArtwork
+                                    book={b}
+                                    palette={spec}
+                                    showPlate={Math.abs(deltaFromActive) <= 2}
+                                  />
                                 </div>
 
                                 {/* Matte cloth/paper grain across the cover */}
@@ -1145,17 +1200,11 @@ export default function IntroView({
                                   }}
                                 />
 
-                                {/* Subtle cursor-reactive sheen on open cover */}
-                                {open && (
-                                  <div
-                                    aria-hidden="true"
-                                    className="pointer-events-none absolute inset-0 opacity-0 motion-safe:transition-opacity motion-safe:duration-300 group-hover/cover:opacity-100"
-                                    style={{
-                                      background:
-                                        'radial-gradient(circle 220px at var(--mx, 50%) var(--my, 35%), rgba(255, 248, 232, 0.2), transparent 72%)',
-                                    }}
-                                  />
-                                )}
+                                {/* The cover falls into shade as it recedes, when seen from the side */}
+                                <div
+                                  aria-hidden="true"
+                                  className={`pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,0.12),rgba(0,0,0,0.6))] motion-safe:transition-opacity motion-safe:duration-500 ${open ? 'opacity-0' : ''}`}
+                                />
 
                                 {/* Flush top-right foil colophon tab (only when opened) */}
                                 <span
@@ -1183,7 +1232,7 @@ export default function IntroView({
                                     data-focus-anchor
                                     onPointerDown={(e) => e.stopPropagation()}
                                     onClick={scrollToSpecimen}
-                                    className="pointer-events-auto cursor-pointer whitespace-nowrap rounded-full border border-black/12 bg-[#f3f2ee]/92 px-[calc(11px*var(--s))] py-[calc(6px*var(--s))] font-sans text-[calc(9.5px*var(--s))] font-medium tracking-[-0.01em] text-[#161513] shadow-[0_6px_18px_rgba(0,0,0,0.24)] backdrop-blur-md transition-[background-color,color,border-color,transform] duration-200 hover:scale-[1.03] hover:border-transparent hover:bg-[#161513] hover:text-[#f5f2eb] focus-visible:bg-[#161513] focus-visible:text-[#f5f2eb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#161513]"
+                                    className="pointer-events-auto cursor-pointer whitespace-nowrap rounded-full border border-black/12 bg-[#f3f2ee]/92 px-[calc(11px*var(--s))] py-[calc(6px*var(--s))] font-sans text-[calc(9.5px*var(--s))] font-medium tracking-[-0.01em] text-[#161513] shadow-[0_6px_18px_rgba(0,0,0,0.24)] transition-[background-color,color,border-color,transform] duration-200 hover:scale-[1.03] hover:border-transparent hover:bg-[#161513] hover:text-[#f5f2eb] focus-visible:bg-[#161513] focus-visible:text-[#f5f2eb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#161513]"
                                   >
                                     + Book details +
                                   </button>
@@ -1198,7 +1247,7 @@ export default function IntroView({
                                       setOpenBtnHover(false)
                                       setSpreadOpen(true)
                                     }}
-                                    className="pointer-events-auto cursor-pointer whitespace-nowrap rounded-full border border-black/12 bg-[#f3f2ee]/92 px-[calc(11px*var(--s))] py-[calc(6px*var(--s))] font-sans text-[calc(9.5px*var(--s))] font-medium tracking-[-0.01em] text-[#161513] shadow-[0_6px_18px_rgba(0,0,0,0.24)] backdrop-blur-md transition-[background-color,color,border-color,transform] duration-200 hover:scale-[1.03] hover:border-transparent hover:bg-[#161513] hover:text-[#f5f2eb] focus-visible:bg-[#161513] focus-visible:text-[#f5f2eb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#161513]"
+                                    className="pointer-events-auto cursor-pointer whitespace-nowrap rounded-full border border-black/12 bg-[#f3f2ee]/92 px-[calc(11px*var(--s))] py-[calc(6px*var(--s))] font-sans text-[calc(9.5px*var(--s))] font-medium tracking-[-0.01em] text-[#161513] shadow-[0_6px_18px_rgba(0,0,0,0.24)] transition-[background-color,color,border-color,transform] duration-200 hover:scale-[1.03] hover:border-transparent hover:bg-[#161513] hover:text-[#f5f2eb] focus-visible:bg-[#161513] focus-visible:text-[#f5f2eb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#161513]"
                                   >
                                     + Open book +
                                   </button>
@@ -1228,7 +1277,10 @@ export default function IntroView({
         </div>
 
         {/* Bottom stage rail matching Stripe Press footer bar */}
-        <div className="font-press-mono relative z-20 flex flex-wrap items-center justify-between gap-3 px-4 py-3.5 text-[11.5px] uppercase tracking-[0.08em] sm:px-7 sm:text-[12px]">
+        <div
+          style={stageVars}
+          className="font-press-mono relative z-20 flex flex-wrap items-center justify-between gap-3 px-4 py-3.5 text-[11.5px] uppercase tracking-[0.08em] sm:px-7 sm:text-[12px]"
+        >
           <div className="min-w-0 truncate">
             {book ? <span>[▸] {book.title}</span> : <span>[▸] Marginalia Editions</span>}
           </div>
@@ -1238,7 +1290,7 @@ export default function IntroView({
                 <button
                   type="button"
                   onClick={() => setSpreadOpen(false)}
-                  className="cursor-pointer transition-opacity hover:opacity-75"
+                  className="cr-tap cursor-pointer transition-opacity hover:opacity-75"
                 >
                   Close Book [-]
                 </button>
@@ -1251,7 +1303,7 @@ export default function IntroView({
                     setOpenBtnHover(false)
                     setSpreadOpen(true)
                   }}
-                  className="cursor-pointer transition-opacity hover:opacity-75"
+                  className="cr-tap cursor-pointer transition-opacity hover:opacity-75"
                 >
                   Open Book [+]
                 </button>
@@ -1262,7 +1314,7 @@ export default function IntroView({
               <button
                 type="button"
                 onClick={scrollToSpecimen}
-                className="cursor-pointer transition-opacity hover:opacity-75"
+                className="cr-tap cursor-pointer transition-opacity hover:opacity-75"
               >
                 View Details [+]
               </button>
@@ -1272,26 +1324,17 @@ export default function IntroView({
       </section>
 
       <LowerEditorialShowcase
-        book={book}
+        book={below.book}
         shelf={shelf}
-        activeSpec={activeSpec}
+        activeSpec={below.activeSpec}
         stageTheme={stageTheme}
-        specimen={shown}
-        recap={payload?.recap}
-        characters={payload?.characters ?? []}
+        specimen={below.payload?.specimen ?? null}
+        recap={below.payload?.recap}
+        characters={below.payload?.characters ?? NO_CHARACTERS}
         specimenRef={specimenRef}
-        onSelectBookById={(targetId) => {
-          const idx = shelf.findIndex((b) => b.id === targetId)
-          if (idx >= 0) selectIndex(idx)
-        }}
+        onSelectBookById={selectBookById}
         onStartBook={onStartBook}
-        onOpenSpread={() => {
-          setSpreadOpen(true)
-          window.scrollTo({
-            top: 0,
-            behavior: prefersReducedMotion() ? 'auto' : 'smooth',
-          })
-        }}
+        onOpenSpread={openSpreadFromBelow}
         onOpenLibrary={onOpenLibrary}
       />
 

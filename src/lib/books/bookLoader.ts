@@ -1,14 +1,19 @@
 import type { BookMeta, Chapter } from '../../types'
-import { fetchAllCustomChaptersCloud, fetchCustomChapterCloud } from '../sync/cloudSync'
+import { fetchAllCustomChaptersCloud, fetchCustomChapterCloud } from '../sync/lazyCloud'
 import { loadAllCustomChapters, loadCustomChapter } from './customBooks'
-import { auth } from '../sync/firebase'
 import { appBaseUrl } from '../sync/routes'
+
+async function signedInUid(): Promise<string | undefined> {
+  const { auth } = await import('../sync/firebase')
+  await auth.authStateReady()
+  return auth.currentUser?.uid
+}
 
 export async function fetchBookChapter(book: BookMeta, chapterIndex: number): Promise<Chapter> {
   if (book.custom) {
     const ch = loadCustomChapter(book.id, chapterIndex)
     if (ch) return ch
-    const uid = auth.currentUser?.uid
+    const uid = await signedInUid()
     if (uid) {
       const remote = await fetchCustomChapterCloud(uid, book.id, chapterIndex)
       if (remote) return remote
@@ -26,7 +31,7 @@ export async function fetchAllBookChapters(book: BookMeta): Promise<Chapter[]> {
   if (book.custom) {
     const local = loadAllCustomChapters(book.id)
     if (local && local.length > 0) return local
-    const uid = auth.currentUser?.uid
+    const uid = await signedInUid()
     if (uid) {
       return fetchAllCustomChaptersCloud(uid, book.id)
     }

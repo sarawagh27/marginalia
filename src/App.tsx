@@ -1,13 +1,7 @@
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/react'
-import {
-  getRedirectResult,
-  isSignInWithEmailLink,
-  onAuthStateChanged,
-  signInWithEmailLink,
-  type User,
-} from 'firebase/auth'
-import { ArrowLeft, Bookmark, Search, SlidersHorizontal, User as UserIcon } from 'lucide-react'
+import type { User } from 'firebase/auth'
+import { ArrowLeft, Bookmark, LibraryBig, Search, SlidersHorizontal, User as UserIcon } from 'lucide-react'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { BookMeta, Chapter } from './types'
 import {
@@ -24,6 +18,7 @@ import {
   type Progress,
   type Settings,
 } from './lib/sync/storage'
+import { ambientAudio } from './lib/reader/ambientAudio'
 import { gradeEntry, isDue, loadVocab, saveVocab, type VocabEntry } from './lib/reader/vocab'
 import { loadBookmarks, saveBookmarks, type Bookmark as BookmarkItem } from './lib/sync/bookmarks'
 import {
@@ -54,10 +49,7 @@ import {
   type CompletedChapter,
   type DayLog,
 } from './lib/sync/stats'
-import { auth, EMAIL_LINK_STORAGE_KEY, firebaseConfigured } from './lib/sync/firebase'
 import {
-  fetchRemoteSnapshot,
-  mergeSnapshots,
   pushActivityCloud,
   pushBookmarkCloud,
   pushCustomBookCloud,
@@ -69,15 +61,13 @@ import {
   removeCustomBookCloud,
   removeHighlightCloud,
   removeVocabEntryCloud,
-  subscribeUserCloud,
-  uploadMergedDeltas,
-} from './lib/sync/cloudSync'
+} from './lib/sync/lazyCloud'
 import { buildDocumentTitle, buildPath, parseRoute, appBaseUrl } from './lib/sync/routes'
 import { useReadingTimer } from './lib/sync/useReadingTimer'
 import type { SyncStatus } from './components/shared/AuthModal'
 import BrandMark from './components/shared/BrandMark'
 import Library from './components/library/Library'
-import { LibraryLoadError, LibrarySkeleton } from './components/library/LibrarySkeleton'
+import { LibraryLoadError, LibrarySkeleton, PageSkeleton } from './components/library/LibrarySkeleton'
 import Toast from './components/shared/Toast'
 import UserAvatar from './components/shared/UserAvatar'
 
@@ -88,7 +78,12 @@ const IntroView = lazy(() => import('./components/intro/IntroView'))
 const MyStuffView = lazy(() => import('./components/shared/MyStuffView'))
 const OnboardingView = lazy(() => import('./components/intro/OnboardingView'))
 const PassageView = lazy(() => import('./components/library/PassageView'))
-const Reader = lazy(() => import('./components/reader/Reader'))
+/** Kept because navigating can drop an emailed link's ?oobCode=... before Firebase has loaded */
+const landingUrl = window.location.href
+const loadReader = () => import('./components/reader/Reader')
+const Reader = lazy(loadReader)
+// Opened straight from a book link: fetch the reader alongside the catalog
+if (window.location.pathname.includes('/read/')) void loadReader()
 const SearchView = lazy(() => import('./components/reader/SearchView'))
 const SettingsPanel = lazy(() => import('./components/reader/SettingsPanel'))
 
@@ -128,14 +123,8 @@ export default function App() {
   const [passageId, setPassageId] = useState<string | null>(
     initialRoute.kind === 'passage' ? initialRoute.passageId : null,
   )
-  const [pendingEmailLink, setPendingEmailLink] = useState<boolean>(() => {
-    if (!firebaseConfigured || typeof window === 'undefined') return false
-    return (
-      isSignInWithEmailLink(auth, window.location.href) &&
-      !window.localStorage.getItem(EMAIL_LINK_STORAGE_KEY)
-    )
-  })
-  const [showAuth, setShowAuth] = useState<boolean>(pendingEmailLink)
+  const [pendingEmailLink, setPendingEmailLink] = useState(false)
+  const [showAuth, setShowAuth] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [open, setOpen] = useState<Open | null>(null)
   const [vocab, setVocab] = useState<VocabEntry[]>(loadVocab)
@@ -167,20 +156,24 @@ export default function App() {
     }
     return true
   })
-  const [user, setUser] = useState<User | null>(() => auth.currentUser)
+  const [user, setUser] = useState<User | null>(null)
   const [syncStatus, setSyncStatus] = useState<SyncStatus>('guest')
   const [syncError, setSyncError] = useState<string | null>(null)
   const [lastSyncedAt, setLastSyncedAt] = useState<number | null>(null)
   const [syncNonce, setSyncNonce] = useState(0)
+  // Firebase is large, so guests only download it if they open sign-in
+  const [cloudWanted, setCloudWanted] = useState(landingUrl.includes('oobCode'))
+  if (showAuth && !cloudWanted) setCloudWanted(true)
   const [view, setView] = useState<View>(initialRoute.kind === 'saved' ? 'saved' : 'read')
   const savedScroll = useRef(0)
   const nonce = useRef(0)
-  const appliedInitialReadRef = useRef(false)
+  const [initialReadPending, setInitialReadPending] = useState(initialRoute.kind === 'read')
   const lastRouteBookIdRef = useRef<string | null>(null)
   const skippingUrlSyncRef = useRef(false)
   const pressedTriggerWhileOpenAt = useRef(0)
   const settingsUpdatedAtRef = useRef<number>(0)
   const dirtyActivityRef = useRef(false)
+  const checkedReturnRef = useRef(false)
   const progressPushTimerRef = useRef<number | undefined>(undefined)
 
   const latestRef = useRef({
@@ -236,6 +229,10 @@ export default function App() {
     saveSettings(settings)
   }, [settings])
 
+  useEffect(() => {
+    if (showIntro) ambientAudio.stop()
+  }, [showIntro])
+
   useEffect(() => saveVocab(vocab), [vocab])
   useEffect(() => saveBookmarks(bookmarks), [bookmarks])
   useEffect(() => saveHighlights(highlights), [highlights])
@@ -257,39 +254,27 @@ export default function App() {
     toastTimerRef.current = window.setTimeout(() => setToastMessage(null), 2200)
   }, [])
 
-  // Complete Google redirect sign-in if a browser fell back to redirect mode
+  // Signed in before? Firebase keeps the session in its own database in this browser.
   useEffect(() => {
-    if (!firebaseConfigured || typeof window === 'undefined') return
-    void getRedirectResult(auth).catch(() => {})
-  }, [])
-
-  // Complete passwordless email magic-link sign-in when returning with ?oobCode=...
-  useEffect(() => {
-    if (!firebaseConfigured || typeof window === 'undefined') return
-    if (!isSignInWithEmailLink(auth, window.location.href)) return
-    const savedEmail = window.localStorage.getItem(EMAIL_LINK_STORAGE_KEY)
-    if (!savedEmail) return
-    let cancelled = false
-    void signInWithEmailLink(auth, savedEmail, window.location.href)
-      .then(() => {
-        window.localStorage.removeItem(EMAIL_LINK_STORAGE_KEY)
-        window.history.replaceState({}, '', window.location.pathname || '/')
-      })
-      .catch(() => {
-        if (!cancelled) {
-          setPendingEmailLink(true)
-          setShowAuth(true)
+    if (cloudWanted) return
+    const timer = window.setTimeout(() => {
+      void (async () => {
+        try {
+          const dbs = await indexedDB.databases()
+          if (dbs.some((d) => d.name === 'firebaseLocalStorageDb')) setCloudWanted(true)
+        } catch {
+          setCloudWanted(true) // Can't tell in this browser, so check with Firebase
         }
-      })
-    return () => {
-      cancelled = true
-    }
-  }, [])
+      })()
+    }, 1500)
+    return () => window.clearTimeout(timer)
+  }, [cloudWanted])
 
-  // Observe Firebase Auth and run initial merge + realtime cross-device sync
+  // Load Firebase, observe Auth and run initial merge + realtime cross-device sync
   useEffect(() => {
-    if (!firebaseConfigured) return
+    if (!cloudWanted) return
     let unsubCloud: (() => void) | null = null
+    let unsubAuth: (() => void) | null = null
     let cancelled = false
 
     const stopCloud = () => {
@@ -299,83 +284,119 @@ export default function App() {
       }
     }
 
-    const unsubAuth = onAuthStateChanged(auth, (nextUser) => {
-      stopCloud()
-      setUser(nextUser)
-      if (!nextUser) {
-        setSyncStatus('guest')
-        setSyncError(null)
-        setLastSyncedAt(null)
-        return
-      }
+    const start = async () => {
+      const [{ auth, firebaseConfigured, EMAIL_LINK_STORAGE_KEY }, fb, cloud] = await Promise.all([
+        import('./lib/sync/firebase'),
+        import('firebase/auth'),
+        import('./lib/sync/cloudSync'),
+      ])
+      if (cancelled || !firebaseConfigured) return
 
-      setSyncStatus(navigator.onLine ? 'syncing' : 'offline')
-      setSyncError(null)
+      if (!checkedReturnRef.current) {
+        checkedReturnRef.current = true
+        // Complete Google redirect sign-in if a browser fell back to redirect mode
+        void fb.getRedirectResult(auth).catch(() => {})
 
-      void (async () => {
-        try {
-          const remote = await fetchRemoteSnapshot(nextUser.uid)
-          if (cancelled) return
-          const cur = latestRef.current
-          const mergeResult = mergeSnapshots(
-            { ...cur, progress: loadAllProgress() },
-            remote,
-            settingsUpdatedAtRef.current,
-          )
-          const { merged } = mergeResult
-          setSettings(merged.settings)
-          setStats(merged.stats)
-          setFreezes(merged.freezes)
-          setCompleted(merged.completed)
-          setVocab(merged.vocab)
-          setBookmarks(merged.bookmarks)
-          setHighlights(merged.highlights)
-          setCustomBooks(merged.customBooks)
-          saveAllProgress(merged.progress)
-          if (
-            remote.settings !== null ||
-            Object.keys(remote.progress).length > 0 ||
-            remote.vocab.length > 0
-          ) {
-            saveOnboarded(true)
-            setShowOnboarding(false)
+        // Complete passwordless email magic-link sign-in when returning with ?oobCode=...
+        if (fb.isSignInWithEmailLink(auth, landingUrl)) {
+          const askForEmail = () => {
+            setPendingEmailLink(true)
+            setShowAuth(true)
           }
-
-          await uploadMergedDeltas(nextUser.uid, mergeResult, loadAllCustomChapters)
-          if (cancelled) return
-
-          unsubCloud = subscribeUserCloud(nextUser.uid, {
-            onSettings: (s) => setSettings(s),
-            onActivity: (nextStats, nextFreezes, nextCompleted) => {
-              setStats(nextStats)
-              setFreezes(nextFreezes)
-              setCompleted(nextCompleted)
-            },
-            onProgress: (p) => saveAllProgress(p),
-            onVocab: (v) => setVocab(v),
-            onBookmarks: (b) => setBookmarks(b),
-            onHighlights: (h) => setHighlights(h),
-            onCustomBooks: (cb) => setCustomBooks(cb),
-          })
-
-          setSyncStatus(navigator.onLine ? 'synced' : 'offline')
-          if (navigator.onLine) setLastSyncedAt(Date.now())
-        } catch (err) {
-          if (cancelled) return
-          setSyncStatus(navigator.onLine ? 'error' : 'offline')
-          if (navigator.onLine) {
-            setSyncError(err instanceof Error ? err.message : 'Cloud sync unavailable')
+          const savedEmail = window.localStorage.getItem(EMAIL_LINK_STORAGE_KEY)
+          if (!savedEmail) askForEmail()
+          else {
+            void fb
+              .signInWithEmailLink(auth, savedEmail, landingUrl)
+              .then(() => {
+                window.localStorage.removeItem(EMAIL_LINK_STORAGE_KEY)
+                window.history.replaceState({}, '', window.location.pathname || '/')
+              })
+              .catch(askForEmail)
           }
         }
-      })()
-    })
+      }
+
+      unsubAuth = fb.onAuthStateChanged(auth, (nextUser) => {
+        stopCloud()
+        setUser(nextUser)
+        if (!nextUser) {
+          setSyncStatus('guest')
+          setSyncError(null)
+          setLastSyncedAt(null)
+          return
+        }
+
+        setSyncStatus(navigator.onLine ? 'syncing' : 'offline')
+        setSyncError(null)
+
+        void (async () => {
+          try {
+            const remote = await cloud.fetchRemoteSnapshot(nextUser.uid)
+            if (cancelled) return
+            const cur = latestRef.current
+            const mergeResult = cloud.mergeSnapshots(
+              { ...cur, progress: loadAllProgress() },
+              remote,
+              settingsUpdatedAtRef.current,
+            )
+            const { merged } = mergeResult
+            setSettings((prev) => ({ ...merged.settings, ambientSound: prev.ambientSound }))
+            setStats(merged.stats)
+            setFreezes(merged.freezes)
+            setCompleted(merged.completed)
+            setVocab(merged.vocab)
+            setBookmarks(merged.bookmarks)
+            setHighlights(merged.highlights)
+            setCustomBooks(merged.customBooks)
+            saveAllProgress(merged.progress)
+            if (
+              remote.settings !== null ||
+              Object.keys(remote.progress).length > 0 ||
+              remote.vocab.length > 0
+            ) {
+              saveOnboarded(true)
+              setShowOnboarding(false)
+            }
+
+            await cloud.uploadMergedDeltas(nextUser.uid, mergeResult, loadAllCustomChapters)
+            if (cancelled) return
+
+            unsubCloud = cloud.subscribeUserCloud(nextUser.uid, {
+              onSettings: (s) => setSettings((prev) => ({ ...s, ambientSound: prev.ambientSound })),
+              onActivity: (nextStats, nextFreezes, nextCompleted) => {
+                setStats(nextStats)
+                setFreezes(nextFreezes)
+                setCompleted(nextCompleted)
+              },
+              onProgress: (p) => saveAllProgress(p),
+              onVocab: (v) => setVocab(v),
+              onBookmarks: (b) => setBookmarks(b),
+              onHighlights: (h) => setHighlights(h),
+              onCustomBooks: (cb) => setCustomBooks(cb),
+            })
+
+            setSyncStatus(navigator.onLine ? 'synced' : 'offline')
+            if (navigator.onLine) setLastSyncedAt(Date.now())
+          } catch (err) {
+            if (cancelled) return
+            setSyncStatus(navigator.onLine ? 'error' : 'offline')
+            if (navigator.onLine) {
+              setSyncError(err instanceof Error ? err.message : 'Cloud sync unavailable')
+            }
+          }
+        })()
+      })
+    }
+
+    void start().catch(() => {})
 
     return () => {
       cancelled = true
       stopCloud()
-      unsubAuth()
+      unsubAuth?.()
     }
-  }, [syncNonce])
+  }, [syncNonce, cloudWanted])
 
   // Flush reading timer activity periodically & on backgrounding when signed in
   useEffect(() => {
@@ -708,22 +729,22 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    if (!books || appliedInitialReadRef.current) return
-    appliedInitialReadRef.current = true
-    if (initialRoute.kind !== 'read') return
+    if (!books || !initialReadPending || initialRoute.kind !== 'read') return
     const target = books.find((b) => b.id === initialRoute.bookId)
-    if (!target) return
-    const saved = loadProgress(target.id)
-    const maxChap = Math.max(0, target.chapters.length - 1)
-    const chap = Math.min(maxChap, initialRoute.chapterIndex ?? saved?.chapter ?? 0)
-    nonce.current += 1
-    setOpen({
-      bookId: target.id,
-      chapter: chap,
-      scroll: initialRoute.chapterIndex !== undefined ? 0 : (saved?.scroll ?? 0),
-      nonce: nonce.current,
-    })
-  }, [books, initialRoute])
+    if (target) {
+      const saved = loadProgress(target.id)
+      const maxChap = Math.max(0, target.chapters.length - 1)
+      const chap = Math.min(maxChap, initialRoute.chapterIndex ?? saved?.chapter ?? 0)
+      nonce.current += 1
+      setOpen({
+        bookId: target.id,
+        chapter: chap,
+        scroll: initialRoute.chapterIndex !== undefined ? 0 : (saved?.scroll ?? 0),
+        nonce: nonce.current,
+      })
+    }
+    setInitialReadPending(false)
+  }, [books, initialRoute, initialReadPending])
 
   useEffect(() => {
     const onPopState = () => {
@@ -752,6 +773,7 @@ export default function App() {
   }, [books])
 
   const openIntro = useCallback(() => {
+    setView('read')
     setShowIntro(true)
     window.scrollTo(0, 0)
   }, [])
@@ -770,13 +792,36 @@ export default function App() {
   }, [])
 
   const headerButton =
-    'inline-flex items-center gap-1.5 rounded-xl border border-line bg-card px-2.5 py-1.5 text-xs font-medium text-ink transition-colors hover:bg-raised sm:px-3'
+    'inline-flex min-h-10 min-w-10 items-center justify-center gap-1.5 rounded-xl border border-line bg-card px-2.5 text-xs font-medium text-ink transition-colors hover:bg-raised sm:min-h-9 sm:px-3'
+  const headerButtonOn = 'border-accent! bg-raised! text-accent!'
+  // Outside a book, phones get these as tabs along the bottom edge instead
+  const headerOnly = book ? '' : 'max-sm:hidden'
+  const places = [
+    { id: 'read' as const, label: 'Library', Icon: LibraryBig },
+    { id: 'saved' as const, label: 'Saved', Icon: Bookmark },
+  ]
+  const accountIcon = user ? (
+    <UserAvatar user={user} size="sm" />
+  ) : (
+    <UserIcon size={14} strokeWidth={1.5} aria-hidden="true" />
+  )
+  const accountLabel = user ? user.displayName?.split(' ')[0] || 'Account' : 'Sign in'
+  const tabButton =
+    'flex min-h-14 flex-1 cursor-pointer flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors'
   const passageActive = passageId !== null && books !== null && book === null && view === 'read'
   const introActive = !passageActive && showIntro && books !== null && book === null && view === 'read'
   const onboardingActive =
     !passageActive && !introActive && showOnboarding && books !== null && book === null && view === 'read'
+  // Full-screen routes own their chrome: don't flash the library header while the catalog loads
+  const fullScreenPending =
+    !books &&
+    !loadFailed &&
+    view === 'read' &&
+    initialRoute.kind !== 'read' &&
+    (showIntro || passageId !== null || showOnboarding)
   const hideHeader =
-    passageActive || introActive || onboardingActive || (settings.focusMode && view === 'read' && book !== null)
+    fullScreenPending || passageActive || introActive || onboardingActive || (settings.focusMode && view === 'read' && book !== null)
+  const showTabs = !hideHeader && !book
 
   // Keep browser URL & document title synchronized with the active route
   useEffect(() => {
@@ -838,7 +883,7 @@ export default function App() {
             : '/library'
 
   return (
-    <div className="min-h-screen bg-bg text-ink">
+    <div className={`min-h-screen bg-bg text-ink ${showTabs ? 'max-sm:pb-20' : ''}`}>
       <a
         href="#main-content"
         className="skip-link fixed left-3 top-3 z-50 rounded-lg bg-accent px-3 py-2 text-xs font-medium text-bg"
@@ -847,8 +892,10 @@ export default function App() {
       </a>
 
       {!hideHeader && (
-        <header className="sticky top-0 z-20 border-b border-line bg-bg/95 backdrop-blur">
-          <div className="mx-auto flex h-14 max-w-5xl items-center gap-2 px-4 sm:px-6">
+        <header className="sticky top-0 z-20 border-b border-line bg-bg">
+          <div
+            className={`mx-auto flex h-14 items-center gap-2 px-4 sm:px-6 ${book ? 'max-w-6xl' : 'max-w-5xl'}`}
+          >
             {book ? (
               <button
                 type="button"
@@ -864,21 +911,46 @@ export default function App() {
                   Library
                 </span>
               </button>
-            ) : (
-              <button
-                type="button"
-                onClick={openIntro}
-                aria-label="Back to Marginalia showcase"
-                title="Back to showcase"
-                className="cursor-pointer rounded-lg p-0.5 transition-opacity hover:opacity-80"
-              >
-                <BrandMark className="h-7 w-7 shrink-0" />
-              </button>
-            )}
+            ) : null}
 
-            <h1 className="font-editorial min-w-0 flex-1 truncate text-lg font-medium sm:text-xl">
-              {book ? book.title : 'Marginalia'}
+            <h1
+              className={`font-editorial font-medium sm:text-xl ${book ? 'min-w-0 flex-1 truncate text-base' : 'shrink-0 text-lg'}`}
+            >
+              {book ? (
+                book.title
+              ) : (
+                <button
+                  type="button"
+                  onClick={openIntro}
+                  aria-label="Marginalia main page"
+                  title="Main page"
+                  className="-ml-1 flex min-h-10 cursor-pointer items-center gap-2 rounded-lg px-1 transition-opacity hover:opacity-80"
+                >
+                  <BrandMark className="h-7 w-7 shrink-0" />
+                  <span>Marginalia</span>
+                </button>
+              )}
             </h1>
+
+            {!book && (
+              <nav aria-label="Main" className="ml-4 mr-auto flex self-stretch max-sm:hidden">
+                {places.map(({ id, label }) => (
+                  <button
+                    key={id}
+                    type="button"
+                    onClick={() => goView(id)}
+                    aria-current={view === id ? 'page' : undefined}
+                    className={`cursor-pointer border-b-2 px-3 pt-0.5 text-sm transition-colors ${
+                      view === id
+                        ? 'border-accent font-medium text-ink'
+                        : 'border-transparent text-muted hover:text-ink'
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </nav>
+            )}
 
             {book && (
               <button
@@ -886,22 +958,25 @@ export default function App() {
                 aria-label="Search"
                 onClick={() => goView(view === 'search' ? 'read' : 'search')}
                 aria-pressed={view === 'search'}
-                className={headerButton}
+                className={`${headerButton} ${view === 'search' ? headerButtonOn : ''}`}
               >
                 <Search size={14} strokeWidth={1.5} aria-hidden="true" />
                 <span className="hidden sm:inline">Search</span>
               </button>
             )}
 
-            <button
-              type="button"
-              onClick={() => goView(view === 'saved' ? 'read' : 'saved')}
-              aria-pressed={view === 'saved'}
-              className={headerButton}
-            >
-              <Bookmark size={14} strokeWidth={1.5} aria-hidden="true" />
-              <span>Saved</span>
-            </button>
+            {book && (
+              <button
+                type="button"
+                aria-label="Saved"
+                onClick={() => goView(view === 'saved' ? 'read' : 'saved')}
+                aria-pressed={view === 'saved'}
+                className={`${headerButton} ${view === 'saved' ? headerButtonOn : ''}`}
+              >
+                <Bookmark size={14} strokeWidth={1.5} aria-hidden="true" />
+                <span className="hidden sm:inline">Saved</span>
+              </button>
+            )}
 
             <button
               type="button"
@@ -911,9 +986,9 @@ export default function App() {
               onPointerDown={markStudioTriggerPress}
               onPointerCancel={clearStudioTriggerPress}
               onClick={toggleStudio}
-              className={`${headerButton} ${showSettings ? 'border-accent bg-raised text-accent' : ''}`}
+              className={`${headerButton} ${headerOnly} ${showSettings ? headerButtonOn : ''}`}
             >
-              <SlidersHorizontal size={14} strokeWidth={1.5} aria-hidden="true" />
+              <SlidersHorizontal size={14} className="max-sm:hidden" strokeWidth={1.5} aria-hidden="true" />
               <span>Aa</span>
             </button>
 
@@ -923,32 +998,62 @@ export default function App() {
               onPointerEnter={() => void import('./components/shared/AuthModal')}
               onFocus={() => void import('./components/shared/AuthModal')}
               onClick={() => setShowAuth(true)}
-              className={`${headerButton} whitespace-nowrap ${user ? 'border-accent/50' : ''}`}
+              className={`${headerButton} whitespace-nowrap max-sm:hidden ${user ? 'border-accent/50' : ''}`}
             >
-              {user ? (
-                <>
-                  <UserAvatar user={user} size="sm" />
-                  <span className="hidden sm:inline">
-                    {user.displayName?.split(' ')[0] || 'Account'}
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    className={`h-1.5 w-1.5 rounded-full ${
-                      syncStatus === 'offline' || syncStatus === 'error'
-                        ? 'bg-muted'
-                        : 'bg-accent'
-                    }`}
-                  />
-                </>
-              ) : (
-                <>
-                  <UserIcon size={14} strokeWidth={1.5} aria-hidden="true" />
-                  <span className="hidden sm:inline">Sign in</span>
-                </>
+              {accountIcon}
+              <span className="hidden sm:inline">{accountLabel}</span>
+              {user && (
+                <span
+                  aria-hidden="true"
+                  className={`h-1.5 w-1.5 rounded-full ${
+                    syncStatus === 'offline' || syncStatus === 'error' ? 'bg-muted' : 'bg-accent'
+                  }`}
+                />
               )}
             </button>
           </div>
         </header>
+      )}
+
+      {showTabs && (
+        <nav
+          aria-label="Main"
+          className="fixed inset-x-0 bottom-0 z-20 flex border-t border-line bg-bg pb-[env(safe-area-inset-bottom)] sm:hidden"
+        >
+          {places.map(({ id, label, Icon }) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => goView(id)}
+              aria-current={view === id ? 'page' : undefined}
+              className={`${tabButton} ${view === id ? 'text-accent' : 'text-muted'}`}
+            >
+              <Icon size={20} strokeWidth={1.5} aria-hidden="true" />
+              {label}
+            </button>
+          ))}
+          <button
+            type="button"
+            aria-label="Reading settings"
+            aria-expanded={showSettings}
+            onPointerDown={markStudioTriggerPress}
+            onPointerCancel={clearStudioTriggerPress}
+            onClick={toggleStudio}
+            className={`${tabButton} ${showSettings ? 'text-accent' : 'text-muted'}`}
+          >
+            <SlidersHorizontal size={20} strokeWidth={1.5} aria-hidden="true" />
+            Settings
+          </button>
+          <button
+            type="button"
+            aria-label={`${accountLabel}: account and cloud sync`}
+            onClick={() => setShowAuth(true)}
+            className={`${tabButton} text-muted`}
+          >
+            {user ? accountIcon : <UserIcon size={20} strokeWidth={1.5} aria-hidden="true" />}
+            <span className="max-w-full truncate px-1">{accountLabel}</span>
+          </button>
+        </nav>
       )}
 
       <Suspense fallback={null}>
@@ -958,8 +1063,17 @@ export default function App() {
             settings={settings}
             todayMinutes={minutesToday(stats)}
             inBook={book !== null && view === 'read'}
+            book={book}
             onChange={(next) => {
               if (next.focusMode && !settings.focusMode) setShowSettings(false)
+              // In a book the reader plays the room sound; elsewhere, start it as it is picked
+              if (
+                (book === null || view !== 'read') &&
+                (next.ambientSound !== settings.ambientSound ||
+                  next.ambientVolume !== settings.ambientVolume)
+              ) {
+                ambientAudio.set(next.ambientSound, next.ambientVolume)
+              }
               updateSettings(next)
             }}
             onClose={() => setShowSettings(false)}
@@ -1018,7 +1132,7 @@ export default function App() {
       </Suspense>
 
       {view === 'saved' && (
-        <Suspense fallback={<LibrarySkeleton />}>
+        <Suspense fallback={<PageSkeleton />}>
           <MyStuffView
             vocab={vocab}
             bookmarks={bookmarks}
@@ -1038,7 +1152,7 @@ export default function App() {
       )}
 
       {view === 'search' && book && (
-        <Suspense fallback={<LibrarySkeleton />}>
+        <Suspense fallback={<PageSkeleton />}>
           <SearchView
             book={book}
             onJump={(chapter, paragraphId) => jumpTo(book.id, chapter, paragraphId)}
@@ -1057,10 +1171,13 @@ export default function App() {
             }}
           />
         )}
-        {!books && !loadFailed && <LibrarySkeleton />}
+        {!books &&
+          !loadFailed &&
+          !fullScreenPending &&
+          (initialRoute.kind === 'read' ? <PageSkeleton /> : <LibrarySkeleton />)}
 
         {books && !book && passageActive && passageId && (
-          <Suspense fallback={<LibrarySkeleton />}>
+          <Suspense fallback={<PageSkeleton />}>
             <PassageView
               passageId={passageId}
               books={books}
@@ -1082,7 +1199,7 @@ export default function App() {
         )}
 
         {books && !book && introActive && (
-          <Suspense fallback={<LibrarySkeleton />}>
+          <Suspense fallback={null}>
             <IntroView
               books={books}
               theme={settings.theme}
@@ -1095,7 +1212,7 @@ export default function App() {
         )}
 
         {books && !book && onboardingActive && (
-          <Suspense fallback={<LibrarySkeleton />}>
+          <Suspense fallback={null}>
             <OnboardingView
               books={books}
               settings={settings}
@@ -1108,7 +1225,9 @@ export default function App() {
           </Suspense>
         )}
 
-        {books && !book && !introActive && !onboardingActive && (
+        {books && !book && initialReadPending && <PageSkeleton />}
+
+        {books && !book && !initialReadPending && !introActive && !onboardingActive && (
           <Library
             books={books}
             stats={stats}
@@ -1129,7 +1248,7 @@ export default function App() {
         )}
 
         {books && book && open && (
-          <Suspense fallback={<LibrarySkeleton />}>
+          <Suspense fallback={<PageSkeleton />}>
             <Reader
               key={`${open.bookId}:${open.nonce}`}
               book={book}

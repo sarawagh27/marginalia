@@ -33,7 +33,7 @@ __pycache__/
 .vercel
 .hallmark/
 *.tsbuildinfo
-tools/**/target/
-Cargo.lock
-tools/**/*.exe
 
+
+# Local reference recordings
+*.mp4

@@ -1,5 +1,5 @@
 import { neon, type NeonQueryFunction } from '@neondatabase/serverless'
-import { createHash, randomBytes } from 'node:crypto'
+import { createHash, randomInt } from 'node:crypto'
 
 export type SqlClient = NeonQueryFunction<false, false>
 
@@ -53,10 +53,9 @@ export async function ensurePassageSchema(sql: SqlClient): Promise<void> {
 const ID_ALPHABET = '23456789abcdefghjkmnpqrstuvwxyz'
 
 export function generatePassageId(length = 8): string {
-  const bytes = randomBytes(length)
   let out = ''
   for (let i = 0; i < length; i += 1) {
-    out += ID_ALPHABET[bytes[i] % ID_ALPHABET.length]
+    out += ID_ALPHABET[randomInt(ID_ALPHABET.length)]
   }
   return out
 }

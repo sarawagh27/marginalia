@@ -1,5 +1,5 @@
 import { appBaseUrl } from '../sync/routes'
-import { initWasmSearch, stemWordSync } from './wasmSearch'
+import { stemWord } from './search'
 
 export interface DictionarySense {
   partOfSpeech?: string
@@ -29,7 +29,6 @@ let dictPromise: Promise<Record<string, string> | null> | null = null
 
 export function loadOfflineDictionary(): Promise<Record<string, string> | null> {
   if (!dictPromise) {
-    void initWasmSearch()
     dictPromise = fetch(`${appBaseUrl()}dictionary.json`)
       .then((res) => (res.ok ? (res.json() as Promise<Record<string, string>>) : null))
       .catch(() => null)
@@ -54,9 +53,9 @@ export function variants(word: string): string[] {
   if (word.endsWith('ed')) out.push(word.slice(0, -2), word.slice(0, -1))
   if (word.endsWith('ing')) out.push(word.slice(0, -3), word.slice(0, -3) + 'e')
   if (word.endsWith('ly')) out.push(word.slice(0, -2))
-  const wasmStem = stemWordSync(word)
-  if (wasmStem && wasmStem.length >= 3) {
-    for (const candidate of [wasmStem, `${wasmStem}e`, `${wasmStem}y`]) {
+  const stem = stemWord(word)
+  if (stem.length >= 3) {
+    for (const candidate of [stem, `${stem}e`, `${stem}y`]) {
       if (!out.includes(candidate)) out.push(candidate)
     }
   }

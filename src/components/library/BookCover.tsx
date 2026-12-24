@@ -205,7 +205,7 @@ function BookmarkRibbon() {
     <svg
       viewBox="0 0 14 20"
       aria-hidden="true"
-      className="pointer-events-none absolute -bottom-2 right-3.5 z-0 h-4 w-3 drop-shadow-sm"
+      className="pointer-events-none absolute -bottom-3 right-3.5 z-0 h-5 w-3.5 drop-shadow-sm"
     >
       <path d="M1 0H13V19L7 14.2L1 19V0Z" fill="var(--accent)" />
     </svg>
@@ -245,7 +245,7 @@ export default function BookCover({
           : 'text-[10.5px] leading-[1.04]'
 
     return (
-      <div aria-hidden="true" className="relative shrink-0 cr-cover-lift">
+      <div aria-hidden="true" className="relative shrink-0 self-start cr-cover-lift">
         {ribbon && <BookmarkRibbon />}
         <div
           className={`relative z-10 flex flex-col justify-between overflow-hidden text-center ${
@@ -266,7 +266,7 @@ export default function BookCover({
           }}
         >
           <img
-            src={`${base}covers/editions/${bookId}.jpg`}
+            src={`${base}covers/shelf/${encodeURIComponent(bookId)}.webp`}
             alt=""
             loading={isSm ? 'eager' : 'lazy'}
             decoding="async"
@@ -355,11 +355,13 @@ export default function BookCover({
             </div>
 
             <p
-              className={`font-press-mono line-clamp-1 uppercase tracking-[0.14em] opacity-90 ${
+              className={`font-press-mono line-clamp-1 uppercase opacity-90 ${
+                author.length > 17 && !isLg ? 'tracking-[0.03em]' : 'tracking-[0.14em]'
+              } ${
                 isLg ? 'text-[7.5px]' : isSm ? 'text-[4px]' : 'text-[5.2px]'
               }`}
             >
-              {author}
+              {isSm ? author.split(' ').at(-1) : author}
             </p>
           </div>
         </div>
@@ -414,7 +416,7 @@ export default function BookCover({
     edition !== undefined ? `No. ${String(edition).padStart(2, '0')}` : 'Marginalia'
 
   return (
-    <div aria-hidden="true" className="relative shrink-0 cr-cover-lift">
+    <div aria-hidden="true" className="relative shrink-0 self-start cr-cover-lift">
       {ribbon && <BookmarkRibbon />}
       <div
         className="relative z-10 flex h-36 w-24 flex-col overflow-hidden rounded-l-[3px] rounded-r-[5px] border border-white/12 text-center"

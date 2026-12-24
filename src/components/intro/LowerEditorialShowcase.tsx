@@ -1,4 +1,4 @@
-import { useEffect, useState, type CSSProperties, type RefObject } from 'react'
+import { memo, useEffect, useState, type CSSProperties, type RefObject } from 'react'
 import type { BookMeta } from '../../types'
 import HardcoverArtwork from './HardcoverArtwork'
 import SpineColophon from './SpineColophon'
@@ -216,7 +216,7 @@ function FloatingBook3D({
  * Stripe Press-inspired lower editorial showcase: interactive 3D floating edition dossier,
  * atmospheric floating-book apparatus bands, live voice preview, and tactile cloth theme swatches.
  */
-export default function LowerEditorialShowcase({
+export default memo(function LowerEditorialShowcase({
   book,
   shelf,
   activeSpec,
@@ -402,7 +402,7 @@ export default function LowerEditorialShowcase({
             className="relative overflow-hidden border-y border-white/10 text-[#f4efe4]"
           >
             <img
-              src={`${import.meta.env.BASE_URL}covers/editions/${featureBookA.id}.jpg`}
+              src={`${import.meta.env.BASE_URL}covers/shelf/${encodeURIComponent(featureBookA.id)}.webp`}
               alt=""
               aria-hidden="true"
               draggable={false}
@@ -500,7 +500,7 @@ export default function LowerEditorialShowcase({
             className="relative overflow-hidden border-b border-white/10 text-[#f4efe4]"
           >
             <img
-              src={`${import.meta.env.BASE_URL}covers/editions/${featureBookB.id}.jpg`}
+              src={`${import.meta.env.BASE_URL}covers/shelf/${encodeURIComponent(featureBookB.id)}.webp`}
               alt=""
               aria-hidden="true"
               draggable={false}
@@ -885,4 +885,4 @@ export default function LowerEditorialShowcase({
       )}
     </main>
   )
-}
+})

@@ -6,6 +6,8 @@ interface CoverProps {
   palette: HardcoverPalette
   /** Typography scale variant (full-size 3D shelf cover vs smaller specimen plate). */
   compact?: boolean
+  /** Off for closed volumes far along the shelf: their covers can't be seen, so don't load them. */
+  showPlate?: boolean
 }
 
 /**
@@ -13,7 +15,7 @@ interface CoverProps {
  * plates (copperplate engravings, clothbound foil impressions, Regency cameo filigree)
  * with centered hot-foil serif title & author stamping inside the frame cartouche.
  */
-export default function HardcoverArtwork({ book, palette, compact = false }: CoverProps) {
+export default function HardcoverArtwork({ book, palette, compact = false, showPlate = true }: CoverProps) {
   const { id, title, author, year } = book
   const { color, coverInk, darkCoverInk } = palette
 
@@ -29,15 +31,16 @@ export default function HardcoverArtwork({ book, palette, compact = false }: Cov
       style={{ background: color, color: coverInk }}
     >
       {/* Bespoke collector-edition cloth & printmaking artwork plate */}
-      <img
-        src={`${import.meta.env.BASE_URL}covers/editions/${id}.jpg`}
+      {showPlate && <img
+        src={`${import.meta.env.BASE_URL}covers/editions/${encodeURIComponent(id)}.jpg`}
         alt=""
         aria-hidden="true"
         draggable={false}
         onDragStart={(e) => e.preventDefault()}
         loading={compact ? 'lazy' : 'eager'}
+        decoding="async"
         className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center select-none"
-      />
+      />}
 
       {/* Centered letterpress / foil title in upper cartouche & author in lower cartouche */}
       <div
