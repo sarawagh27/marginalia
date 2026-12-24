@@ -11,31 +11,36 @@
       "id": "p2",
       "text": "Now must your conscience my acquittance seal,\nAnd you must put me in your heart for friend,\nSith you have heard, and with a knowing ear,\nThat he which hath your noble father slain\nPursu’d my life.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Now your conscience must agree that I’m innocent, and you must take me into your heart as a friend, since you’ve heard, and understood, that the man who killed your noble father was trying to kill me."
     },
     {
       "id": "p3",
       "text": "It well appears. But tell me\nWhy you proceeded not against these feats,\nSo crimeful and so capital in nature,\nAs by your safety, wisdom, all things else,\nYou mainly were stirr’d up.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It does look like that. But tell me why you didn’t punish him for these acts, which were so criminal and so deserving of death. Your own safety, your wisdom, everything must have pushed you to do it."
     },
     {
       "id": "p4",
       "text": "O, for two special reasons,\nWhich may to you, perhaps, seem much unsinew’d,\nBut yet to me they are strong. The Queen his mother\nLives almost by his looks; and for myself,—\nMy virtue or my plague, be it either which,—\nShe’s so conjunctive to my life and soul,\nThat, as the star moves not but in his sphere,\nI could not but by her. The other motive,\nWhy to a public count I might not go,\nIs the great love the general gender bear him,\nWho, dipping all his faults in their affection,\nWould like the spring that turneth wood to stone,\nConvert his gyves to graces; so that my arrows,\nToo slightly timber’d for so loud a wind,\nWould have reverted to my bow again,\nAnd not where I had aim’d them.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, for two special reasons, which may perhaps seem very weak to you, but which are strong to me. His mother, the Queen, almost lives by looking at him. And as for me (it’s either my strength or my curse, whichever it is), she’s so closely joined to my life and soul that, as a star can move only in its own circle, I can’t live except by her side. The other reason why I couldn’t bring him to a public trial is the great love the ordinary people have for him. They dip all his faults in their love, and, like the spring that turns wood into stone, they’d turn his chains into honours. So my arrows, too light for such a strong wind, would have come back to my bow again, and not gone where I’d aimed them."
     },
     {
       "id": "p5",
       "text": "And so have I a noble father lost,\nA sister driven into desperate terms,\nWhose worth, if praises may go back again,\nStood challenger on mount of all the age\nFor her perfections. But my revenge will come.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And so I’ve lost a noble father, and my sister has been driven into a desperate state. If I may praise what she used to be, she was so perfect that she stood above the whole age and dared anyone to equal her. But my revenge will come."
     },
     {
       "id": "p6",
       "text": "Break not your sleeps for that. You must not think\nThat we are made of stuff so flat and dull\nThat we can let our beard be shook with danger,\nAnd think it pastime. You shortly shall hear more.\nI lov’d your father, and we love ourself,\nAnd that, I hope, will teach you to imagine—",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t lose any sleep over that. You mustn’t think that I’m made of such flat, dull stuff that I’d let danger shake me by the beard and think it was a game. You’ll soon hear more. I loved your father, and I love myself, and that, I hope, will teach you to imagine—"
     },
     {
       "id": "p7",
@@ -46,31 +51,36 @@
       "id": "p8",
       "text": "How now? What news?",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "Well? What news?"
     },
     {
       "id": "p9",
       "text": "Letters, my lord, from Hamlet.\nThis to your Majesty; this to the Queen.",
       "speaker": "Messenger",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Letters from Hamlet, my lord. This one is for your Majesty, and this one is for the Queen."
     },
     {
       "id": "p10",
       "text": "From Hamlet! Who brought them?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "From Hamlet! Who brought them?"
     },
     {
       "id": "p11",
       "text": "Sailors, my lord, they say; I saw them not.\nThey were given me by Claudio. He receiv’d them\nOf him that brought them.",
       "speaker": "Messenger",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Sailors, my lord, they say. I didn’t see them. Claudio gave them to me, and he got them from the man who brought them."
     },
     {
       "id": "p12",
       "text": "Laertes, you shall hear them.\nLeave us.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Laertes, you’ll hear them. Leave us."
     },
     {
       "id": "p13",
@@ -81,157 +91,183 @@
       "id": "p14",
       "text": "[Reads.] ‘High and mighty, you shall know I am set naked on your\nkingdom. Tomorrow shall I beg leave to see your kingly eyes. When I\nshall, first asking your pardon thereunto, recount the occasions of my\nsudden and more strange return.\nHAMLET.’",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "(He reads) “High and mighty King, you should know that I’ve been put down naked in your kingdom. Tomorrow I’ll ask permission to see your royal eyes. Then, after first asking your pardon, I’ll tell you the reason for my sudden and even stranger return. HAMLET.”"
     },
     {
       "id": "p15",
       "text": "What should this mean? Are all the rest come back?\nOr is it some abuse, and no such thing?",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "What does this mean? Have all the others come back? Or is it some trick, and nothing like this has happened?"
     },
     {
       "id": "p16",
       "text": "Know you the hand?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you know the handwriting?"
     },
     {
       "id": "p17",
       "text": "’Tis Hamlet’s character. ‘Naked!’\nAnd in a postscript here he says ‘alone.’\nCan you advise me?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s Hamlet’s writing. “Naked!” And in a note at the end here he says “alone.” Can you help me to understand it?"
     },
     {
       "id": "p18",
       "text": "I am lost in it, my lord. But let him come,\nIt warms the very sickness in my heart\nThat I shall live and tell him to his teeth,\n‘Thus diest thou.’",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m lost, my lord. But let him come! It warms my sick heart to know that I’ll live to say to his face, “This is how you die.”"
     },
     {
       "id": "p19",
       "text": "If it be so, Laertes,—\nAs how should it be so? How otherwise?—\nWill you be rul’d by me?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If this is true, Laertes (and how can it be true? But how can it not be?), will you do what I tell you?"
     },
     {
       "id": "p20",
       "text": "Ay, my lord;\nSo you will not o’errule me to a peace.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my lord, as long as you don’t order me to make peace."
     },
     {
       "id": "p21",
       "text": "To thine own peace. If he be now return’d,\nAs checking at his voyage, and that he means\nNo more to undertake it, I will work him\nTo an exploit, now ripe in my device,\nUnder the which he shall not choose but fall;\nAnd for his death no wind shall breathe,\nBut even his mother shall uncharge the practice\nAnd call it accident.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Only to find your own peace. If he has come back now because he has given up his voyage, and doesn’t mean to start on it again, I’ll lead him into an adventure that I now have ready in my mind, and he can’t help falling in it. And no one will whisper a word of blame for his death. Even his mother won’t suspect a plot, and will call it an accident."
     },
     {
       "id": "p22",
       "text": "My lord, I will be rul’d;\nThe rather if you could devise it so\nThat I might be the organ.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, I’ll do what you say, and even more gladly if you could plan it so that I’m the one who does it."
     },
     {
       "id": "p23",
       "text": "It falls right.\nYou have been talk’d of since your travel much,\nAnd that in Hamlet’s hearing, for a quality\nWherein they say you shine. Your sum of parts\nDid not together pluck such envy from him\nAs did that one, and that, in my regard,\nOf the unworthiest siege.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That fits perfectly. Since you went abroad, people have talked a lot about you, and in Hamlet’s hearing, for a skill in which they say you shine. All your other gifts together didn’t make him as jealous as that one did, though, in my opinion, it’s the least important of them."
     },
     {
       "id": "p24",
       "text": "What part is that, my lord?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Which skill is that, my lord?"
     },
     {
       "id": "p25",
       "text": "A very riband in the cap of youth,\nYet needful too, for youth no less becomes\nThe light and careless livery that it wears\nThan settled age his sables and his weeds,\nImporting health and graveness. Two months since\nHere was a gentleman of Normandy,—\nI’ve seen myself, and serv’d against, the French,\nAnd they can well on horseback, but this gallant\nHad witchcraft in’t. He grew unto his seat,\nAnd to such wondrous doing brought his horse,\nAs had he been incorps’d and demi-natur’d\nWith the brave beast. So far he topp’d my thought\nThat I in forgery of shapes and tricks,\nCome short of what he did.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Only a ribbon in the cap of youth, but a useful one too, because the light, careless clothes that young men wear suit them as well as dark furs and serious robes suit older men, and show their health and dignity. Two months ago there was a gentleman here from Normandy. I’ve seen the French myself, and fought against them, and they’re good on horseback, but this fine fellow was like a magician. He seemed to grow into his saddle, and made his horse do such wonderful things that it was as if he’d become one body with the splendid animal, and half shared its nature. He went so far beyond anything I could think of that, however many tricks I might imagine, I’d fall short of what he did."
     },
     {
       "id": "p26",
       "text": "A Norman was’t?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Was he a Norman?"
     },
     {
       "id": "p27",
       "text": "A Norman.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A Norman."
     },
     {
       "id": "p28",
       "text": "Upon my life, Lamord.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll bet my life it was Lamord."
     },
     {
       "id": "p29",
       "text": "The very same.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The very same man."
     },
     {
       "id": "p30",
       "text": "I know him well. He is the brooch indeed\nAnd gem of all the nation.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I know him well. He really is the jewel and the pride of the whole nation."
     },
     {
       "id": "p31",
       "text": "He made confession of you,\nAnd gave you such a masterly report\nFor art and exercise in your defence,\nAnd for your rapier most especially,\nThat he cried out ’twould be a sight indeed\nIf one could match you. The scrimers of their nation\nHe swore had neither motion, guard, nor eye,\nIf you oppos’d them. Sir, this report of his\nDid Hamlet so envenom with his envy\nThat he could nothing do but wish and beg\nYour sudden coming o’er to play with him.\nNow, out of this,—",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He admitted how good you are, and gave you such high praise for your art and skill in defending yourself, and most of all with your sword, that he cried out that it would really be a sight to see if anyone could match you. He swore that the swordsmen of his country had no speed, no defence and no eye if you fought against them. Sir, this report of his poisoned Hamlet with so much envy that he could do nothing but wish and beg for you to come back quickly and fight a match with him. Now, from this—"
     },
     {
       "id": "p32",
       "text": "What out of this, my lord?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What from this, my lord?"
     },
     {
       "id": "p33",
       "text": "Laertes, was your father dear to you?\nOr are you like the painting of a sorrow,\nA face without a heart?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Laertes, did you love your father? Or are you only a picture of sorrow, a face without a heart?"
     },
     {
       "id": "p34",
       "text": "Why ask you this?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why do you ask that?"
     },
     {
       "id": "p35",
       "text": "Not that I think you did not love your father,\nBut that I know love is begun by time,\nAnd that I see, in passages of proof,\nTime qualifies the spark and fire of it.\nThere lives within the very flame of love\nA kind of wick or snuff that will abate it;\nAnd nothing is at a like goodness still,\nFor goodness, growing to a pleurisy,\nDies in his own too much. That we would do,\nWe should do when we would; for this ‘would’ changes,\nAnd hath abatements and delays as many\nAs there are tongues, are hands, are accidents;\nAnd then this ‘should’ is like a spendthrift sigh\nThat hurts by easing. But to the quick o’ th’ulcer:\nHamlet comes back: what would you undertake\nTo show yourself your father’s son in deed,\nMore than in words?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not because I think that you didn’t love your father, but because I know that love begins at a certain time, and I’ve seen it proved that time weakens its spark and its fire. Inside the very flame of love there’s something, like the burnt end of a candle, that makes it burn low. And nothing stays equally good for ever, because goodness can grow too large, like a sickness, and die of having too much. What we want to do, we should do when we want to, because this “want to” changes, and it grows weaker and is delayed as many times as there are tongues, hands and accidents. And then this “should” is like a wasteful sigh, which hurts us even while it makes us feel better. But let’s touch the sore place. Hamlet is coming back. What would you do to show that you’re your father’s son in what you do, and not only in what you say?"
     },
     {
       "id": "p36",
       "text": "To cut his throat i’ th’ church.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Cut his throat in the church!"
     },
     {
       "id": "p37",
       "text": "No place, indeed, should murder sanctuarize;\nRevenge should have no bounds. But good Laertes,\nWill you do this, keep close within your chamber.\nHamlet return’d shall know you are come home:\nWe’ll put on those shall praise your excellence,\nAnd set a double varnish on the fame\nThe Frenchman gave you, bring you in fine together\nAnd wager on your heads. He, being remiss,\nMost generous, and free from all contriving,\nWill not peruse the foils; so that with ease,\nOr with a little shuffling, you may choose\nA sword unbated, and in a pass of practice,\nRequite him for your father.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s true that no place should protect a murderer. Revenge should have no limits. But, good Laertes, if you want to do this, stay shut up in your room. When Hamlet returns, he’ll hear that you’ve come home. I’ll get people to praise your skill, and to put a second coat of polish on the fame that the Frenchman gave you. In the end, we’ll bring you together and make bets on you both. He’s careless, very generous, and never plots himself, so he won’t examine the swords. So easily, or with a little trick, you can choose a sword that hasn’t been made blunt, and with one clever thrust pay him back for your father."
     },
     {
       "id": "p38",
       "text": "I will do’t.\nAnd for that purpose I’ll anoint my sword.\nI bought an unction of a mountebank\nSo mortal that, but dip a knife in it,\nWhere it draws blood no cataplasm so rare,\nCollected from all simples that have virtue\nUnder the moon, can save the thing from death\nThis is but scratch’d withal. I’ll touch my point\nWith this contagion, that if I gall him slightly,\nIt may be death.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll do it. And for that purpose I’ll put something on my sword. I bought an ointment from a travelling medicine seller, so deadly that if you only dip a knife in it, then wherever it draws blood, no medicine, however rare, made of all the powerful herbs under the moon, can save the thing from death, even if it’s only scratched. I’ll touch the point of my sword with this poison, so that if I cut him even slightly, it may be death."
     },
     {
       "id": "p39",
       "text": "Let’s further think of this,\nWeigh what convenience both of time and means\nMay fit us to our shape. If this should fail,\nAnd that our drift look through our bad performance.\n’Twere better not assay’d. Therefore this project\nShould have a back or second, that might hold\nIf this did blast in proof. Soft, let me see.\nWe’ll make a solemn wager on your cunnings,—\nI ha’t! When in your motion you are hot and dry,\nAs make your bouts more violent to that end,\nAnd that he calls for drink, I’ll have prepar’d him\nA chalice for the nonce; whereon but sipping,\nIf he by chance escape your venom’d stuck,\nOur purpose may hold there.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let’s think about this more, and work out what time and what means will suit our plan best. If it should fail, and people could see our purpose through our bad acting, it would be better not to try it. So this plan should have a second one behind it, which will still work if the first blows up when we test it. Quiet, let me see. We’ll make a serious bet on your skills... I have it! When you’re hot and thirsty from moving (and make your fighting more violent for that purpose), and he calls for a drink, I’ll have a cup ready for him, specially prepared. If by chance he escapes your poisoned thrust, he only has to sip it, and our plan may still succeed."
     },
     {
       "id": "p40",
@@ -242,43 +278,50 @@
       "id": "p41",
       "text": "How now, sweet Queen?",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "What is it, sweet Queen?"
     },
     {
       "id": "p42",
       "text": "One woe doth tread upon another’s heel,\nSo fast they follow. Your sister’s drown’d, Laertes.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "One sorrow steps on the heels of another, they follow so fast. Your sister has drowned, Laertes."
     },
     {
       "id": "p43",
       "text": "Drown’d! O, where?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Drowned! Oh, where?"
     },
     {
       "id": "p44",
       "text": "There is a willow grows aslant a brook,\nThat shows his hoary leaves in the glassy stream.\nThere with fantastic garlands did she make\nOf crow-flowers, nettles, daisies, and long purples,\nThat liberal shepherds give a grosser name,\nBut our cold maids do dead men’s fingers call them.\nThere on the pendant boughs her coronet weeds\nClamb’ring to hang, an envious sliver broke,\nWhen down her weedy trophies and herself\nFell in the weeping brook. Her clothes spread wide,\nAnd mermaid-like, awhile they bore her up,\nWhich time she chaunted snatches of old tunes,\nAs one incapable of her own distress,\nOr like a creature native and indued\nUnto that element. But long it could not be\nTill that her garments, heavy with their drink,\nPull’d the poor wretch from her melodious lay\nTo muddy death.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There’s a willow tree that leans across a stream, and shows its grey leaves in the glassy water. She came there with strange garlands that she’d made of wild flowers, nettles, daisies, and the long purple ones that rough-speaking shepherds give a ruder name, but that our pure girls call dead men’s fingers. There, while she was climbing out to hang her crown of flowers on the hanging branches, a spiteful little branch broke, and down fell her flowery treasures and herself into the weeping stream. Her clothes spread out wide, and for a while they held her up like a mermaid. All that time she sang bits of old songs, as if she didn’t understand her own danger, or as if she were a creature born to live in the water. But it couldn’t last long before her clothes, heavy with the water they’d drunk, pulled the poor girl down from her sweet song to a muddy death."
     },
     {
       "id": "p45",
       "text": "Alas, then she is drown’d?",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, then she has drowned?"
     },
     {
       "id": "p46",
       "text": "Drown’d, drown’d.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Drowned, drowned."
     },
     {
       "id": "p47",
       "text": "Too much of water hast thou, poor Ophelia,\nAnd therefore I forbid my tears. But yet\nIt is our trick; nature her custom holds,\nLet shame say what it will. When these are gone,\nThe woman will be out. Adieu, my lord,\nI have a speech of fire, that fain would blaze,\nBut that this folly douts it.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’ve had too much water already, poor Ophelia, and so I’ll hold back my tears. But still, it’s what we humans do. Nature keeps to her habits, whatever shame may say. When these tears are gone, there’ll be no more of the woman in me. Goodbye, my lord. I have words of fire that long to burn, but this foolish weeping puts them out."
     },
     {
       "id": "p48",
@@ -289,12 +332,126 @@
       "id": "p49",
       "text": "Let’s follow, Gertrude;\nHow much I had to do to calm his rage!\nNow fear I this will give it start again;\nTherefore let’s follow.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let’s follow him, Gertrude. How hard I worked to calm his anger! Now I’m afraid that this will start it again. So let’s follow him."
     },
     {
       "id": "p50",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "The King persuades Laertes that Hamlet is their enemy. Then a letter says that Hamlet is back in Denmark. Together they plan his death. Laertes will fight him in a friendly match, but his sword will be sharp and poisoned. If that fails, the King will offer Hamlet a poisoned drink. The Queen comes in with terrible news. Ophelia fell into a stream while she was hanging flowers on a tree, and has drowned.",
+  "characters": [
+    {
+      "name": "The King (Claudius)",
+      "note": "He uses Laertes's anger to get rid of Hamlet."
+    },
+    {
+      "name": "Laertes",
+      "note": "Polonius's son, who will do anything for revenge."
+    },
+    {
+      "name": "The Queen (Gertrude)",
+      "note": "She brings the news about Ophelia, and knows nothing of the plan."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "acquittance": "here, a statement that someone is innocent.",
+    "sith": "since.",
+    "slain": "killed.",
+    "feats": "here, acts.",
+    "capital": "here, deserving death.",
+    "unsinew’d": "weak.",
+    "plague": "here, a curse.",
+    "conjunctive": "closely joined.",
+    "sphere": "here, the circle in which a star was thought to move.",
+    "general gender": "the ordinary people.",
+    "gyves": "chains for the legs.",
+    "timber’d": "here, made of wood.",
+    "reverted": "gone back.",
+    "terms": "here, a state, a condition.",
+    "pastime": "a game, a way to pass time.",
+    "naked": "here, without any belongings.",
+    "thereunto": "for that.",
+    "recount": "tell.",
+    "abuse": "here, a trick.",
+    "character": "here, handwriting.",
+    "postscript": "a note added at the end of a letter.",
+    "checking at": "here, turning away from.",
+    "exploit": "here, an adventure.",
+    "device": "here, a plan.",
+    "uncharge": "here, not blame.",
+    "practice": "here, a plot.",
+    "organ": "here, the one who does it.",
+    "siege": "here, rank, importance.",
+    "riband": "a ribbon.",
+    "livery": "here, clothes.",
+    "sables": "expensive dark furs.",
+    "weeds": "here, clothes.",
+    "graveness": "seriousness.",
+    "gallant": "here, a fine young man.",
+    "incorps’d": "made into one body.",
+    "demi-natur’d": "sharing half its nature.",
+    "brooch": "a piece of jewellery worn on clothes.",
+    "rapier": "a long, thin sword.",
+    "scrimers": "swordsmen, fencers.",
+    "envenom": "poison.",
+    "qualifies": "here, weakens.",
+    "wick": "the string inside a candle.",
+    "snuff": "here, the burnt end of a candle.",
+    "abate": "make weaker.",
+    "pleurisy": "here, a sickness of having too much.",
+    "spendthrift": "wasteful.",
+    "quick": "here, the most sensitive part.",
+    "sanctuarize": "protect from punishment.",
+    "varnish": "a shiny coat for wood; here, a polish.",
+    "in fine": "in the end.",
+    "wager": "bet.",
+    "remiss": "careless.",
+    "contriving": "plotting.",
+    "peruse": "examine.",
+    "foils": "light swords for sport.",
+    "shuffling": "here, cheating.",
+    "unbated": "not made blunt.",
+    "requite": "pay back.",
+    "anoint": "put oil or ointment on.",
+    "unction": "an ointment.",
+    "mountebank": "a travelling seller of false medicines.",
+    "mortal": "here, deadly.",
+    "cataplasm": "a wet medicine put on a wound.",
+    "simples": "here, herbs used as medicine.",
+    "contagion": "here, poison.",
+    "gall": "here, scratch, hurt.",
+    "drift": "here, purpose.",
+    "assay’d": "tried.",
+    "blast in proof": "blow up when tested.",
+    "bouts": "here, rounds of a fight.",
+    "chalice": "a special cup.",
+    "for the nonce": "for that purpose.",
+    "stuck": "here, a thrust with a sword.",
+    "woe": "great sorrow.",
+    "aslant": "leaning across.",
+    "brook": "a small stream.",
+    "hoary": "grey-white.",
+    "garlands": "rings of flowers.",
+    "nettles": "plants that sting.",
+    "liberal": "here, speaking too freely.",
+    "grosser": "ruder.",
+    "pendant": "hanging.",
+    "boughs": "branches.",
+    "coronet": "a small crown.",
+    "sliver": "here, a small branch.",
+    "trophies": "here, the flower garlands.",
+    "chaunted": "sang.",
+    "snatches": "short pieces.",
+    "incapable": "here, not understanding.",
+    "indued": "here, suited by nature.",
+    "melodious": "sweet to hear.",
+    "lay": "here, a song.",
+    "adieu": "goodbye.",
+    "fain": "gladly.",
+    "douts": "puts out."
+  }
 }

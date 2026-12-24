@@ -11,49 +11,57 @@
       "id": "p2",
       "text": "I pray thee, good Mercutio, let’s retire:\nThe day is hot, the Capulets abroad,\nAnd if we meet, we shall not scape a brawl,\nFor now these hot days, is the mad blood stirring.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please, good Mercutio, let’s go home. It’s a hot day, the Capulets are out, and if we meet them we won’t avoid a fight. In this hot weather everyone’s blood is boiling."
     },
     {
       "id": "p3",
       "text": "Thou art like one of these fellows that, when he enters the confines of\na tavern, claps me his sword upon the table, and says ‘God send me no\nneed of thee!’ and by the operation of the second cup draws him on the\ndrawer, when indeed there is no need.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re like one of those men who walks into a tavern, slams his sword on the table and says, “God grant I won’t need you!” Then, by the time his second drink takes effect, he’s drawing it on the waiter for no reason at all."
     },
     {
       "id": "p4",
       "text": "Am I like such a fellow?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Am I like that?"
     },
     {
       "id": "p5",
       "text": "Come, come, thou art as hot a Jack in thy mood as any in Italy; and as\nsoon moved to be moody, and as soon moody to be moved.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come on, you’re as hot-tempered as any man in Italy when you’re in the mood, as quick to get angry as you are to look for something to be angry about."
     },
     {
       "id": "p6",
       "text": "And what to?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Something like what?"
     },
     {
       "id": "p7",
       "text": "Nay, an there were two such, we should have none shortly, for one would\nkill the other. Thou? Why, thou wilt quarrel with a man that hath a\nhair more or a hair less in his beard than thou hast. Thou wilt quarrel\nwith a man for cracking nuts, having no other reason but because thou\nhast hazel eyes. What eye but such an eye would spy out such a quarrel?\nThy head is as full of quarrels as an egg is full of meat, and yet thy\nhead hath been beaten as addle as an egg for quarrelling. Thou hast\nquarrelled with a man for coughing in the street, because he hath\nwakened thy dog that hath lain asleep in the sun. Didst thou not fall\nout with a tailor for wearing his new doublet before Easter? with\nanother for tying his new shoes with an old riband? And yet thou wilt\ntutor me from quarrelling!",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, if there were two of you, we’d soon have none, because you’d kill each other. You? You’d quarrel with a man for having one hair more or one hair less in his beard than you have. You’d quarrel with a man for cracking nuts, just because your eyes are hazel. What eye but yours could spot a quarrel in that? Your head is as full of quarrels as an egg is full of food, and yet it’s been beaten as rotten as a bad egg for quarrelling. You quarrelled with a man for coughing in the street, because he woke your dog, which was asleep in the sun. Didn’t you fall out with a tailor for wearing his new jacket before Easter, and with someone else for tying his new shoes with old ribbon? And you’re going to teach me not to quarrel!"
     },
     {
       "id": "p8",
       "text": "And I were so apt to quarrel as thou art, any man should buy the fee\nsimple of my life for an hour and a quarter.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If I quarrelled as easily as you do, nobody would pay for more than an hour and a quarter of my life."
     },
     {
       "id": "p9",
       "text": "The fee simple! O simple!",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "More than an hour and a quarter! How silly!"
     },
     {
       "id": "p10",
@@ -64,61 +72,71 @@
       "id": "p11",
       "text": "By my head, here comes the Capulets.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I swear by my head, here come the Capulets."
     },
     {
       "id": "p12",
       "text": "By my heel, I care not.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I swear by my heel, I don’t care."
     },
     {
       "id": "p13",
       "text": "Follow me close, for I will speak to them.\nGentlemen, good-den: a word with one of you.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(To his friends) Stay close to me, I’ll speak to them.—Good afternoon, gentlemen. A word with one of you."
     },
     {
       "id": "p14",
       "text": "And but one word with one of us? Couple it with something; make it a\nword and a blow.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Just one word with one of us? Add something to it. Make it a word and a blow."
     },
     {
       "id": "p15",
       "text": "You shall find me apt enough to that, sir, and you will give me\noccasion.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’ll find me ready enough for that, sir, if you give me a reason."
     },
     {
       "id": "p16",
       "text": "Could you not take some occasion without giving?",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Can’t you find a reason without being given one?"
     },
     {
       "id": "p17",
       "text": "Mercutio, thou consortest with Romeo.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Mercutio, you’re in concert with Romeo—"
     },
     {
       "id": "p18",
       "text": "Consort? What, dost thou make us minstrels? And thou make minstrels of\nus, look to hear nothing but discords. Here’s my fiddlestick, here’s\nthat shall make you dance. Zounds, consort!",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "In concert! What, are you calling us musicians? If you make musicians of us, expect to hear nothing but bad notes. Here’s my fiddlestick (his hand on his sword), and this will make you dance. For God’s sake, in concert!"
     },
     {
       "id": "p19",
       "text": "We talk here in the public haunt of men.\nEither withdraw unto some private place,\nAnd reason coldly of your grievances,\nOr else depart; here all eyes gaze on us.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’re talking in a public place. Either go somewhere private and discuss your complaints calmly, or else leave. Everyone is looking at us here."
     },
     {
       "id": "p20",
       "text": "Men’s eyes were made to look, and let them gaze.\nI will not budge for no man’s pleasure, I.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Men’s eyes were made to look, so let them stare. I won’t move to please anyone."
     },
     {
       "id": "p21",
@@ -129,73 +147,85 @@
       "id": "p22",
       "text": "Well, peace be with you, sir, here comes my man.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, peace be with you, sir. Here comes my man."
     },
     {
       "id": "p23",
       "text": "But I’ll be hanged, sir, if he wear your livery.\nMarry, go before to field, he’ll be your follower;\nYour worship in that sense may call him man.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll be hanged, sir, if he wears your servant’s uniform! But go out to the duelling field, and he’ll follow you. In that sense your honour may call him your man."
     },
     {
       "id": "p24",
       "text": "Romeo, the love I bear thee can afford\nNo better term than this: Thou art a villain.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Romeo, the love I feel for you allows me no better word than this: you’re a villain."
     },
     {
       "id": "p25",
       "text": "Tybalt, the reason that I have to love thee\nDoth much excuse the appertaining rage\nTo such a greeting. Villain am I none;\nTherefore farewell; I see thou know’st me not.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tybalt, I have a reason to love you, and it lets me forgive the anger I should feel at that greeting. I’m no villain. So goodbye. I see that you don’t know me."
     },
     {
       "id": "p26",
       "text": "Boy, this shall not excuse the injuries\nThat thou hast done me, therefore turn and draw.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Boy, that won’t excuse the insults you’ve given me. So turn around and draw your sword."
     },
     {
       "id": "p27",
       "text": "I do protest I never injur’d thee,\nBut love thee better than thou canst devise\nTill thou shalt know the reason of my love.\nAnd so good Capulet, which name I tender\nAs dearly as mine own, be satisfied.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I swear I’ve never insulted you. I love you more than you can imagine, until you learn the reason. And so, good Capulet, a name I value as much as my own, be satisfied."
     },
     {
       "id": "p28",
       "text": "O calm, dishonourable, vile submission!\n[Draws.] Alla stoccata carries it away.\nTybalt, you rat-catcher, will you walk?",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what calm, shameful, cowardly surrender! A sword thrust will put an end to it. (He draws) Tybalt, you rat-catcher, will you step this way?"
     },
     {
       "id": "p29",
       "text": "What wouldst thou have with me?",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What do you want with me?"
     },
     {
       "id": "p30",
       "text": "Good King of Cats, nothing but one of your nine lives; that I mean to\nmake bold withal, and, as you shall use me hereafter, dry-beat the rest\nof the eight. Will you pluck your sword out of his pilcher by the ears?\nMake haste, lest mine be about your ears ere it be out.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good King of Cats, only one of your nine lives. I’ll take that one now, and, depending on how you treat me afterwards, I’ll beat the other eight out of you. Will you pull your sword out by its ears? Hurry, or mine will be around your ears before yours is out."
     },
     {
       "id": "p31",
       "text": "[Drawing.] I am for you.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(Drawing his sword) I’m ready for you."
     },
     {
       "id": "p32",
       "text": "Gentle Mercutio, put thy rapier up.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Dear Mercutio, put your sword away."
     },
     {
       "id": "p33",
       "text": "Come, sir, your passado.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come on, sir, show me your lunge."
     },
     {
       "id": "p34",
@@ -206,7 +236,8 @@
       "id": "p35",
       "text": "Draw, Benvolio; beat down their weapons.\nGentlemen, for shame, forbear this outrage,\nTybalt, Mercutio, the Prince expressly hath\nForbid this bandying in Verona streets.\nHold, Tybalt! Good Mercutio!",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Draw your sword, Benvolio, and knock down their weapons. Gentlemen, shame on you, stop this violence! Tybalt, Mercutio, the Prince has clearly forbidden fighting in Verona’s streets. Stop, Tybalt! Good Mercutio!"
     },
     {
       "id": "p36",
@@ -217,19 +248,22 @@
       "id": "p37",
       "text": "I am hurt.\nA plague o’ both your houses. I am sped.\nIs he gone, and hath nothing?",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m hurt. A plague on both your families! I’m finished. Has he gone, without a scratch?"
     },
     {
       "id": "p38",
       "text": "What, art thou hurt?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, are you hurt?"
     },
     {
       "id": "p39",
       "text": "Ay, ay, a scratch, a scratch. Marry, ’tis enough.\nWhere is my page? Go villain, fetch a surgeon.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, yes, a scratch, a scratch. But it’s enough. Where’s my page? Go, boy, fetch a doctor."
     },
     {
       "id": "p40",
@@ -240,25 +274,29 @@
       "id": "p41",
       "text": "Courage, man; the hurt cannot be much.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Be brave, man. The wound can’t be serious."
     },
     {
       "id": "p42",
       "text": "No, ’tis not so deep as a well, nor so wide as a church door, but ’tis\nenough, ’twill serve. Ask for me tomorrow, and you shall find me a\ngrave man. I am peppered, I warrant, for this world. A plague o’ both\nyour houses. Zounds, a dog, a rat, a mouse, a cat, to scratch a man to\ndeath. A braggart, a rogue, a villain, that fights by the book of\narithmetic!—Why the devil came you between us? I was hurt under your\narm.",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, it isn’t as deep as a well, or as wide as a church door, but it’s enough, it’ll do. Ask for me tomorrow and you’ll find me a grave man. I’m done for in this world, I promise you. A plague on both your families! For God’s sake, a dog, a rat, a mouse, a cat, to scratch a man to death! A show-off, a rascal, a villain, who fights by the rule book!—Why the devil did you come between us? I was hurt under your arm."
     },
     {
       "id": "p43",
       "text": "I thought all for the best.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I thought I was doing the right thing."
     },
     {
       "id": "p44",
       "text": "Help me into some house, Benvolio,\nOr I shall faint. A plague o’ both your houses.\nThey have made worms’ meat of me.\nI have it, and soundly too. Your houses!",
       "speaker": "Mercutio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Help me into some house, Benvolio, or I’ll faint. A plague on both your families! They’ve turned me into food for worms. I’ve had it, and properly too. Your families!"
     },
     {
       "id": "p45",
@@ -269,7 +307,8 @@
       "id": "p46",
       "text": "This gentleman, the Prince’s near ally,\nMy very friend, hath got his mortal hurt\nIn my behalf; my reputation stain’d\nWith Tybalt’s slander,—Tybalt, that an hour\nHath been my cousin. O sweet Juliet,\nThy beauty hath made me effeminate\nAnd in my temper soften’d valour’s steel.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This gentleman, the Prince’s close relative and my true friend, has been fatally wounded because of me. My name was stained by Tybalt’s insults, Tybalt, who has been my cousin for an hour! Oh, sweet Juliet, your beauty has made me soft and taken the steel out of my courage!"
     },
     {
       "id": "p47",
@@ -280,13 +319,15 @@
       "id": "p48",
       "text": "O Romeo, Romeo, brave Mercutio’s dead,\nThat gallant spirit hath aspir’d the clouds,\nWhich too untimely here did scorn the earth.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh Romeo, Romeo, brave Mercutio is dead! That noble spirit has risen to the clouds, leaving this earth much too soon."
     },
     {
       "id": "p49",
       "text": "This day’s black fate on mo days doth depend;\nThis but begins the woe others must end.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The black fate of this day hangs over the days to come. This only begins the sorrow that others must end."
     },
     {
       "id": "p50",
@@ -297,25 +338,29 @@
       "id": "p51",
       "text": "Here comes the furious Tybalt back again.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here comes furious Tybalt, back again."
     },
     {
       "id": "p52",
       "text": "Again in triumph, and Mercutio slain?\nAway to heaven respective lenity,\nAnd fire-ey’d fury be my conduct now!\nNow, Tybalt, take the ‘villain’ back again\nThat late thou gav’st me, for Mercutio’s soul\nIs but a little way above our heads,\nStaying for thine to keep him company.\nEither thou or I, or both, must go with him.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Back in triumph, with Mercutio dead? Then gentleness can go to heaven, and fiery rage will guide me now! Tybalt, take back the word “villain” that you just gave me. Mercutio’s soul is only a little way above our heads, waiting for yours to keep him company. Either you or I, or both of us, must go with him."
     },
     {
       "id": "p53",
       "text": "Thou wretched boy, that didst consort him here,\nShalt with him hence.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You wretched boy, you were his friend here, and you’ll go with him."
     },
     {
       "id": "p54",
       "text": "This shall determine that.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This sword will decide that."
     },
     {
       "id": "p55",
@@ -326,19 +371,22 @@
       "id": "p56",
       "text": "Romeo, away, be gone!\nThe citizens are up, and Tybalt slain.\nStand not amaz’d. The Prince will doom thee death\nIf thou art taken. Hence, be gone, away!",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Romeo, get away, go! The citizens are coming, and Tybalt is dead. Don’t stand there in shock. The Prince will sentence you to death if you’re caught. Go, get away from here!"
     },
     {
       "id": "p57",
       "text": "O, I am fortune’s fool!",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, I am fortune’s fool!"
     },
     {
       "id": "p58",
       "text": "Why dost thou stay?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why are you still here?"
     },
     {
       "id": "p59",
@@ -354,19 +402,22 @@
       "id": "p61",
       "text": "Which way ran he that kill’d Mercutio?\nTybalt, that murderer, which way ran he?",
       "speaker": "First Citizen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Which way did the man who killed Mercutio run? Tybalt, that murderer, which way did he run?"
     },
     {
       "id": "p62",
       "text": "There lies that Tybalt.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There lies that Tybalt."
     },
     {
       "id": "p63",
       "text": "Up, sir, go with me.\nI charge thee in the Prince’s name obey.",
       "speaker": "First Citizen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Get up, sir, and come with me. I order you to obey, in the Prince’s name."
     },
     {
       "id": "p64",
@@ -377,60 +428,144 @@
       "id": "p65",
       "text": "Where are the vile beginners of this fray?",
       "speaker": "Prince",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where are the villains who started this fight?"
     },
     {
       "id": "p66",
       "text": "O noble Prince, I can discover all\nThe unlucky manage of this fatal brawl.\nThere lies the man, slain by young Romeo,\nThat slew thy kinsman, brave Mercutio.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, noble Prince, I can explain how this unlucky, deadly fight happened. There lies the man who killed your relative, brave Mercutio, and young Romeo killed him."
     },
     {
       "id": "p67",
       "text": "Tybalt, my cousin! O my brother’s child!\nO Prince! O husband! O, the blood is spill’d\nOf my dear kinsman! Prince, as thou art true,\nFor blood of ours shed blood of Montague.\nO cousin, cousin.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tybalt, my nephew! Oh, my brother’s child! Oh Prince! Oh husband! Oh, my dear relative’s blood has been spilled! Prince, if you’re just, shed a Montague’s blood for ours. Oh, nephew, nephew!"
     },
     {
       "id": "p68",
       "text": "Benvolio, who began this bloody fray?",
       "speaker": "Prince",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Benvolio, who started this bloody fight?"
     },
     {
       "id": "p69",
       "text": "Tybalt, here slain, whom Romeo’s hand did slay;\nRomeo, that spoke him fair, bid him bethink\nHow nice the quarrel was, and urg’d withal\nYour high displeasure. All this uttered\nWith gentle breath, calm look, knees humbly bow’d\nCould not take truce with the unruly spleen\nOf Tybalt, deaf to peace, but that he tilts\nWith piercing steel at bold Mercutio’s breast,\nWho, all as hot, turns deadly point to point,\nAnd, with a martial scorn, with one hand beats\nCold death aside, and with the other sends\nIt back to Tybalt, whose dexterity\nRetorts it. Romeo he cries aloud,\n‘Hold, friends! Friends, part!’ and swifter than his tongue,\nHis agile arm beats down their fatal points,\nAnd ’twixt them rushes; underneath whose arm\nAn envious thrust from Tybalt hit the life\nOf stout Mercutio, and then Tybalt fled.\nBut by and by comes back to Romeo,\nWho had but newly entertain’d revenge,\nAnd to’t they go like lightning; for, ere I\nCould draw to part them was stout Tybalt slain;\nAnd as he fell did Romeo turn and fly.\nThis is the truth, or let Benvolio die.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tybalt, who lies here, killed by Romeo. Romeo spoke politely to him, asked him to think how silly the quarrel was, and reminded him how angry you would be. He said all this gently, calmly and humbly, but it couldn’t make peace with Tybalt’s wild temper. Tybalt was deaf to it and struck at bold Mercutio’s chest with his sword. Mercutio, just as angry, fought back, scornfully knocking death aside with one hand and sending it back to Tybalt with the other, and Tybalt skilfully returned it. Romeo shouted, “Stop, friends! Friends, separate!” and faster than his words, his quick arm knocked down their deadly swords and he rushed between them. Under his arm, a spiteful thrust from Tybalt took the life of brave Mercutio. Then Tybalt fled, but soon came back to Romeo, who had only just begun to think of revenge. They went at it like lightning, and before I could draw my sword to part them, Tybalt was killed. As he fell, Romeo turned and ran. This is the truth, or let me die."
     },
     {
       "id": "p70",
       "text": "He is a kinsman to the Montague.\nAffection makes him false, he speaks not true.\nSome twenty of them fought in this black strife,\nAnd all those twenty could but kill one life.\nI beg for justice, which thou, Prince, must give;\nRomeo slew Tybalt, Romeo must not live.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He’s related to the Montagues. Love makes him lie, and he isn’t telling the truth. About twenty of them fought in this dark battle, and all twenty could only kill one man. I beg for justice, Prince, which you must give. Romeo killed Tybalt. Romeo must not live."
     },
     {
       "id": "p71",
       "text": "Romeo slew him, he slew Mercutio.\nWho now the price of his dear blood doth owe?",
       "speaker": "Prince",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Romeo killed him, and he killed Mercutio. Who should pay the price for Mercutio’s dear blood?"
     },
     {
       "id": "p72",
       "text": "Not Romeo, Prince, he was Mercutio’s friend;\nHis fault concludes but what the law should end,\nThe life of Tybalt.",
       "speaker": "Montague",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not Romeo, Prince. He was Mercutio’s friend. His only crime was to do what the law would have done: end Tybalt’s life."
     },
     {
       "id": "p73",
       "text": "And for that offence\nImmediately we do exile him hence.\nI have an interest in your hate’s proceeding,\nMy blood for your rude brawls doth lie a-bleeding.\nBut I’ll amerce you with so strong a fine\nThat you shall all repent the loss of mine.\nI will be deaf to pleading and excuses;\nNor tears nor prayers shall purchase out abuses.\nTherefore use none. Let Romeo hence in haste,\nElse, when he is found, that hour is his last.\nBear hence this body, and attend our will.\nMercy but murders, pardoning those that kill.",
       "speaker": "Prince",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And for that crime we banish him from Verona immediately. Your hatred has now touched me too. My own relative is bleeding because of your violent quarrels. But I’ll punish you with such a heavy fine that you’ll all be sorry for my loss. I’ll be deaf to begging and excuses. Neither tears nor prayers will buy you out of trouble, so don’t use them. Let Romeo leave quickly, or the hour he’s found will be his last. Take this body away, and do as I say. If mercy forgives killers, it only causes more murders."
     },
     {
       "id": "p74",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Tybalt looks for a fight with Romeo, but Romeo, who has just secretly married Tybalt’s cousin Juliet, refuses. Mercutio is disgusted and fights Tybalt himself. When Romeo steps between them, Tybalt stabs Mercutio under Romeo’s arm. Mercutio dies cursing both families. In a rage, Romeo kills Tybalt and runs away. The Prince does not order his death, but banishes him from Verona.",
+  "characters": [
+    {
+      "name": "Mercutio",
+      "note": "Romeo’s friend and the Prince’s relative, in the mood for trouble."
+    },
+    {
+      "name": "Benvolio",
+      "note": "Romeo’s cousin, who wants to get off the streets."
+    },
+    {
+      "name": "Tybalt",
+      "note": "Juliet’s cousin, angry that Romeo came to the feast."
+    },
+    {
+      "name": "Romeo",
+      "note": "Secretly married to Juliet less than an hour ago."
+    },
+    {
+      "name": "The Prince",
+      "note": "The ruler of Verona, who has forbidden fighting."
+    },
+    {
+      "name": "Lady Capulet",
+      "note": "Tybalt’s aunt."
+    },
+    {
+      "name": "Montague",
+      "note": "Romeo’s father."
+    }
+  ],
+  "glossary": {
+    "retire": "here, go home.",
+    "brawl": "a noisy fight.",
+    "confines": "the limits of a place.",
+    "tavern": "an inn or pub.",
+    "addle": "rotten, like a bad egg.",
+    "doublet": "a man’s short, tight jacket.",
+    "riband": "ribbon.",
+    "apt": "likely, ready.",
+    "consortest": "here, spend time with; also play music with.",
+    "minstrels": "travelling musicians.",
+    "discords": "unpleasant notes that don’t go together.",
+    "zounds": "an old swear word, from ‘God’s wounds’.",
+    "grievances": "complaints.",
+    "budge": "move.",
+    "livery": "a servant’s uniform.",
+    "appertaining": "here, that should go with it.",
+    "devise": "here, imagine.",
+    "tender": "here, value.",
+    "submission": "giving in.",
+    "pilcher": "here, a cover for a sword.",
+    "rapier": "a long, thin sword.",
+    "forbear": "stop, hold back from.",
+    "plague": "a deadly disease; here, a curse.",
+    "sped": "here, finished, fatally wounded.",
+    "braggart": "a person who boasts.",
+    "rogue": "a dishonest man.",
+    "ally": "here, a relative.",
+    "slander": "false, damaging words about someone.",
+    "valour’s": "belonging to courage.",
+    "gallant": "brave and noble.",
+    "untimely": "too early.",
+    "lenity": "gentleness, mercy.",
+    "fray": "a fight.",
+    "truce": "an agreement to stop fighting.",
+    "spleen": "here, bad temper.",
+    "martial": "warlike.",
+    "dexterity": "skill with the hands.",
+    "agile": "quick and nimble.",
+    "exile": "force someone to leave their country.",
+    "amerce": "punish with a fine.",
+    "repent": "be sorry for."
+  },
+  "difficulty": "hard"
 }

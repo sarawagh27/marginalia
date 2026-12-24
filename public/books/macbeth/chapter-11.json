@@ -11,37 +11,43 @@
       "id": "p2",
       "text": "Threescore and ten I can remember well,\nWithin the volume of which time I have seen\nHours dreadful and things strange, but this sore night\nHath trifled former knowings.",
       "speaker": "Old Man",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I can remember seventy years clearly. In all that time I have seen dreadful hours and strange things, but this terrible night makes everything I knew before seem small."
     },
     {
       "id": "p3",
       "text": "Ha, good father,\nThou seest the heavens, as troubled with man’s act,\nThreatens his bloody stage: by the clock ’tis day,\nAnd yet dark night strangles the travelling lamp.\nIs’t night’s predominance, or the day’s shame,\nThat darkness does the face of earth entomb,\nWhen living light should kiss it?",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Ah, good old man, you can see that the heavens, as if upset by what men do, are threatening the stage where this bloody act took place. By the clock it’s day, and yet dark night is smothering the sun. Is night more powerful, or is day ashamed, so that darkness buries the face of the earth when living light should be kissing it?"
     },
     {
       "id": "p4",
       "text": "’Tis unnatural,\nEven like the deed that’s done. On Tuesday last,\nA falcon, towering in her pride of place,\nWas by a mousing owl hawk’d at and kill’d.",
       "speaker": "Old Man",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s unnatural, just like the murder. Last Tuesday a falcon, circling proudly at its highest point, was attacked and killed by an owl that usually hunts mice."
     },
     {
       "id": "p5",
       "text": "And Duncan’s horses (a thing most strange and certain)\nBeauteous and swift, the minions of their race,\nTurn’d wild in nature, broke their stalls, flung out,\nContending ’gainst obedience, as they would make\nWar with mankind.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And something very strange but certain happened with Duncan’s horses. They were beautiful and fast, the best of their breed, but they turned wild, broke out of their stalls and kicked out, refusing to obey, as if they wanted to make war on humans."
     },
     {
       "id": "p6",
       "text": "’Tis said they eat each other.",
       "speaker": "Old Man",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "People say they ate each other."
     },
     {
       "id": "p7",
       "text": "They did so; to the amazement of mine eyes,\nThat look’d upon’t.\nHere comes the good Macduff.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They did. I saw it with my own eyes and was amazed. Here comes good Macduff."
     },
     {
       "id": "p8",
@@ -51,102 +57,158 @@
     {
       "id": "p9",
       "text": "How goes the world, sir, now?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Ross",
+      "modern": "How are things now, sir?"
     },
     {
       "id": "p10",
       "text": "Why, see you not?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, can’t you see?"
     },
     {
       "id": "p11",
       "text": "Is’t known who did this more than bloody deed?",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Does anyone know who did this worse than bloody act?"
     },
     {
       "id": "p12",
       "text": "Those that Macbeth hath slain.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The men Macbeth killed."
     },
     {
       "id": "p13",
       "text": "Alas, the day!\nWhat good could they pretend?",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a terrible day! What did they hope to gain?"
     },
     {
       "id": "p14",
       "text": "They were suborn’d.\nMalcolm and Donalbain, the King’s two sons,\nAre stol’n away and fled; which puts upon them\nSuspicion of the deed.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They were paid to do it. Malcolm and Donalbain, the King’s two sons, have slipped away and fled, and that makes people suspect them."
     },
     {
       "id": "p15",
       "text": "’Gainst nature still:\nThriftless ambition, that will ravin up\nThine own life’s means!—Then ’tis most like\nThe sovereignty will fall upon Macbeth.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That goes against nature too! What wasteful ambition, to greedily devour the very source of your own life!—Then it’s most likely that Macbeth will become king."
     },
     {
       "id": "p16",
       "text": "He is already nam’d; and gone to Scone\nTo be invested.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He has already been named king, and has gone to Scone to be crowned."
     },
     {
       "id": "p17",
       "text": "Where is Duncan’s body?",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where is Duncan’s body?"
     },
     {
       "id": "p18",
       "text": "Carried to Colmekill,\nThe sacred storehouse of his predecessors,\nAnd guardian of their bones.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It has been taken to Colmekill, the holy burial place of the kings before him, where their bones are kept."
     },
     {
       "id": "p19",
       "text": "Will you to Scone?",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Will you go to Scone?"
     },
     {
       "id": "p20",
       "text": "No, cousin, I’ll to Fife.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, cousin, I’m going home to Fife."
     },
     {
       "id": "p21",
       "text": "Well, I will thither.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, I’ll go there."
     },
     {
       "id": "p22",
       "text": "Well, may you see things well done there. Adieu!\nLest our old robes sit easier than our new!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, I hope you see things done properly there. Goodbye! Let’s hope our new robes don’t fit us worse than our old ones!"
     },
     {
       "id": "p23",
       "text": "Farewell, father.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Goodbye, old man."
     },
     {
       "id": "p24",
       "text": "God’s benison go with you; and with those\nThat would make good of bad, and friends of foes!",
       "speaker": "Old Man",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "May God’s blessing go with you, and with everyone who wants to turn bad into good and enemies into friends!"
     },
     {
       "id": "p25",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Ross and an old man talk about the strange signs since the murder: darkness in the daytime, an owl killing a falcon, and Duncan’s horses eating each other. Macduff says the servants are blamed, and that Malcolm and Donalbain are suspected of paying them because they ran away. Macbeth has been named king. Ross will go to see him crowned, but Macduff goes home to Fife instead, uneasy about what is coming.",
+  "characters": [
+    {
+      "name": "Ross",
+      "note": "A Scottish nobleman and a cousin of Macduff."
+    },
+    {
+      "name": "Old Man",
+      "note": "A man of seventy who has never known a night like this one."
+    },
+    {
+      "name": "Macduff",
+      "note": "The nobleman who found the King’s body."
+    }
+  ],
+  "glossary": {
+    "threescore": "sixty (three times twenty). ‘Threescore and ten’ is seventy.",
+    "sore": "here, terrible or severe.",
+    "trifled": "here, made to seem unimportant.",
+    "strangles": "here, smothers or chokes.",
+    "predominance": "having the greatest power.",
+    "entomb": "bury, as if in a tomb.",
+    "towering": "here, circling high in the sky.",
+    "beauteous": "beautiful.",
+    "minions": "here, favourites, the best ones.",
+    "contending": "fighting or struggling.",
+    "suborn’d": "secretly paid to commit a crime.",
+    "thriftless": "wasteful.",
+    "ravin": "eat greedily.",
+    "sovereignty": "the power and position of a king.",
+    "scone": "the place where Scottish kings were crowned.",
+    "invested": "here, formally crowned.",
+    "colmekill": "the island of Iona, where Scottish kings were buried.",
+    "predecessors": "those who held a position before.",
+    "thither": "to that place.",
+    "adieu": "goodbye.",
+    "benison": "a blessing."
+  },
+  "difficulty": "hard"
 }

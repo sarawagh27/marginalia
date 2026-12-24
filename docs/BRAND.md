@@ -6,7 +6,7 @@ Marginalia is built to feel like a quiet, well-set edition rather than a SaaS da
 - **Light app mark**: `public/brand/marginalia-mark-light.svg` (`#f8f5ef` paper plaque, `#1b1412` ink book/nib, `#8a3b2a` terracotta collar)
 - **Dark app mark**: `public/brand/marginalia-mark-dark.svg` (`#161513` warm charcoal plaque, `#efe9de` cream ink, `#e0a074` soft terracotta collar)
 - **Monochrome vector**: `public/brand/marginalia-mark-mono.svg` (unboxed ink geometry for stamps, docs, and single-color print)
-- **Open Graph share card**: `public/og-card.png` (`1200×630` bookplate card wired in `index.html`)
+- **Open Graph share card**: `public/og-card.jpg` (`1200×630` bookplate card wired in `index.html`)
 
 ## 2. Typography & Rhythm
 - **Editorial serif**: `Newsreader` for titles, chapter headings, drop caps, and reading prose.

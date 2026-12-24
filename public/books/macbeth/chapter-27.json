@@ -5,13 +5,14 @@
     {
       "id": "p1",
       "text": "Alarums. Enter Macbeth.",
-      "kind": "speech"
+      "kind": "stage"
     },
     {
       "id": "p2",
       "text": "They have tied me to a stake. I cannot fly,\nBut, bear-like I must fight the course.—What’s he\nThat was not born of woman? Such a one\nAm I to fear, or none.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They have tied me to a stake. I can’t run away. I must fight on like a bear attacked by dogs.—Who is the man who wasn’t born from a woman? He’s the only one I need to fear, or nobody."
     },
     {
       "id": "p3",
@@ -22,43 +23,50 @@
       "id": "p4",
       "text": "What is thy name?",
       "speaker": "Young Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What’s your name?"
     },
     {
       "id": "p5",
       "text": "Thou’lt be afraid to hear it.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’d be afraid to hear it."
     },
     {
       "id": "p6",
       "text": "No; though thou call’st thyself a hotter name\nThan any is in hell.",
       "speaker": "Young Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, not even if you gave yourself a name hotter than any in hell."
     },
     {
       "id": "p7",
       "text": "My name’s Macbeth.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My name is Macbeth."
     },
     {
       "id": "p8",
       "text": "The devil himself could not pronounce a title\nMore hateful to mine ear.",
       "speaker": "Young Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The devil himself couldn’t say a name that I hate more."
     },
     {
       "id": "p9",
       "text": "No, nor more fearful.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, nor a more frightening one."
     },
     {
       "id": "p10",
       "text": "Thou liest, abhorred tyrant. With my sword\nI’ll prove the lie thou speak’st.",
       "speaker": "Young Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re lying, you hated tyrant. I’ll prove it with my sword."
     },
     {
       "id": "p11",
@@ -69,7 +77,8 @@
       "id": "p12",
       "text": "Thou wast born of woman.\nBut swords I smile at, weapons laugh to scorn,\nBrandish’d by man that’s of a woman born.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You were born from a woman. I smile at swords and laugh at weapons when they’re waved by any man who was born from a woman."
     },
     {
       "id": "p13",
@@ -79,13 +88,14 @@
     {
       "id": "p14",
       "text": "Alarums. Enter Macduff.",
-      "kind": "speech"
+      "kind": "stage"
     },
     {
       "id": "p15",
       "text": "That way the noise is.—Tyrant, show thy face!\nIf thou be’st slain and with no stroke of mine,\nMy wife and children’s ghosts will haunt me still.\nI cannot strike at wretched kerns, whose arms\nAre hired to bear their staves. Either thou, Macbeth,\nOr else my sword, with an unbatter’d edge,\nI sheathe again undeeded. There thou shouldst be;\nBy this great clatter, one of greatest note\nSeems bruited. Let me find him, Fortune!\nAnd more I beg not.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The noise is coming from over there.—Tyrant, show your face! If you’re killed, and not by me, my wife and children’s ghosts will haunt me forever. I can’t strike at poor hired soldiers, who are paid to carry their spears. It must be you, Macbeth, or I’ll put my sword away unused, without a mark on its edge. You should be over there. All that clashing seems to announce someone very important. Let me find him, Fortune! I ask for nothing more."
     },
     {
       "id": "p16",
@@ -101,24 +111,66 @@
       "id": "p18",
       "text": "This way, my lord;—the castle’s gently render’d:\nThe tyrant’s people on both sides do fight;\nThe noble thanes do bravely in the war,\nThe day almost itself professes yours,\nAnd little is to do.",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This way, my lord.—The castle has surrendered without much of a fight. The tyrant’s men are fighting on both sides, the noble thanes are fighting bravely, and the victory is almost yours. There’s little left to do."
     },
     {
       "id": "p19",
       "text": "We have met with foes\nThat strike beside us.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We have met enemies who fight on our side."
     },
     {
       "id": "p20",
       "text": "Enter, sir, the castle.",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go into the castle, sir."
     },
     {
       "id": "p21",
       "text": "Exeunt. Alarums.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Macbeth, trapped like a baited bear, kills Young Siward and boasts that no man born from a woman can hurt him. Macduff searches the battlefield for him, because he wants to avenge his family himself. Meanwhile many of Macbeth’s own men have changed sides, and the castle surrenders to Malcolm.",
+  "characters": [
+    {
+      "name": "Macbeth",
+      "note": "The King, now fighting on the battlefield."
+    },
+    {
+      "name": "Young Siward",
+      "note": "Siward’s son, in his first battle."
+    },
+    {
+      "name": "Macduff",
+      "note": "The Thane of Fife, looking for Macbeth."
+    },
+    {
+      "name": "Malcolm",
+      "note": "Duncan’s son, leading the attack."
+    },
+    {
+      "name": "Siward",
+      "note": "The English commander."
+    }
+  ],
+  "glossary": {
+    "alarums": "trumpet calls and noises of battle.",
+    "stake": "a strong post. Bears were tied to one and attacked by dogs for sport.",
+    "abhorred": "hated.",
+    "scorn": "a complete lack of respect.",
+    "brandish’d": "waved as a threat.",
+    "kerns": "lightly armed foot soldiers, often hired.",
+    "staves": "here, spears.",
+    "sheathe": "put a sword back in its cover.",
+    "undeeded": "here, without having done anything.",
+    "clatter": "loud, clashing noise.",
+    "bruited": "announced by noise or rumour.",
+    "foes": "enemies.",
+    "professes": "here, declares to be."
+  },
+  "difficulty": "hard"
 }

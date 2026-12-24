@@ -1,5 +1,5 @@
 {
-  "title": "Act III · Scene II. A Room In Capulet’S House",
+  "title": "Act III · Scene II. A Room In Capulet’s House",
   "format": "play",
   "paragraphs": [
     {
@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "Gallop apace, you fiery-footed steeds,\nTowards Phoebus’ lodging. Such a waggoner\nAs Phaeton would whip you to the west\nAnd bring in cloudy night immediately.\nSpread thy close curtain, love-performing night,\nThat runaway’s eyes may wink, and Romeo\nLeap to these arms, untalk’d of and unseen.\nLovers can see to do their amorous rites\nBy their own beauties: or, if love be blind,\nIt best agrees with night. Come, civil night,\nThou sober-suited matron, all in black,\nAnd learn me how to lose a winning match,\nPlay’d for a pair of stainless maidenhoods.\nHood my unmann’d blood, bating in my cheeks,\nWith thy black mantle, till strange love, grow bold,\nThink true love acted simple modesty.\nCome, night, come Romeo; come, thou day in night;\nFor thou wilt lie upon the wings of night\nWhiter than new snow upon a raven’s back.\nCome gentle night, come loving black-brow’d night,\nGive me my Romeo, and when I shall die,\nTake him and cut him out in little stars,\nAnd he will make the face of heaven so fine\nThat all the world will be in love with night,\nAnd pay no worship to the garish sun.\nO, I have bought the mansion of a love,\nBut not possess’d it; and though I am sold,\nNot yet enjoy’d. So tedious is this day\nAs is the night before some festival\nTo an impatient child that hath new robes\nAnd may not wear them. O, here comes my Nurse,\nAnd she brings news, and every tongue that speaks\nBut Romeo’s name speaks heavenly eloquence.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Gallop faster, you horses with feet of fire, towards the sun god Phoebus’s home in the west! A driver like his wild son Phaeton would whip you there and bring cloudy night at once. Close your curtains, night that helps love, so that no watching eyes can see, and Romeo can come to my arms in secret. Lovers need no light but their own beauty, or if love is blind, it goes best with the night. Come, serious night, like a respectable lady dressed all in black, and teach me this new game, in which I win a husband by giving myself away. Hide my blushing cheeks with your black cloak until I’m less shy and see that true love is simple and good. Come, night! Come, Romeo! Come, my daylight in the night, because you’ll shine on night’s wings whiter than new snow on a raven’s back. Come, gentle night, come, loving, dark-faced night, give me my Romeo. And when I die, take him and cut him out in little stars. He’ll make the face of heaven so beautiful that the whole world will fall in love with night and stop worshipping the showy sun. Oh, I’ve bought the house of love but haven’t moved in yet. I belong to him, but our life together hasn’t begun. This day is as slow as the night before a festival to an impatient child who has new clothes and isn’t allowed to wear them. Oh, here comes my Nurse with news! Anyone who even says Romeo’s name speaks like an angel."
     },
     {
       "id": "p3",
@@ -21,13 +22,16 @@
     {
       "id": "p4",
       "text": "Now, Nurse, what news? What hast thou there?\nThe cords that Romeo bid thee fetch?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Juliet",
+      "modern": "Now, Nurse, what’s the news? What have you got there? The rope ladder that Romeo told you to fetch?"
     },
     {
       "id": "p5",
       "text": "Ay, ay, the cords.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, yes, the ropes."
     },
     {
       "id": "p6",
@@ -38,132 +42,206 @@
       "id": "p7",
       "text": "Ay me, what news? Why dost thou wring thy hands?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh no, what’s the news? Why are you wringing your hands?"
     },
     {
       "id": "p8",
       "text": "Ah, well-a-day, he’s dead, he’s dead, he’s dead!\nWe are undone, lady, we are undone.\nAlack the day, he’s gone, he’s kill’d, he’s dead.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what a terrible day! He’s dead, he’s dead, he’s dead! We’re ruined, lady, we’re ruined! What a dreadful day! He’s gone, he’s killed, he’s dead!"
     },
     {
       "id": "p9",
       "text": "Can heaven be so envious?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Can heaven be so cruel?"
     },
     {
       "id": "p10",
       "text": "Romeo can,\nThough heaven cannot. O Romeo, Romeo.\nWho ever would have thought it? Romeo!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Romeo can, even if heaven can’t. Oh Romeo, Romeo! Who would ever have thought it? Romeo!"
     },
     {
       "id": "p11",
       "text": "What devil art thou, that dost torment me thus?\nThis torture should be roar’d in dismal hell.\nHath Romeo slain himself? Say thou but Ay,\nAnd that bare vowel I shall poison more\nThan the death-darting eye of cockatrice.\nI am not I if there be such an I;\nOr those eyes shut that make thee answer Ay.\nIf he be slain, say Ay; or if not, No.\nBrief sounds determine of my weal or woe.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What kind of devil are you to torture me like this? Such torture should be roared out in gloomy hell. Has Romeo killed himself? If you say “Ay,” that one little sound will be more poisonous than the deadly eye of the cockatrice, the monster that kills with a look. I am not I, if there is such an “Ay,” or if his eyes are shut and make you say it. If he’s dead, say “Ay,” or if not, “No.” Those short sounds will decide my happiness or my grief."
     },
     {
       "id": "p12",
       "text": "I saw the wound, I saw it with mine eyes,\nGod save the mark!—here on his manly breast.\nA piteous corse, a bloody piteous corse;\nPale, pale as ashes, all bedaub’d in blood,\nAll in gore-blood. I swounded at the sight.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I saw the wound, I saw it with my own eyes (God protect us!), here on his manly chest. A pitiful corpse, a bloody, pitiful corpse, as pale as ashes and covered in dried blood. I fainted when I saw it."
     },
     {
       "id": "p13",
       "text": "O, break, my heart. Poor bankrout, break at once.\nTo prison, eyes; ne’er look on liberty.\nVile earth to earth resign; end motion here,\nAnd thou and Romeo press one heavy bier.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, break, my heart! Poor heart that has lost everything, break at once! Eyes, go to prison and never look at freedom again! Worthless body, go back to the earth and stop moving, and lie with Romeo on one heavy funeral bed!"
     },
     {
       "id": "p14",
       "text": "O Tybalt, Tybalt, the best friend I had.\nO courteous Tybalt, honest gentleman!\nThat ever I should live to see thee dead.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh Tybalt, Tybalt, the best friend I had! Oh, polite Tybalt, honest gentleman, that I should live to see you dead!"
     },
     {
       "id": "p15",
       "text": "What storm is this that blows so contrary?\nIs Romeo slaughter’d and is Tybalt dead?\nMy dearest cousin, and my dearer lord?\nThen dreadful trumpet sound the general doom,\nFor who is living, if those two are gone?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What storm is this that blows from opposite directions? Is Romeo killed, and is Tybalt dead, my dear cousin and my dearer husband? Then let the dreadful trumpet announce the end of the world! Who is still alive if those two are gone?"
     },
     {
       "id": "p16",
       "text": "Tybalt is gone, and Romeo banished,\nRomeo that kill’d him, he is banished.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tybalt is dead, and Romeo is banished. Romeo killed him, and he is banished."
     },
     {
       "id": "p17",
       "text": "O God! Did Romeo’s hand shed Tybalt’s blood?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh God! Did Romeo’s hand spill Tybalt’s blood?"
     },
     {
       "id": "p18",
       "text": "It did, it did; alas the day, it did.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It did, it did! What a terrible day, it did!"
     },
     {
       "id": "p19",
       "text": "O serpent heart, hid with a flowering face!\nDid ever dragon keep so fair a cave?\nBeautiful tyrant, fiend angelical,\nDove-feather’d raven, wolvish-ravening lamb!\nDespised substance of divinest show!\nJust opposite to what thou justly seem’st,\nA damned saint, an honourable villain!\nO nature, what hadst thou to do in hell\nWhen thou didst bower the spirit of a fiend\nIn mortal paradise of such sweet flesh?\nWas ever book containing such vile matter\nSo fairly bound? O, that deceit should dwell\nIn such a gorgeous palace.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, a snake’s heart hidden behind a face like a flower! Did a dragon ever live in such a beautiful cave? Beautiful tyrant! Angel-like devil! Raven with a dove’s feathers! Lamb as greedy as a wolf! Hateful thing with the look of heaven! The exact opposite of what you seemed to be, a damned saint, an honourable villain! Oh nature, what were you doing in hell when you put the spirit of a devil in the paradise of such a lovely body? Did any book with such horrible contents ever have such a beautiful cover? Oh, that lies should live in such a splendid palace!"
     },
     {
       "id": "p20",
       "text": "There’s no trust,\nNo faith, no honesty in men. All perjur’d,\nAll forsworn, all naught, all dissemblers.\nAh, where’s my man? Give me some aqua vitae.\nThese griefs, these woes, these sorrows make me old.\nShame come to Romeo.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There’s no trust, no faith, no honesty in men. They all break their oaths, they’re all false, all wicked, all pretenders. Ah, where’s my servant? Give me some brandy. This grief, this pain, this sorrow is making me old. Shame on Romeo!"
     },
     {
       "id": "p21",
       "text": "Blister’d be thy tongue\nFor such a wish! He was not born to shame.\nUpon his brow shame is asham’d to sit;\nFor ’tis a throne where honour may be crown’d\nSole monarch of the universal earth.\nO, what a beast was I to chide at him!",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "May your tongue get blisters for wishing that! He wasn’t born for shame. Shame would be ashamed to sit on his forehead, because it’s a throne where honour may be crowned the only king of all the earth. Oh, what a beast I was to speak angrily about him!"
     },
     {
       "id": "p22",
       "text": "Will you speak well of him that kill’d your cousin?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Will you speak well of the man who killed your cousin?"
     },
     {
       "id": "p23",
       "text": "Shall I speak ill of him that is my husband?\nAh, poor my lord, what tongue shall smooth thy name,\nWhen I thy three-hours’ wife have mangled it?\nBut wherefore, villain, didst thou kill my cousin?\nThat villain cousin would have kill’d my husband.\nBack, foolish tears, back to your native spring,\nYour tributary drops belong to woe,\nWhich you mistaking offer up to joy.\nMy husband lives, that Tybalt would have slain,\nAnd Tybalt’s dead, that would have slain my husband.\nAll this is comfort; wherefore weep I then?\nSome word there was, worser than Tybalt’s death,\nThat murder’d me. I would forget it fain,\nBut O, it presses to my memory\nLike damned guilty deeds to sinners’ minds.\nTybalt is dead, and Romeo banished.\nThat ‘banished,’ that one word ‘banished,’\nHath slain ten thousand Tybalts. Tybalt’s death\nWas woe enough, if it had ended there.\nOr if sour woe delights in fellowship,\nAnd needly will be rank’d with other griefs,\nWhy follow’d not, when she said Tybalt’s dead,\nThy father or thy mother, nay or both,\nWhich modern lamentation might have mov’d?\nBut with a rear-ward following Tybalt’s death,\n‘Romeo is banished’—to speak that word\nIs father, mother, Tybalt, Romeo, Juliet,\nAll slain, all dead. Romeo is banished,\nThere is no end, no limit, measure, bound,\nIn that word’s death, no words can that woe sound.\nWhere is my father and my mother, Nurse?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Shall I speak badly of the man who is my husband? Ah, my poor lord, who will speak kindly of you, when I, your wife for three hours, have torn your name to pieces? But why, villain, did you kill my cousin? Because that villain of a cousin would have killed my husband. Go back, foolish tears, go back to where you came from! You belong to sorrow, and by mistake you’re falling for something joyful. My husband is alive, whom Tybalt would have killed, and Tybalt is dead, who would have killed my husband. All this is a comfort, so why am I crying? There was a word, worse than Tybalt’s death, that murdered me. I’d gladly forget it, but oh, it presses on my memory like terrible, guilty acts on a sinner’s mind! “Tybalt is dead, and Romeo is banished.” That “banished,” that one word “banished,” is like the death of ten thousand Tybalts. Tybalt’s death was sad enough if it had ended there. Or if sorrow loves company and must come with other griefs, why, after “Tybalt is dead,” didn’t she say, “your father,” or “your mother,” or even both? That would have caused ordinary mourning. But to follow Tybalt’s death with “Romeo is banished”! To say that is to say that father, mother, Tybalt, Romeo and Juliet are all killed, all dead. “Romeo is banished!” There’s no end, no limit, no measure to the death in that word, and no words can express that sorrow. Where are my father and mother, Nurse?"
     },
     {
       "id": "p24",
       "text": "Weeping and wailing over Tybalt’s corse.\nWill you go to them? I will bring you thither.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Crying and wailing over Tybalt’s body. Will you go to them? I’ll take you there."
     },
     {
       "id": "p25",
       "text": "Wash they his wounds with tears. Mine shall be spent,\nWhen theirs are dry, for Romeo’s banishment.\nTake up those cords. Poor ropes, you are beguil’d,\nBoth you and I; for Romeo is exil’d.\nHe made you for a highway to my bed,\nBut I, a maid, die maiden-widowed.\nCome cords, come Nurse, I’ll to my wedding bed,\nAnd death, not Romeo, take my maidenhead.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Are they washing his wounds with tears? When theirs are dry, I’ll still be crying for Romeo’s banishment. Pick up those ropes. Poor ropes, you’ve been tricked, and so have I, because Romeo is banished. He made you as a road to my room, but I’ll die a girl and a widow at once. Come, ropes, come, Nurse. I’ll go to my wedding bed, and death, not Romeo, will be my husband!"
     },
     {
       "id": "p26",
       "text": "Hie to your chamber. I’ll find Romeo\nTo comfort you. I wot well where he is.\nHark ye, your Romeo will be here at night.\nI’ll to him, he is hid at Lawrence’ cell.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hurry to your room. I’ll find Romeo to comfort you. I know very well where he is. Listen, your Romeo will be here tonight. I’ll go to him. He’s hiding in Friar Lawrence’s room."
     },
     {
       "id": "p27",
       "text": "O find him, give this ring to my true knight,\nAnd bid him come to take his last farewell.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, find him! Give this ring to my true knight, and tell him to come and say his last goodbye."
     },
     {
       "id": "p28",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Juliet waits happily for night, when Romeo will come to her. The Nurse arrives crying, and at first Juliet thinks Romeo is dead. Then she learns that Romeo has killed her cousin Tybalt and is banished. For a moment she is furious with him, but then she defends her husband and is heartbroken that he must leave. The Nurse goes to find Romeo, taking Juliet’s ring, so that he can say goodbye.",
+  "characters": [
+    {
+      "name": "Juliet",
+      "note": "Newly and secretly married, waiting for Romeo."
+    },
+    {
+      "name": "The Nurse",
+      "note": "The only person at home who knows about the marriage."
+    },
+    {
+      "name": "Tybalt",
+      "note": "Juliet’s cousin."
+    }
+  ],
+  "glossary": {
+    "apace": "quickly.",
+    "steeds": "horses.",
+    "amorous": "loving, romantic.",
+    "matron": "a married or older woman.",
+    "mantle": "a cloak.",
+    "garish": "too bright and showy.",
+    "mansion": "a large house.",
+    "tedious": "long and boring.",
+    "eloquence": "beautiful, powerful speech.",
+    "cords": "ropes.",
+    "wring": "twist and squeeze.",
+    "undone": "here, ruined.",
+    "torment": "cause great suffering.",
+    "dismal": "gloomy.",
+    "cockatrice": "a legendary monster that could kill with a look.",
+    "weal": "here, happiness.",
+    "woe": "great sadness.",
+    "corse": "a corpse, a dead body.",
+    "bedaub’d": "smeared all over.",
+    "swounded": "fainted.",
+    "resign": "give up.",
+    "bier": "a stand for a coffin or dead body.",
+    "doom": "here, the end of the world.",
+    "fiend": "a devil.",
+    "perjur’d": "guilty of lying under oath.",
+    "dissemblers": "people who pretend and deceive.",
+    "aqua": "‘aqua vitae’ is strong alcohol, like brandy.",
+    "chide": "scold.",
+    "mangled": "torn to pieces.",
+    "tributary": "here, paid as a tribute; also flowing like a stream.",
+    "fain": "gladly.",
+    "lamentation": "expression of deep grief.",
+    "wailing": "crying loudly.",
+    "beguil’d": "tricked.",
+    "wot": "know."
+  },
+  "difficulty": "hard"
 }

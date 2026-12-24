@@ -11,73 +11,85 @@
       "id": "p2",
       "text": "And can you by no drift of circumstance\nGet from him why he puts on this confusion,\nGrating so harshly all his days of quiet\nWith turbulent and dangerous lunacy?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And can’t you find any roundabout way to learn from him why he’s acting so confused, and spoiling all his peaceful days so harshly with this wild, dangerous madness?"
     },
     {
       "id": "p3",
       "text": "He does confess he feels himself distracted,\nBut from what cause he will by no means speak.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He admits that he feels his mind is troubled, but he won’t say what the cause is."
     },
     {
       "id": "p4",
       "text": "Nor do we find him forward to be sounded,\nBut with a crafty madness keeps aloof\nWhen we would bring him on to some confession\nOf his true state.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And we don’t find him willing to be questioned. When we try to lead him to tell us how he really is, he cleverly acts mad and keeps away from us."
     },
     {
       "id": "p5",
       "text": "Did he receive you well?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Did he give you a good welcome?"
     },
     {
       "id": "p6",
       "text": "Most like a gentleman.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Just like a gentleman."
     },
     {
       "id": "p7",
       "text": "But with much forcing of his disposition.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But he had to force himself to do it."
     },
     {
       "id": "p8",
       "text": "Niggard of question, but of our demands,\nMost free in his reply.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He didn’t ask many questions, but he answered ours very freely."
     },
     {
       "id": "p9",
       "text": "Did you assay him to any pastime?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Did you try to interest him in some amusement?"
     },
     {
       "id": "p10",
       "text": "Madam, it so fell out that certain players\nWe o’er-raught on the way. Of these we told him,\nAnd there did seem in him a kind of joy\nTo hear of it. They are about the court,\nAnd, as I think, they have already order\nThis night to play before him.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Madam, it happened that we passed some actors on the way. We told him about them, and he seemed quite happy to hear it. They’re somewhere in the castle, and I think they’ve already been ordered to perform for him tonight."
     },
     {
       "id": "p11",
       "text": "’Tis most true;\nAnd he beseech’d me to entreat your Majesties\nTo hear and see the matter.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s very true, and he asked me to beg your Majesties to come and watch it."
     },
     {
       "id": "p12",
       "text": "With all my heart; and it doth much content me\nTo hear him so inclin’d.\nGood gentlemen, give him a further edge,\nAnd drive his purpose on to these delights.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "With all my heart. I’m very pleased to hear that he’s interested in this. Good gentlemen, encourage him even more, and lead him on to enjoy these things."
     },
     {
       "id": "p13",
       "text": "We shall, my lord.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We will, my lord."
     },
     {
       "id": "p14",
@@ -88,19 +100,22 @@
       "id": "p15",
       "text": "Sweet Gertrude, leave us too,\nFor we have closely sent for Hamlet hither,\nThat he, as ’twere by accident, may here\nAffront Ophelia.\nHer father and myself, lawful espials,\nWill so bestow ourselves that, seeing unseen,\nWe may of their encounter frankly judge,\nAnd gather by him, as he is behav’d,\nIf’t be th’affliction of his love or no\nThat thus he suffers for.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Sweet Gertrude, leave us too. We’ve secretly sent for Hamlet to come here, so that he can meet Ophelia, as if by accident. Her father and I, who have a right to spy on them, will hide where we can see without being seen. Then we can judge their meeting for ourselves, and learn from the way he behaves whether it’s the pain of love that makes him suffer like this, or not."
     },
     {
       "id": "p16",
       "text": "I shall obey you.\nAnd for your part, Ophelia, I do wish\nThat your good beauties be the happy cause\nOf Hamlet’s wildness: so shall I hope your virtues\nWill bring him to his wonted way again,\nTo both your honours.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll obey you. And as for you, Ophelia, I hope that your beauty is the happy reason for Hamlet’s wildness. Then I can hope that your goodness will bring him back to his usual self, to the honour of you both."
     },
     {
       "id": "p17",
       "text": "Madam, I wish it may.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Madam, I hope so too."
     },
     {
       "id": "p18",
@@ -111,19 +126,22 @@
       "id": "p19",
       "text": "Ophelia, walk you here.—Gracious, so please you,\nWe will bestow ourselves.—[To Ophelia.] Read on this book,\nThat show of such an exercise may colour\nYour loneliness.—We are oft to blame in this,\n’Tis too much prov’d, that with devotion’s visage\nAnd pious action we do sugar o’er\nThe devil himself.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Ophelia, walk here. (To the King) Your Majesty, if you please, we’ll hide ourselves. (To Ophelia) Read this book. If you look as if you’re praying, it’ll explain why you’re alone. We’re often to blame for this. It has been proved too many times that with a holy face and religious actions we can put sugar over the devil himself."
     },
     {
       "id": "p20",
       "text": "[Aside.] O ’tis too true!\nHow smart a lash that speech doth give my conscience!\nThe harlot’s cheek, beautied with plastering art,\nIs not more ugly to the thing that helps it\nThan is my deed to my most painted word.\nO heavy burden!",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(Aside) Oh, that’s too true! How sharply those words whip my conscience! A whore’s cheek, made beautiful with thick paint, isn’t uglier under the paint than my crime is under my pretty words. Oh, what a heavy weight!"
     },
     {
       "id": "p21",
       "text": "I hear him coming. Let’s withdraw, my lord.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I hear him coming. Let’s hide, my lord."
     },
     {
       "id": "p22",
@@ -139,139 +157,162 @@
       "id": "p24",
       "text": "To be, or not to be, that is the question:\nWhether ’tis nobler in the mind to suffer\nThe slings and arrows of outrageous fortune,\nOr to take arms against a sea of troubles,\nAnd by opposing end them? To die—to sleep,\nNo more; and by a sleep to say we end\nThe heart-ache, and the thousand natural shocks\nThat flesh is heir to: ’tis a consummation\nDevoutly to be wish’d. To die, to sleep.\nTo sleep, perchance to dream—ay, there’s the rub,\nFor in that sleep of death what dreams may come,\nWhen we have shuffled off this mortal coil,\nMust give us pause. There’s the respect\nThat makes calamity of so long life.\nFor who would bear the whips and scorns of time,\nThe oppressor’s wrong, the proud man’s contumely,\nThe pangs of dispriz’d love, the law’s delay,\nThe insolence of office, and the spurns\nThat patient merit of the unworthy takes,\nWhen he himself might his quietus make\nWith a bare bodkin? Who would these fardels bear,\nTo grunt and sweat under a weary life,\nBut that the dread of something after death,\nThe undiscover’d country, from whose bourn\nNo traveller returns, puzzles the will,\nAnd makes us rather bear those ills we have\nThan fly to others that we know not of?\nThus conscience does make cowards of us all,\nAnd thus the native hue of resolution\nIs sicklied o’er with the pale cast of thought,\nAnd enterprises of great pith and moment,\nWith this regard their currents turn awry\nAnd lose the name of action. Soft you now,\nThe fair Ophelia! Nymph, in thy orisons\nBe all my sins remember’d.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To be, or not to be, that is the question. Is it nobler to suffer in our minds all the stones and arrows that cruel luck throws at us, or to take up weapons against a sea of troubles, and end them by fighting? To die is to sleep, no more. And if by that sleep we could end the heartache and the thousand natural blows that our bodies must suffer, that’s an ending to wish for with all our hearts. To die, to sleep. To sleep, perhaps to dream. Yes, there’s the problem. Because when we’ve thrown off this noisy human life, what dreams may come in that sleep of death? That must make us stop and think. That’s the reason why we let our misery last such a long life. For who would bear the whips and insults of the world, the cruel man’s injustice, the proud man’s scorn, the pain of love that isn’t returned, the slowness of the law, the rudeness of officials, and the kicks that patient, good people take from worthless ones, when he could make his own peace with a simple dagger? Who would carry these loads, groaning and sweating through a tiring life, if it weren’t for the fear of something after death? Death is the undiscovered country, and no traveller ever comes back across its border. That confuses our will, and makes us bear the troubles we have rather than fly to others that we know nothing about. So thinking makes cowards of us all, and the healthy, natural colour of a decision turns sick and pale when we think too much. And great, important plans turn out of their course because of this, and are never called action. But quiet now, the beautiful Ophelia! Lovely girl, remember all my sins in your prayers."
     },
     {
       "id": "p25",
       "text": "Good my lord,\nHow does your honour for this many a day?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My good lord, how have you been these last many days?"
     },
     {
       "id": "p26",
       "text": "I humbly thank you; well, well, well.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I humbly thank you. Well, well, well."
     },
     {
       "id": "p27",
       "text": "My lord, I have remembrances of yours\nThat I have longed long to re-deliver.\nI pray you, now receive them.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, I have some gifts of yours that I’ve wanted to give back for a long time. Please take them now."
     },
     {
       "id": "p28",
       "text": "No, not I.\nI never gave you aught.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, not I. I never gave you anything."
     },
     {
       "id": "p29",
       "text": "My honour’d lord, you know right well you did,\nAnd with them words of so sweet breath compos’d\nAs made the things more rich; their perfume lost,\nTake these again; for to the noble mind\nRich gifts wax poor when givers prove unkind.\nThere, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My honoured lord, you know very well that you did, and with them you gave me words so sweet that they made the gifts even more precious. Now their perfume is gone, so take them back. To a noble mind, rich gifts become poor when the person who gave them turns out to be unkind. Here, my lord."
     },
     {
       "id": "p30",
       "text": "Ha, ha! Are you honest?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Ha, ha! Are you pure?"
     },
     {
       "id": "p31",
       "text": "My lord?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord?"
     },
     {
       "id": "p32",
       "text": "Are you fair?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Are you beautiful?"
     },
     {
       "id": "p33",
       "text": "What means your lordship?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What does your lordship mean?"
     },
     {
       "id": "p34",
       "text": "That if you be honest and fair, your honesty should admit no discourse\nto your beauty.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That if you’re pure and beautiful, your purity shouldn’t let anyone talk to your beauty."
     },
     {
       "id": "p35",
       "text": "Could beauty, my lord, have better commerce than with honesty?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Could beauty have a better friend than purity, my lord?"
     },
     {
       "id": "p36",
       "text": "Ay, truly; for the power of beauty will sooner transform honesty from\nwhat it is to a bawd than the force of honesty can translate beauty\ninto his likeness. This was sometime a paradox, but now the time gives\nit proof. I did love you once.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, really. Beauty has the power to turn purity into a whore much sooner than purity has the strength to make beauty like itself. People used to think that this was a strange idea, but now the times prove it. I did love you once."
     },
     {
       "id": "p37",
       "text": "Indeed, my lord, you made me believe so.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my lord, you made me believe so."
     },
     {
       "id": "p38",
       "text": "You should not have believed me; for virtue cannot so inoculate our old\nstock but we shall relish of it. I loved you not.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You shouldn’t have believed me. You can’t join goodness onto our old, rotten family tree without the fruit still tasting of it. I didn’t love you."
     },
     {
       "id": "p39",
       "text": "I was the more deceived.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then I was even more deceived."
     },
     {
       "id": "p40",
       "text": "Get thee to a nunnery. Why wouldst thou be a breeder of sinners? I am\nmyself indifferent honest; but yet I could accuse me of such things\nthat it were better my mother had not borne me. I am very proud,\nrevengeful, ambitious, with more offences at my beck than I have\nthoughts to put them in, imagination to give them shape, or time to act\nthem in. What should such fellows as I do crawling between earth and\nheaven? We are arrant knaves all, believe none of us. Go thy ways to a\nnunnery. Where’s your father?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go to a house of nuns! Why would you want to give birth to sinners? I’m a fairly honest man myself, and yet I could accuse myself of such things that it would be better if my mother had never given birth to me. I’m very proud, vengeful and ambitious, with more sins ready at my call than I have thoughts to put them in, imagination to give them shape, or time to act them out. What should men like me be doing, crawling between earth and heaven? We’re all complete villains. Don’t believe any of us. Go to a house of nuns. Where’s your father?"
     },
     {
       "id": "p41",
       "text": "At home, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "At home, my lord."
     },
     {
       "id": "p42",
       "text": "Let the doors be shut upon him, that he may play the fool nowhere but\nin’s own house. Farewell.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let the doors be shut on him, so that he can’t play the fool anywhere except in his own house. Goodbye."
     },
     {
       "id": "p43",
       "text": "O help him, you sweet heavens!",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, help him, sweet heavens!"
     },
     {
       "id": "p44",
       "text": "If thou dost marry, I’ll give thee this plague for thy dowry. Be thou\nas chaste as ice, as pure as snow, thou shalt not escape calumny. Get\nthee to a nunnery, go: farewell. Or if thou wilt needs marry, marry a\nfool; for wise men know well enough what monsters you make of them. To\na nunnery, go; and quickly too. Farewell.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If you do get married, I’ll give you this curse as a wedding present: even if you’re as pure as ice, as pure as snow, you won’t escape people’s cruel lies. Go to a house of nuns, go. Goodbye. Or if you really must marry, marry a fool, because wise men know very well what monsters you women make of them. To a house of nuns, go, and quickly too. Goodbye."
     },
     {
       "id": "p45",
       "text": "O heavenly powers, restore him!",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, powers of heaven, make him well again!"
     },
     {
       "id": "p46",
       "text": "I have heard of your paintings too, well enough. God hath given you one\nface, and you make yourselves another. You jig, you amble, and you\nlisp, and nickname God’s creatures, and make your wantonness your\nignorance. Go to, I’ll no more on’t, it hath made me mad. I say, we\nwill have no more marriages. Those that are married already, all but\none, shall live; the rest shall keep as they are. To a nunnery, go.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ve heard all about how you women paint yourselves too. God has given you one face, and you make yourselves another. You dance, you sway when you walk, you speak in baby voices, you give silly names to God’s creatures, and you pretend that you do these things only because you don’t know any better. Enough, I won’t have any more of it. It has made me mad. I say that we’ll have no more marriages. Those who are married already, all except one, may live. The rest must stay as they are. To a house of nuns, go!"
     },
     {
       "id": "p47",
@@ -282,7 +323,8 @@
       "id": "p48",
       "text": "O, what a noble mind is here o’erthrown!\nThe courtier’s, soldier’s, scholar’s, eye, tongue, sword,\nTh’expectancy and rose of the fair state,\nThe glass of fashion and the mould of form,\nTh’observ’d of all observers, quite, quite down!\nAnd I, of ladies most deject and wretched,\nThat suck’d the honey of his music vows,\nNow see that noble and most sovereign reason,\nLike sweet bells jangled out of tune and harsh,\nThat unmatch’d form and feature of blown youth\nBlasted with ecstasy. O woe is me,\nT’have seen what I have seen, see what I see.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what a noble mind is destroyed here! He had a courtier’s eye, a scholar’s tongue and a soldier’s sword. He was the hope and the rose of this fair country, the mirror of good manners, the model everyone copied, the one whom all eyes watched, and now he has completely, completely fallen! And I’m the saddest and most miserable of women. I tasted the honey of his sweet, musical promises, and now I see that noble, royal mind like sweet bells rung out of tune, harsh and ugly, and that perfect shape and face of youth in full flower, destroyed by madness. Oh, how miserable I am, to have seen what I’ve seen, and to see what I see now!"
     },
     {
       "id": "p49",
@@ -293,24 +335,146 @@
       "id": "p50",
       "text": "Love? His affections do not that way tend,\nNor what he spake, though it lack’d form a little,\nWas not like madness. There’s something in his soul\nO’er which his melancholy sits on brood,\nAnd I do doubt the hatch and the disclose\nWill be some danger, which for to prevent,\nI have in quick determination\nThus set it down: he shall with speed to England\nFor the demand of our neglected tribute:\nHaply the seas and countries different,\nWith variable objects, shall expel\nThis something settled matter in his heart,\nWhereon his brains still beating puts him thus\nFrom fashion of himself. What think you on’t?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Love? His feelings don’t go that way. And what he said, though it was a little disordered, wasn’t like madness. There’s something in his soul that his sadness is sitting on, like a bird on her eggs, and I’m afraid that what hatches from it will be dangerous. To prevent that, I’ve quickly decided this: he’ll go to England at once, to demand the money they owe us and haven’t paid. Perhaps the sea, and a different country with new things to see, will drive out this thing that has settled in his heart. His brain keeps beating on it, and it makes him unlike himself. What do you think of that?"
     },
     {
       "id": "p51",
       "text": "It shall do well. But yet do I believe\nThe origin and commencement of his grief\nSprung from neglected love. How now, Ophelia?\nYou need not tell us what Lord Hamlet said,\nWe heard it all. My lord, do as you please,\nBut if you hold it fit, after the play,\nLet his queen mother all alone entreat him\nTo show his grief, let her be round with him,\nAnd I’ll be plac’d, so please you, in the ear\nOf all their conference. If she find him not,\nTo England send him; or confine him where\nYour wisdom best shall think.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That will do very well. But I still believe that his grief began with love that wasn’t returned. Well, Ophelia? You don’t need to tell us what Lord Hamlet said. We heard it all. My lord, do as you please. But if you think it’s right, after the play let his mother the Queen beg him, all alone, to tell her his trouble. Let her speak plainly to him. And if you like, I’ll be placed where I can hear their whole conversation. If she can’t find out what’s wrong, send him to England, or lock him up wherever you in your wisdom think best."
     },
     {
       "id": "p52",
       "text": "It shall be so.\nMadness in great ones must not unwatch’d go.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ll do that. When great people are mad, they must not go unwatched."
     },
     {
       "id": "p53",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Rosencrantz and Guildenstern cannot find out what is wrong with Hamlet. The King and Polonius hide, to watch him meet Ophelia. Hamlet, thinking he is alone, asks himself whether it is better to live or to die, and says that fear of what comes after death stops us from acting. When Ophelia gives back his gifts, he is cruel to her and tells her never to marry. She believes that he has gone mad. The King does not think that it is love or madness, and decides to send Hamlet to England.",
+  "characters": [
+    {
+      "name": "Hamlet",
+      "note": "The Prince, who thinks deeply about life and death."
+    },
+    {
+      "name": "Ophelia",
+      "note": "The young woman Hamlet once loved. Her father is using her to test him."
+    },
+    {
+      "name": "The King (Claudius)",
+      "note": "He hides to watch Hamlet, and has a secret on his conscience."
+    },
+    {
+      "name": "Polonius",
+      "note": "Ophelia's father, who still thinks that love is the cause."
+    },
+    {
+      "name": "The Queen (Gertrude)",
+      "note": "Hamlet's mother, who hopes that Ophelia can cure him."
+    },
+    {
+      "name": "Rosencrantz and Guildenstern",
+      "note": "The friends who are spying on Hamlet for the King."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "drift of circumstance": "here, a roundabout way of asking.",
+    "grating": "here, disturbing harshly.",
+    "turbulent": "wild and violent.",
+    "lunacy": "madness.",
+    "distracted": "here, troubled in the mind.",
+    "forward": "here, willing.",
+    "sounded": "here, questioned.",
+    "aloof": "at a distance.",
+    "disposition": "here, mood.",
+    "niggard": "here, someone who gives very little (an old word for a mean person).",
+    "assay": "here, try to interest.",
+    "o’er-raught": "passed.",
+    "beseech’d": "begged.",
+    "entreat": "beg.",
+    "closely": "here, secretly.",
+    "affront": "here, meet face to face.",
+    "espials": "spies.",
+    "bestow": "here, place or hide.",
+    "th’affliction": "suffering.",
+    "wonted": "usual.",
+    "colour": "here, explain, give a reason for.",
+    "devotion’s visage": "a religious face.",
+    "pious": "religious.",
+    "lash": "a hit with a whip.",
+    "harlot": "a woman paid for sex.",
+    "slings": "weapons for throwing stones.",
+    "outrageous": "here, very cruel.",
+    "consummation": "here, an ending.",
+    "devoutly": "very seriously, like a prayer.",
+    "perchance": "perhaps.",
+    "rub": "here, a problem.",
+    "shuffled off": "here, got rid of.",
+    "mortal coil": "here, the noise and troubles of human life.",
+    "calamity": "great misery.",
+    "oppressor": "a person who treats others cruelly.",
+    "contumely": "insulting behaviour.",
+    "pangs": "sudden, sharp pains.",
+    "dispriz’d": "not valued.",
+    "insolence": "rudeness.",
+    "spurns": "kicks, insults.",
+    "quietus": "here, an end, peace.",
+    "bodkin": "a dagger.",
+    "fardels": "heavy loads.",
+    "bourn": "a border.",
+    "conscience": "here, thinking and knowing.",
+    "hue": "a colour.",
+    "resolution": "a firm decision.",
+    "pith and moment": "great importance.",
+    "awry": "off course, wrong.",
+    "nymph": "here, a beautiful young woman.",
+    "orisons": "prayers.",
+    "remembrances": "here, gifts.",
+    "aught": "anything.",
+    "wax": "here, become.",
+    "honest": "here, pure, or truthful.",
+    "discourse": "talk.",
+    "commerce": "here, dealings, company.",
+    "bawd": "a person who arranges paid sex for others.",
+    "paradox": "a statement that seems impossible but may be true.",
+    "inoculate": "here, join a new branch to an old tree.",
+    "nunnery": "a house where nuns live; sometimes also slang for a brothel.",
+    "beck": "here, call.",
+    "arrant": "complete.",
+    "knaves": "dishonest men.",
+    "dowry": "money that a bride brings to her marriage.",
+    "chaste": "pure.",
+    "calumny": "cruel lies about someone.",
+    "jig": "dance.",
+    "amble": "here, walk in a showy way.",
+    "lisp": "here, speak in a pretended baby voice.",
+    "wantonness": "here, playful, bad behaviour.",
+    "courtier": "someone who attends a king at court.",
+    "th’expectancy": "hope for the future.",
+    "glass": "here, a mirror.",
+    "deject": "sad.",
+    "sovereign": "here, ruling, supreme.",
+    "jangled": "rung harshly.",
+    "blown": "here, in full flower.",
+    "blasted": "here, destroyed.",
+    "ecstasy": "here, madness.",
+    "melancholy": "deep sadness.",
+    "brood": "here, sitting on eggs.",
+    "doubt": "here, fear.",
+    "hatch": "here, coming out of the egg.",
+    "tribute": "money one country pays another.",
+    "haply": "perhaps.",
+    "expel": "drive out.",
+    "commencement": "a beginning.",
+    "round": "here, plain and direct."
+  }
 }

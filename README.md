@@ -23,7 +23,7 @@
   <a href="https://read-marginalia.vercel.app">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/shelf.webp" />
-      <img src="docs/screenshots/shelf-demo.webp" alt="The bookshelf in motion: hardcovers slide past in 3D, the room changes colour with each book, and Alice's Adventures in Wonderland opens to its first page" width="100%" />
+      <img src="docs/screenshots/shelf-demo.webp" alt="The bookshelf in motion: hardcovers slide past in 3D, the room changes colour with each book, and White Nights opens to its first pages" width="100%" />
     </picture>
   </a>
 </p>
@@ -34,7 +34,10 @@ There is no account to create. Your progress, highlights and saved words stay on
 
 ## What it does
 
-<img src="docs/screenshots/reader.webp" alt="Chapter one of Pride and Prejudice, with a modern-English version under the first sentence and a definition of 'fortune' in the margin" width="100%" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/reader.webp" />
+  <img src="docs/screenshots/reader-demo.webp" alt="Reading Jane Eyre: tapping 'cavillers' puts its meaning in the margin, a modern-English version opens under the sentence, and the paper changes from cream to sepia to midnight" width="100%" />
+</picture>
 
 | While you read | Around the book |
 | --- | --- |
@@ -50,12 +53,12 @@ The Reading studio shows each change as you make it: four paper colours, three t
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/reading-settings.webp" alt="The Reading studio open beside White Nights in Sepia, with a live preview above the paper, text size, typeface and layout controls" /></td>
-    <td width="50%"><img src="docs/screenshots/reader-midnight.webp" alt="White Nights in the Midnight theme, with glossary notes in the margin" /></td>
+    <td width="50%"><img src="docs/screenshots/papers.webp" alt="One page of White Nights split into the four paper colours: Paper, Sepia, Dark and Midnight" /></td>
+    <td width="50%"><img src="docs/screenshots/characters.webp" alt="The character list for Pride and Prejudice open beside chapter three, with a short note on each person" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>The Reading studio</sub></td>
-    <td align="center"><sub>The Midnight theme</sub></td>
+    <td align="center"><sub>Paper, Sepia, Dark and Midnight</sub></td>
+    <td align="center"><sub>Who's who, without spoilers</sub></td>
   </tr>
 </table>
 
@@ -64,19 +67,21 @@ The Reading studio shows each change as you make it: four paper colours, three t
 <table>
   <tr>
     <td width="33%"><img src="docs/screenshots/phone-shelf.webp" alt="The bookshelf on a phone, with White Nights facing forward" /></td>
-    <td width="33%"><img src="docs/screenshots/phone-library.webp" alt="The library on a phone, with search, filters and the first book card" /></td>
-    <td width="33%"><img src="docs/screenshots/phone-word.webp" alt="The meaning of 'fortune' in a sheet at the bottom of the screen" /></td>
+    <td width="33%"><img src="docs/screenshots/phone-word.webp" alt="The meaning of 'cavillers' in a sheet at the bottom of the phone screen" /></td>
+    <td width="33%"><img src="docs/screenshots/phone-midnight.webp" alt="White Nights on a phone in the Midnight theme" /></td>
   </tr>
   <tr>
     <td align="center"><sub>Swipe along the shelf</sub></td>
-    <td align="center"><sub>Find a book</sub></td>
     <td align="center"><sub>Tap a word</sub></td>
+    <td align="center"><sub>Read in the dark</sub></td>
   </tr>
 </table>
 
 ## The books
 
-Twenty books, 602 chapters and about 1.98 million words, all unabridged. The dictionary, search and audio work in every chapter. Plain-English notes, glossaries and recaps cover all of *White Nights* and the opening of every other book.
+Twenty books, 602 chapters and about 1.98 million words, all unabridged. The dictionary, search and audio work in every chapter. Plain-English notes, glossaries and recaps cover all of *White Nights*, *The Metamorphosis*, *Macbeth*, *Romeo and Juliet*, *Hamlet*, *Alice's Adventures in Wonderland*, *Frankenstein* and *The Great Gatsby*, and the opening of every other book.
+
+<img src="docs/screenshots/library.webp" alt="The library, with a button to resume White Nights, filters, reading paths and book cards" width="100%" />
 
 <details>
 <summary><strong>See all twenty books</strong></summary>
@@ -89,22 +94,22 @@ Twenty books, 602 chapters and about 1.98 million words, all unabridged. The dic
 | [White Nights](https://read-marginalia.vercel.app/read/white-nights/1) | Fyodor Dostoevsky<br><sub>trans. Constance Garnett</sub> | 1848 | 5 chapters | 1h 41m | Complete |
 | [Crime and Punishment](https://read-marginalia.vercel.app/read/crime-and-punishment/1) | Fyodor Dostoevsky<br><sub>trans. Constance Garnett</sub> | 1866 | 40 chapters | 16h 53m | First chapter |
 | [The Picture of Dorian Gray](https://read-marginalia.vercel.app/read/dorian-gray/1) | Oscar Wilde | 1890 | 21 chapters | 6h 34m | First 2 |
-| [Frankenstein](https://read-marginalia.vercel.app/read/frankenstein/1) | Mary Shelley | 1818 | 28 chapters | 6h 15m | First 4 |
-| [Alice's Adventures in Wonderland](https://read-marginalia.vercel.app/read/alice-in-wonderland/1) | Lewis Carroll | 1865 | 12 chapters | 2h 12m | First chapter |
+| [Frankenstein](https://read-marginalia.vercel.app/read/frankenstein/1) | Mary Shelley | 1818 | 28 chapters | 6h 15m | Complete |
+| [Alice's Adventures in Wonderland](https://read-marginalia.vercel.app/read/alice-in-wonderland/1) | Lewis Carroll | 1865 | 12 chapters | 2h 12m | Complete |
 | [The Adventures of Sherlock Holmes](https://read-marginalia.vercel.app/read/sherlock-holmes/1) | Arthur Conan Doyle | 1892 | 12 stories | 8h 42m | First story |
-| [Romeo and Juliet](https://read-marginalia.vercel.app/read/romeo-and-juliet/1) | William Shakespeare | 1597 | 25 scenes | 2h 02m | First scene |
-| [The Great Gatsby](https://read-marginalia.vercel.app/read/the-great-gatsby/1) | F. Scott Fitzgerald | 1925 | 9 chapters | 4h 01m | First chapter |
+| [Romeo and Juliet](https://read-marginalia.vercel.app/read/romeo-and-juliet/1) | William Shakespeare | 1597 | 25 scenes | 2h 02m | Complete |
+| [The Great Gatsby](https://read-marginalia.vercel.app/read/the-great-gatsby/1) | F. Scott Fitzgerald | 1925 | 9 chapters | 4h 01m | Complete |
 | [The Awakening](https://read-marginalia.vercel.app/read/the-awakening/1) | Kate Chopin | 1899 | 39 chapters | 4h 08m | First chapter |
 | [Jane Eyre](https://read-marginalia.vercel.app/read/jane-eyre/1) | Charlotte Brontë | 1847 | 38 chapters | 15h 22m | First chapter |
-| [The Metamorphosis](https://read-marginalia.vercel.app/read/the-metamorphosis/1) | Franz Kafka<br><sub>trans. David Wyllie</sub> | 1915 | 3 parts | 1h 50m | First part |
-| [Macbeth](https://read-marginalia.vercel.app/read/macbeth/1) | William Shakespeare | 1623 | 28 scenes | 1h 25m | First scene |
+| [The Metamorphosis](https://read-marginalia.vercel.app/read/the-metamorphosis/1) | Franz Kafka<br><sub>trans. David Wyllie</sub> | 1915 | 3 parts | 1h 50m | Complete |
+| [Macbeth](https://read-marginalia.vercel.app/read/macbeth/1) | William Shakespeare | 1623 | 28 scenes | 1h 25m | Complete |
 | [Dracula](https://read-marginalia.vercel.app/read/dracula/1) | Bram Stoker | 1897 | 27 chapters | 13h 22m | First chapter |
 | [Wuthering Heights](https://read-marginalia.vercel.app/read/wuthering-heights/1) | Emily Brontë | 1847 | 34 chapters | 9h 40m | First chapter |
 | [Notes from Underground](https://read-marginalia.vercel.app/read/notes-from-underground/1) | Fyodor Dostoevsky<br><sub>trans. Constance Garnett</sub> | 1864 | 21 sections | 3h 40m | First section |
 | [The Brothers Karamazov](https://read-marginalia.vercel.app/read/the-brothers-karamazov/1) | Fyodor Dostoevsky<br><sub>trans. Constance Garnett</sub> | 1880 | 96 chapters | 29h 08m | First chapter |
 | [The Odyssey](https://read-marginalia.vercel.app/read/the-odyssey/1) | Homer<br><sub>trans. Samuel Butler</sub> | c. 800 BCE | 24 books | 9h 45m | First book |
 | [Great Expectations](https://read-marginalia.vercel.app/read/great-expectations/1) | Charles Dickens | 1861 | 59 chapters | 15h 21m | First chapter |
-| [Hamlet](https://read-marginalia.vercel.app/read/hamlet/1) | William Shakespeare | 1603 | 20 scenes | 2h 32m | First scene |
+| [Hamlet](https://read-marginalia.vercel.app/read/hamlet/1) | William Shakespeare | 1603 | 20 scenes | 2h 32m | Complete |
 
 <sub>Reading times assume 200 words a minute.</sub>
 
@@ -211,6 +216,7 @@ python tools/scripts/prepare_book.py --gutenberg-id 1342 --id pride-and-prejudic
   --title "Pride and Prejudice" --author "Jane Austen" --year 1813
 python tools/scripts/generate_explanations.py --id pride-and-prejudice --chapters 1-5
 python tools/scripts/check_book.py --id pride-and-prejudice
+python tools/scripts/build_link_cards.py   # link-preview images
 ```
 
 The second step writes the plain-English notes, glossary and recaps with a language model, so set `LLM_API_KEY`, `LLM_BASE_URL` and `LLM_MODEL` in your shell first. Any OpenAI-compatible service works.

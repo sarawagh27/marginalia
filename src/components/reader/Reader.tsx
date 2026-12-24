@@ -29,6 +29,7 @@ import {
   analyzeChapter,
   extractChapterKeyWords,
   findCharacterMatch,
+  isSceneBreak,
 } from '../../lib/reader/literaryGuide'
 import { ambientAudio } from '../../lib/reader/ambientAudio'
 import { ROOM_SOUNDS } from '../../lib/reader/roomSounds'
@@ -502,9 +503,18 @@ export default function Reader({
     const el = document.getElementById(`para-${p.id}`)
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
 
+    // A scene break is a short pause, not something to read out
+    if (isSceneBreak(p.text) && speechParaIdx + 1 < paras.length) {
+      const pause = setTimeout(
+        () => setSpeechState((s) => ({ ...s, key, paraIdx: s.paraIdx + 1 })),
+        900,
+      )
+      return () => clearTimeout(pause)
+    }
+
     const prefix = p.speaker ? `${p.speaker}. ` : ''
     const spokenText = `${prefix}${p.text}`
-    const nextPara = speechParaIdx + 1 < paras.length ? paras[speechParaIdx + 1] : null
+    const nextPara = paras.slice(speechParaIdx + 1).find((q) => !isSceneBreak(q.text))
     const nextSpokenText = nextPara
       ? `${nextPara.speaker ? `${nextPara.speaker}. ` : ''}${nextPara.text}`
       : undefined
@@ -1146,7 +1156,7 @@ export default function Reader({
                 </div>
               </header>
 
-              {!settings.focusMode && (prevRecap || chapter.recap || keyWords.length > 0) && (
+              {!settings.focusMode && (prevRecap || keyWords.length > 0) && (
                 <div className={`mx-auto mb-2 space-y-2.5 font-sans text-sm ${widthClass}`}>
                   {prevRecap && (
                     <details className="rounded-2xl border border-line bg-card p-4">
@@ -1154,15 +1164,6 @@ export default function Reader({
                         Previously in {prevRecap.title}
                       </summary>
                       <p className="mt-2 text-sm leading-relaxed text-ink/90">{prevRecap.recap}</p>
-                    </details>
-                  )}
-
-                  {chapter.recap && (
-                    <details className="rounded-2xl border border-line bg-card p-4">
-                      <summary className="-m-4 cursor-pointer p-4 font-medium text-accent">
-                        Before you read: what&apos;s going on?
-                      </summary>
-                      <p className="mt-2 text-sm leading-relaxed text-ink/90">{chapter.recap}</p>
                     </details>
                   )}
 
@@ -1420,6 +1421,16 @@ export default function Reader({
               }
             >
               <div className={`mx-auto w-full ${widthClass}`}>
+                {/* The recap gives the chapter away, so it waits until the reader reaches the end */}
+                {!settings.focusMode && chapter.recap && (!isPaginated || currentPage >= pages.length - 1) && (
+                  <details className="mt-10 rounded-2xl border border-line bg-card p-4 font-sans text-sm">
+                    <summary className="-m-4 cursor-pointer p-4 font-medium text-accent">
+                      Recap: {chapter.title}
+                    </summary>
+                    <p className="mt-2 leading-relaxed text-ink/90">{chapter.recap}</p>
+                  </details>
+                )}
+
                 {!settings.focusMode && analysis && analysis.characters.length > 0 && (
                   <section className="mt-10 rounded-2xl border border-line bg-card p-5 font-sans text-sm xl:hidden">
                     <h3 className="mb-3 flex items-center gap-2 font-medium text-accent">

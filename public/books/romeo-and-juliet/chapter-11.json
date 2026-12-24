@@ -1,5 +1,5 @@
 {
-  "title": "Act II · Scene V. Capulet’S Garden",
+  "title": "Act II · Scene V. Capulet’s Garden",
   "format": "play",
   "paragraphs": [
     {
@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "The clock struck nine when I did send the Nurse,\nIn half an hour she promised to return.\nPerchance she cannot meet him. That’s not so.\nO, she is lame. Love’s heralds should be thoughts,\nWhich ten times faster glides than the sun’s beams,\nDriving back shadows over lowering hills:\nTherefore do nimble-pinion’d doves draw love,\nAnd therefore hath the wind-swift Cupid wings.\nNow is the sun upon the highmost hill\nOf this day’s journey, and from nine till twelve\nIs three long hours, yet she is not come.\nHad she affections and warm youthful blood,\nShe’d be as swift in motion as a ball;\nMy words would bandy her to my sweet love,\nAnd his to me.\nBut old folks, many feign as they were dead;\nUnwieldy, slow, heavy and pale as lead.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The clock struck nine when I sent the Nurse, and she promised to be back in half an hour. Perhaps she can’t find him. No, that’s not it. Oh, she’s so slow! Love’s messengers should be thoughts, which fly ten times faster than sunbeams chasing shadows over the dark hills. That’s why quick-winged doves pull Love’s carriage, and why Cupid, fast as the wind, has wings. Now the sun is at the highest point of its journey. From nine until twelve is three long hours, and still she hasn’t come. If she had feelings and warm young blood, she’d move as fast as a ball. My words would throw her to my sweet love, and his would throw her back to me. But many old people act as if they were dead: clumsy, slow, heavy and as pale as lead."
     },
     {
       "id": "p3",
@@ -21,13 +22,16 @@
     {
       "id": "p4",
       "text": "O God, she comes. O honey Nurse, what news?\nHast thou met with him? Send thy man away.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Juliet",
+      "modern": "Oh God, here she comes! Oh, sweet Nurse, what’s the news? Did you meet him? Send your servant away."
     },
     {
       "id": "p5",
       "text": "Peter, stay at the gate.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Peter, wait at the gate."
     },
     {
       "id": "p6",
@@ -38,108 +42,164 @@
       "id": "p7",
       "text": "Now, good sweet Nurse,—O Lord, why look’st thou sad?\nThough news be sad, yet tell them merrily;\nIf good, thou sham’st the music of sweet news\nBy playing it to me with so sour a face.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Now, good sweet Nurse—oh Lord, why do you look so sad? If the news is sad, still tell it cheerfully. If it’s good, you’re spoiling its sweet music by playing it to me with such a sour face."
     },
     {
       "id": "p8",
       "text": "I am aweary, give me leave awhile;\nFie, how my bones ache! What a jaunt have I had!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m tired. Let me rest for a while. Oh, how my bones ache! What a trip I’ve had!"
     },
     {
       "id": "p9",
       "text": "I would thou hadst my bones, and I thy news:\nNay come, I pray thee speak; good, good Nurse, speak.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I wish you had my bones and I had your news. Come on now, please, speak. Good, good Nurse, speak!"
     },
     {
       "id": "p10",
       "text": "Jesu, what haste? Can you not stay a while? Do you not see that I am\nout of breath?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Jesus, what a hurry! Can’t you wait a while? Can’t you see I’m out of breath?"
     },
     {
       "id": "p11",
       "text": "How art thou out of breath, when thou hast breath\nTo say to me that thou art out of breath?\nThe excuse that thou dost make in this delay\nIs longer than the tale thou dost excuse.\nIs thy news good or bad? Answer to that;\nSay either, and I’ll stay the circumstance.\nLet me be satisfied, is’t good or bad?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How can you be out of breath, when you have enough breath to tell me that you’re out of breath? Your excuse for this delay is longer than the story you’re delaying. Is your news good or bad? Answer that. Say one or the other, and I’ll wait for the details. Let me be satisfied: is it good or bad?"
     },
     {
       "id": "p12",
       "text": "Well, you have made a simple choice; you know not how to choose a man.\nRomeo? No, not he. Though his face be better than any man’s, yet his\nleg excels all men’s, and for a hand and a foot, and a body, though\nthey be not to be talked on, yet they are past compare. He is not the\nflower of courtesy, but I’ll warrant him as gentle as a lamb. Go thy\nways, wench, serve God. What, have you dined at home?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, you’ve made a foolish choice. You don’t know how to choose a man. Romeo? No, not him. Though his face is better than any man’s, his legs are finer than everyone’s. And as for his hands and feet and body, they’re not worth talking about, yet nothing can compare with them. He isn’t the most polite man, but I promise he’s as gentle as a lamb. Go on, girl, be good. What, have you had your dinner?"
     },
     {
       "id": "p13",
       "text": "No, no. But all this did I know before.\nWhat says he of our marriage? What of that?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, no! But I knew all this before. What does he say about our marriage? What about that?"
     },
     {
       "id": "p14",
       "text": "Lord, how my head aches! What a head have I!\nIt beats as it would fall in twenty pieces.\nMy back o’ t’other side,—O my back, my back!\nBeshrew your heart for sending me about\nTo catch my death with jauncing up and down.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Lord, how my head aches! What a head I have! It pounds as if it would break into twenty pieces. And my back, on the other side—oh, my back, my back! Shame on you for sending me out to catch my death, rushing up and down!"
     },
     {
       "id": "p15",
       "text": "I’faith, I am sorry that thou art not well.\nSweet, sweet, sweet Nurse, tell me, what says my love?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m truly sorry that you’re not well. Sweet, sweet, sweet Nurse, tell me, what does my love say?"
     },
     {
       "id": "p16",
       "text": "Your love says like an honest gentleman,\nAnd a courteous, and a kind, and a handsome,\nAnd I warrant a virtuous,—Where is your mother?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your love says, like an honest gentleman, and a polite, a kind and a handsome one, and I’m sure a good one—Where is your mother?"
     },
     {
       "id": "p17",
       "text": "Where is my mother? Why, she is within.\nWhere should she be? How oddly thou repliest.\n‘Your love says, like an honest gentleman,\n‘Where is your mother?’",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where is my mother? Why, she’s inside. Where should she be? What a strange answer! “Your love says, like an honest gentleman, ‘Where is your mother?’”"
     },
     {
       "id": "p18",
       "text": "O God’s lady dear,\nAre you so hot? Marry, come up, I trow.\nIs this the poultice for my aching bones?\nHenceforward do your messages yourself.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, dear Mother of God, are you so impatient? Well, really! Is this the treatment I get for my aching bones? From now on, take your messages yourself."
     },
     {
       "id": "p19",
       "text": "Here’s such a coil. Come, what says Romeo?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a fuss! Come on, what does Romeo say?"
     },
     {
       "id": "p20",
       "text": "Have you got leave to go to shrift today?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you have permission to go to confession today?"
     },
     {
       "id": "p21",
       "text": "I have.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I do."
     },
     {
       "id": "p22",
       "text": "Then hie you hence to Friar Lawrence’ cell;\nThere stays a husband to make you a wife.\nNow comes the wanton blood up in your cheeks,\nThey’ll be in scarlet straight at any news.\nHie you to church. I must another way,\nTo fetch a ladder by the which your love\nMust climb a bird’s nest soon when it is dark.\nI am the drudge, and toil in your delight;\nBut you shall bear the burden soon at night.\nGo. I’ll to dinner; hie you to the cell.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then hurry to Friar Lawrence’s room. A husband is waiting there to make you a wife. Now you’re blushing! Any news turns your cheeks red. Hurry to church. I must go another way to fetch a ladder, so that your love can climb up to your room when it gets dark. I do all the hard work for your happiness, but soon, as a wife, you’ll have burdens of your own. Go. I’m off to dinner. Hurry to the friar’s room."
     },
     {
       "id": "p23",
       "text": "Hie to high fortune! Honest Nurse, farewell.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll hurry to my good fortune! Goodbye, honest Nurse."
     },
     {
       "id": "p24",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Juliet waits impatiently for the Nurse to come back with news. When she finally arrives, the Nurse teases her by complaining about her aching bones and changing the subject. At last she tells Juliet to go to Friar Lawrence’s room, where Romeo is waiting to marry her, while she fetches the rope ladder.",
+  "characters": [
+    {
+      "name": "Juliet",
+      "note": "Desperate to hear what Romeo said."
+    },
+    {
+      "name": "The Nurse",
+      "note": "Back from meeting Romeo, and enjoying making Juliet wait."
+    },
+    {
+      "name": "Peter",
+      "note": "The Nurse’s servant."
+    }
+  ],
+  "glossary": {
+    "perchance": "perhaps.",
+    "heralds": "messengers.",
+    "lowering": "here, dark and threatening.",
+    "nimble": "quick and light.",
+    "bandy": "hit back and forth, as in tennis.",
+    "feign": "pretend.",
+    "unwieldy": "clumsy, hard to move.",
+    "aweary": "tired.",
+    "fie": "a word of disgust or annoyance.",
+    "jaunt": "here, a tiring trip.",
+    "stay": "here, wait.",
+    "excels": "is better than.",
+    "courtesy": "politeness.",
+    "beshrew": "a mild curse: shame on.",
+    "poultice": "a warm paste put on the skin to ease pain.",
+    "coil": "here, a fuss.",
+    "shrift": "confession.",
+    "hie": "hurry.",
+    "wanton": "here, uncontrolled.",
+    "drudge": "someone who does hard, boring work.",
+    "toil": "work hard."
+  },
+  "difficulty": "hard"
 }

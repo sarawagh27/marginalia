@@ -11,19 +11,22 @@
       "id": "p2",
       "text": "Safely stowed.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Safely put away."
     },
     {
       "id": "p3",
-      "text": "ROSENCRANTZ and GUILDENSTERN.\n[Within.] Hamlet! Lord Hamlet!",
+      "text": "[Within.] Hamlet! Lord Hamlet!",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Rosencrantz and Guildenstern",
+      "modern": "(From offstage) Hamlet! Lord Hamlet!"
     },
     {
       "id": "p4",
       "text": "What noise? Who calls on Hamlet? O, here they come.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What’s that noise? Who’s calling Hamlet? Oh, here they come."
     },
     {
       "id": "p5",
@@ -34,90 +37,129 @@
       "id": "p6",
       "text": "What have you done, my lord, with the dead body?",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, what have you done with the dead body?"
     },
     {
       "id": "p7",
       "text": "Compounded it with dust, whereto ’tis kin.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ve mixed it with dust, which is its own family."
     },
     {
       "id": "p8",
       "text": "Tell us where ’tis, that we may take it thence,\nAnd bear it to the chapel.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tell us where it is, so that we can take it from there and carry it to the chapel."
     },
     {
       "id": "p9",
       "text": "Do not believe it.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t believe it."
     },
     {
       "id": "p10",
       "text": "Believe what?",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Believe what?"
     },
     {
       "id": "p11",
       "text": "That I can keep your counsel, and not mine own. Besides, to be demanded\nof a sponge—what replication should be made by the son of a king?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That I can keep your secret and not my own. Besides, when a sponge asks him questions, what answer should the son of a king give?"
     },
     {
       "id": "p12",
       "text": "Take you me for a sponge, my lord?",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you take me for a sponge, my lord?"
     },
     {
       "id": "p13",
       "text": "Ay, sir; that soaks up the King’s countenance, his rewards, his\nauthorities. But such officers do the King best service in the end: he\nkeeps them, like an ape, in the corner of his jaw; first mouthed, to be\nlast swallowed: when he needs what you have gleaned, it is but\nsqueezing you, and, sponge, you shall be dry again.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, sir, one that soaks up the King’s favour, his rewards and his power. But servants like that are most useful to the King in the end. He keeps them in the corner of his jaw, as an ape does: the first to go into his mouth, and the last to be swallowed. When he needs what you’ve picked up, he only has to squeeze you, and then, sponge, you’ll be dry again."
     },
     {
       "id": "p14",
       "text": "I understand you not, my lord.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I don’t understand you, my lord."
     },
     {
       "id": "p15",
       "text": "I am glad of it. A knavish speech sleeps in a foolish ear.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m glad of it. Clever, wicked words sleep in a foolish ear."
     },
     {
       "id": "p16",
       "text": "My lord, you must tell us where the body is and go with us to the King.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, you must tell us where the body is, and go with us to the King."
     },
     {
       "id": "p17",
       "text": "The body is with the King, but the King is not with the body. The King\nis a thing—",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The body is with the King, but the King isn’t with the body. The King is a thing—"
     },
     {
       "id": "p18",
       "text": "A thing, my lord!",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A thing, my lord!"
     },
     {
       "id": "p19",
       "text": "Of nothing. Bring me to him. Hide fox, and all after.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Of nothing. Take me to him. Hide, fox, and everyone run after him!"
     },
     {
       "id": "p20",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Rosencrantz and Guildenstern ask Hamlet where he has put Polonius's body. He will not tell them. He calls Rosencrantz a sponge that soaks up the King's rewards, and warns him that the King will squeeze him dry when he no longer needs him.",
+  "characters": [
+    {
+      "name": "Hamlet",
+      "note": "He has hidden the body, and mocks everyone who asks about it."
+    },
+    {
+      "name": "Rosencrantz and Guildenstern",
+      "note": "Hamlet's old friends, who now work for the King."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "stowed": "put away.",
+    "compounded": "mixed.",
+    "kin": "family.",
+    "thence": "from there.",
+    "counsel": "here, a secret.",
+    "demanded": "here, questioned.",
+    "sponge": "a soft thing that soaks up water.",
+    "replication": "here, an answer.",
+    "countenance": "here, favour, approval.",
+    "gleaned": "collected little by little.",
+    "knavish": "wicked, dishonest."
+  }
 }

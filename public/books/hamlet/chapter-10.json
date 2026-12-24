@@ -11,31 +11,36 @@
       "id": "p2",
       "text": "I like him not, nor stands it safe with us\nTo let his madness range. Therefore prepare you,\nI your commission will forthwith dispatch,\nAnd he to England shall along with you.\nThe terms of our estate may not endure\nHazard so near us as doth hourly grow\nOut of his lunacies.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I don’t like the way he is, and it isn’t safe for us to let his madness run free. So get ready. I’ll have your orders written at once, and he’ll go to England with you. A king in my position can’t bear a danger so close to me, growing every hour out of his madness."
     },
     {
       "id": "p3",
       "text": "We will ourselves provide.\nMost holy and religious fear it is\nTo keep those many many bodies safe\nThat live and feed upon your Majesty.",
       "speaker": "Guildenstern",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ll get ready. It’s a holy and religious duty to protect the very many people who live and depend on your Majesty."
     },
     {
       "id": "p4",
       "text": "The single and peculiar life is bound\nWith all the strength and armour of the mind,\nTo keep itself from ’noyance; but much more\nThat spirit upon whose weal depend and rest\nThe lives of many. The cease of majesty\nDies not alone; but like a gulf doth draw\nWhat’s near it with it. It is a massy wheel\nFix’d on the summit of the highest mount,\nTo whose huge spokes ten thousand lesser things\nAre mortis’d and adjoin’d; which when it falls,\nEach small annexment, petty consequence,\nAttends the boist’rous ruin. Never alone\nDid the King sigh, but with a general groan.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Every single, private person must use all the strength and armour of his mind to protect himself from harm. That’s even more true of a man on whose well-being the lives of many people depend. When a king dies, he doesn’t die alone, but like a whirlpool he pulls down everything near him. A king is like a huge wheel fixed at the top of the highest mountain, with ten thousand smaller things joined to its giant spokes. When it falls, every little piece that’s fastened to it goes down with it in the crashing ruin. A king has never sighed alone. The whole country groans with him."
     },
     {
       "id": "p5",
       "text": "Arm you, I pray you, to this speedy voyage;\nFor we will fetters put upon this fear,\nWhich now goes too free-footed.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please get ready for this quick voyage. We’ll put chains on this danger, which is walking about too freely now."
     },
     {
       "id": "p6",
-      "text": "ROSENCRANTZ and GUILDENSTERN.\nWe will haste us.",
+      "text": "We will haste us.",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "Rosencrantz and Guildenstern",
+      "modern": "We’ll hurry."
     },
     {
       "id": "p7",
@@ -51,13 +56,15 @@
       "id": "p9",
       "text": "My lord, he’s going to his mother’s closet.\nBehind the arras I’ll convey myself\nTo hear the process. I’ll warrant she’ll tax him home,\nAnd as you said, and wisely was it said,\n’Tis meet that some more audience than a mother,\nSince nature makes them partial, should o’erhear\nThe speech of vantage. Fare you well, my liege,\nI’ll call upon you ere you go to bed,\nAnd tell you what I know.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, he’s going to his mother’s room. I’ll hide behind the curtain to hear what happens. I’m sure she’ll scold him sharply. And as you said, and it was wisely said, it’s right that someone other than a mother should listen too, from a good hiding place, because nature makes mothers take their sons’ side. Goodbye, my king. I’ll come to you before you go to bed and tell you what I know."
     },
     {
       "id": "p10",
       "text": "Thanks, dear my lord.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Thank you, my dear lord."
     },
     {
       "id": "p11",
@@ -68,7 +75,8 @@
       "id": "p12",
       "text": "O, my offence is rank, it smells to heaven;\nIt hath the primal eldest curse upon’t,—\nA brother’s murder! Pray can I not,\nThough inclination be as sharp as will:\nMy stronger guilt defeats my strong intent,\nAnd, like a man to double business bound,\nI stand in pause where I shall first begin,\nAnd both neglect. What if this cursed hand\nWere thicker than itself with brother’s blood,\nIs there not rain enough in the sweet heavens\nTo wash it white as snow? Whereto serves mercy\nBut to confront the visage of offence?\nAnd what’s in prayer but this twofold force,\nTo be forestalled ere we come to fall,\nOr pardon’d being down? Then I’ll look up.\nMy fault is past. But O, what form of prayer\nCan serve my turn? Forgive me my foul murder!\nThat cannot be; since I am still possess’d\nOf those effects for which I did the murder,—\nMy crown, mine own ambition, and my queen.\nMay one be pardon’d and retain th’offence?\nIn the corrupted currents of this world\nOffence’s gilded hand may shove by justice,\nAnd oft ’tis seen the wicked prize itself\nBuys out the law. But ’tis not so above;\nThere is no shuffling, there the action lies\nIn his true nature, and we ourselves compell’d\nEven to the teeth and forehead of our faults,\nTo give in evidence. What then? What rests?\nTry what repentance can. What can it not?\nYet what can it, when one cannot repent?\nO wretched state! O bosom black as death!\nO limed soul, that struggling to be free,\nArt more engag’d! Help, angels! Make assay:\nBow, stubborn knees; and heart with strings of steel,\nBe soft as sinews of the new-born babe.\nAll may be well.",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "Oh, my crime is rotten, and its smell reaches heaven. It carries the oldest curse of all, the curse for a brother’s murder! I can’t pray, though I want to as much as I ought to. My guilt is stronger than my strong wish. I’m like a man who has two jobs to do, and who stands wondering which one to begin first, and does neither. What if this cursed hand were covered so thick with my brother’s blood that the blood was thicker than the hand itself? Isn’t there enough rain in the sweet heavens to wash it as white as snow? What is mercy for, if not to look sin in the face? And what’s in prayer, if not this double power, to stop us before we fall, or to forgive us when we’ve fallen? Then I’ll look up. My sin is in the past. But oh, what kind of prayer can help me? “Forgive me my horrible murder”? That can’t be, because I still have the things I did the murder for: my crown, my own ambition and my queen. Can a man be forgiven and keep what he won by his sin? In the dishonest ways of this world, a guilty hand full of gold can push justice aside, and we often see the wicked prize itself buy off the law. But it’s not like that in heaven. There are no tricks there. There, every act is seen as it really is, and we ourselves are forced to stand face to face with our sins and give evidence. What then? What’s left? To try what being sorry can do. What can’t it do? But what can it do, when a man can’t be sorry? Oh, what a miserable state! Oh, heart as black as death! Oh, my soul, caught like a bird in glue, the more you fight to be free, the more you’re trapped! Help me, angels! Try! Bend, stubborn knees, and you, heart with strings of steel, be as soft as the muscles of a newborn baby. All may still be well."
     },
     {
       "id": "p13",
@@ -84,7 +92,8 @@
       "id": "p15",
       "text": "Now might I do it pat, now he is praying.\nAnd now I’ll do’t. And so he goes to heaven;\nAnd so am I reveng’d. That would be scann’d:\nA villain kills my father, and for that\nI, his sole son, do this same villain send\nTo heaven. O, this is hire and salary, not revenge.\nHe took my father grossly, full of bread,\nWith all his crimes broad blown, as flush as May;\nAnd how his audit stands, who knows save heaven?\nBut in our circumstance and course of thought,\n’Tis heavy with him. And am I then reveng’d,\nTo take him in the purging of his soul,\nWhen he is fit and season’d for his passage? No.\nUp, sword, and know thou a more horrid hent:\nWhen he is drunk asleep; or in his rage,\nOr in th’incestuous pleasure of his bed,\nAt gaming, swearing; or about some act\nThat has no relish of salvation in’t,\nThen trip him, that his heels may kick at heaven,\nAnd that his soul may be as damn’d and black\nAs hell, whereto it goes. My mother stays.\nThis physic but prolongs thy sickly days.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I could do it now, easily, while he’s praying. And now I’ll do it. And so he goes to heaven, and so I have my revenge. I must think about that. A villain kills my father, and in return I, his only son, send this same villain to heaven. Why, that’s payment and reward, not revenge. He killed my father when he was full of food and earthly pleasure, with all his sins in full flower, as fresh as May. And who knows, except heaven, how his account with God stands? But as far as we can see and think, it’s bad for him. And do I have my revenge, then, if I kill this man while he’s cleaning his soul, when he’s ready and prepared for his journey? No. Back, sword, and wait for a more terrible moment. When he’s in a drunken sleep, or in a rage, or enjoying the shameful pleasure of his bed, when he’s gambling or swearing, or doing something that has no taste of heaven in it, then trip him, so that his heels kick at heaven, and his soul is as damned and black as hell, where it’s going. My mother is waiting. (To the King, who can’t hear him) This medicine only makes your sick days last longer."
     },
     {
       "id": "p16",
@@ -94,19 +103,101 @@
     {
       "id": "p17",
       "text": "The King rises and advances.",
-      "kind": "speech",
-      "speaker": "Hamlet"
+      "kind": "stage"
     },
     {
       "id": "p18",
       "text": "My words fly up, my thoughts remain below.\nWords without thoughts never to heaven go.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My words fly up, but my thoughts stay below. Words without thoughts never go to heaven."
     },
     {
       "id": "p19",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "The King orders Rosencrantz and Guildenstern to take Hamlet to England at once. Polonius goes to hide in the Queen's room and listen. Alone, the King admits that he murdered his brother. He tries to pray, but he cannot be truly sorry, because he still wants his crown and his queen. Hamlet finds him on his knees and could easily kill him. But he decides to wait, because he is afraid that a man killed while praying would go to heaven.",
+  "characters": [
+    {
+      "name": "The King (Claudius)",
+      "note": "The murderer, who wants to be forgiven but will not give anything up."
+    },
+    {
+      "name": "Hamlet",
+      "note": "The Prince, who has the perfect chance and does not take it."
+    },
+    {
+      "name": "Polonius",
+      "note": "The King's adviser, who plans to listen in secret again."
+    },
+    {
+      "name": "Rosencrantz and Guildenstern",
+      "note": "The friends who will take Hamlet to England."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "range": "here, move about freely.",
+    "commission": "here, official orders.",
+    "forthwith": "at once.",
+    "hazard": "danger.",
+    "lunacies": "mad behaviour.",
+    "peculiar": "here, private.",
+    "’noyance": "harm.",
+    "weal": "well-being.",
+    "cease": "here, death.",
+    "gulf": "here, a whirlpool.",
+    "massy": "heavy and solid.",
+    "summit": "the top.",
+    "mortis’d": "joined firmly.",
+    "annexment": "something joined on.",
+    "petty": "small.",
+    "boist’rous": "loud and violent.",
+    "fetters": "chains for the feet.",
+    "closet": "here, a private room.",
+    "arras": "a large, heavy curtain with pictures on it.",
+    "convey": "here, move secretly.",
+    "tax": "here, scold.",
+    "meet": "here, right, proper.",
+    "partial": "favouring one side.",
+    "of vantage": "from a good position.",
+    "liege": "here, king.",
+    "rank": "here, smelling very bad.",
+    "primal eldest curse": "the first curse, which God put on Cain for killing his brother.",
+    "inclination": "a wish.",
+    "double business": "two jobs at once.",
+    "neglect": "not do something.",
+    "confront": "face.",
+    "visage": "a face.",
+    "twofold": "double.",
+    "forestalled": "stopped in advance.",
+    "retain": "keep.",
+    "gilded": "covered with gold.",
+    "shuffling": "here, cheating, tricks.",
+    "compell’d": "forced.",
+    "repentance": "being truly sorry for one's sins.",
+    "bosom": "the breast, the heart.",
+    "limed": "caught, like a bird in sticky glue.",
+    "engag’d": "here, trapped.",
+    "assay": "here, an attempt.",
+    "sinews": "here, muscles.",
+    "pat": "here, easily, at the right moment.",
+    "scann’d": "here, thought about carefully.",
+    "sole": "only.",
+    "hire and salary": "payment for work.",
+    "flush": "here, full of life.",
+    "audit": "here, the account of a man's sins.",
+    "purging": "cleaning.",
+    "season’d": "here, prepared.",
+    "passage": "here, the journey to the next world.",
+    "hent": "here, a chance to act.",
+    "th’incestuous": "involving a forbidden relationship between relatives.",
+    "gaming": "gambling.",
+    "relish": "here, a taste.",
+    "salvation": "being saved by God.",
+    "physic": "medicine.",
+    "prolongs": "makes longer."
+  }
 }

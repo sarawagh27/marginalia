@@ -11,43 +11,50 @@
       "id": "p2",
       "text": "My necessaries are embark’d. Farewell.\nAnd, sister, as the winds give benefit\nAnd convoy is assistant, do not sleep,\nBut let me hear from you.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My luggage is on board. Goodbye. And sister, whenever the winds are good and there’s a ship to carry letters, don’t be lazy, but let me hear from you."
     },
     {
       "id": "p3",
       "text": "Do you doubt that?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you doubt that?"
     },
     {
       "id": "p4",
       "text": "For Hamlet, and the trifling of his favour,\nHold it a fashion and a toy in blood;\nA violet in the youth of primy nature,\nForward, not permanent, sweet, not lasting;\nThe perfume and suppliance of a minute;\nNo more.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "As for Hamlet, and the little attentions he pays you, think of them as a passing fashion and a game of hot blood. They’re a violet in early spring, quick to flower but not lasting, sweet but soon gone, a perfume that fills one minute. No more."
     },
     {
       "id": "p5",
       "text": "No more but so?",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No more than that?"
     },
     {
       "id": "p6",
       "text": "Think it no more.\nFor nature crescent does not grow alone\nIn thews and bulk; but as this temple waxes,\nThe inward service of the mind and soul\nGrows wide withal. Perhaps he loves you now,\nAnd now no soil nor cautel doth besmirch\nThe virtue of his will; but you must fear,\nHis greatness weigh’d, his will is not his own;\nFor he himself is subject to his birth:\nHe may not, as unvalu’d persons do,\nCarve for himself; for on his choice depends\nThe sanctity and health of this whole state;\nAnd therefore must his choice be circumscrib’d\nUnto the voice and yielding of that body\nWhereof he is the head. Then if he says he loves you,\nIt fits your wisdom so far to believe it\nAs he in his particular act and place\nMay give his saying deed; which is no further\nThan the main voice of Denmark goes withal.\nThen weigh what loss your honour may sustain\nIf with too credent ear you list his songs,\nOr lose your heart, or your chaste treasure open\nTo his unmaster’d importunity.\nFear it, Ophelia, fear it, my dear sister;\nAnd keep you in the rear of your affection,\nOut of the shot and danger of desire.\nThe chariest maid is prodigal enough\nIf she unmask her beauty to the moon.\nVirtue itself ’scapes not calumnious strokes:\nThe canker galls the infants of the spring\nToo oft before their buttons be disclos’d,\nAnd in the morn and liquid dew of youth\nContagious blastments are most imminent.\nBe wary then, best safety lies in fear.\nYouth to itself rebels, though none else near.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Think of it as no more. When we grow, it’s not only our muscles and our size that grow. As the body gets bigger, the mind and soul inside it grow wide too. Perhaps he loves you now, and now there’s no dirt or trick to stain his good intentions. But you must be afraid, because when you think of his high rank, his will is not his own. He’s ruled by his birth. He can’t choose for himself as unimportant people do, because the safety and health of this whole country depend on his choice. So his choice must be limited by what the country, the body whose head he is, says and allows. So if he says that he loves you, you’ll be wise to believe it only as far as a man in his position can do what he says, and that’s no further than most of Denmark will agree to. Then think how your good name may suffer if you listen to his songs too trustingly, or lose your heart, or give up your innocence to his wild begging. Be afraid of it, Ophelia, be afraid of it, my dear sister. Stay behind your feelings, out of the reach and danger of desire. The most careful girl is careless enough if she shows her beauty to the moon. Even goodness itself can’t escape people’s lies. Worms too often destroy the young plants of spring before their buds have opened, and in the fresh, dewy morning of youth, diseases that spread are most to be feared. So be careful. Fear is the best safety. Young people rebel against themselves, even when no one else is near."
     },
     {
       "id": "p7",
       "text": "I shall th’effect of this good lesson keep\nAs watchman to my heart. But good my brother,\nDo not as some ungracious pastors do,\nShow me the steep and thorny way to heaven;\nWhilst like a puff’d and reckless libertine\nHimself the primrose path of dalliance treads,\nAnd recks not his own rede.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll keep the meaning of this good lesson as a guard over my heart. But, my good brother, don’t do what some bad priests do. Don’t show me the steep, thorny way to heaven, while you, like a proud, careless pleasure-seeker, walk down the flowery path of love and pay no attention to your own advice."
     },
     {
       "id": "p8",
       "text": "O, fear me not.\nI stay too long. But here my father comes.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, don’t worry about me. I’m staying too long. But here comes my father."
     },
     {
       "id": "p9",
@@ -58,13 +65,15 @@
       "id": "p10",
       "text": "A double blessing is a double grace;\nOccasion smiles upon a second leave.",
       "kind": "speech",
-      "speaker": "Laertes"
+      "speaker": "Laertes",
+      "modern": "To be blessed twice is to be twice lucky. Chance is kind, and lets me say goodbye a second time."
     },
     {
       "id": "p11",
       "text": "Yet here, Laertes? Aboard, aboard, for shame.\nThe wind sits in the shoulder of your sail,\nAnd you are stay’d for. There, my blessing with you.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Still here, Laertes? On board, on board, for shame! The wind is filling your sail, and they’re waiting for you. There, my blessing goes with you."
     },
     {
       "id": "p12",
@@ -75,37 +84,43 @@
       "id": "p13",
       "text": "And these few precepts in thy memory\nLook thou character. Give thy thoughts no tongue,\nNor any unproportion’d thought his act.\nBe thou familiar, but by no means vulgar.\nThose friends thou hast, and their adoption tried,\nGrapple them unto thy soul with hoops of steel;\nBut do not dull thy palm with entertainment\nOf each new-hatch’d, unfledg’d comrade. Beware\nOf entrance to a quarrel; but being in,\nBear’t that th’opposed may beware of thee.\nGive every man thine ear, but few thy voice:\nTake each man’s censure, but reserve thy judgement.\nCostly thy habit as thy purse can buy,\nBut not express’d in fancy; rich, not gaudy:\nFor the apparel oft proclaims the man;\nAnd they in France of the best rank and station\nAre of a most select and generous chief in that.\nNeither a borrower nor a lender be:\nFor loan oft loses both itself and friend;\nAnd borrowing dulls the edge of husbandry.\nThis above all: to thine own self be true;\nAnd it must follow, as the night the day,\nThou canst not then be false to any man.\nFarewell: my blessing season this in thee.",
       "kind": "speech",
-      "speaker": "Polonius"
+      "speaker": "Polonius",
+      "modern": "And make sure you write these few rules in your memory. Don’t say what you’re thinking, and don’t act on any thought that isn’t well balanced. Be friendly, but don’t be cheap about it. When you have friends, and they’ve proved themselves, hold them to your soul with bands of steel. But don’t wear out your hand by shaking it with every new companion who has only just come out of the egg. Be careful about getting into a quarrel, but once you’re in one, fight so that the other man will be careful of you. Listen to everyone, but speak to few. Hear every man’s opinion, but keep your own judgement to yourself. Buy the most expensive clothes that you can afford, but nothing silly. They should be rich, not showy, because clothes often tell us what a man is, and in France, the people of the best rank and position have the finest and noblest taste in this. Don’t borrow and don’t lend, because a loan often loses both itself and the friend, and borrowing makes you careless with money. This above all: be true to yourself, and then it must follow, as the night follows the day, that you can’t be false to anyone. Goodbye. May my blessing help this advice to ripen in you."
     },
     {
       "id": "p14",
       "text": "Most humbly do I take my leave, my lord.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I say goodbye most humbly, my lord."
     },
     {
       "id": "p15",
       "text": "The time invites you; go, your servants tend.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s time for you to go. Your servants are waiting."
     },
     {
       "id": "p16",
       "text": "Farewell, Ophelia, and remember well\nWhat I have said to you.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Goodbye, Ophelia, and remember well what I’ve said to you."
     },
     {
       "id": "p17",
       "text": "’Tis in my memory lock’d,\nAnd you yourself shall keep the key of it.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s locked in my memory, and you yourself will keep the key."
     },
     {
       "id": "p18",
       "text": "Farewell.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Goodbye."
     },
     {
       "id": "p19",
@@ -116,78 +131,173 @@
       "id": "p20",
       "text": "What is’t, Ophelia, he hath said to you?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What has he said to you, Ophelia?"
     },
     {
       "id": "p21",
       "text": "So please you, something touching the Lord Hamlet.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If you please, it was something about Lord Hamlet."
     },
     {
       "id": "p22",
       "text": "Marry, well bethought:\n’Tis told me he hath very oft of late\nGiven private time to you; and you yourself\nHave of your audience been most free and bounteous.\nIf it be so,—as so ’tis put on me,\nAnd that in way of caution,—I must tell you\nYou do not understand yourself so clearly\nAs it behoves my daughter and your honour.\nWhat is between you? Give me up the truth.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, I’m glad you thought of that. I’m told that lately he has very often spent time alone with you, and that you yourself have been very free and generous in letting him see you. If that’s so (and that’s what I’ve been told, as a warning), I must tell you that you don’t understand your own position as clearly as my daughter should, for the sake of your good name. What’s going on between you? Tell me the truth."
     },
     {
       "id": "p23",
       "text": "He hath, my lord, of late made many tenders\nOf his affection to me.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, lately he has made me many offers of his love."
     },
     {
       "id": "p24",
       "text": "Affection! Pooh! You speak like a green girl,\nUnsifted in such perilous circumstance.\nDo you believe his tenders, as you call them?",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Love! Nonsense! You talk like an inexperienced girl who’s never been tested in such dangerous matters. Do you believe his “offers,” as you call them?"
     },
     {
       "id": "p25",
       "text": "I do not know, my lord, what I should think.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I don’t know what I should think, my lord."
     },
     {
       "id": "p26",
       "text": "Marry, I’ll teach you; think yourself a baby;\nThat you have ta’en these tenders for true pay,\nWhich are not sterling. Tender yourself more dearly;\nOr,—not to crack the wind of the poor phrase,\nRunning it thus,—you’ll tender me a fool.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, I’ll teach you. Think of yourself as a baby, because you’ve taken these offers for real money, and they’re not. Offer yourself at a higher price, or (not to ride this poor word until it’s out of breath) you’ll offer me a fool."
     },
     {
       "id": "p27",
       "text": "My lord, he hath importun’d me with love\nIn honourable fashion.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, he has begged for my love in an honourable fashion."
     },
     {
       "id": "p28",
       "text": "Ay, fashion you may call it; go to, go to.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, “fashion” is the right word for it. Come, come."
     },
     {
       "id": "p29",
       "text": "And hath given countenance to his speech, my lord,\nWith almost all the holy vows of heaven.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And he has supported his words, my lord, with almost all the holy promises of heaven."
     },
     {
       "id": "p30",
       "text": "Ay, springes to catch woodcocks. I do know,\nWhen the blood burns, how prodigal the soul\nLends the tongue vows: these blazes, daughter,\nGiving more light than heat, extinct in both,\nEven in their promise, as it is a-making,\nYou must not take for fire. From this time\nBe something scanter of your maiden presence;\nSet your entreatments at a higher rate\nThan a command to parley. For Lord Hamlet,\nBelieve so much in him that he is young;\nAnd with a larger tether may he walk\nThan may be given you. In few, Ophelia,\nDo not believe his vows; for they are brokers,\nNot of that dye which their investments show,\nBut mere implorators of unholy suits,\nBreathing like sanctified and pious bawds,\nThe better to beguile. This is for all:\nI would not, in plain terms, from this time forth\nHave you so slander any moment leisure\nAs to give words or talk with the Lord Hamlet.\nLook to’t, I charge you; come your ways.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, traps to catch silly birds. I know that when the blood is burning, the soul is very generous in lending promises to the tongue. These flames, daughter, give more light than heat, and both go out even while the promise is being made. You mustn’t take them for real fire. From now on, be a little less free with your company. Put a higher price on your meetings than simply coming when you’re asked to talk. As for Lord Hamlet, believe this much about him: he’s young, and he’s allowed to walk on a longer rope than you can be given. In short, Ophelia, don’t believe his promises. They’re like salesmen who aren’t what their clothes show them to be, but who only beg for wicked things, and talk in a holy, religious way so that they can cheat you better. Let me say this once and for all. To put it plainly, from this time on I don’t want you to misuse a single free moment by writing to Lord Hamlet or talking with him. See that you do it, I order you. Come along."
     },
     {
       "id": "p31",
       "text": "I shall obey, my lord.",
       "speaker": "Ophelia",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll obey, my lord."
     },
     {
       "id": "p32",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Laertes is leaving for France. He warns his sister Ophelia not to trust Hamlet's love, because a prince cannot choose his own wife. Their father, Polonius, gives Laertes a list of rules for living well. When Laertes has gone, Polonius asks Ophelia about Hamlet. She says that Hamlet has spoken of love in an honourable way, but Polonius laughs at her and orders her not to see him or talk to him any more. She agrees to obey.",
+  "characters": [
+    {
+      "name": "Ophelia",
+      "note": "Polonius's daughter. Hamlet has told her that he loves her."
+    },
+    {
+      "name": "Laertes",
+      "note": "Ophelia's brother, who is going back to France."
+    },
+    {
+      "name": "Polonius",
+      "note": "Their father, who loves giving advice."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "necessaries": "here, luggage.",
+    "embark’d": "put on a ship.",
+    "convoy": "here, a way of sending things.",
+    "trifling": "here, playing, not being serious.",
+    "toy in blood": "here, a passing game of desire.",
+    "primy": "in its spring, at its best.",
+    "suppliance": "here, something that fills the time.",
+    "crescent": "here, growing.",
+    "thews": "muscles.",
+    "waxes": "grows.",
+    "cautel": "a trick.",
+    "besmirch": "make dirty.",
+    "sanctity": "here, safety, holiness.",
+    "circumscrib’d": "limited.",
+    "credent": "trusting.",
+    "chaste treasure": "here, her innocence.",
+    "importunity": "asking again and again.",
+    "chariest": "most careful.",
+    "prodigal": "wasteful, too generous.",
+    "calumnious": "full of lies that hurt someone's name.",
+    "canker": "here, a worm that eats plants.",
+    "galls": "here, hurts.",
+    "blastments": "diseases that kill plants.",
+    "imminent": "about to happen.",
+    "wary": "careful.",
+    "pastors": "priests.",
+    "libertine": "someone who lives only for pleasure.",
+    "primrose path": "an easy, pleasant way that leads to trouble.",
+    "dalliance": "playing at love.",
+    "rede": "advice.",
+    "precepts": "rules for behaviour.",
+    "character": "here, write.",
+    "vulgar": "here, too friendly with everyone.",
+    "grapple": "hold tightly.",
+    "unfledg’d": "like a young bird without feathers.",
+    "censure": "here, an opinion.",
+    "habit": "here, clothes.",
+    "gaudy": "too bright and showy.",
+    "apparel": "clothes.",
+    "proclaims": "announces, shows.",
+    "husbandry": "here, being careful with money.",
+    "tend": "here, are waiting.",
+    "marry": "here, a mild oath, like \"well\" or \"indeed\".",
+    "audience": "here, time spent listening to someone.",
+    "bounteous": "generous.",
+    "behoves": "is right for.",
+    "tenders": "offers; Polonius plays with its other meaning, money.",
+    "unsifted": "untested, inexperienced.",
+    "perilous": "dangerous.",
+    "sterling": "real, good money.",
+    "importun’d": "begged again and again.",
+    "springes": "traps for birds.",
+    "woodcocks": "birds that were thought to be stupid.",
+    "extinct": "here, no longer burning.",
+    "scanter": "less free.",
+    "entreatments": "here, meetings or talks.",
+    "parley": "talk.",
+    "tether": "a rope that keeps an animal in one place.",
+    "brokers": "here, dishonest salesmen.",
+    "investments": "here, clothes.",
+    "implorators": "people who beg.",
+    "sanctified": "holy.",
+    "bawds": "people who arrange paid sex for others.",
+    "beguile": "trick, charm.",
+    "slander": "here, misuse and bring shame on."
+  }
 }

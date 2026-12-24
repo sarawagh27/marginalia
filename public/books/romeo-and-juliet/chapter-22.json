@@ -1,5 +1,5 @@
 {
-  "title": "Act IV · Scene V. Juliet’S Chamber; Juliet On The Bed",
+  "title": "Act IV · Scene V. Juliet’s Chamber; Juliet On The Bed",
   "format": "play",
   "paragraphs": [
     {
@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "Mistress! What, mistress! Juliet! Fast, I warrant her, she.\nWhy, lamb, why, lady, fie, you slug-abed!\nWhy, love, I say! Madam! Sweetheart! Why, bride!\nWhat, not a word? You take your pennyworths now.\nSleep for a week; for the next night, I warrant,\nThe County Paris hath set up his rest\nThat you shall rest but little. God forgive me!\nMarry and amen. How sound is she asleep!\nI needs must wake her. Madam, madam, madam!\nAy, let the County take you in your bed,\nHe’ll fright you up, i’faith. Will it not be?\nWhat, dress’d, and in your clothes, and down again?\nI must needs wake you. Lady! Lady! Lady!\nAlas, alas! Help, help! My lady’s dead!\nO, well-a-day that ever I was born.\nSome aqua vitae, ho! My lord! My lady!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Mistress! Hey, mistress! Juliet! She’s fast asleep, I bet. Why, lamb! Why, lady! Shame on you, sleepyhead! Why, love, I say! Madam! Sweetheart! Why, bride! What, not a word? Get your sleep while you can. Sleep for a week, because once you’re married, Count Paris won’t let you rest like this. God forgive me! Yes, and amen. How deeply she’s sleeping! I really must wake her. Madam, madam, madam! If the Count finds you still in bed, that will startle you awake! Won’t it? What, already dressed, and lying down again in your clothes? I must wake you. Lady, lady, lady! Oh no, oh no! Help, help! My lady’s dead! Oh, I wish I had never been born! Bring some brandy! My lord! My lady!"
     },
     {
       "id": "p3",
@@ -22,31 +23,36 @@
       "id": "p4",
       "text": "What noise is here?",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What’s this noise?"
     },
     {
       "id": "p5",
       "text": "O lamentable day!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what a sad day!"
     },
     {
       "id": "p6",
       "text": "What is the matter?",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What’s the matter?"
     },
     {
       "id": "p7",
       "text": "Look, look! O heavy day!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look, look! Oh, what a terrible day!"
     },
     {
       "id": "p8",
       "text": "O me, O me! My child, my only life.\nRevive, look up, or I will die with thee.\nHelp, help! Call help.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh no, oh no! My child, my only life! Wake up, look at me, or I’ll die with you! Help, help! Call for help!"
     },
     {
       "id": "p9",
@@ -57,43 +63,50 @@
       "id": "p10",
       "text": "For shame, bring Juliet forth, her lord is come.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Shame on you, bring Juliet out. Her husband has arrived."
     },
     {
       "id": "p11",
       "text": "She’s dead, deceas’d, she’s dead; alack the day!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She’s dead, she’s gone, she’s dead! What a terrible day!"
     },
     {
       "id": "p12",
       "text": "Alack the day, she’s dead, she’s dead, she’s dead!",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a terrible day! She’s dead, she’s dead, she’s dead!"
     },
     {
       "id": "p13",
       "text": "Ha! Let me see her. Out alas! She’s cold,\nHer blood is settled and her joints are stiff.\nLife and these lips have long been separated.\nDeath lies on her like an untimely frost\nUpon the sweetest flower of all the field.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What! Let me see her. Oh no, she’s cold! Her blood has stopped, and her limbs are stiff. Life left these lips long ago. Death lies on her like an early frost on the sweetest flower in the whole field."
     },
     {
       "id": "p14",
       "text": "O lamentable day!",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what a sad day!"
     },
     {
       "id": "p15",
       "text": "O woful time!",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what a sorrowful time!"
     },
     {
       "id": "p16",
       "text": "Death, that hath ta’en her hence to make me wail,\nTies up my tongue and will not let me speak.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Death, who has taken her away to make me cry, ties my tongue and won’t let me speak."
     },
     {
       "id": "p17",
@@ -104,61 +117,71 @@
       "id": "p18",
       "text": "Come, is the bride ready to go to church?",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come, is the bride ready to go to church?"
     },
     {
       "id": "p19",
       "text": "Ready to go, but never to return.\nO son, the night before thy wedding day\nHath death lain with thy bride. There she lies,\nFlower as she was, deflowered by him.\nDeath is my son-in-law, death is my heir;\nMy daughter he hath wedded. I will die\nAnd leave him all; life, living, all is death’s.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Ready to go, but never to come back.—(To Paris) Oh son, on the night before your wedding, Death has taken your bride. There she lies, a flower that he has picked. Death is my son-in-law, and Death is my heir. He has married my daughter. I’ll die and leave him everything. Life, money, everything belongs to Death."
     },
     {
       "id": "p20",
       "text": "Have I thought long to see this morning’s face,\nAnd doth it give me such a sight as this?",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Have I waited so long to see this morning, only for it to show me a sight like this?"
     },
     {
       "id": "p21",
       "text": "Accurs’d, unhappy, wretched, hateful day.\nMost miserable hour that e’er time saw\nIn lasting labour of his pilgrimage.\nBut one, poor one, one poor and loving child,\nBut one thing to rejoice and solace in,\nAnd cruel death hath catch’d it from my sight.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Cursed, unhappy, miserable, hateful day! The saddest hour that time has ever seen in its long journey! Only one, one poor child, one poor, loving child, just one thing to give me joy and comfort, and cruel Death has snatched it from my sight!"
     },
     {
       "id": "p22",
       "text": "O woe! O woeful, woeful, woeful day.\nMost lamentable day, most woeful day\nThat ever, ever, I did yet behold!\nO day, O day, O day, O hateful day.\nNever was seen so black a day as this.\nO woeful day, O woeful day.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, sadness! Oh, sad, sad, sad day! The most sorrowful day, the saddest day that I have ever, ever seen! Oh day, oh day, oh day! Oh hateful day! There was never such a black day as this. Oh, sad day! Oh, sad day!"
     },
     {
       "id": "p23",
       "text": "Beguil’d, divorced, wronged, spited, slain.\nMost detestable death, by thee beguil’d,\nBy cruel, cruel thee quite overthrown.\nO love! O life! Not life, but love in death!",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Cheated, separated, wronged, hurt and killed! Hateful Death, you have cheated me, and cruel, cruel, you have destroyed me! Oh, love! Oh, life! Not life now, but love in death!"
     },
     {
       "id": "p24",
       "text": "Despis’d, distressed, hated, martyr’d, kill’d.\nUncomfortable time, why cam’st thou now\nTo murder, murder our solemnity?\nO child! O child! My soul, and not my child,\nDead art thou. Alack, my child is dead,\nAnd with my child my joys are buried.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hated, unhappy, tortured and killed! Cruel time, why did you come now to murder our celebration? Oh child, oh child! You were my soul, and not just my child! You’re dead! Oh, my child is dead, and all my joys are buried with her!"
     },
     {
       "id": "p25",
       "text": "Peace, ho, for shame. Confusion’s cure lives not\nIn these confusions. Heaven and yourself\nHad part in this fair maid, now heaven hath all,\nAnd all the better is it for the maid.\nYour part in her you could not keep from death,\nBut heaven keeps his part in eternal life.\nThe most you sought was her promotion,\nFor ’twas your heaven she should be advanc’d,\nAnd weep ye now, seeing she is advanc’d\nAbove the clouds, as high as heaven itself?\nO, in this love, you love your child so ill\nThat you run mad, seeing that she is well.\nShe’s not well married that lives married long,\nBut she’s best married that dies married young.\nDry up your tears, and stick your rosemary\nOn this fair corse, and, as the custom is,\nAnd in her best array bear her to church;\nFor though fond nature bids us all lament,\nYet nature’s tears are reason’s merriment.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Quiet, for shame! Crying out like this won’t cure your sorrow. You and heaven shared this beautiful girl. Now heaven has all of her, and it’s all the better for her. You couldn’t keep your part of her from death, but heaven keeps its part in eternal life. What you wanted most was for her to rise in the world. That was your idea of heaven. And do you cry now, when she has risen above the clouds, as high as heaven itself? Oh, you love your child so badly that you go mad when you see that she’s well! The best marriage isn’t always the longest one. (He says this to comfort them, though he knows that Juliet is alive.) Dry your tears, put rosemary for remembrance on this beautiful body and, as is the custom, carry her to church in her best clothes. Our foolish nature makes us all weep, but reason tells us to be glad."
     },
     {
       "id": "p26",
       "text": "All things that we ordained festival\nTurn from their office to black funeral:\nOur instruments to melancholy bells,\nOur wedding cheer to a sad burial feast;\nOur solemn hymns to sullen dirges change;\nOur bridal flowers serve for a buried corse,\nAnd all things change them to the contrary.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Everything we prepared for a celebration must now be used for a black funeral. Our music becomes sad bells, our wedding feast becomes a funeral meal, our joyful hymns change to gloomy songs, our wedding flowers will cover a buried body, and everything turns into its opposite."
     },
     {
       "id": "p27",
       "text": "Sir, go you in, and, madam, go with him,\nAnd go, Sir Paris, everyone prepare\nTo follow this fair corse unto her grave.\nThe heavens do lower upon you for some ill;\nMove them no more by crossing their high will.",
       "speaker": "Friar Lawrence",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go in, sir, and, madam, go with him. And you too, Sir Paris. Everyone, get ready to follow this beautiful body to her grave. Heaven is frowning on you for some wrong you’ve done. Don’t anger it more by going against its will."
     },
     {
       "id": "p28",
@@ -169,19 +192,22 @@
       "id": "p29",
       "text": "Faith, we may put up our pipes and be gone.",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, we can pack up our pipes and go."
     },
     {
       "id": "p30",
       "text": "Honest good fellows, ah, put up, put up,\nFor well you know this is a pitiful case.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good, honest men, yes, pack up, pack up, because you can see that this is a sad case."
     },
     {
       "id": "p31",
       "text": "Ay, by my troth, the case may be amended.",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, really, this instrument case could do with mending."
     },
     {
       "id": "p32",
@@ -197,121 +223,141 @@
       "id": "p34",
       "text": "Musicians, O, musicians, ‘Heart’s ease,’ ‘Heart’s ease’, O, and you\nwill have me live, play ‘Heart’s ease.’",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Musicians, oh, musicians, “Heart’s Ease,” “Heart’s Ease”! Oh, if you want me to live, play “Heart’s Ease.”"
     },
     {
       "id": "p35",
       "text": "Why ‘Heart’s ease’?",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why “Heart’s Ease”?"
     },
     {
       "id": "p36",
       "text": "O musicians, because my heart itself plays ‘My heart is full’. O play\nme some merry dump to comfort me.",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, musicians, because my heart itself is playing “My Heart Is Full.” Oh, play me some cheerful sad song to comfort me!"
     },
     {
       "id": "p37",
       "text": "Not a dump we, ’tis no time to play now.",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No sad songs from us. This isn’t the time to play."
     },
     {
       "id": "p38",
       "text": "You will not then?",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You won’t, then?"
     },
     {
       "id": "p39",
       "text": "No.",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No."
     },
     {
       "id": "p40",
       "text": "I will then give it you soundly.",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then I’ll really give it to you."
     },
     {
       "id": "p41",
       "text": "What will you give us?",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What will you give us?"
     },
     {
       "id": "p42",
       "text": "No money, on my faith, but the gleek! I will give you the minstrel.",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No money, I swear, but an insult. I’ll call you wandering beggars."
     },
     {
       "id": "p43",
       "text": "Then will I give you the serving-creature.",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then I’ll call you a servant."
     },
     {
       "id": "p44",
       "text": "Then will I lay the serving-creature’s dagger on your pate. I will\ncarry no crotchets. I’ll re you, I’ll fa you. Do you note me?",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then I’ll knock you on the head with this servant’s dagger. I won’t put up with your crotchets. I’ll “re” you, I’ll “fa” you. Do you note what I say?"
     },
     {
       "id": "p45",
       "text": "And you re us and fa us, you note us.",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If you “re” us and “fa” us, you’re the one giving the notes."
     },
     {
       "id": "p46",
       "text": "Pray you put up your dagger, and put out your wit.",
       "speaker": "Second Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please put away your dagger, and bring out your wit."
     },
     {
       "id": "p47",
       "text": "Then have at you with my wit. I will dry-beat you with an iron wit, and\nput up my iron dagger. Answer me like men.\n‘When griping griefs the heart doth wound,\nAnd doleful dumps the mind oppress,\nThen music with her silver sound’—\nWhy ‘silver sound’? Why ‘music with her silver sound’? What say you,\nSimon Catling?",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then watch out for my wit! I’ll beat you with my iron wit and put away my iron dagger. Answer me like men: “When sharp griefs wound the heart, and gloomy sadness weighs on the mind, then music with her silver sound”—why “silver sound”? Why “music with her silver sound”? What do you say, Simon Catgut?"
     },
     {
       "id": "p48",
       "text": "Marry, sir, because silver hath a sweet sound.",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, sir, because silver makes a sweet sound."
     },
     {
       "id": "p49",
       "text": "Prates. What say you, Hugh Rebeck?",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Rubbish! What do you say, Hugh Fiddle?"
     },
     {
       "id": "p50",
       "text": "I say ‘silver sound’ because musicians sound for silver.",
       "speaker": "Second Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I say “silver sound” because musicians play for silver."
     },
     {
       "id": "p51",
       "text": "Prates too! What say you, James Soundpost?",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Rubbish too! What do you say, James Soundpost?"
     },
     {
       "id": "p52",
       "text": "Faith, I know not what to say.",
       "speaker": "Third Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Really, I don’t know what to say."
     },
     {
       "id": "p53",
       "text": "O, I cry you mercy, you are the singer. I will say for you. It is\n‘music with her silver sound’ because musicians have no gold for\nsounding.\n‘Then music with her silver sound\nWith speedy help doth lend redress.’",
       "speaker": "Peter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, I beg your pardon, you’re the singer. I’ll answer for you. It’s “music with her silver sound” because musicians have no gold for playing. “Then music with her silver sound quickly brings us help.”"
     },
     {
       "id": "p54",
@@ -322,18 +368,79 @@
       "id": "p55",
       "text": "What a pestilent knave is this same!",
       "speaker": "First Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What an annoying rascal he is!"
     },
     {
       "id": "p56",
       "text": "Hang him, Jack. Come, we’ll in here, tarry for the mourners, and stay\ndinner.",
       "speaker": "Second Musician",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hang him, Jack! Come, let’s go in here, wait for the mourners and stay for dinner."
     },
     {
       "id": "p57",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "The Nurse comes to wake Juliet and finds what seems to be her dead body. Juliet’s parents, the Nurse and Paris are overcome with grief. Friar Lawrence, who knows she is only drugged, tells them to be calm and arranges for her to be taken to the family tomb. The wedding preparations become a funeral. The scene ends with the servant Peter and the musicians arguing and joking.",
+  "characters": [
+    {
+      "name": "The Nurse",
+      "note": "Sent to wake Juliet for her wedding."
+    },
+    {
+      "name": "Capulet and Lady Capulet",
+      "note": "Juliet’s parents."
+    },
+    {
+      "name": "Paris",
+      "note": "The bridegroom, arriving with musicians."
+    },
+    {
+      "name": "Friar Lawrence",
+      "note": "The only person here who knows Juliet’s secret."
+    },
+    {
+      "name": "Peter and the Musicians",
+      "note": "A servant and the players hired for the wedding."
+    }
+  ],
+  "glossary": {
+    "fie": "a word of disgust or annoyance.",
+    "aqua": "‘aqua vitae’ is strong alcohol, like brandy.",
+    "lamentable": "very sad.",
+    "deceas’d": "dead.",
+    "untimely": "too early.",
+    "wail": "cry loudly.",
+    "pilgrimage": "here, a long journey.",
+    "solace": "comfort.",
+    "beguil’d": "cheated.",
+    "detestable": "hateful.",
+    "martyr’d": "here, tortured.",
+    "solemnity": "here, a celebration.",
+    "corse": "a corpse, a dead body.",
+    "array": "fine clothes.",
+    "lament": "express deep grief.",
+    "merriment": "happiness and laughter.",
+    "ordained": "here, planned.",
+    "melancholy": "very sad.",
+    "sullen": "gloomy.",
+    "dirges": "slow, sad songs for the dead.",
+    "lower": "here, frown or look threatening.",
+    "troth": "‘By my troth’ means ‘I swear’.",
+    "dump": "here, a sad song.",
+    "gleek": "an insulting joke.",
+    "minstrel": "a travelling musician.",
+    "pate": "the top of the head.",
+    "crotchets": "musical notes; also strange ideas or whims.",
+    "doleful": "very sad.",
+    "prates": "talks nonsense.",
+    "redress": "here, help or relief.",
+    "pestilent": "here, very annoying.",
+    "knave": "a dishonest man or rascal.",
+    "tarry": "wait, stay."
+  },
+  "difficulty": "hard"
 }

@@ -11,31 +11,36 @@
       "id": "p2",
       "text": "But Montague is bound as well as I,\nIn penalty alike; and ’tis not hard, I think,\nFor men so old as we to keep the peace.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But Montague has to keep the peace just as I do, with the same punishment. And I don’t think it’s hard for men as old as we are."
     },
     {
       "id": "p3",
       "text": "Of honourable reckoning are you both,\nAnd pity ’tis you liv’d at odds so long.\nBut now my lord, what say you to my suit?",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re both honourable men, and it’s a pity you’ve been enemies for so long. But now, my lord, what do you say to my request to marry your daughter?"
     },
     {
       "id": "p4",
       "text": "But saying o’er what I have said before.\nMy child is yet a stranger in the world,\nShe hath not seen the change of fourteen years;\nLet two more summers wither in their pride\nEre we may think her ripe to be a bride.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Only what I’ve said before. My child is still new to the world. She isn’t even fourteen yet. Let two more summers pass before we think she’s ready to be a bride."
     },
     {
       "id": "p5",
       "text": "Younger than she are happy mothers made.",
       "speaker": "Paris",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Girls younger than she is have become happy mothers."
     },
     {
       "id": "p6",
       "text": "And too soon marr’d are those so early made.\nThe earth hath swallowed all my hopes but she,\nShe is the hopeful lady of my earth:\nBut woo her, gentle Paris, get her heart,\nMy will to her consent is but a part;\nAnd she agree, within her scope of choice\nLies my consent and fair according voice.\nThis night I hold an old accustom’d feast,\nWhereto I have invited many a guest,\nSuch as I love, and you among the store,\nOne more, most welcome, makes my number more.\nAt my poor house look to behold this night\nEarth-treading stars that make dark heaven light:\nSuch comfort as do lusty young men feel\nWhen well apparell’d April on the heel\nOf limping winter treads, even such delight\nAmong fresh female buds shall you this night\nInherit at my house. Hear all, all see,\nAnd like her most whose merit most shall be:\nWhich, on more view of many, mine, being one,\nMay stand in number, though in reckoning none.\nCome, go with me. Go, sirrah, trudge about\nThrough fair Verona; find those persons out\nWhose names are written there, [gives a paper] and to them say,\nMy house and welcome on their pleasure stay.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And those who are married so early are spoiled too soon. The earth has taken all my other children. She is my only hope in this world. But court her, gentle Paris, and win her heart. My wish is only part of her decision. If she agrees, then I’ll happily give my consent to the man she chooses. Tonight I’m holding a feast, as I have done for years. I’ve invited many guests whom I love, and you’d be one more, and most welcome. At my humble house tonight you’ll see stars that walk on earth and light up the dark sky. You’ll feel the joy that lively young men feel when colourful April follows slow, limping winter, surrounded by fresh young girls like flower buds. Listen to them all, look at them all, and like the one who deserves it most. When you’ve seen them, my daughter may be just one of the crowd, and not special at all. Come with me. (To the Servant) You, go all around lovely Verona and find the people whose names are written here. (He gives him a paper) Tell them that my house and my welcome are waiting for them."
     },
     {
       "id": "p7",
@@ -46,7 +51,8 @@
       "id": "p8",
       "text": "Find them out whose names are written here! It is written that the\nshoemaker should meddle with his yard and the tailor with his last, the\nfisher with his pencil, and the painter with his nets; but I am sent to\nfind those persons whose names are here writ, and can never find what\nnames the writing person hath here writ. I must to the learned. In good\ntime!",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Find the people whose names are written here! They say a shoemaker should stick to his yardstick and a tailor to his shoe mould, a fisherman to his pencil and a painter to his nets. But I’m sent to find people whose names are written here, and I can’t tell what names the writer has written. I must ask someone who can read. Here’s some, just in time!"
     },
     {
       "id": "p9",
@@ -57,73 +63,85 @@
       "id": "p10",
       "text": "Tut, man, one fire burns out another’s burning,\nOne pain is lessen’d by another’s anguish;\nTurn giddy, and be holp by backward turning;\nOne desperate grief cures with another’s languish:\nTake thou some new infection to thy eye,\nAnd the rank poison of the old will die.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come on, man, a new fire puts out an old one, and one pain is made smaller by another. If you’re dizzy, you get better by turning the other way. One terrible grief is cured by a new one. Let your eye catch a new sickness, and the strong poison of the old one will die."
     },
     {
       "id": "p11",
       "text": "Your plantain leaf is excellent for that.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A plantain leaf is excellent for that."
     },
     {
       "id": "p12",
       "text": "For what, I pray thee?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "For what, please?"
     },
     {
       "id": "p13",
       "text": "For your broken shin.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "For your cut shin."
     },
     {
       "id": "p14",
       "text": "Why, Romeo, art thou mad?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, Romeo, are you mad?"
     },
     {
       "id": "p15",
       "text": "Not mad, but bound more than a madman is:\nShut up in prison, kept without my food,\nWhipp’d and tormented and—God-den, good fellow.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not mad, but tied up tighter than a madman, shut up in prison, kept without food, whipped and tortured and—Good evening, my good man."
     },
     {
       "id": "p16",
       "text": "God gi’ go-den. I pray, sir, can you read?",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good evening to you. Please, sir, can you read?"
     },
     {
       "id": "p17",
       "text": "Ay, mine own fortune in my misery.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, I can read my own future in my misery."
     },
     {
       "id": "p18",
       "text": "Perhaps you have learned it without book.\nBut I pray, can you read anything you see?",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Perhaps you learned that by heart. But please, can you read anything you see?"
     },
     {
       "id": "p19",
       "text": "Ay, If I know the letters and the language.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, if I know the letters and the language."
     },
     {
       "id": "p20",
       "text": "Ye say honestly, rest you merry!",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s an honest answer. Goodbye, and be happy!"
     },
     {
       "id": "p21",
       "text": "Stay, fellow; I can read.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Wait, man, I can read."
     },
     {
       "id": "p22",
@@ -133,54 +151,65 @@
     {
       "id": "p23",
       "text": "Signior Martino and his wife and daughters;\nCounty Anselmo and his beauteous sisters;\nThe lady widow of Utruvio;\nSignior Placentio and his lovely nieces;\nMercutio and his brother Valentine;\nMine uncle Capulet, his wife, and daughters;\nMy fair niece Rosaline and Livia;\nSignior Valentio and his cousin Tybalt;\nLucio and the lively Helena. ",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Romeo",
+      "modern": "“Signor Martino and his wife and daughters; Count Anselmo and his beautiful sisters; the widow of Utruvio; Signor Placentio and his lovely nieces; Mercutio and his brother Valentine; my uncle Capulet, his wife and daughters; my beautiful niece Rosaline, and Livia; Signor Valentio and his cousin Tybalt; Lucio and the lively Helena.”"
     },
     {
       "id": "p24",
       "text": "A fair assembly. [Gives back the paper] Whither should they come?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Romeo",
+      "modern": "That’s a fine group of people. (He gives back the paper) Where are they supposed to come?"
     },
     {
       "id": "p25",
       "text": "Up.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Up."
     },
     {
       "id": "p26",
       "text": "Whither to supper?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where, to supper?"
     },
     {
       "id": "p27",
       "text": "To our house.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To our house."
     },
     {
       "id": "p28",
       "text": "Whose house?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Whose house?"
     },
     {
       "id": "p29",
       "text": "My master’s.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My master’s."
     },
     {
       "id": "p30",
       "text": "Indeed I should have ask’d you that before.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Of course, I should have asked you that first."
     },
     {
       "id": "p31",
       "text": "Now I’ll tell you without asking. My master is the great rich Capulet,\nand if you be not of the house of Montagues, I pray come and crush a\ncup of wine. Rest you merry.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll tell you without being asked. My master is the great, rich Capulet, and if you’re not a Montague, please come and drink a cup of wine. Goodbye, and be happy."
     },
     {
       "id": "p32",
@@ -191,30 +220,87 @@
       "id": "p33",
       "text": "At this same ancient feast of Capulet’s\nSups the fair Rosaline whom thou so lov’st;\nWith all the admired beauties of Verona.\nGo thither and with unattainted eye,\nCompare her face with some that I shall show,\nAnd I will make thee think thy swan a crow.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The beautiful Rosaline, whom you love so much, will be at this traditional Capulet feast, along with all the most admired beauties of Verona. Go there, and look with a fair eye. Compare her face with some others I’ll show you, and I’ll make you think your swan is a crow."
     },
     {
       "id": "p34",
       "text": "When the devout religion of mine eye\nMaintains such falsehood, then turn tears to fire;\nAnd these who, often drown’d, could never die,\nTransparent heretics, be burnt for liars.\nOne fairer than my love? The all-seeing sun\nNe’er saw her match since first the world begun.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If my eyes, which worship her like a religion, ever told such a lie, then let my tears turn to fire! And let these eyes, which have often drowned in tears but never died, be burned as liars and unbelievers! Someone more beautiful than my love? The sun, which sees everything, has never seen her equal since the world began."
     },
     {
       "id": "p35",
       "text": "Tut, you saw her fair, none else being by,\nHerself pois’d with herself in either eye:\nBut in that crystal scales let there be weigh’d\nYour lady’s love against some other maid\nThat I will show you shining at this feast,\nAnd she shall scant show well that now shows best.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come on, you thought she was beautiful when nobody else was near, so you only weighed her against herself. But put her on the crystal scales of your eyes against another girl I’ll show you shining at this feast, and she’ll hardly look good, though she seems the best now."
     },
     {
       "id": "p36",
       "text": "I’ll go along, no such sight to be shown,\nBut to rejoice in splendour of my own.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll come along, not to see anything like that, but to enjoy the beauty of the woman I love."
     },
     {
       "id": "p37",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Count Paris asks to marry Capulet’s daughter Juliet. Capulet says she is too young, not yet fourteen, but lets Paris try to win her heart at his feast that night. A servant who can’t read asks Romeo to read him the guest list, and Romeo sees that his beloved Rosaline is invited. Benvolio persuades him to go, to compare her with other women. Romeo agrees, but only to see Rosaline.",
+  "characters": [
+    {
+      "name": "Capulet",
+      "note": "A rich old man, giving a great feast tonight."
+    },
+    {
+      "name": "Paris",
+      "note": "A young count and relative of the Prince, who wants to marry Juliet."
+    },
+    {
+      "name": "The Servant",
+      "note": "A Capulet servant who can’t read."
+    },
+    {
+      "name": "Romeo",
+      "note": "Montague’s son, still sad about love."
+    },
+    {
+      "name": "Benvolio",
+      "note": "Romeo’s cousin, who wants to cheer him up."
+    },
+    {
+      "name": "Rosaline",
+      "note": "Capulet’s niece, and the woman Romeo loves."
+    }
+  ],
+  "glossary": {
+    "penalty": "a punishment.",
+    "reckoning": "here, reputation; also counting.",
+    "odds": "‘At odds’ means in disagreement.",
+    "suit": "here, a request to marry someone.",
+    "ere": "before.",
+    "marr’d": "spoiled or damaged.",
+    "woo": "try to win someone’s love.",
+    "consent": "permission or agreement.",
+    "apparell’d": "dressed.",
+    "trudge": "walk with tired, heavy steps.",
+    "meddle": "here, be busy with.",
+    "last": "here, a foot-shaped block for making shoes.",
+    "giddy": "dizzy.",
+    "holp": "helped.",
+    "rank": "here, foul-smelling and strong.",
+    "plantain": "a plant whose leaves were used on small cuts.",
+    "whither": "to where.",
+    "sups": "eats supper.",
+    "thither": "to that place.",
+    "devout": "deeply religious or sincere.",
+    "heretics": "people whose beliefs go against the Church.",
+    "pois’d": "here, weighed.",
+    "scant": "here, hardly."
+  },
+  "difficulty": "hard"
 }

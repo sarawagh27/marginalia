@@ -11,66 +11,113 @@
       "id": "p2",
       "text": "Cousins, I hope the days are near at hand\nThat chambers will be safe.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Cousins, I hope the days are close when people will be safe in their own bedrooms."
     },
     {
       "id": "p3",
       "text": "We doubt it nothing.",
       "speaker": "Menteith",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We don’t doubt it at all."
     },
     {
       "id": "p4",
       "text": "What wood is this before us?",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What wood is this in front of us?"
     },
     {
       "id": "p5",
       "text": "The wood of Birnam.",
       "speaker": "Menteith",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Birnam wood."
     },
     {
       "id": "p6",
       "text": "Let every soldier hew him down a bough,\nAnd bear’t before him. Thereby shall we shadow\nThe numbers of our host, and make discovery\nErr in report of us.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Every soldier must cut down a branch and carry it in front of him. That way we’ll hide how many we are, and Macbeth’s spies will get our numbers wrong."
     },
     {
       "id": "p7",
       "text": "It shall be done.",
       "speaker": "Soldiers",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It will be done."
     },
     {
       "id": "p8",
       "text": "We learn no other but the confident tyrant\nKeeps still in Dunsinane, and will endure\nOur setting down before’t.",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "All we hear is that the confident tyrant is staying in Dunsinane and will let us surround it."
     },
     {
       "id": "p9",
       "text": "’Tis his main hope;\nFor where there is advantage to be given,\nBoth more and less have given him the revolt,\nAnd none serve with him but constrained things,\nWhose hearts are absent too.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s his main hope. Wherever people have had a chance to leave, both great and humble have rebelled against him. Nobody serves him now except men who are forced to, and their hearts aren’t in it."
     },
     {
       "id": "p10",
       "text": "Let our just censures\nAttend the true event, and put we on\nIndustrious soldiership.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let’s wait to judge until we see what really happens, and for now work hard at being soldiers."
     },
     {
       "id": "p11",
       "text": "The time approaches,\nThat will with due decision make us know\nWhat we shall say we have, and what we owe.\nThoughts speculative their unsure hopes relate,\nBut certain issue strokes must arbitrate;\nTowards which advance the war.",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The time is coming when we’ll learn for certain what is really ours and what we only claim. Guessing tells us only about uncertain hopes, but blows must decide the real result. So let’s move the war forward."
     },
     {
       "id": "p12",
       "text": "Exeunt, marching.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Malcolm’s army meets the Scottish lords at Birnam wood. He orders every soldier to cut a branch and carry it, so that Macbeth’s spies cannot count them. Without knowing it, he is making the wood move towards Dunsinane. The leaders hear that Macbeth is waiting inside his castle, with only men who are forced to serve him.",
+  "characters": [
+    {
+      "name": "Malcolm",
+      "note": "Duncan’s son, leading the army against Macbeth."
+    },
+    {
+      "name": "Siward",
+      "note": "The experienced English commander."
+    },
+    {
+      "name": "Young Siward",
+      "note": "Siward’s son, marching with the army."
+    },
+    {
+      "name": "Macduff",
+      "note": "The Thane of Fife, who wants justice for his family."
+    },
+    {
+      "name": "Menteith",
+      "note": "One of the Scottish thanes who have joined Malcolm."
+    }
+  ],
+  "glossary": {
+    "chambers": "here, bedrooms.",
+    "hew": "cut with an axe or sword.",
+    "bough": "a large branch of a tree.",
+    "host": "here, an army.",
+    "err": "make a mistake.",
+    "endure": "here, allow or put up with.",
+    "constrained": "forced.",
+    "censures": "here, judgements.",
+    "industrious": "hard-working.",
+    "speculative": "based on guessing.",
+    "arbitrate": "here, decide."
+  },
+  "difficulty": "hard"
 }

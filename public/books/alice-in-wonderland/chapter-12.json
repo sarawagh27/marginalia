@@ -3,295 +3,447 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "Alice’s Evidence"
+      "text": "Alice’s Evidence",
+      "modern": "Alice’s Evidence"
     },
     {
       "id": "p2",
-      "text": "“Here!” cried Alice, quite forgetting in the flurry of the moment how large she had grown in the last few minutes, and she jumped up in such a hurry that she tipped over the jury-box with the edge of her skirt, upsetting all the jurymen on to the heads of the crowd below, and there they lay sprawling about, reminding her very much of a globe of goldfish she had accidentally upset the week before."
+      "text": "“Here!” cried Alice, quite forgetting in the flurry of the moment how large she had grown in the last few minutes, and she jumped up in such a hurry that she tipped over the jury-box with the edge of her skirt, upsetting all the jurymen on to the heads of the crowd below, and there they lay sprawling about, reminding her very much of a globe of goldfish she had accidentally upset the week before.",
+      "modern": "“Here!” cried Alice, quite forgetting, in the excitement of the moment, how large she had grown in the last few minutes. She jumped up in such a hurry that she knocked over the jury box with the edge of her skirt, and threw all the jurymen onto the heads of the crowd below. There they lay, spread out in all directions, reminding her very much of a bowl of goldfish that she had knocked over by accident the week before."
     },
     {
       "id": "p3",
-      "text": "“Oh, I beg your pardon!” she exclaimed in a tone of great dismay, and began picking them up again as quickly as she could, for the accident of the goldfish kept running in her head, and she had a vague sort of idea that they must be collected at once and put back into the jury-box, or they would die."
+      "text": "“Oh, I beg your pardon!” she exclaimed in a tone of great dismay, and began picking them up again as quickly as she could, for the accident of the goldfish kept running in her head, and she had a vague sort of idea that they must be collected at once and put back into the jury-box, or they would die.",
+      "modern": "“Oh, I’m so sorry!” she cried in great alarm, and began picking them up again as quickly as she could, because she kept thinking of the accident with the goldfish, and she had a sort of idea that they must be gathered up at once and put back into the jury box, or they would die."
     },
     {
       "id": "p4",
-      "text": "“The trial cannot proceed,” said the King in a very grave voice, “until all the jurymen are back in their proper places—all,” he repeated with great emphasis, looking hard at Alice as he said so."
+      "text": "“The trial cannot proceed,” said the King in a very grave voice, “until all the jurymen are back in their proper places—all,” he repeated with great emphasis, looking hard at Alice as he said so.",
+      "modern": "“The trial can’t go on,” said the King in a very serious voice, “until all the jurymen are back in their proper places. All,” he repeated very strongly, looking hard at Alice as he said it."
     },
     {
       "id": "p5",
-      "text": "Alice looked at the jury-box, and saw that, in her haste, she had put the Lizard in head downwards, and the poor little thing was waving its tail about in a melancholy way, being quite unable to move. She soon got it out again, and put it right; “not that it signifies much,” she said to herself; “I should think it would be quite as much use in the trial one way up as the other.”"
+      "text": "Alice looked at the jury-box, and saw that, in her haste, she had put the Lizard in head downwards, and the poor little thing was waving its tail about in a melancholy way, being quite unable to move. She soon got it out again, and put it right; “not that it signifies much,” she said to herself; “I should think it would be quite as much use in the trial one way up as the other.”",
+      "modern": "Alice looked at the jury box, and saw that in her hurry she had put the Lizard in upside down, and the poor little thing was waving its tail about sadly, as it was quite unable to move. She soon got it out again and put it the right way up. “Not that it matters much,” she said to herself. “I should think it would be just as much use in the trial one way up as the other.”"
     },
     {
       "id": "p6",
-      "text": "As soon as the jury had a little recovered from the shock of being upset, and their slates and pencils had been found and handed back to them, they set to work very diligently to write out a history of the accident, all except the Lizard, who seemed too much overcome to do anything but sit with its mouth open, gazing up into the roof of the court."
+      "text": "As soon as the jury had a little recovered from the shock of being upset, and their slates and pencils had been found and handed back to them, they set to work very diligently to write out a history of the accident, all except the Lizard, who seemed too much overcome to do anything but sit with its mouth open, gazing up into the roof of the court.",
+      "modern": "As soon as the jury had recovered a little from the shock of being knocked over, and their slates and pencils had been found and given back to them, they set to work very carefully to write out a history of the accident. All, that is, except the Lizard, who seemed too upset to do anything but sit with its mouth open, staring up at the roof of the court."
     },
     {
       "id": "p7",
-      "text": "“What do you know about this business?” the King said to Alice."
+      "text": "“What do you know about this business?” the King said to Alice.",
+      "modern": "“What do you know about this business?” the King said to Alice."
     },
     {
       "id": "p8",
-      "text": "“Nothing,” said Alice."
+      "text": "“Nothing,” said Alice.",
+      "modern": "“Nothing,” said Alice."
     },
     {
       "id": "p9",
-      "text": "“Nothing whatever?” persisted the King."
+      "text": "“Nothing whatever?” persisted the King.",
+      "modern": "“Nothing at all?” insisted the King."
     },
     {
       "id": "p10",
-      "text": "“Nothing whatever,” said Alice."
+      "text": "“Nothing whatever,” said Alice.",
+      "modern": "“Nothing at all,” said Alice."
     },
     {
       "id": "p11",
-      "text": "“That’s very important,” the King said, turning to the jury. They were just beginning to write this down on their slates, when the White Rabbit interrupted: “Unimportant, your Majesty means, of course,” he said in a very respectful tone, but frowning and making faces at him as he spoke."
+      "text": "“That’s very important,” the King said, turning to the jury. They were just beginning to write this down on their slates, when the White Rabbit interrupted: “Unimportant, your Majesty means, of course,” he said in a very respectful tone, but frowning and making faces at him as he spoke.",
+      "modern": "“That’s very important,” the King said, turning to the jury. They were just beginning to write this down on their slates when the White Rabbit interrupted. “Unimportant, your Majesty means, of course,” he said in a very respectful voice, but frowning and making faces at him as he spoke."
     },
     {
       "id": "p12",
-      "text": "“Unimportant, of course, I meant,” the King hastily said, and went on to himself in an undertone,"
+      "text": "“Unimportant, of course, I meant,” the King hastily said, and went on to himself in an undertone,",
+      "modern": "“Unimportant, of course, I meant,” the King said quickly, and he went on quietly to himself,"
     },
     {
       "id": "p13",
-      "text": "“important—unimportant—unimportant—important—” as if he were trying which word sounded best."
+      "text": "“important—unimportant—unimportant—important—” as if he were trying which word sounded best.",
+      "modern": "“important, unimportant, unimportant, important,” as if he were trying to see which word sounded best."
     },
     {
       "id": "p14",
-      "text": "Some of the jury wrote it down “important,” and some “unimportant.” Alice could see this, as she was near enough to look over their slates; “but it doesn’t matter a bit,” she thought to herself."
+      "text": "Some of the jury wrote it down “important,” and some “unimportant.” Alice could see this, as she was near enough to look over their slates; “but it doesn’t matter a bit,” she thought to herself.",
+      "modern": "Some of the jury wrote it down as “important,” and some as “unimportant.” Alice could see this, as she was near enough to look over their slates. “But it doesn’t matter a bit,” she thought to herself."
     },
     {
       "id": "p15",
-      "text": "At this moment the King, who had been for some time busily writing in his note-book, cackled out “Silence!” and read out from his book, “Rule Forty-two. All persons more than a mile high to leave the court.”"
+      "text": "At this moment the King, who had been for some time busily writing in his note-book, cackled out “Silence!” and read out from his book, “Rule Forty-two. All persons more than a mile high to leave the court.”",
+      "modern": "At this moment the King, who had been busily writing in his notebook for some time, called out, “Silence!” and read out from his book, “Rule Forty-two. All persons more than a mile high must leave the court.”"
     },
     {
       "id": "p16",
-      "text": "Everybody looked at Alice."
+      "text": "Everybody looked at Alice.",
+      "modern": "Everybody looked at Alice."
     },
     {
       "id": "p17",
-      "text": "“I’m not a mile high,” said Alice."
+      "text": "“I’m not a mile high,” said Alice.",
+      "modern": "“I’m not a mile high,” said Alice."
     },
     {
       "id": "p18",
-      "text": "“You are,” said the King."
+      "text": "“You are,” said the King.",
+      "modern": "“You are,” said the King."
     },
     {
       "id": "p19",
-      "text": "“Nearly two miles high,” added the Queen."
+      "text": "“Nearly two miles high,” added the Queen.",
+      "modern": "“Nearly two miles high,” added the Queen."
     },
     {
       "id": "p20",
-      "text": "“Well, I shan’t go, at any rate,” said Alice: “besides, that’s not a regular rule: you invented it just now.”"
+      "text": "“Well, I shan’t go, at any rate,” said Alice: “besides, that’s not a regular rule: you invented it just now.”",
+      "modern": "“Well, I won’t go, anyway,” said Alice. “Besides, that’s not a real rule. You invented it just now.”"
     },
     {
       "id": "p21",
-      "text": "“It’s the oldest rule in the book,” said the King."
+      "text": "“It’s the oldest rule in the book,” said the King.",
+      "modern": "“It’s the oldest rule in the book,” said the King."
     },
     {
       "id": "p22",
-      "text": "“Then it ought to be Number One,” said Alice."
+      "text": "“Then it ought to be Number One,” said Alice.",
+      "modern": "“Then it ought to be Number One,” said Alice."
     },
     {
       "id": "p23",
-      "text": "The King turned pale, and shut his note-book hastily. “Consider your verdict,” he said to the jury, in a low, trembling voice."
+      "text": "The King turned pale, and shut his note-book hastily. “Consider your verdict,” he said to the jury, in a low, trembling voice.",
+      "modern": "The King turned pale, and shut his notebook quickly. “Decide on your verdict,” he said to the jury in a low, trembling voice."
     },
     {
       "id": "p24",
-      "text": "“There’s more evidence to come yet, please your Majesty,” said the White Rabbit, jumping up in a great hurry; “this paper has just been picked up.”"
+      "text": "“There’s more evidence to come yet, please your Majesty,” said the White Rabbit, jumping up in a great hurry; “this paper has just been picked up.”",
+      "modern": "“There’s more evidence to come yet, please, your Majesty,” said the White Rabbit, jumping up in a great hurry. “This paper has just been picked up.”"
     },
     {
       "id": "p25",
-      "text": "“What’s in it?” said the Queen."
+      "text": "“What’s in it?” said the Queen.",
+      "modern": "“What’s in it?” said the Queen."
     },
     {
       "id": "p26",
-      "text": "“I haven’t opened it yet,” said the White Rabbit, “but it seems to be a letter, written by the prisoner to—to somebody.”"
+      "text": "“I haven’t opened it yet,” said the White Rabbit, “but it seems to be a letter, written by the prisoner to—to somebody.”",
+      "modern": "“I haven’t opened it yet,” said the White Rabbit, “but it seems to be a letter, written by the prisoner to... to somebody.”"
     },
     {
       "id": "p27",
-      "text": "“It must have been that,” said the King, “unless it was written to nobody, which isn’t usual, you know.”"
+      "text": "“It must have been that,” said the King, “unless it was written to nobody, which isn’t usual, you know.”",
+      "modern": "“It must have been that,” said the King, “unless it was written to nobody, which isn’t usual, you know.”"
     },
     {
       "id": "p28",
-      "text": "“Who is it directed to?” said one of the jurymen."
+      "text": "“Who is it directed to?” said one of the jurymen.",
+      "modern": "“Who is it addressed to?” said one of the jurymen."
     },
     {
       "id": "p29",
-      "text": "“It isn’t directed at all,” said the White Rabbit; “in fact, there’s nothing written on the outside.” He unfolded the paper as he spoke, and added “It isn’t a letter, after all: it’s a set of verses.”"
+      "text": "“It isn’t directed at all,” said the White Rabbit; “in fact, there’s nothing written on the outside.” He unfolded the paper as he spoke, and added “It isn’t a letter, after all: it’s a set of verses.”",
+      "modern": "“It isn’t addressed at all,” said the White Rabbit. “In fact, there’s nothing written on the outside.” He unfolded the paper as he spoke, and added, “It isn’t a letter, after all. It’s a poem.”"
     },
     {
       "id": "p30",
-      "text": "“Are they in the prisoner’s handwriting?” asked another of the jurymen."
+      "text": "“Are they in the prisoner’s handwriting?” asked another of the jurymen.",
+      "modern": "“Is it in the prisoner’s handwriting?” asked another of the jurymen."
     },
     {
       "id": "p31",
-      "text": "“No, they’re not,” said the White Rabbit, “and that’s the queerest thing about it.” (The jury all looked puzzled.)"
+      "text": "“No, they’re not,” said the White Rabbit, “and that’s the queerest thing about it.” (The jury all looked puzzled.)",
+      "modern": "“No, it isn’t,” said the White Rabbit, “and that’s the strangest thing about it.” (The jury all looked puzzled.)"
     },
     {
       "id": "p32",
-      "text": "“He must have imitated somebody else’s hand,” said the King. (The jury all brightened up again.)"
+      "text": "“He must have imitated somebody else’s hand,” said the King. (The jury all brightened up again.)",
+      "modern": "“He must have copied somebody else’s handwriting,” said the King. (The jury all looked happier again.)"
     },
     {
       "id": "p33",
-      "text": "“Please your Majesty,” said the Knave, “I didn’t write it, and they can’t prove I did: there’s no name signed at the end.”"
+      "text": "“Please your Majesty,” said the Knave, “I didn’t write it, and they can’t prove I did: there’s no name signed at the end.”",
+      "modern": "“Please, your Majesty,” said the Knave, “I didn’t write it, and they can’t prove that I did. There’s no name signed at the end.”"
     },
     {
       "id": "p34",
-      "text": "“If you didn’t sign it,” said the King, “that only makes the matter worse. You must have meant some mischief, or else you’d have signed your name like an honest man.”"
+      "text": "“If you didn’t sign it,” said the King, “that only makes the matter worse. You must have meant some mischief, or else you’d have signed your name like an honest man.”",
+      "modern": "“If you didn’t sign it,” said the King, “that only makes things worse. You must have meant to do something bad, or else you’d have signed your name like an honest man.”"
     },
     {
       "id": "p35",
-      "text": "There was a general clapping of hands at this: it was the first really clever thing the King had said that day."
+      "text": "There was a general clapping of hands at this: it was the first really clever thing the King had said that day.",
+      "modern": "Everybody clapped their hands at this. It was the first really clever thing the King had said that day."
     },
     {
       "id": "p36",
-      "text": "“That proves his guilt,” said the Queen."
+      "text": "“That proves his guilt,” said the Queen.",
+      "modern": "“That proves he’s guilty,” said the Queen."
     },
     {
       "id": "p37",
-      "text": "“It proves nothing of the sort!” said Alice. “Why, you don’t even know what they’re about!”"
+      "text": "“It proves nothing of the sort!” said Alice. “Why, you don’t even know what they’re about!”",
+      "modern": "“It proves nothing of the kind!” said Alice. “Why, you don’t even know what the poem’s about!”"
     },
     {
       "id": "p38",
-      "text": "“Read them,” said the King."
+      "text": "“Read them,” said the King.",
+      "modern": "“Read it,” said the King."
     },
     {
       "id": "p39",
-      "text": "The White Rabbit put on his spectacles. “Where shall I begin, please your Majesty?” he asked."
+      "text": "The White Rabbit put on his spectacles. “Where shall I begin, please your Majesty?” he asked.",
+      "modern": "The White Rabbit put on his glasses. “Where shall I begin, please, your Majesty?” he asked."
     },
     {
       "id": "p40",
-      "text": "“Begin at the beginning,” the King said gravely, “and go on till you come to the end: then stop.”"
+      "text": "“Begin at the beginning,” the King said gravely, “and go on till you come to the end: then stop.”",
+      "modern": "“Begin at the beginning,” the King said seriously, “and go on until you come to the end. Then stop.”"
     },
     {
       "id": "p41",
-      "text": "These were the verses the White Rabbit read:—"
+      "text": "These were the verses the White Rabbit read:—",
+      "modern": "This was the poem that the White Rabbit read:"
     },
     {
       "id": "p42",
-      "text": "“They told me you had been to her, And mentioned me to him: She gave me a good character, But said I could not swim."
+      "text": "“They told me you had been to her, And mentioned me to him: She gave me a good character, But said I could not swim.",
+      "modern": "“They told me you had been to her, and talked of me to him. She said good things about me, but she said I could not swim."
     },
     {
       "id": "p43",
-      "text": "He sent them word I had not gone (We know it to be true): If she should push the matter on, What would become of you?"
+      "text": "He sent them word I had not gone (We know it to be true): If she should push the matter on, What would become of you?",
+      "modern": "He sent them word I had not gone (we know that this is true). If she should go on with the matter, what would become of you?"
     },
     {
       "id": "p44",
-      "text": "I gave her one, they gave him two, You gave us three or more; They all returned from him to you, Though they were mine before."
+      "text": "I gave her one, they gave him two, You gave us three or more; They all returned from him to you, Though they were mine before.",
+      "modern": "I gave her one, they gave him two, you gave us three or more. They all returned from him to you, though they were mine before."
     },
     {
       "id": "p45",
-      "text": "If I or she should chance to be Involved in this affair, He trusts to you to set them free, Exactly as we were."
+      "text": "If I or she should chance to be Involved in this affair, He trusts to you to set them free, Exactly as we were.",
+      "modern": "If I or she should chance to be mixed up in this affair, he trusts that you will set them free, exactly as we were."
     },
     {
       "id": "p46",
-      "text": "My notion was that you had been (Before she had this fit) An obstacle that came between Him, and ourselves, and it."
+      "text": "My notion was that you had been (Before she had this fit) An obstacle that came between Him, and ourselves, and it.",
+      "modern": "My idea was that you had been (before she had this fit) something that came in the way of him, and ourselves, and it."
     },
     {
       "id": "p47",
-      "text": "Don’t let him know she liked them best, For this must ever be A secret, kept from all the rest, Between yourself and me.”"
+      "text": "Don’t let him know she liked them best, For this must ever be A secret, kept from all the rest, Between yourself and me.”",
+      "modern": "Don’t let him know she liked them best, for this must always be a secret, kept from all the rest, between yourself and me.”"
     },
     {
       "id": "p48",
-      "text": "“That’s the most important piece of evidence we’ve heard yet,” said the King, rubbing his hands; “so now let the jury—”"
+      "text": "“That’s the most important piece of evidence we’ve heard yet,” said the King, rubbing his hands; “so now let the jury—”",
+      "modern": "“That’s the most important piece of evidence we’ve heard yet,” said the King, rubbing his hands. “So now let the jury—”"
     },
     {
       "id": "p49",
-      "text": "“If any one of them can explain it,” said Alice, (she had grown so large in the last few minutes that she wasn’t a bit afraid of interrupting him,) “I’ll give him sixpence. I don’t believe there’s an atom of meaning in it.”"
+      "text": "“If any one of them can explain it,” said Alice, (she had grown so large in the last few minutes that she wasn’t a bit afraid of interrupting him,) “I’ll give him sixpence. I don’t believe there’s an atom of meaning in it.”",
+      "modern": "“If any one of them can explain it,” said Alice (she had grown so large in the last few minutes that she was not a bit afraid of interrupting him), “I’ll give him sixpence. I don’t believe there’s a tiny bit of meaning in it.”"
     },
     {
       "id": "p50",
-      "text": "The jury all wrote down on their slates, “She doesn’t believe there’s an atom of meaning in it,” but none of them attempted to explain the paper."
+      "text": "The jury all wrote down on their slates, “She doesn’t believe there’s an atom of meaning in it,” but none of them attempted to explain the paper.",
+      "modern": "The jury all wrote down on their slates, “She doesn’t believe there’s a tiny bit of meaning in it,” but none of them tried to explain the paper."
     },
     {
       "id": "p51",
-      "text": "“If there’s no meaning in it,” said the King, “that saves a world of trouble, you know, as we needn’t try to find any. And yet I don’t know,” he went on, spreading out the verses on his knee, and looking at them with one eye; “I seem to see some meaning in them, after all. “—said I could not swim—” you can’t swim, can you?” he added, turning to the Knave."
+      "text": "“If there’s no meaning in it,” said the King, “that saves a world of trouble, you know, as we needn’t try to find any. And yet I don’t know,” he went on, spreading out the verses on his knee, and looking at them with one eye; “I seem to see some meaning in them, after all. “—said I could not swim—” you can’t swim, can you?” he added, turning to the Knave.",
+      "modern": "“If there’s no meaning in it,” said the King, “that saves us a lot of trouble, you know, as we needn’t try to find any. And yet I don’t know,” he went on, spreading out the poem on his knee and looking at it with one eye. “I seem to see some meaning in it, after all. ‘—said I could not swim—’ You can’t swim, can you?” he added, turning to the Knave."
     },
     {
       "id": "p52",
-      "text": "The Knave shook his head sadly. “Do I look like it?” he said. (Which he certainly did not, being made entirely of cardboard.)"
+      "text": "The Knave shook his head sadly. “Do I look like it?” he said. (Which he certainly did not, being made entirely of cardboard.)",
+      "modern": "The Knave shook his head sadly. “Do I look as if I can?” he said. (And he certainly did not, as he was made completely of cardboard.)"
     },
     {
       "id": "p53",
-      "text": "“All right, so far,” said the King, and he went on muttering over the verses to himself: “‘We know it to be true—’ that’s the jury, of course—‘I gave her one, they gave him two—’ why, that must be what he did with the tarts, you know—”"
+      "text": "“All right, so far,” said the King, and he went on muttering over the verses to himself: “‘We know it to be true—’ that’s the jury, of course—‘I gave her one, they gave him two—’ why, that must be what he did with the tarts, you know—”",
+      "modern": "“All right, so far,” said the King, and he went on reading bits of the poem quietly to himself. “‘We know that this is true’: that’s the jury, of course. ‘I gave her one, they gave him two’: why, that must be what he did with the tarts, you know—”"
     },
     {
       "id": "p54",
-      "text": "“But, it goes on ‘they all returned from him to you,’” said Alice."
+      "text": "“But, it goes on ‘they all returned from him to you,’” said Alice.",
+      "modern": "“But it goes on, ‘they all returned from him to you,’” said Alice."
     },
     {
       "id": "p55",
-      "text": "“Why, there they are!” said the King triumphantly, pointing to the tarts on the table. “Nothing can be clearer than that. Then again—‘before she had this fit—’ you never had fits, my dear, I think?” he said to the Queen."
+      "text": "“Why, there they are!” said the King triumphantly, pointing to the tarts on the table. “Nothing can be clearer than that. Then again—‘before she had this fit—’ you never had fits, my dear, I think?” he said to the Queen.",
+      "modern": "“Why, there they are!” said the King proudly, pointing to the tarts on the table. “Nothing can be clearer than that. Then again, ‘before she had this fit.’ You never had fits, my dear, I think?” he said to the Queen."
     },
     {
       "id": "p56",
-      "text": "“Never!” said the Queen furiously, throwing an inkstand at the Lizard as she spoke. (The unfortunate little Bill had left off writing on his slate with one finger, as he found it made no mark; but he now hastily began again, using the ink, that was trickling down his face, as long as it lasted.)"
+      "text": "“Never!” said the Queen furiously, throwing an inkstand at the Lizard as she spoke. (The unfortunate little Bill had left off writing on his slate with one finger, as he found it made no mark; but he now hastily began again, using the ink, that was trickling down his face, as long as it lasted.)",
+      "modern": "“Never!” said the Queen furiously, throwing a pot of ink at the Lizard as she spoke. (The unlucky little Bill had stopped writing on his slate with one finger, as he found that it made no mark. But now he quickly began again, using the ink that was running down his face, as long as it lasted.)"
     },
     {
       "id": "p57",
-      "text": "“Then the words don’t fit you,” said the King, looking round the court with a smile. There was a dead silence."
+      "text": "“Then the words don’t fit you,” said the King, looking round the court with a smile. There was a dead silence.",
+      "modern": "“Then the words don’t fit you,” said the King, looking around the court with a smile. There was a dead silence."
     },
     {
       "id": "p58",
-      "text": "“It’s a pun!” the King added in an offended tone, and everybody laughed, “Let the jury consider their verdict,” the King said, for about the twentieth time that day."
+      "text": "“It’s a pun!” the King added in an offended tone, and everybody laughed, “Let the jury consider their verdict,” the King said, for about the twentieth time that day.",
+      "modern": "“It’s a joke with words!” the King added in an offended voice, and everybody laughed. “Let the jury decide on their verdict,” the King said, for about the twentieth time that day."
     },
     {
       "id": "p59",
-      "text": "“No, no!” said the Queen. “Sentence first—verdict afterwards.”"
+      "text": "“No, no!” said the Queen. “Sentence first—verdict afterwards.”",
+      "modern": "“No, no!” said the Queen. “Sentence first, verdict afterwards.”"
     },
     {
       "id": "p60",
-      "text": "“Stuff and nonsense!” said Alice loudly. “The idea of having the sentence first!”"
+      "text": "“Stuff and nonsense!” said Alice loudly. “The idea of having the sentence first!”",
+      "modern": "“What nonsense!” said Alice loudly. “The idea of having the sentence first!”"
     },
     {
       "id": "p61",
-      "text": "“Hold your tongue!” said the Queen, turning purple."
+      "text": "“Hold your tongue!” said the Queen, turning purple.",
+      "modern": "“Be quiet!” said the Queen, turning purple."
     },
     {
       "id": "p62",
-      "text": "“I won’t!” said Alice."
+      "text": "“I won’t!” said Alice.",
+      "modern": "“I won’t!” said Alice."
     },
     {
       "id": "p63",
-      "text": "“Off with her head!” the Queen shouted at the top of her voice. Nobody moved."
+      "text": "“Off with her head!” the Queen shouted at the top of her voice. Nobody moved.",
+      "modern": "“Off with her head!” the Queen shouted at the top of her voice. Nobody moved."
     },
     {
       "id": "p64",
-      "text": "“Who cares for you?” said Alice, (she had grown to her full size by this time.) “You’re nothing but a pack of cards!”"
+      "text": "“Who cares for you?” said Alice, (she had grown to her full size by this time.) “You’re nothing but a pack of cards!”",
+      "modern": "“Who cares about you?” said Alice (she had grown to her full size by this time). “You’re nothing but a pack of cards!”"
     },
     {
       "id": "p65",
-      "text": "At this the whole pack rose up into the air, and came flying down upon her: she gave a little scream, half of fright and half of anger, and tried to beat them off, and found herself lying on the bank, with her head in the lap of her sister, who was gently brushing away some dead leaves that had fluttered down from the trees upon her face."
+      "text": "At this the whole pack rose up into the air, and came flying down upon her: she gave a little scream, half of fright and half of anger, and tried to beat them off, and found herself lying on the bank, with her head in the lap of her sister, who was gently brushing away some dead leaves that had fluttered down from the trees upon her face.",
+      "modern": "At this the whole pack rose up into the air and came flying down on her. She gave a little scream, half of fear and half of anger, and tried to beat them off, and found herself lying on the bank, with her head in the lap of her sister, who was gently brushing away some dead leaves that had floated down from the trees onto her face."
     },
     {
       "id": "p66",
-      "text": "“Wake up, Alice dear!” said her sister; “Why, what a long sleep you’ve had!”"
+      "text": "“Wake up, Alice dear!” said her sister; “Why, what a long sleep you’ve had!”",
+      "modern": "“Wake up, Alice dear!” said her sister. “Why, what a long sleep you’ve had!”"
     },
     {
       "id": "p67",
-      "text": "“Oh, I’ve had such a curious dream!” said Alice, and she told her sister, as well as she could remember them, all these strange Adventures of hers that you have just been reading about; and when she had finished, her sister kissed her, and said, “It was a curious dream, dear, certainly: but now run in to your tea; it’s getting late.” So Alice got up and ran off, thinking while she ran, as well she might, what a wonderful dream it had been."
+      "text": "“Oh, I’ve had such a curious dream!” said Alice, and she told her sister, as well as she could remember them, all these strange Adventures of hers that you have just been reading about; and when she had finished, her sister kissed her, and said, “It was a curious dream, dear, certainly: but now run in to your tea; it’s getting late.” So Alice got up and ran off, thinking while she ran, as well she might, what a wonderful dream it had been.",
+      "modern": "“Oh, I’ve had such a strange dream!” said Alice. And she told her sister, as well as she could remember them, all these strange adventures of hers that you have just been reading about. When she had finished, her sister kissed her and said, “It was a strange dream, dear, certainly. But now run in to your tea. It’s getting late.” So Alice got up and ran off, thinking as she ran, as well she might, what a wonderful dream it had been."
     },
     {
       "id": "p68",
-      "text": "But her sister sat still just as she left her, leaning her head on her hand, watching the setting sun, and thinking of little Alice and all her wonderful Adventures, till she too began dreaming after a fashion, and this was her dream:—"
+      "text": "But her sister sat still just as she left her, leaning her head on her hand, watching the setting sun, and thinking of little Alice and all her wonderful Adventures, till she too began dreaming after a fashion, and this was her dream:—",
+      "modern": "But her sister sat still just as she had left her, leaning her head on her hand, watching the sun go down, and thinking of little Alice and all her wonderful adventures, until she too began to dream in her own way, and this was her dream:"
     },
     {
       "id": "p69",
-      "text": "First, she dreamed of little Alice herself, and once again the tiny hands were clasped upon her knee, and the bright eager eyes were looking up into hers—she could hear the very tones of her voice, and see that queer little toss of her head to keep back the wandering hair that would always get into her eyes—and still as she listened, or seemed to listen, the whole place around her became alive with the strange creatures of her little sister’s dream."
+      "text": "First, she dreamed of little Alice herself, and once again the tiny hands were clasped upon her knee, and the bright eager eyes were looking up into hers—she could hear the very tones of her voice, and see that queer little toss of her head to keep back the wandering hair that would always get into her eyes—and still as she listened, or seemed to listen, the whole place around her became alive with the strange creatures of her little sister’s dream.",
+      "modern": "First, she dreamed of little Alice herself. Once again the tiny hands were holding her knee, and the bright, eager eyes were looking up into hers. She could hear the very sound of her voice, and see that funny little way she had of throwing back her head to keep out the loose hair that would always get into her eyes. And still, as she listened, or seemed to listen, the whole place around her came alive with the strange creatures of her little sister’s dream."
     },
     {
       "id": "p70",
-      "text": "The long grass rustled at her feet as the White Rabbit hurried by—the frightened Mouse splashed his way through the neighbouring pool—she could hear the rattle of the teacups as the March Hare and his friends shared their never-ending meal, and the shrill voice of the Queen ordering off her unfortunate guests to execution—once more the pig-baby was sneezing on the Duchess’s knee, while plates and dishes crashed around it—once more the shriek of the Gryphon, the squeaking of the Lizard’s slate-pencil, and the choking of the suppressed guinea-pigs, filled the air, mixed up with the distant sobs of the miserable Mock Turtle."
+      "text": "The long grass rustled at her feet as the White Rabbit hurried by—the frightened Mouse splashed his way through the neighbouring pool—she could hear the rattle of the teacups as the March Hare and his friends shared their never-ending meal, and the shrill voice of the Queen ordering off her unfortunate guests to execution—once more the pig-baby was sneezing on the Duchess’s knee, while plates and dishes crashed around it—once more the shriek of the Gryphon, the squeaking of the Lizard’s slate-pencil, and the choking of the suppressed guinea-pigs, filled the air, mixed up with the distant sobs of the miserable Mock Turtle.",
+      "modern": "The long grass moved at her feet as the White Rabbit hurried by. The frightened Mouse splashed his way through the pool close by. She could hear the noise of the teacups as the March Hare and his friends shared their never-ending meal, and the high voice of the Queen sending her unlucky guests off to be executed. Once more the pig-baby was sneezing on the Duchess’s knee, while plates and dishes crashed around it. Once more the scream of the Gryphon, the squeaking of the Lizard’s pencil, and the choking of the suppressed guinea pigs filled the air, mixed up with the far-off sobs of the miserable Mock Turtle."
     },
     {
       "id": "p71",
-      "text": "So she sat on, with closed eyes, and half believed herself in Wonderland, though she knew she had but to open them again, and all would change to dull reality—the grass would be only rustling in the wind, and the pool rippling to the waving of the reeds—the rattling teacups would change to tinkling sheep-bells, and the Queen’s shrill cries to the voice of the shepherd boy—and the sneeze of the baby, the shriek of the Gryphon, and all the other queer noises, would change (she knew) to the confused clamour of the busy farm-yard—while the lowing of the cattle in the distance would take the place of the Mock Turtle’s heavy sobs."
+      "text": "So she sat on, with closed eyes, and half believed herself in Wonderland, though she knew she had but to open them again, and all would change to dull reality—the grass would be only rustling in the wind, and the pool rippling to the waving of the reeds—the rattling teacups would change to tinkling sheep-bells, and the Queen’s shrill cries to the voice of the shepherd boy—and the sneeze of the baby, the shriek of the Gryphon, and all the other queer noises, would change (she knew) to the confused clamour of the busy farm-yard—while the lowing of the cattle in the distance would take the place of the Mock Turtle’s heavy sobs.",
+      "modern": "So she sat on, with closed eyes, and half believed that she was in Wonderland, though she knew that she only had to open them again, and everything would change back to dull, real life. The grass would only be moving in the wind, and the pool would only be stirring as the reeds waved. The noise of the teacups would change to the ringing of sheep bells, and the Queen’s high cries to the voice of the shepherd boy. And the sneeze of the baby, the scream of the Gryphon, and all the other strange noises, would change (she knew) to the mixed-up noise of the busy farmyard, while the far-off sound of the cattle would take the place of the Mock Turtle’s heavy sobs."
     },
     {
       "id": "p72",
-      "text": "Lastly, she pictured to herself how this same little sister of hers would, in the after-time, be herself a grown woman; and how she would keep, through all her riper years, the simple and loving heart of her childhood: and how she would gather about her other little children, and make their eyes bright and eager with many a strange tale, perhaps even with the dream of Wonderland of long ago: and how she would feel with all their simple sorrows, and find a pleasure in all their simple joys, remembering her own child-life, and the happy summer days."
+      "text": "Lastly, she pictured to herself how this same little sister of hers would, in the after-time, be herself a grown woman; and how she would keep, through all her riper years, the simple and loving heart of her childhood: and how she would gather about her other little children, and make their eyes bright and eager with many a strange tale, perhaps even with the dream of Wonderland of long ago: and how she would feel with all their simple sorrows, and find a pleasure in all their simple joys, remembering her own child-life, and the happy summer days.",
+      "modern": "Last of all, she imagined how this same little sister of hers would one day be a grown woman herself. She imagined how she would keep, through all her later years, the simple and loving heart of her childhood, and how she would gather other little children around her, and make their eyes bright and eager with many a strange story, perhaps even with the dream of Wonderland of long ago. And she imagined how she would share all their simple sorrows, and find pleasure in all their simple joys, remembering her own life as a child, and the happy summer days."
     },
     {
       "id": "p73",
-      "text": "THE END"
+      "text": "THE END",
+      "modern": "THE END"
     }
-  ]
+  ],
+  "recap": "Alice has grown so large that she knocks over the jury. The King uses a nonsense poem to prove that the Knave is guilty. The Queen wants the sentence before the verdict, and Alice says that this is nonsense. The Queen orders her head cut off, but Alice cries that they are only a pack of cards. The cards fly at her, and she wakes up beside her sister on the riverbank. It was all a dream. Her sister thinks about Wonderland, and imagines Alice as a grown woman who still has a child's heart.",
+  "characters": [
+    {
+      "name": "Alice",
+      "note": "A curious little girl who is lost in a strange, magical world."
+    },
+    {
+      "name": "The King of Hearts",
+      "note": "The judge, who invents rules and finds meanings where there are none."
+    },
+    {
+      "name": "The Queen of Hearts",
+      "note": "She wants to give the punishment first."
+    },
+    {
+      "name": "The Knave of Hearts",
+      "note": "The prisoner, who says that he did not write the poem."
+    },
+    {
+      "name": "The White Rabbit",
+      "note": "He reads the evidence to the court."
+    },
+    {
+      "name": "Bill the Lizard",
+      "note": "A small juror who has a very bad day."
+    },
+    {
+      "name": "Alice's sister",
+      "note": "She is sitting beside Alice on the riverbank."
+    }
+  ],
+  "difficulty": "easy",
+  "glossary": {
+    "flurry": "sudden excitement.",
+    "tipped over": "knocked over.",
+    "jurymen": "members of a jury.",
+    "sprawling": "lying with arms and legs spread out.",
+    "dismay": "worry and shock.",
+    "vague": "not clear.",
+    "proceed": "go on.",
+    "emphasis": "special strength given to a word.",
+    "haste": "hurry.",
+    "signifies": "matters.",
+    "diligently": "with great care and effort.",
+    "overcome": "here, too upset to act.",
+    "gazing": "looking for a long time.",
+    "undertone": "a low voice.",
+    "cackled": "laughed or spoke in a high, rough voice.",
+    "verdict": "the jury's decision.",
+    "directed": "here, addressed.",
+    "verses": "lines of poetry.",
+    "imitated": "copied.",
+    "mischief": "bad behaviour, trouble.",
+    "guilt": "having done something wrong.",
+    "obstacle": "something that blocks the way.",
+    "sixpence": "an old British coin.",
+    "atom": "here, the smallest bit.",
+    "attempted": "tried.",
+    "cardboard": "thick, stiff paper.",
+    "fit": "here, both a sudden attack of illness or anger and \"suit\".",
+    "inkstand": "a holder for a pot of ink.",
+    "trickling": "flowing slowly in a thin line.",
+    "pun": "a joke that uses a word with two meanings.",
+    "sentence": "here, the punishment given by a court.",
+    "hold your tongue": "be quiet.",
+    "fluttered": "moved lightly through the air.",
+    "clasped": "held tightly.",
+    "rustled": "made a soft, dry sound.",
+    "neighbouring": "near.",
+    "shrill": "high and sharp.",
+    "suppressed": "stopped by force.",
+    "rippling": "moving in very small waves.",
+    "reeds": "tall plants that grow in water.",
+    "tinkling": "ringing lightly.",
+    "shepherd": "a person who looks after sheep.",
+    "clamour": "loud, confused noise.",
+    "lowing": "the sound made by cows.",
+    "riper": "here, older, more grown-up."
+  }
 }

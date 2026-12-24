@@ -1,5 +1,5 @@
 {
-  "title": "Act IV · Scene IV. Hall In Capulet’S House",
+  "title": "Act IV · Scene IV. Hall In Capulet’s House",
   "format": "play",
   "paragraphs": [
     {
@@ -11,13 +11,15 @@
       "id": "p2",
       "text": "Hold, take these keys and fetch more spices, Nurse.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here, take these keys and fetch more spices, Nurse."
     },
     {
       "id": "p3",
       "text": "They call for dates and quinces in the pastry.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They’re asking for dates and quinces in the pastry kitchen."
     },
     {
       "id": "p4",
@@ -28,25 +30,29 @@
       "id": "p5",
       "text": "Come, stir, stir, stir! The second cock hath crow’d,\nThe curfew bell hath rung, ’tis three o’clock.\nLook to the bak’d meats, good Angelica;\nSpare not for cost.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come on, get moving, get moving! The cock has crowed twice and the bell has rung. It’s three o’clock. Look after the pies, good Angelica. Don’t worry about the cost."
     },
     {
       "id": "p6",
       "text": "Go, you cot-quean, go,\nGet you to bed; faith, you’ll be sick tomorrow\nFor this night’s watching.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go on, you old busybody, get to bed! Really, you’ll be ill tomorrow from staying up tonight."
     },
     {
       "id": "p7",
       "text": "No, not a whit. What! I have watch’d ere now\nAll night for lesser cause, and ne’er been sick.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, not at all. What! I’ve stayed up all night before for less important reasons, and I’ve never been ill."
     },
     {
       "id": "p8",
       "text": "Ay, you have been a mouse-hunt in your time;\nBut I will watch you from such watching now.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, you used to chase women in your time, but I’ll make sure you don’t stay up like that now."
     },
     {
       "id": "p9",
@@ -57,7 +63,8 @@
       "id": "p10",
       "text": "A jealous-hood, a jealous-hood!",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A jealous woman, a jealous woman!"
     },
     {
       "id": "p11",
@@ -67,19 +74,23 @@
     {
       "id": "p12",
       "text": "Now, fellow, what’s there?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Capulet",
+      "modern": "Now, man, what have you got there?"
     },
     {
       "id": "p13",
       "text": "Things for the cook, sir; but I know not what.",
       "speaker": "First Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Things for the cook, sir, but I don’t know what."
     },
     {
       "id": "p14",
       "text": "Make haste, make haste.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hurry, hurry."
     },
     {
       "id": "p15",
@@ -89,13 +100,16 @@
     {
       "id": "p16",
       "text": "—Sirrah, fetch drier logs.\nCall Peter, he will show thee where they are.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Capulet",
+      "modern": "You, fetch some drier logs. Call Peter, he’ll show you where they are."
     },
     {
       "id": "p17",
       "text": "I have a head, sir, that will find out logs\nAnd never trouble Peter for the matter.",
       "speaker": "Second Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have a head that can find logs, sir. I won’t need to trouble Peter for that."
     },
     {
       "id": "p18",
@@ -106,7 +120,8 @@
       "id": "p19",
       "text": "Mass and well said; a merry whoreson, ha.\nThou shalt be loggerhead.—Good faith, ’tis day.\nThe County will be here with music straight,\nFor so he said he would. I hear him near.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well said, by God! A cheerful rascal, ha! We’ll call you a blockhead.—Good heavens, it’s daylight! The Count will be here with music soon. He said he would. I hear him coming."
     },
     {
       "id": "p20",
@@ -116,7 +131,9 @@
     {
       "id": "p21",
       "text": "Nurse! Wife! What, ho! What, Nurse, I say!",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Capulet",
+      "modern": "Nurse! Wife! Hey there! Hey, Nurse, I say!"
     },
     {
       "id": "p22",
@@ -126,12 +143,40 @@
     {
       "id": "p23",
       "text": "Go waken Juliet, go and trim her up.\nI’ll go and chat with Paris. Hie, make haste,\nMake haste; the bridegroom he is come already.\nMake haste I say.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Capulet",
+      "modern": "Go and wake Juliet. Go and get her dressed. I’ll go and chat with Paris. Hurry, be quick, be quick! The bridegroom is here already. Be quick, I say!"
     },
     {
       "id": "p24",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "The Capulet house is busy all night with cooking and preparations for the wedding. Capulet fusses over everything, while his wife and the Nurse tease him. At daybreak, music announces that Paris is arriving, and Capulet sends the Nurse to wake Juliet.",
+  "characters": [
+    {
+      "name": "Capulet",
+      "note": "Too excited about the wedding to go to bed."
+    },
+    {
+      "name": "Lady Capulet",
+      "note": "Organising the food."
+    },
+    {
+      "name": "The Nurse",
+      "note": "Helping in the kitchen."
+    }
+  ],
+  "glossary": {
+    "quinces": "hard yellow fruits used in cooking.",
+    "curfew": "here, a bell that rang at set hours.",
+    "quean": "a ‘cot-quean’ is a man who does housework.",
+    "whit": "a tiny amount.",
+    "whoreson": "here, a rough, friendly insult.",
+    "loggerhead": "a stupid person; a pun on logs.",
+    "straight": "here, right away.",
+    "hie": "hurry."
+  },
+  "difficulty": "hard"
 }

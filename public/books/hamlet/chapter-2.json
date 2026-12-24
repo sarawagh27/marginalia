@@ -11,19 +11,22 @@
       "id": "p2",
       "text": "Though yet of Hamlet our dear brother’s death\nThe memory be green, and that it us befitted\nTo bear our hearts in grief, and our whole kingdom\nTo be contracted in one brow of woe;\nYet so far hath discretion fought with nature\nThat we with wisest sorrow think on him,\nTogether with remembrance of ourselves.\nTherefore our sometime sister, now our queen,\nTh’imperial jointress to this warlike state,\nHave we, as ’twere with a defeated joy,\nWith one auspicious and one dropping eye,\nWith mirth in funeral, and with dirge in marriage,\nIn equal scale weighing delight and dole,\nTaken to wife; nor have we herein barr’d\nYour better wisdoms, which have freely gone\nWith this affair along. For all, our thanks.\nNow follows, that you know young Fortinbras,\nHolding a weak supposal of our worth,\nOr thinking by our late dear brother’s death\nOur state to be disjoint and out of frame,\nColleagued with this dream of his advantage,\nHe hath not fail’d to pester us with message,\nImporting the surrender of those lands\nLost by his father, with all bonds of law,\nTo our most valiant brother. So much for him.\nNow for ourself and for this time of meeting:\nThus much the business is: we have here writ\nTo Norway, uncle of young Fortinbras,\nWho, impotent and bed-rid, scarcely hears\nOf this his nephew’s purpose, to suppress\nHis further gait herein; in that the levies,\nThe lists, and full proportions are all made\nOut of his subject: and we here dispatch\nYou, good Cornelius, and you, Voltemand,\nFor bearers of this greeting to old Norway,\nGiving to you no further personal power\nTo business with the King, more than the scope\nOf these dilated articles allow.\nFarewell; and let your haste commend your duty.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The memory of the death of Hamlet, our dear brother, is still fresh, and it was right for us to carry grief in our hearts, and for our whole kingdom to draw together in one sad face. But good sense has fought so hard against natural feeling that we now think of him with a wise kind of sorrow, and remember ourselves as well. And so I have married the woman who was once my sister-in-law and is now my queen, and who shares the rule of this warlike country with me. I did it with a joy that was half defeated, with one happy eye and one weeping eye, with laughter at the funeral and sad songs at the wedding, giving equal weight to delight and to sorrow. And I have not gone against your own better judgement, because you have freely agreed with this matter all along. Our thanks to you all. Now for the next thing. As you know, young Fortinbras has a low opinion of our strength, or thinks that our country is broken and in disorder because of our dear brother’s recent death. With this dream of gaining something from it, he has not failed to trouble us with messages, demanding that we give up those lands that his father lost, quite legally, to our very brave brother. So much for him. Now for ourselves, and the reason for this meeting. The business is this. We have written here to the King of Norway, young Fortinbras’s uncle, who is weak and cannot leave his bed, and hardly hears what his nephew is planning. We ask him to stop Fortinbras from going any further, because all the soldiers and supplies are being taken from the King’s own people. And we are now sending you, good Cornelius, and you, Voltemand, to carry this greeting to the old King of Norway. We give you no more power to deal with the King than these detailed instructions allow. Goodbye, and show us your loyalty by hurrying."
     },
     {
       "id": "p3",
-      "text": "CORNELIUS and VOLTEMAND.\nIn that, and all things, will we show our duty.",
+      "text": "In that, and all things, will we show our duty.",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "Cornelius and Voltemand",
+      "modern": "In this, and in everything, we will show you our loyalty."
     },
     {
       "id": "p4",
       "text": "We doubt it nothing: heartily farewell.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We don’t doubt it at all. Goodbye, with all our heart."
     },
     {
       "id": "p5",
@@ -34,97 +37,113 @@
       "id": "p6",
       "text": "And now, Laertes, what’s the news with you?\nYou told us of some suit. What is’t, Laertes?\nYou cannot speak of reason to the Dane,\nAnd lose your voice. What wouldst thou beg, Laertes,\nThat shall not be my offer, not thy asking?\nThe head is not more native to the heart,\nThe hand more instrumental to the mouth,\nThan is the throne of Denmark to thy father.\nWhat wouldst thou have, Laertes?",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "And now, Laertes, what’s your news? You told us that you had something to ask. What is it, Laertes? You can’t ask the King of Denmark for anything reasonable and waste your words. What could you beg for, Laertes, that I wouldn’t offer you before you asked? The head isn’t closer to the heart, and the hand isn’t more useful to the mouth, than the throne of Denmark is to your father. What would you like, Laertes?"
     },
     {
       "id": "p7",
       "text": "Dread my lord,\nYour leave and favour to return to France,\nFrom whence though willingly I came to Denmark\nTo show my duty in your coronation;\nYet now I must confess, that duty done,\nMy thoughts and wishes bend again toward France,\nAnd bow them to your gracious leave and pardon.",
       "speaker": "Laertes",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My honoured lord, I’d like your kind permission to go back to France. I was glad to come from there to Denmark, to show my loyalty when you were crowned. But now that my duty is done, I must admit that my thoughts and wishes are turning towards France again, and I humbly ask you to be kind enough to let me go."
     },
     {
       "id": "p8",
       "text": "Have you your father’s leave? What says Polonius?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you have your father’s permission? What does Polonius say?"
     },
     {
       "id": "p9",
       "text": "He hath, my lord, wrung from me my slow leave\nBy laboursome petition; and at last\nUpon his will I seal’d my hard consent.\nI do beseech you give him leave to go.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, he has slowly squeezed my permission out of me by asking again and again, and in the end I agreed to what he wanted, though it was hard for me. I beg you to let him go."
     },
     {
       "id": "p10",
       "text": "Take thy fair hour, Laertes; time be thine,\nAnd thy best graces spend it at thy will!\nBut now, my cousin Hamlet, and my son—",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Enjoy your youth, Laertes. Your time is your own, and may you spend it as you like, using the best that’s in you! But now, Hamlet, my nephew, and my son—"
     },
     {
       "id": "p11",
       "text": "[Aside.] A little more than kin, and less than kind.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(Aside) A little more than a relative, and less than kind."
     },
     {
       "id": "p12",
       "text": "How is it that the clouds still hang on you?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why are the clouds still hanging over you?"
     },
     {
       "id": "p13",
       "text": "Not so, my lord, I am too much i’ the sun.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They’re not, my lord. I’m too much in the sun."
     },
     {
       "id": "p14",
       "text": "Good Hamlet, cast thy nighted colour off,\nAnd let thine eye look like a friend on Denmark.\nDo not for ever with thy vailed lids\nSeek for thy noble father in the dust.\nThou know’st ’tis common, all that lives must die,\nPassing through nature to eternity.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good Hamlet, take off those colours, dark as night, and look at the King of Denmark like a friend. Don’t go on for ever with your eyes cast down, looking for your noble father in the dust. You know that it’s common. Everything that lives must die, and pass through nature to eternity."
     },
     {
       "id": "p15",
       "text": "Ay, madam, it is common.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, madam, it is common."
     },
     {
       "id": "p16",
       "text": "If it be,\nWhy seems it so particular with thee?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If it is, why does it seem so special to you?"
     },
     {
       "id": "p17",
       "text": "Seems, madam! Nay, it is; I know not seems.\n’Tis not alone my inky cloak, good mother,\nNor customary suits of solemn black,\nNor windy suspiration of forc’d breath,\nNo, nor the fruitful river in the eye,\nNor the dejected haviour of the visage,\nTogether with all forms, moods, shows of grief,\nThat can denote me truly. These indeed seem,\nFor they are actions that a man might play;\nBut I have that within which passeth show;\nThese but the trappings and the suits of woe.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Seems, madam? No, it is. I don’t know what “seems” means. It’s not only my ink-black cloak, good mother, or the solemn black clothes that people always wear, or loud, forced sighs, or rivers of tears, or a sad face, or any of the other forms and moods and shows of grief, that can truly show what I am. Those things really do “seem,” because they’re things that a man could act. But I have something inside me that goes beyond any show. Those are only the clothes and decorations of sorrow."
     },
     {
       "id": "p18",
       "text": "’Tis sweet and commendable in your nature, Hamlet,\nTo give these mourning duties to your father;\nBut you must know, your father lost a father,\nThat father lost, lost his, and the survivor bound\nIn filial obligation, for some term\nTo do obsequious sorrow. But to persevere\nIn obstinate condolement is a course\nOf impious stubbornness. ’Tis unmanly grief,\nIt shows a will most incorrect to heaven,\nA heart unfortified, a mind impatient,\nAn understanding simple and unschool’d;\nFor what we know must be, and is as common\nAs any the most vulgar thing to sense,\nWhy should we in our peevish opposition\nTake it to heart? Fie, ’tis a fault to heaven,\nA fault against the dead, a fault to nature,\nTo reason most absurd, whose common theme\nIs death of fathers, and who still hath cried,\nFrom the first corse till he that died today,\n‘This must be so.’ We pray you throw to earth\nThis unprevailing woe, and think of us\nAs of a father; for let the world take note\nYou are the most immediate to our throne,\nAnd with no less nobility of love\nThan that which dearest father bears his son\nDo I impart toward you. For your intent\nIn going back to school in Wittenberg,\nIt is most retrograde to our desire:\nAnd we beseech you bend you to remain\nHere in the cheer and comfort of our eye,\nOur chiefest courtier, cousin, and our son.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s sweet of you, Hamlet, and it does you credit, to mourn for your father like this. But you must know that your father lost a father, and that father lost his too, and each son who was left had a duty to mourn for some time, as a son should. But to go on grieving so stubbornly is wrong, and an insult to God. It’s not manly grief. It shows a will that disobeys heaven, a weak heart, an impatient mind, and a simple, untaught understanding. We know that this must happen, and it’s as common as the most ordinary thing we see or hear. So why should we be childish and fight against it, and take it to heart? Shame! It’s a sin against heaven, a sin against the dead, a sin against nature, and quite absurd to anyone who can think. The death of fathers is a thing that we all know, and from the first dead body to the man who died today, reason has always cried, “This must be so.” Please throw this useless grief away, and think of me as a father. Let the whole world take note that you are next in line to my throne, and that I feel as noble a love for you as the dearest father feels for his son. As for your plan of going back to university in Wittenberg, it’s quite the opposite of what we want. We beg you to agree to stay here, where our eyes can cheer and comfort you, as the first man at our court, our nephew and our son."
     },
     {
       "id": "p19",
       "text": "Let not thy mother lose her prayers, Hamlet.\nI pray thee stay with us; go not to Wittenberg.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t let your mother’s prayers be wasted, Hamlet. Please stay with us. Don’t go to Wittenberg."
     },
     {
       "id": "p20",
       "text": "I shall in all my best obey you, madam.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll do my best to obey you, madam."
     },
     {
       "id": "p21",
       "text": "Why, ’tis a loving and a fair reply.\nBe as ourself in Denmark. Madam, come;\nThis gentle and unforc’d accord of Hamlet\nSits smiling to my heart; in grace whereof,\nNo jocund health that Denmark drinks today\nBut the great cannon to the clouds shall tell,\nAnd the King’s rouse the heaven shall bruit again,\nRe-speaking earthly thunder. Come away.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, that’s a loving and good answer. Live in Denmark as I do. Come, madam. Hamlet has agreed so gently and freely that it makes my heart smile. In honour of this, every time the King of Denmark drinks a happy toast today, the great cannon will tell the clouds about it, and the heavens will echo the King’s drinking, repeating our thunder from the earth. Come away."
     },
     {
       "id": "p22",
@@ -135,7 +154,8 @@
       "id": "p23",
       "text": "O that this too too solid flesh would melt,\nThaw, and resolve itself into a dew!\nOr that the Everlasting had not fix’d\nHis canon ’gainst self-slaughter. O God! O God!\nHow weary, stale, flat, and unprofitable\nSeem to me all the uses of this world!\nFie on’t! Oh fie! ’tis an unweeded garden\nThat grows to seed; things rank and gross in nature\nPossess it merely. That it should come to this!\nBut two months dead—nay, not so much, not two:\nSo excellent a king; that was to this\nHyperion to a satyr; so loving to my mother,\nThat he might not beteem the winds of heaven\nVisit her face too roughly. Heaven and earth!\nMust I remember? Why, she would hang on him\nAs if increase of appetite had grown\nBy what it fed on; and yet, within a month—\nLet me not think on’t—Frailty, thy name is woman!\nA little month, or ere those shoes were old\nWith which she followed my poor father’s body\nLike Niobe, all tears.—Why she, even she—\nO God! A beast that wants discourse of reason\nWould have mourn’d longer,—married with mine uncle,\nMy father’s brother; but no more like my father\nThan I to Hercules. Within a month,\nEre yet the salt of most unrighteous tears\nHad left the flushing in her galled eyes,\nShe married. O most wicked speed, to post\nWith such dexterity to incestuous sheets!\nIt is not, nor it cannot come to good.\nBut break, my heart, for I must hold my tongue.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, if only this too, too solid flesh would melt and turn into dew! Or if only God hadn’t made a law against killing ourselves! Oh God! God! How tired, stale, flat and useless everything in this world seems to me! How disgusting it is! It’s a garden that no one has weeded and that has run wild. Only coarse, stinking things grow in it. That it should come to this! Only two months dead. No, not so much, not even two. He was such an excellent king. Compared with this one, he was like the sun god beside a creature that’s half goat. He loved my mother so much that he wouldn’t even let the wind blow too roughly on her face. Heaven and earth! Must I remember? Why, she used to hang on to him as if feeding her love only made her hungrier for it. And yet, within a month... Let me not think about it. Weakness, your name is woman! One little month, before the shoes were old in which she followed my poor father’s body, weeping like Niobe, all tears... Why, she, even she... Oh God! An animal that can’t think would have mourned longer! She married my uncle, my father’s brother, but he’s no more like my father than I am like Hercules. Within a month, before the salt of her false tears had stopped reddening her sore eyes, she married. Oh, what wicked speed, to hurry so quickly into her dead husband’s brother’s bed! It isn’t good, and it can’t lead to any good. But break, my heart, because I must keep silent."
     },
     {
       "id": "p24",
@@ -146,337 +166,393 @@
       "id": "p25",
       "text": "Hail to your lordship!",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Greetings, my lord!"
     },
     {
       "id": "p26",
       "text": "I am glad to see you well:\nHoratio, or I do forget myself.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m glad to see you well. It’s Horatio, or I’ve forgotten who I am."
     },
     {
       "id": "p27",
       "text": "The same, my lord,\nAnd your poor servant ever.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It is, my lord, and always your humble servant."
     },
     {
       "id": "p28",
       "text": "Sir, my good friend;\nI’ll change that name with you:\nAnd what make you from Wittenberg, Horatio?—\nMarcellus?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Sir, my good friend. That’s the name we’ll call each other. And what are you doing away from Wittenberg, Horatio? Is that Marcellus?"
     },
     {
       "id": "p29",
       "text": "My good lord.",
       "speaker": "Marcellus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My good lord."
     },
     {
       "id": "p30",
       "text": "I am very glad to see you.—Good even, sir.—\nBut what, in faith, make you from Wittenberg?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m very glad to see you. Good evening, sir. But really, what are you doing away from Wittenberg?"
     },
     {
       "id": "p31",
       "text": "A truant disposition, good my lord.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I felt like being lazy and missing my classes, my good lord."
     },
     {
       "id": "p32",
       "text": "I would not hear your enemy say so;\nNor shall you do my ear that violence,\nTo make it truster of your own report\nAgainst yourself. I know you are no truant.\nBut what is your affair in Elsinore?\nWe’ll teach you to drink deep ere you depart.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I wouldn’t let your enemy say that about you, and you won’t force my ears to believe it when you say it against yourself. I know that you’re not lazy. But what’s your business in Elsinore? We’ll teach you to drink deeply before you leave."
     },
     {
       "id": "p33",
       "text": "My lord, I came to see your father’s funeral.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, I came to see your father’s funeral."
     },
     {
       "id": "p34",
       "text": "I prithee do not mock me, fellow-student.\nI think it was to see my mother’s wedding.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Please don’t make fun of me, my fellow student. I think it was to see my mother’s wedding."
     },
     {
       "id": "p35",
       "text": "Indeed, my lord, it follow’d hard upon.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s true, my lord, that it followed very quickly."
     },
     {
       "id": "p36",
       "text": "Thrift, thrift, Horatio! The funeral bak’d meats\nDid coldly furnish forth the marriage tables.\nWould I had met my dearest foe in heaven\nOr ever I had seen that day, Horatio.\nMy father,—methinks I see my father.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Saving money, Horatio, saving money! The hot pies from the funeral were served cold at the wedding. I’d rather have met my worst enemy in heaven than ever have seen that day, Horatio! My father... I think I see my father."
     },
     {
       "id": "p37",
       "text": "Where, my lord?",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where, my lord?"
     },
     {
       "id": "p38",
       "text": "In my mind’s eye, Horatio.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "In my mind’s eye, Horatio."
     },
     {
       "id": "p39",
       "text": "I saw him once; he was a goodly king.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I saw him once. He was a fine king."
     },
     {
       "id": "p40",
       "text": "He was a man, take him for all in all,\nI shall not look upon his like again.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He was a man, in every way. I’ll never see anyone like him again."
     },
     {
       "id": "p41",
       "text": "My lord, I think I saw him yesternight.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, I think I saw him last night."
     },
     {
       "id": "p42",
       "text": "Saw? Who?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Saw? Who?"
     },
     {
       "id": "p43",
       "text": "My lord, the King your father.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, the King, your father."
     },
     {
       "id": "p44",
       "text": "The King my father!",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The King, my father?"
     },
     {
       "id": "p45",
       "text": "Season your admiration for a while\nWith an attent ear, till I may deliver\nUpon the witness of these gentlemen\nThis marvel to you.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hold back your amazement for a while and listen carefully, while I tell you about this wonder. These gentlemen will be my witnesses."
     },
     {
       "id": "p46",
       "text": "For God’s love let me hear.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "For the love of God, let me hear it!"
     },
     {
       "id": "p47",
       "text": "Two nights together had these gentlemen,\nMarcellus and Barnardo, on their watch\nIn the dead waste and middle of the night,\nBeen thus encounter’d. A figure like your father,\nArmed at point exactly, cap-à-pie,\nAppears before them, and with solemn march\nGoes slow and stately by them: thrice he walk’d\nBy their oppress’d and fear-surprised eyes,\nWithin his truncheon’s length; whilst they, distill’d\nAlmost to jelly with the act of fear,\nStand dumb, and speak not to him. This to me\nIn dreadful secrecy impart they did,\nAnd I with them the third night kept the watch,\nWhere, as they had deliver’d, both in time,\nForm of the thing, each word made true and good,\nThe apparition comes. I knew your father;\nThese hands are not more like.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "For two nights together these gentlemen, Marcellus and Barnardo, had this happen to them while they were on watch in the dead, empty middle of the night. A figure like your father, in full armour from head to foot, appeared in front of them, and walked past them with a solemn step, slowly and royally. Three times he walked past their terrified, astonished eyes, no further away than the length of the stick he carried, while they almost turned to jelly with fear, and stood silent, and didn’t speak to him. They told me this as a dreadful secret, and on the third night I kept watch with them. And there, just when they had said, and looking just as they had said, with every word proved true, the ghost came. I knew your father. My two hands are not more like each other."
     },
     {
       "id": "p48",
       "text": "But where was this?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But where was this?"
     },
     {
       "id": "p49",
       "text": "My lord, upon the platform where we watch.",
       "speaker": "Marcellus",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, on the platform where we keep watch."
     },
     {
       "id": "p50",
       "text": "Did you not speak to it?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Didn’t you speak to it?"
     },
     {
       "id": "p51",
       "text": "My lord, I did;\nBut answer made it none: yet once methought\nIt lifted up it head, and did address\nItself to motion, like as it would speak.\nBut even then the morning cock crew loud,\nAnd at the sound it shrunk in haste away,\nAnd vanish’d from our sight.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, I did, but it gave no answer. Yet once I thought that it lifted its head and began to move as if it wanted to speak. But just then the morning cock crowed loudly, and at the sound it hurried away and vanished from our sight."
     },
     {
       "id": "p52",
       "text": "’Tis very strange.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s very strange."
     },
     {
       "id": "p53",
       "text": "As I do live, my honour’d lord, ’tis true;\nAnd we did think it writ down in our duty\nTo let you know of it.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "As I live, my honoured lord, it’s true, and we thought that it was our duty to tell you about it."
     },
     {
       "id": "p54",
       "text": "Indeed, indeed, sirs, but this troubles me.\nHold you the watch tonight?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, yes, gentlemen, but this worries me. Are you on watch tonight?"
     },
     {
       "id": "p55",
-      "text": "MARCELLUS and BARNARDO.\nWe do, my lord.",
+      "text": "We do, my lord.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Marcellus and Barnardo",
+      "modern": "We are, my lord."
     },
     {
       "id": "p56",
       "text": "Arm’d, say you?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "In armour, you say?"
     },
     {
       "id": "p57",
-      "text": "Both.\nArm’d, my lord.",
+      "text": "Arm’d, my lord.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Marcellus and Barnardo",
+      "modern": "In armour, my lord."
     },
     {
       "id": "p58",
       "text": "From top to toe?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "From top to toe?"
     },
     {
       "id": "p59",
       "text": "My lord, from head to foot.",
-      "speaker": "Both",
-      "kind": "speech"
+      "speaker": "Marcellus and Barnardo",
+      "kind": "speech",
+      "modern": "My lord, from head to foot."
     },
     {
       "id": "p60",
       "text": "Then saw you not his face?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then you didn’t see his face?"
     },
     {
       "id": "p61",
       "text": "O yes, my lord, he wore his beaver up.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh yes, my lord. The front of his helmet was up."
     },
     {
       "id": "p62",
       "text": "What, look’d he frowningly?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And did he look angry?"
     },
     {
       "id": "p63",
       "text": "A countenance more in sorrow than in anger.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "His face showed more sorrow than anger."
     },
     {
       "id": "p64",
       "text": "Pale, or red?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Was he pale, or red?"
     },
     {
       "id": "p65",
       "text": "Nay, very pale.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Very pale."
     },
     {
       "id": "p66",
       "text": "And fix’d his eyes upon you?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And did he keep his eyes on you?"
     },
     {
       "id": "p67",
       "text": "Most constantly.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "All the time."
     },
     {
       "id": "p68",
       "text": "I would I had been there.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I wish I had been there."
     },
     {
       "id": "p69",
       "text": "It would have much amaz’d you.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It would have amazed you."
     },
     {
       "id": "p70",
       "text": "Very like, very like. Stay’d it long?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Very likely, very likely. Did it stay long?"
     },
     {
       "id": "p71",
       "text": "While one with moderate haste might tell a hundred.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "About as long as it takes to count to a hundred, not too fast."
     },
     {
       "id": "p72",
-      "text": "MARCELLUS and BARNARDO.\nLonger, longer.",
+      "text": "Longer, longer.",
       "kind": "speech",
-      "speaker": "Horatio"
+      "speaker": "Marcellus and Barnardo",
+      "modern": "Longer, longer."
     },
     {
       "id": "p73",
       "text": "Not when I saw’t.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not when I saw it."
     },
     {
       "id": "p74",
       "text": "His beard was grizzled, no?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "His beard was grey, wasn’t it?"
     },
     {
       "id": "p75",
       "text": "It was, as I have seen it in his life,\nA sable silver’d.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It was just as I saw it when he was alive, black with silver in it."
     },
     {
       "id": "p76",
       "text": "I will watch tonight;\nPerchance ’twill walk again.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll keep watch tonight. Perhaps it’ll walk again."
     },
     {
       "id": "p77",
       "text": "I warrant you it will.",
       "speaker": "Horatio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I promise you it will."
     },
     {
       "id": "p78",
       "text": "If it assume my noble father’s person,\nI’ll speak to it, though hell itself should gape\nAnd bid me hold my peace. I pray you all,\nIf you have hitherto conceal’d this sight,\nLet it be tenable in your silence still;\nAnd whatsoever else shall hap tonight,\nGive it an understanding, but no tongue.\nI will requite your loves. So, fare ye well.\nUpon the platform ’twixt eleven and twelve,\nI’ll visit you.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If it takes the shape of my noble father, I’ll speak to it, even if hell itself opens its mouth and orders me to be quiet. I beg you all, if you’ve kept this sight a secret until now, go on keeping silent about it. And whatever else happens tonight, think about it, but don’t speak of it. I’ll reward you for your friendship. So goodbye. I’ll visit you on the platform between eleven and twelve."
     },
     {
       "id": "p79",
       "text": "Our duty to your honour.",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’re at your service, my lord."
     },
     {
       "id": "p80",
       "text": "Your loves, as mine to you: farewell.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Give me your friendship, as I give you mine. Goodbye."
     },
     {
       "id": "p81",
@@ -487,12 +563,142 @@
       "id": "p82",
       "text": "My father’s spirit in arms! All is not well;\nI doubt some foul play: would the night were come!\nTill then sit still, my soul: foul deeds will rise,\nThough all the earth o’erwhelm them, to men’s eyes.",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "My father’s spirit, in armour! Something is wrong. I suspect that something evil has been done. I wish the night were here! Until then, be still, my soul. Evil deeds will come to light, even if the whole earth covers them to hide them from people’s eyes."
     },
     {
       "id": "p83",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Claudius, the new King of Denmark, has married Gertrude, the wife of his dead brother. He sends messengers to Norway to stop young Fortinbras, and lets Laertes return to France. He and the Queen tell Prince Hamlet to stop mourning his father and to stay in Denmark. Alone, Hamlet shows how much his mother's quick marriage hurts and disgusts him. Then Horatio and the guards tell him about the ghost that looks like his father. Hamlet decides to keep watch with them that night.",
+  "characters": [
+    {
+      "name": "Hamlet",
+      "note": "The Prince of Denmark. His father, the old king, died less than two months ago."
+    },
+    {
+      "name": "The King (Claudius)",
+      "note": "Hamlet's uncle, who is now king and has married Hamlet's mother."
+    },
+    {
+      "name": "The Queen (Gertrude)",
+      "note": "Hamlet's mother."
+    },
+    {
+      "name": "Polonius",
+      "note": "An important adviser to the King."
+    },
+    {
+      "name": "Laertes",
+      "note": "Polonius's son, who wants to go back to France."
+    },
+    {
+      "name": "Horatio",
+      "note": "Hamlet's good friend from university."
+    },
+    {
+      "name": "Marcellus and Barnardo",
+      "note": "The guards who saw the ghost first."
+    },
+    {
+      "name": "Voltemand and Cornelius",
+      "note": "Messengers whom the King sends to Norway."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "befitted": "was right for.",
+    "contracted": "here, drawn together.",
+    "woe": "great sadness.",
+    "discretion": "good sense.",
+    "sometime": "here, former.",
+    "jointress": "here, a woman who shares power or property.",
+    "auspicious": "here, happy and hopeful.",
+    "dirge": "a sad song for a funeral.",
+    "dole": "here, sorrow.",
+    "supposal": "an opinion or guess.",
+    "disjoint": "broken apart.",
+    "impotent": "here, weak, without strength.",
+    "bed-rid": "too ill to leave one's bed.",
+    "gait": "here, progress.",
+    "levies": "here, groups of soldiers collected for war.",
+    "dilated": "here, detailed.",
+    "suit": "here, a request.",
+    "instrumental": "useful.",
+    "dread": "here, deeply respected.",
+    "coronation": "the ceremony of crowning a king.",
+    "leave": "here, permission.",
+    "wrung": "here, squeezed out.",
+    "petition": "asking, a request.",
+    "beseech": "beg.",
+    "cousin": "here, any close relative, such as a nephew.",
+    "kin": "family.",
+    "nighted": "dark as night.",
+    "vailed": "lowered.",
+    "eternity": "time without end.",
+    "suspiration": "sighing.",
+    "dejected": "very sad.",
+    "haviour": "behaviour.",
+    "visage": "a face.",
+    "denote": "show.",
+    "trappings": "here, outward signs and clothes.",
+    "filial": "of a son or daughter.",
+    "obsequious": "here, proper after a funeral.",
+    "persevere": "go on doing something.",
+    "condolement": "grieving.",
+    "impious": "not respecting God.",
+    "peevish": "childish and bad-tempered.",
+    "fie": "shame!",
+    "absurd": "completely unreasonable.",
+    "corse": "a dead body.",
+    "unprevailing": "useless.",
+    "wittenberg": "a German town with a famous university.",
+    "retrograde": "here, opposite.",
+    "courtier": "someone who attends a king at court.",
+    "accord": "agreement.",
+    "jocund": "cheerful.",
+    "rouse": "here, deep drinking.",
+    "bruit": "announce loudly.",
+    "resolve": "here, melt.",
+    "canon": "here, a law of God.",
+    "self-slaughter": "killing oneself.",
+    "rank": "here, growing wildly and smelling bad.",
+    "gross": "here, coarse and ugly.",
+    "hyperion": "a Greek god of the sun.",
+    "satyr": "in Greek myth, a creature that is half man and half goat.",
+    "beteem": "allow.",
+    "frailty": "weakness.",
+    "or ere": "before.",
+    "niobe": "a woman in Greek myth who wept for ever for her dead children.",
+    "discourse of reason": "the power to think.",
+    "hercules": "a very strong hero in Greek myth.",
+    "galled": "sore.",
+    "dexterity": "here, quickness.",
+    "incestuous": "involving a forbidden relationship between relatives.",
+    "truant": "missing school or duties.",
+    "prithee": "please.",
+    "thrift": "being careful with money.",
+    "dearest foe": "here, worst enemy.",
+    "methinks": "it seems to me.",
+    "season": "here, control.",
+    "admiration": "here, amazement.",
+    "attent": "paying attention.",
+    "cap-à-pie": "from head to foot.",
+    "truncheon": "a short stick carried by an officer.",
+    "distill’d": "here, melted.",
+    "impart": "tell.",
+    "beaver": "here, the front part of a helmet.",
+    "countenance": "a face or its expression.",
+    "grizzled": "partly grey.",
+    "sable": "black.",
+    "perchance": "perhaps.",
+    "warrant": "here, promise.",
+    "gape": "open wide.",
+    "tenable": "here, kept.",
+    "requite": "reward, pay back.",
+    "doubt": "here, suspect.",
+    "foul play": "a wicked act or crime."
+  }
 }

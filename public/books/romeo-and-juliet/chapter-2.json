@@ -11,109 +11,127 @@
       "id": "p2",
       "text": "Gregory, on my word, we’ll not carry coals.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Gregory, I swear we won’t put up with insults."
     },
     {
       "id": "p3",
       "text": "No, for then we should be colliers.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, because then we’d be like coal carriers, doing dirty work."
     },
     {
       "id": "p4",
       "text": "I mean, if we be in choler, we’ll draw.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I mean, if we get angry, we’ll draw our swords."
     },
     {
       "id": "p5",
       "text": "Ay, while you live, draw your neck out o’ the collar.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, but while you live, try to draw your neck out of the hangman’s noose."
     },
     {
       "id": "p6",
       "text": "I strike quickly, being moved.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I hit quickly when I’m stirred up."
     },
     {
       "id": "p7",
       "text": "But thou art not quickly moved to strike.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But you’re not quickly stirred up to hit."
     },
     {
       "id": "p8",
       "text": "A dog of the house of Montague moves me.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Any dog from the house of Montague stirs me up."
     },
     {
       "id": "p9",
       "text": "To move is to stir; and to be valiant is to stand: therefore, if thou\nart moved, thou runn’st away.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To be stirred is to move, and to be brave is to stand still. So if you’re stirred up, you’ll run away."
     },
     {
       "id": "p10",
       "text": "A dog of that house shall move me to stand.\nI will take the wall of any man or maid of Montague’s.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A dog from that house will stir me to stand and fight. I’ll take the better side of the street, next to the wall, from any Montague man or woman."
     },
     {
       "id": "p11",
       "text": "That shows thee a weak slave, for the weakest goes to the wall.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That shows you’re a weak servant, because it’s the weakest who get pushed to the wall."
     },
     {
       "id": "p12",
       "text": "True, and therefore women, being the weaker vessels, are ever thrust to\nthe wall: therefore I will push Montague’s men from the wall, and\nthrust his maids to the wall.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "True, and that’s why women, who are weaker, are always pushed to the wall. So I’ll push Montague’s men away from the wall, and push his women up against it."
     },
     {
       "id": "p13",
       "text": "The quarrel is between our masters and us their men.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The quarrel is only between our masters, and between us, their men."
     },
     {
       "id": "p14",
       "text": "’Tis all one, I will show myself a tyrant: when I have fought with the\nmen I will be civil with the maids, I will cut off their heads.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s all the same to me. I’ll behave like a tyrant. When I’ve fought the men, I’ll be kind to the women, and cut off their heads."
     },
     {
       "id": "p15",
       "text": "The heads of the maids?",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The women’s heads?"
     },
     {
       "id": "p16",
       "text": "Ay, the heads of the maids, or their maidenheads; take it in what sense\nthou wilt.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, their heads, or their virginity. Take it whichever way you like."
     },
     {
       "id": "p17",
       "text": "They must take it in sense that feel it.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They’re the ones who’ll have to take it."
     },
     {
       "id": "p18",
       "text": "Me they shall feel while I am able to stand: and ’tis known I am a\npretty piece of flesh.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They’ll feel me as long as I can stand, and everyone knows I’m a fine piece of flesh. (Sampson’s boasts about women are meant to show how crude and violent the feud has made him.)"
     },
     {
       "id": "p19",
       "text": "’Tis well thou art not fish; if thou hadst, thou hadst been poor John.\nDraw thy tool; here comes of the house of Montagues.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s a good thing you’re not fish, or you’d be the cheap, dried kind. Pull out your weapon. Here come some of the Montagues."
     },
     {
       "id": "p20",
@@ -124,109 +142,127 @@
       "id": "p21",
       "text": "My naked weapon is out: quarrel, I will back thee.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My sword is out. Start a quarrel, and I’ll back you up."
     },
     {
       "id": "p22",
       "text": "How? Turn thy back and run?",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How? By turning your back and running?"
     },
     {
       "id": "p23",
       "text": "Fear me not.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t worry about me."
     },
     {
       "id": "p24",
       "text": "No, marry; I fear thee!",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, really, I am worried about you!"
     },
     {
       "id": "p25",
       "text": "Let us take the law of our sides; let them begin.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let’s keep the law on our side. Let them start it."
     },
     {
       "id": "p26",
       "text": "I will frown as I pass by, and let them take it as they list.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll frown as I go past, and they can take it however they like."
     },
     {
       "id": "p27",
       "text": "Nay, as they dare. I will bite my thumb at them, which is disgrace to\nthem if they bear it.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, however they dare. I’ll bite my thumb at them. That’s a rude insult, and they’ll be disgraced if they put up with it."
     },
     {
       "id": "p28",
       "text": "Do you bite your thumb at us, sir?",
       "speaker": "Abram",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Are you biting your thumb at us, sir?"
     },
     {
       "id": "p29",
       "text": "I do bite my thumb, sir.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I am biting my thumb, sir."
     },
     {
       "id": "p30",
       "text": "Do you bite your thumb at us, sir?",
       "speaker": "Abram",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Are you biting your thumb at us, sir?"
     },
     {
       "id": "p31",
       "text": "Is the law of our side if I say ay?",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(To Gregory) Is the law on our side if I say yes?"
     },
     {
       "id": "p32",
       "text": "No.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No."
     },
     {
       "id": "p33",
       "text": "No sir, I do not bite my thumb at you, sir; but I bite my thumb, sir.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, sir, I’m not biting my thumb at you, sir. But I am biting my thumb, sir."
     },
     {
       "id": "p34",
       "text": "Do you quarrel, sir?",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you want to quarrel, sir?"
     },
     {
       "id": "p35",
       "text": "Quarrel, sir? No, sir.",
       "speaker": "Abram",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Quarrel, sir? No, sir."
     },
     {
       "id": "p36",
       "text": "But if you do, sir, I am for you. I serve as good a man as you.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But if you do, sir, I’m ready for you. My master is as good as yours."
     },
     {
       "id": "p37",
       "text": "No better.",
       "speaker": "Abram",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But no better."
     },
     {
       "id": "p38",
       "text": "Well, sir.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, sir—"
     },
     {
       "id": "p39",
@@ -237,25 +273,29 @@
       "id": "p40",
       "text": "Say better; here comes one of my master’s kinsmen.",
       "speaker": "Gregory",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Say “better.” Here comes one of my master’s relatives."
     },
     {
       "id": "p41",
       "text": "Yes, better, sir.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, better, sir."
     },
     {
       "id": "p42",
       "text": "You lie.",
       "speaker": "Abram",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re lying."
     },
     {
       "id": "p43",
       "text": "Draw, if you be men. Gregory, remember thy washing blow.",
       "speaker": "Sampson",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Draw your swords, if you’re men. Gregory, remember your slashing stroke."
     },
     {
       "id": "p44",
@@ -266,7 +306,8 @@
       "id": "p45",
       "text": "Part, fools! put up your swords, you know not what you do.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Stop, you fools! Put away your swords. You don’t know what you’re doing."
     },
     {
       "id": "p46",
@@ -282,19 +323,22 @@
       "id": "p48",
       "text": "What, art thou drawn among these heartless hinds?\nTurn thee Benvolio, look upon thy death.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, have you drawn your sword among these cowardly servants? Turn around, Benvolio, and look at your death."
     },
     {
       "id": "p49",
       "text": "I do but keep the peace, put up thy sword,\nOr manage it to part these men with me.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m only trying to keep the peace. Put your sword away, or use it to help me separate these men."
     },
     {
       "id": "p50",
       "text": "What, drawn, and talk of peace? I hate the word\nAs I hate hell, all Montagues, and thee:\nHave at thee, coward.",
       "speaker": "Tybalt",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, you have your sword out and you talk about peace? I hate the word as I hate hell, all Montagues, and you. Fight me, coward!"
     },
     {
       "id": "p51",
@@ -310,7 +354,8 @@
       "id": "p53",
       "text": "Clubs, bills and partisans! Strike! Beat them down!\nDown with the Capulets! Down with the Montagues!",
       "speaker": "First Citizen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Clubs, axes and spears! Hit them! Beat them down! Down with the Capulets! Down with the Montagues!"
     },
     {
       "id": "p54",
@@ -321,19 +366,22 @@
       "id": "p55",
       "text": "What noise is this? Give me my long sword, ho!",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What’s this noise? Hey, give me my long sword!"
     },
     {
       "id": "p56",
       "text": "A crutch, a crutch! Why call you for a sword?",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A crutch, a crutch! Why are you asking for a sword?"
     },
     {
       "id": "p57",
       "text": "My sword, I say! Old Montague is come,\nAnd flourishes his blade in spite of me.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My sword, I say! Old Montague is here, waving his blade just to spite me."
     },
     {
       "id": "p58",
@@ -344,13 +392,15 @@
       "id": "p59",
       "text": "Thou villain Capulet! Hold me not, let me go.",
       "speaker": "Montague",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You villain, Capulet!—Don’t hold me back, let me go."
     },
     {
       "id": "p60",
       "text": "Thou shalt not stir one foot to seek a foe.",
       "speaker": "Lady Montague",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You won’t move one foot towards an enemy."
     },
     {
       "id": "p61",
@@ -361,7 +411,8 @@
       "id": "p62",
       "text": "Rebellious subjects, enemies to peace,\nProfaners of this neighbour-stained steel,—\nWill they not hear? What, ho! You men, you beasts,\nThat quench the fire of your pernicious rage\nWith purple fountains issuing from your veins,\nOn pain of torture, from those bloody hands\nThrow your mistemper’d weapons to the ground\nAnd hear the sentence of your moved prince.\nThree civil brawls, bred of an airy word,\nBy thee, old Capulet, and Montague,\nHave thrice disturb’d the quiet of our streets,\nAnd made Verona’s ancient citizens\nCast by their grave beseeming ornaments,\nTo wield old partisans, in hands as old,\nCanker’d with peace, to part your canker’d hate.\nIf ever you disturb our streets again,\nYour lives shall pay the forfeit of the peace.\nFor this time all the rest depart away:\nYou, Capulet, shall go along with me,\nAnd Montague, come you this afternoon,\nTo know our farther pleasure in this case,\nTo old Free-town, our common judgement-place.\nOnce more, on pain of death, all men depart.",
       "speaker": "Prince",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Rebellious subjects, enemies of peace, who misuse your weapons by staining them with your neighbours’ blood!—Won’t they listen? Hey there! You men, you beasts, who try to put out the fire of your deadly anger with red fountains from your own veins! You’ll be tortured unless you drop those angry weapons from your bloody hands and hear the decision of your furious prince. Three street fights, started by a few empty words from you, old Capulet, and you, Montague, have three times disturbed the quiet of our streets. They have made Verona’s old citizens throw aside the dignified things that suit their age and pick up old weapons, rusty from years of peace, in their old hands, to part you and your poisonous hate. If you ever disturb our streets again, you’ll pay for it with your lives. For now, everyone else go away. You, Capulet, will come with me. Montague, you come this afternoon to old Free-town, where I give my judgements, to learn what else I have decided. Once more: everyone leave, or die."
     },
     {
       "id": "p63",
@@ -372,55 +423,64 @@
       "id": "p64",
       "text": "Who set this ancient quarrel new abroach?\nSpeak, nephew, were you by when it began?",
       "speaker": "Montague",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who started this old quarrel again? Tell me, nephew, were you here when it began?"
     },
     {
       "id": "p65",
       "text": "Here were the servants of your adversary\nAnd yours, close fighting ere I did approach.\nI drew to part them, in the instant came\nThe fiery Tybalt, with his sword prepar’d,\nWhich, as he breath’d defiance to my ears,\nHe swung about his head, and cut the winds,\nWho nothing hurt withal, hiss’d him in scorn.\nWhile we were interchanging thrusts and blows\nCame more and more, and fought on part and part,\nTill the Prince came, who parted either part.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your enemy’s servants and yours were already fighting hard before I got here. I drew my sword to part them. At that moment the fiery Tybalt arrived with his sword ready. He shouted challenges in my ear while he swung it around his head and cut the air, which wasn’t hurt at all and only hissed at him in scorn. While we were exchanging blows, more and more people came and fought on one side or the other, until the Prince came and parted them all."
     },
     {
       "id": "p66",
       "text": "O where is Romeo, saw you him today?\nRight glad I am he was not at this fray.",
       "speaker": "Lady Montague",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, where is Romeo? Have you seen him today? I’m very glad he wasn’t in this fight."
     },
     {
       "id": "p67",
       "text": "Madam, an hour before the worshipp’d sun\nPeer’d forth the golden window of the east,\nA troubled mind drave me to walk abroad,\nWhere underneath the grove of sycamore\nThat westward rooteth from this city side,\nSo early walking did I see your son.\nTowards him I made, but he was ware of me,\nAnd stole into the covert of the wood.\nI, measuring his affections by my own,\nWhich then most sought where most might not be found,\nBeing one too many by my weary self,\nPursu’d my humour, not pursuing his,\nAnd gladly shunn’d who gladly fled from me.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Madam, an hour before the holy sun looked out of the golden window of the east, my troubled mind drove me out for a walk. There, under the sycamore trees that grow on the west side of the city, I saw your son walking, early as it was. I went towards him, but he noticed me and slipped into the cover of the wood. I judged his feelings by my own. I wanted most of all to be alone, since even my own tired company was too much for me. So I followed my mood by not following him, and gladly avoided someone who was glad to run from me."
     },
     {
       "id": "p68",
       "text": "Many a morning hath he there been seen,\nWith tears augmenting the fresh morning’s dew,\nAdding to clouds more clouds with his deep sighs;\nBut all so soon as the all-cheering sun\nShould in the farthest east begin to draw\nThe shady curtains from Aurora’s bed,\nAway from light steals home my heavy son,\nAnd private in his chamber pens himself,\nShuts up his windows, locks fair daylight out\nAnd makes himself an artificial night.\nBlack and portentous must this humour prove,\nUnless good counsel may the cause remove.",
       "speaker": "Montague",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He has been seen there many mornings, adding his tears to the fresh dew and more clouds to the clouds with his deep sighs. But as soon as the cheerful sun begins to open the dark curtains of the dawn goddess Aurora’s bed in the far east, my sad son steals home, away from the light. He shuts himself up alone in his room, closes his windows, locks out the lovely daylight and makes his own artificial night. This mood will turn out dark and dangerous, unless good advice can take away its cause."
     },
     {
       "id": "p69",
       "text": "My noble uncle, do you know the cause?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My noble uncle, do you know the cause?"
     },
     {
       "id": "p70",
       "text": "I neither know it nor can learn of him.",
       "speaker": "Montague",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I don’t know it, and he won’t tell me."
     },
     {
       "id": "p71",
       "text": "Have you importun’d him by any means?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Have you pressed him to tell you in any way?"
     },
     {
       "id": "p72",
       "text": "Both by myself and many other friends;\nBut he, his own affections’ counsellor,\nIs to himself—I will not say how true—\nBut to himself so secret and so close,\nSo far from sounding and discovery,\nAs is the bud bit with an envious worm\nEre he can spread his sweet leaves to the air,\nOr dedicate his beauty to the sun.\nCould we but learn from whence his sorrows grow,\nWe would as willingly give cure as know.",
       "speaker": "Montague",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have, and so have many other friends. But he takes advice about his feelings only from himself. I won’t say how good that advice is, but he keeps himself so secret and so closed, so far from being understood, like a bud bitten by a spiteful worm before it can spread its sweet petals to the air or offer its beauty to the sun. If we could only learn where his sadness comes from, we’d be as eager to cure it as to know it."
     },
     {
       "id": "p73",
@@ -431,13 +491,15 @@
       "id": "p74",
       "text": "See, where he comes. So please you step aside;\nI’ll know his grievance or be much denied.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look, here he comes. Please step aside. I’ll find out what’s troubling him, unless he firmly refuses."
     },
     {
       "id": "p75",
       "text": "I would thou wert so happy by thy stay\nTo hear true shrift. Come, madam, let’s away,",
       "speaker": "Montague",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I hope you’re lucky enough, by staying, to hear a true confession. Come, madam, let’s go."
     },
     {
       "id": "p76",
@@ -448,97 +510,113 @@
       "id": "p77",
       "text": "Good morrow, cousin.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good morning, cousin."
     },
     {
       "id": "p78",
       "text": "Is the day so young?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is it still so early?"
     },
     {
       "id": "p79",
       "text": "But new struck nine.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It has only just struck nine."
     },
     {
       "id": "p80",
       "text": "Ay me, sad hours seem long.\nWas that my father that went hence so fast?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh dear, sad hours seem long. Was that my father who hurried away?"
     },
     {
       "id": "p81",
       "text": "It was. What sadness lengthens Romeo’s hours?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It was. What sadness makes Romeo’s hours so long?"
     },
     {
       "id": "p82",
       "text": "Not having that which, having, makes them short.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not having the thing that would make them short."
     },
     {
       "id": "p83",
       "text": "In love?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Are you in love?"
     },
     {
       "id": "p84",
       "text": "Out.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Out—"
     },
     {
       "id": "p85",
       "text": "Of love?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Out of love?"
     },
     {
       "id": "p86",
       "text": "Out of her favour where I am in love.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Out of favour with the woman I love."
     },
     {
       "id": "p87",
       "text": "Alas that love so gentle in his view,\nShould be so tyrannous and rough in proof.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a pity that love, which looks so gentle, should be so cruel and rough when we experience it!"
     },
     {
       "id": "p88",
       "text": "Alas that love, whose view is muffled still,\nShould, without eyes, see pathways to his will!\nWhere shall we dine? O me! What fray was here?\nYet tell me not, for I have heard it all.\nHere’s much to do with hate, but more with love:\nWhy, then, O brawling love! O loving hate!\nO anything, of nothing first create!\nO heavy lightness! serious vanity!\nMisshapen chaos of well-seeming forms!\nFeather of lead, bright smoke, cold fire, sick health!\nStill-waking sleep, that is not what it is!\nThis love feel I, that feel no love in this.\nDost thou not laugh?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a pity that love, who is always blindfolded, can still find the way to what he wants without eyes! Where shall we eat? Oh dear! What fight happened here? No, don’t tell me, I’ve heard it all. This has a lot to do with hate, but more with love. So then, oh fighting love! Oh loving hate! Oh something made out of nothing! Oh heavy lightness, serious foolishness, an ugly mess of things that look beautiful! Feather made of lead, bright smoke, cold fire, sick health, sleep that is always awake and isn’t what it is! This is the love I feel, though I feel no love in return. Aren’t you laughing?"
     },
     {
       "id": "p89",
       "text": "No coz, I rather weep.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, cousin, I’m closer to crying."
     },
     {
       "id": "p90",
       "text": "Good heart, at what?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Dear heart, why?"
     },
     {
       "id": "p91",
       "text": "At thy good heart’s oppression.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Because your good heart is weighed down."
     },
     {
       "id": "p92",
       "text": "Why such is love’s transgression.\nGriefs of mine own lie heavy in my breast,\nWhich thou wilt propagate to have it prest\nWith more of thine. This love that thou hast shown\nDoth add more grief to too much of mine own.\nLove is a smoke made with the fume of sighs;\nBeing purg’d, a fire sparkling in lovers’ eyes;\nBeing vex’d, a sea nourish’d with lovers’ tears:\nWhat is it else? A madness most discreet,\nA choking gall, and a preserving sweet.\nFarewell, my coz.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, that’s how love goes too far. My own sorrows lie heavy in my chest, and you’ll make them grow by pressing yours on top. The love you’ve shown adds more grief to the too much I already have. Love is a smoke made from sighs. When it clears, it’s a fire sparkling in lovers’ eyes. When it’s troubled, it’s a sea fed with lovers’ tears. What else is it? A very wise madness, a bitterness that chokes and a sweetness that saves. Goodbye, my cousin."
     },
     {
       "id": "p93",
@@ -549,108 +627,198 @@
       "id": "p94",
       "text": "Soft! I will go along:\nAnd if you leave me so, you do me wrong.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Wait! I’ll come with you. If you leave me like this, you’re being unfair to me."
     },
     {
       "id": "p95",
       "text": "Tut! I have lost myself; I am not here.\nThis is not Romeo, he’s some other where.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, I have lost myself. I’m not here. This isn’t Romeo. He’s somewhere else."
     },
     {
       "id": "p96",
       "text": "Tell me in sadness who is that you love?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tell me seriously, who is it that you love?"
     },
     {
       "id": "p97",
       "text": "What, shall I groan and tell thee?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, shall I groan and tell you?"
     },
     {
       "id": "p98",
       "text": "Groan! Why, no; but sadly tell me who.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Groan? No, but tell me seriously who it is."
     },
     {
       "id": "p99",
       "text": "Bid a sick man in sadness make his will,\nA word ill urg’d to one that is so ill.\nIn sadness, cousin, I do love a woman.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You might as well tell a sick man to make his will seriously. It’s a bad word to use to someone who feels so bad. Seriously, cousin, I love a woman."
     },
     {
       "id": "p100",
       "text": "I aim’d so near when I suppos’d you lov’d.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I guessed as much when I supposed you were in love."
     },
     {
       "id": "p101",
       "text": "A right good markman, and she’s fair I love.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a good shot! And the woman I love is beautiful."
     },
     {
       "id": "p102",
       "text": "A right fair mark, fair coz, is soonest hit.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A beautiful target, dear cousin, is the easiest to hit."
     },
     {
       "id": "p103",
       "text": "Well, in that hit you miss: she’ll not be hit\nWith Cupid’s arrow, she hath Dian’s wit;\nAnd in strong proof of chastity well arm’d,\nFrom love’s weak childish bow she lives uncharm’d.\nShe will not stay the siege of loving terms\nNor bide th’encounter of assailing eyes,\nNor ope her lap to saint-seducing gold:\nO she’s rich in beauty, only poor\nThat when she dies, with beauty dies her store.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, there you miss. She won’t be hit by Cupid’s arrow. She’s as wise as Diana, the goddess who never married, and her purity protects her like strong armour, so love’s weak, childish bow can’t touch her. She won’t listen to loving words, or let anyone gaze at her with love, or give herself for gold that would tempt a saint. Oh, she’s rich in beauty, but poor in one way: when she dies, her beauty will die with her."
     },
     {
       "id": "p104",
       "text": "Then she hath sworn that she will still live chaste?",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then has she sworn never to love or marry?"
     },
     {
       "id": "p105",
       "text": "She hath, and in that sparing makes huge waste;\nFor beauty starv’d with her severity,\nCuts beauty off from all posterity.\nShe is too fair, too wise; wisely too fair,\nTo merit bliss by making me despair.\nShe hath forsworn to love, and in that vow\nDo I live dead, that live to tell it now.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She has, and by saving herself she wastes a great deal, because beauty starved by such strictness is never passed on to children. She’s too beautiful and too wise, too wisely beautiful, to earn heaven by driving me to despair. She has sworn never to love, and because of that promise I’m a living dead man, alive only to tell you about it."
     },
     {
       "id": "p106",
       "text": "Be rul’d by me, forget to think of her.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Take my advice. Forget about her."
     },
     {
       "id": "p107",
       "text": "O teach me how I should forget to think.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, teach me how to forget to think."
     },
     {
       "id": "p108",
       "text": "By giving liberty unto thine eyes;\nExamine other beauties.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "By letting your eyes go free. Look at other beautiful women."
     },
     {
       "id": "p109",
       "text": "’Tis the way\nTo call hers, exquisite, in question more.\nThese happy masks that kiss fair ladies’ brows,\nBeing black, puts us in mind they hide the fair;\nHe that is strucken blind cannot forget\nThe precious treasure of his eyesight lost.\nShow me a mistress that is passing fair,\nWhat doth her beauty serve but as a note\nWhere I may read who pass’d that passing fair?\nFarewell, thou canst not teach me to forget.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That would only make me think more about how exquisite she is. The lucky black masks that touch beautiful ladies’ faces only remind us of the beauty they hide. A man who has gone blind can’t forget the precious sight he has lost. Show me a very beautiful woman, and what is her beauty but a note that reminds me of someone even more beautiful? Goodbye. You can’t teach me to forget."
     },
     {
       "id": "p110",
       "text": "I’ll pay that doctrine, or else die in debt.",
       "speaker": "Benvolio",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll teach you that lesson, or die still owing it to you."
     },
     {
       "id": "p111",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "A silly quarrel between servants turns into a street fight between Verona’s two feuding families, the Capulets and the Montagues. Benvolio tries to stop it, but Tybalt wants to fight. The Prince warns both families that the next person to break the peace will die. Afterwards Romeo, Montague’s son, tells his cousin Benvolio that he is miserable because the woman he loves has sworn never to love anyone. Benvolio promises to help him forget her.",
+  "characters": [
+    {
+      "name": "Sampson and Gregory",
+      "note": "Capulet servants who like to boast and joke."
+    },
+    {
+      "name": "Abram and Balthasar",
+      "note": "Montague servants."
+    },
+    {
+      "name": "Benvolio",
+      "note": "Montague’s nephew and Romeo’s cousin, who tries to keep the peace."
+    },
+    {
+      "name": "Tybalt",
+      "note": "Lady Capulet’s nephew, proud and quick to fight."
+    },
+    {
+      "name": "Capulet and Lady Capulet",
+      "note": "The heads of one of the two feuding families."
+    },
+    {
+      "name": "Montague and Lady Montague",
+      "note": "The heads of the other family, and Romeo’s parents."
+    },
+    {
+      "name": "Prince Escalus",
+      "note": "The ruler of Verona, tired of the feud."
+    },
+    {
+      "name": "Romeo",
+      "note": "Montague’s only son, lovesick and sad."
+    }
+  ],
+  "glossary": {
+    "bucklers": "small round shields.",
+    "colliers": "people who dug or sold coal.",
+    "choler": "anger.",
+    "valiant": "brave.",
+    "vessels": "here, bodies. ‘Weaker vessels’ was an old phrase for women.",
+    "maidenheads": "virginity.",
+    "list": "here, please or choose.",
+    "kinsmen": "relatives.",
+    "hinds": "here, servants.",
+    "partisans": "long spears with wide blades.",
+    "flourishes": "here, waves about.",
+    "profaners": "people who treat something with great disrespect.",
+    "quench": "put out a fire.",
+    "pernicious": "very harmful.",
+    "brawls": "noisy fights.",
+    "canker’d": "rusted, or poisoned with bitterness.",
+    "forfeit": "a penalty for breaking a rule.",
+    "abroach": "open and flowing; here, started.",
+    "adversary": "an enemy.",
+    "fray": "a fight.",
+    "covert": "a hiding place among trees.",
+    "shunn’d": "avoided.",
+    "augmenting": "adding to.",
+    "portentous": "warning of something bad to come.",
+    "importun’d": "asked again and again.",
+    "grievance": "a cause of sadness or complaint.",
+    "shrift": "confession.",
+    "propagate": "make something grow or spread.",
+    "discreet": "careful and wise.",
+    "gall": "something bitter.",
+    "chaste": "pure; staying away from love affairs.",
+    "posterity": "your descendants.",
+    "forsworn": "here, solemnly promised not to do.",
+    "exquisite": "extremely beautiful.",
+    "doctrine": "a teaching or lesson."
+  },
+  "difficulty": "hard"
 }

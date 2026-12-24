@@ -5,19 +5,21 @@
     {
       "id": "p1",
       "text": "Thunder. Enter the three Witches meeting Hecate.",
-      "kind": "speech"
+      "kind": "stage"
     },
     {
       "id": "p2",
       "text": "Why, how now, Hecate? you look angerly.",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, what is it, Hecate? You look angry."
     },
     {
       "id": "p3",
       "text": "Have I not reason, beldams as you are,\nSaucy and overbold? How did you dare\nTo trade and traffic with Macbeth\nIn riddles and affairs of death;\nAnd I, the mistress of your charms,\nThe close contriver of all harms,\nWas never call’d to bear my part,\nOr show the glory of our art?\nAnd, which is worse, all you have done\nHath been but for a wayward son,\nSpiteful and wrathful; who, as others do,\nLoves for his own ends, not for you.\nBut make amends now: get you gone,\nAnd at the pit of Acheron\nMeet me i’ th’ morning: thither he\nWill come to know his destiny.\nYour vessels and your spells provide,\nYour charms, and everything beside.\nI am for th’ air; this night I’ll spend\nUnto a dismal and a fatal end.\nGreat business must be wrought ere noon.\nUpon the corner of the moon\nThere hangs a vap’rous drop profound;\nI’ll catch it ere it come to ground:\nAnd that, distill’d by magic sleights,\nShall raise such artificial sprites,\nAs, by the strength of their illusion,\nShall draw him on to his confusion.\nHe shall spurn fate, scorn death, and bear\nHis hopes ’bove wisdom, grace, and fear.\nAnd you all know, security\nIs mortals’ chiefest enemy.",
       "speaker": "Hecate",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t I have a reason to be, you cheeky, overconfident old hags? How dared you deal with Macbeth in riddles and matters of death, when I, the mistress of your spells and the secret planner of all harm, was never asked to play my part or show how glorious our magic is? And what’s worse, you did it all for a difficult, selfish man, full of spite and anger, who, like others, cares about his own aims and not about you. But put it right now. Go, and meet me in the morning at the pit of Acheron, the river of hell. He’ll come there to learn his fate. Bring your pots and your spells, your charms and everything else. I’m off into the air. I’ll spend tonight preparing something disastrous and deadly. Great work must be done before noon. A heavy drop of mist hangs from the corner of the moon. I’ll catch it before it falls to the ground. When I have purified it with magic tricks, it will raise spirits so cunning that their illusions will lead him to his ruin. He’ll ignore fate, laugh at death and put his hopes above wisdom, goodness and fear. And you all know that feeling too safe is the greatest enemy of human beings."
     },
     {
       "id": "p4",
@@ -27,7 +29,9 @@
     {
       "id": "p5",
       "text": "Hark! I am call’d; my little spirit, see,\nSits in a foggy cloud and stays for me.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Hecate",
+      "modern": "Listen! I’m being called. Look, my little spirit is sitting in a misty cloud and waiting for me."
     },
     {
       "id": "p6",
@@ -38,12 +42,47 @@
       "id": "p7",
       "text": "Come, let’s make haste; she’ll soon be back again.",
       "speaker": "First Witch",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come, let’s hurry. She’ll soon be back again."
     },
     {
       "id": "p8",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Hecate, the goddess of witchcraft, is angry that the witches dealt with Macbeth without her. She tells them to meet her in the morning, when he will come to learn his future. She plans to use magic visions to make him feel so safe that he destroys himself. Many scholars think another writer added this scene later.",
+  "characters": [
+    {
+      "name": "Hecate",
+      "note": "The goddess of witchcraft and the witches’ mistress."
+    },
+    {
+      "name": "The Three Witches",
+      "note": "The Weird Sisters, in trouble with Hecate."
+    }
+  ],
+  "glossary": {
+    "beldams": "ugly old women; hags.",
+    "saucy": "rude and cheeky.",
+    "traffic": "here, do business.",
+    "contriver": "someone who plans or invents.",
+    "wayward": "difficult to control; self-willed.",
+    "wrathful": "full of anger.",
+    "amends": "something done to put right a wrong.",
+    "acheron": "a river of the underworld in Greek myth.",
+    "thither": "to that place.",
+    "dismal": "here, disastrous.",
+    "wrought": "done or made.",
+    "vap’rous": "like mist or steam.",
+    "profound": "here, heavy and full of hidden power.",
+    "distill’d": "purified by heating and cooling.",
+    "sleights": "clever tricks.",
+    "sprites": "spirits.",
+    "confusion": "here, ruin.",
+    "spurn": "reject with contempt.",
+    "security": "here, being too confident of safety.",
+    "haste": "speed, hurry."
+  },
+  "difficulty": "hard"
 }

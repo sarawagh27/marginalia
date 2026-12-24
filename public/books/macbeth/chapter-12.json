@@ -11,90 +11,104 @@
       "id": "p2",
       "text": "Thou hast it now, King, Cawdor, Glamis, all,\nAs the Weird Women promis’d; and, I fear,\nThou play’dst most foully for’t; yet it was said\nIt should not stand in thy posterity;\nBut that myself should be the root and father\nOf many kings. If there come truth from them\n(As upon thee, Macbeth, their speeches shine)\nWhy, by the verities on thee made good,\nMay they not be my oracles as well,\nAnd set me up in hope? But hush; no more.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You have it all now, King, Cawdor and Glamis, just as the Weird Women promised, and I’m afraid you played a very dirty game to get it. But they also said it wouldn’t stay in your family, and that I would be the root and father of many kings. If they tell the truth (and their words have certainly shone on you, Macbeth), then, since they were right about you, why shouldn’t they be right about me too, and give me hope? But quiet, I must say no more."
     },
     {
       "id": "p3",
       "text": "Sennet sounded. Enter Macbeth as King, Lady Macbeth as Queen; Lennox,\nRoss, Lords, and Attendants.",
-      "kind": "speech"
+      "kind": "stage"
     },
     {
       "id": "p4",
       "text": "Here’s our chief guest.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here is our most important guest."
     },
     {
       "id": "p5",
       "text": "If he had been forgotten,\nIt had been as a gap in our great feast,\nAnd all-thing unbecoming.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If we had forgotten him, it would have left a hole in our great feast and been completely wrong."
     },
     {
       "id": "p6",
       "text": "Tonight we hold a solemn supper, sir,\nAnd I’ll request your presence.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’re holding a formal supper tonight, sir, and I ask you to be there."
     },
     {
       "id": "p7",
       "text": "Let your Highness\nCommand upon me, to the which my duties\nAre with a most indissoluble tie\nFor ever knit.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your Highness only has to command me. My duty is tied to you forever with a knot that can’t be undone."
     },
     {
       "id": "p8",
       "text": "Ride you this afternoon?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Are you going riding this afternoon?"
     },
     {
       "id": "p9",
       "text": "Ay, my good lord.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my good lord."
     },
     {
       "id": "p10",
       "text": "We should have else desir’d your good advice\n(Which still hath been both grave and prosperous)\nIn this day’s council; but we’ll take tomorrow.\nIs’t far you ride?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Otherwise we would have liked your good advice at today’s council, since it has always been wise and useful. But we’ll have it tomorrow. Are you riding far?"
     },
     {
       "id": "p11",
       "text": "As far, my lord, as will fill up the time\n’Twixt this and supper: go not my horse the better,\nI must become a borrower of the night,\nFor a dark hour or twain.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Far enough, my lord, to fill the time between now and supper. Unless my horse goes faster than I expect, I’ll have to borrow an hour or two of darkness from the night."
     },
     {
       "id": "p12",
       "text": "Fail not our feast.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t miss our feast."
     },
     {
       "id": "p13",
       "text": "My lord, I will not.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I won’t, my lord."
     },
     {
       "id": "p14",
       "text": "We hear our bloody cousins are bestow’d\nIn England and in Ireland; not confessing\nTheir cruel parricide, filling their hearers\nWith strange invention. But of that tomorrow,\nWhen therewithal we shall have cause of state\nCraving us jointly. Hie you to horse: adieu,\nTill you return at night. Goes Fleance with you?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I hear that our murderous cousins, Malcolm and Donalbain, are staying in England and Ireland. They don’t confess to cruelly killing their father, but tell their listeners strange, made-up stories. We’ll talk about that tomorrow, when there will also be state business that needs us both. Hurry to your horse. Goodbye until you come back tonight. Is Fleance going with you?"
     },
     {
       "id": "p15",
       "text": "Ay, my good lord: our time does call upon’s.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, my good lord. It’s time for us to go."
     },
     {
       "id": "p16",
       "text": "I wish your horses swift and sure of foot;\nAnd so I do commend you to their backs.\nFarewell.—",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I hope your horses are fast and sure-footed, and so I leave you to their backs. Goodbye.—"
     },
     {
       "id": "p17",
@@ -104,7 +118,9 @@
     {
       "id": "p18",
       "text": "Let every man be master of his time\nTill seven at night; to make society\nThe sweeter welcome, we will keep ourself\nTill supper time alone: while then, God be with you.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "Everyone may do as they like until seven tonight. To make your company even more welcome, I’ll stay by myself until supper. Until then, God be with you."
     },
     {
       "id": "p19",
@@ -114,19 +130,23 @@
     {
       "id": "p20",
       "text": "Sirrah, a word with you. Attend those men\nOur pleasure?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "You there, a word with you. Are those men waiting to see me?"
     },
     {
       "id": "p21",
       "text": "They are, my lord, without the palace gate.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "They are, my lord, outside the palace gate."
     },
     {
       "id": "p22",
       "text": "Bring them before us.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Bring them to me."
     },
     {
       "id": "p23",
@@ -136,7 +156,9 @@
     {
       "id": "p24",
       "text": "To be thus is nothing,\nBut to be safely thus. Our fears in Banquo\nStick deep, and in his royalty of nature\nReigns that which would be fear’d: ’tis much he dares;\nAnd, to that dauntless temper of his mind,\nHe hath a wisdom that doth guide his valour\nTo act in safety. There is none but he\nWhose being I do fear: and under him\nMy genius is rebuk’d; as, it is said,\nMark Antony’s was by Caesar. He chid the sisters\nWhen first they put the name of king upon me,\nAnd bade them speak to him; then, prophet-like,\nThey hail’d him father to a line of kings:\nUpon my head they plac’d a fruitless crown,\nAnd put a barren sceptre in my gripe,\nThence to be wrench’d with an unlineal hand,\nNo son of mine succeeding. If’t be so,\nFor Banquo’s issue have I fil’d my mind;\nFor them the gracious Duncan have I murder’d;\nPut rancours in the vessel of my peace\nOnly for them; and mine eternal jewel\nGiven to the common enemy of man,\nTo make them kings, the seed of Banquo kings!\nRather than so, come, fate, into the list,\nAnd champion me to th’ utterance!—Who’s there?—",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "To be king is nothing unless I am safely king. My fears about Banquo go deep. There is something royal in his nature that I ought to fear. He dares a great deal, and along with that fearless spirit he has the wisdom to act bravely but safely. He is the only man alive I’m afraid of. Beside him my own spirit feels put in its place, as they say Mark Antony’s did beside Caesar’s. He scolded the sisters when they first called me king, and ordered them to speak to him. Then, like prophets, they greeted him as the father of a line of kings. On my head they put a crown that will bear no fruit, and in my hand a sceptre that will die with me, to be torn away by someone outside my family, with no son of mine to follow me. If that’s true, I have dirtied my mind for Banquo’s children. For them I murdered the good Duncan. Only for them I put bitterness into my cup of peace, and gave my immortal soul to the devil, to make them kings, Banquo’s descendants kings! Rather than let that happen, come, fate, into the arena, and fight me to the death!—Who’s there?—"
     },
     {
       "id": "p25",
@@ -146,7 +168,9 @@
     {
       "id": "p26",
       "text": "Now go to the door, and stay there till we call.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "Now go to the door, and stay there until I call."
     },
     {
       "id": "p27",
@@ -156,103 +180,121 @@
     {
       "id": "p28",
       "text": "Was it not yesterday we spoke together?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "Wasn’t it yesterday that we spoke together?"
     },
     {
       "id": "p29",
       "text": "It was, so please your Highness.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It was, your Highness."
     },
     {
       "id": "p30",
       "text": "Well then, now\nHave you consider’d of my speeches? Know\nThat it was he, in the times past, which held you\nSo under fortune, which you thought had been\nOur innocent self? This I made good to you\nIn our last conference, pass’d in probation with you\nHow you were borne in hand, how cross’d, the instruments,\nWho wrought with them, and all things else that might\nTo half a soul and to a notion craz’d\nSay, “Thus did Banquo.”",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well then, have you thought about what I said? You know now that it was he who kept you down in the past, though you thought it was me, and I was innocent. I made this clear at our last meeting. I went through the proof with you: how you were tricked, how you were blocked, who was used against you, who worked with them, and everything else that would tell even a half-wit or a madman, “Banquo did this.”"
     },
     {
       "id": "p31",
       "text": "You made it known to us.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You explained it to us."
     },
     {
       "id": "p32",
       "text": "I did so; and went further, which is now\nOur point of second meeting. Do you find\nYour patience so predominant in your nature,\nThat you can let this go? Are you so gospell’d,\nTo pray for this good man and for his issue,\nWhose heavy hand hath bow’d you to the grave,\nAnd beggar’d yours forever?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I did, and I went further, which is the reason for this second meeting. Are you so patient by nature that you can let this go? Are you so full of Christian teaching that you would pray for this good man and his children, when his heavy hand has pushed you down towards the grave and made your families beggars forever?"
     },
     {
       "id": "p33",
       "text": "We are men, my liege.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We are men, my lord."
     },
     {
       "id": "p34",
       "text": "Ay, in the catalogue ye go for men;\nAs hounds, and greyhounds, mongrels, spaniels, curs,\nShoughs, water-rugs, and demi-wolves are clept\nAll by the name of dogs: the valu’d file\nDistinguishes the swift, the slow, the subtle,\nThe housekeeper, the hunter, every one\nAccording to the gift which bounteous nature\nHath in him clos’d; whereby he does receive\nParticular addition, from the bill\nThat writes them all alike: and so of men.\nNow, if you have a station in the file,\nNot i’ th’ worst rank of manhood, say’t;\nAnd I will put that business in your bosoms,\nWhose execution takes your enemy off,\nGrapples you to the heart and love of us,\nWho wear our health but sickly in his life,\nWhich in his death were perfect.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, on a list you would count as men, just as hounds, greyhounds, mongrels, spaniels, strays, shaggy lapdogs, water dogs and half-wolves are all called dogs. But a list that shows their worth separates the fast, the slow, the clever, the guard dog and the hunter, each by the gift that generous nature gave it. That earns each one a special name, beyond the list that calls them all the same. It’s the same with men. So if you have a place on that list, and it isn’t at the very bottom, say so. Then I’ll trust you with a job that will get rid of your enemy and tie you closely to my heart and love. While he lives, my health is poor. If he died, it would be perfect."
     },
     {
       "id": "p35",
       "text": "I am one, my liege,\nWhom the vile blows and buffets of the world\nHath so incens’d that I am reckless what\nI do to spite the world.",
       "speaker": "Second Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My lord, the cruel blows and knocks of this world have made me so angry that I don’t care what I do to get back at it."
     },
     {
       "id": "p36",
       "text": "And I another,\nSo weary with disasters, tugg’d with fortune,\nThat I would set my life on any chance,\nTo mend it or be rid on’t.",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And I’m so tired of disasters, and so pulled about by bad luck, that I would bet my life on any chance to make it better or be done with it."
     },
     {
       "id": "p37",
       "text": "Both of you\nKnow Banquo was your enemy.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You both know that Banquo was your enemy."
     },
     {
       "id": "p38",
       "text": "True, my lord.",
       "speaker": "Both Murderers",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "True, my lord."
     },
     {
       "id": "p39",
       "text": "So is he mine; and in such bloody distance,\nThat every minute of his being thrusts\nAgainst my near’st of life; and though I could\nWith barefac’d power sweep him from my sight,\nAnd bid my will avouch it, yet I must not,\nFor certain friends that are both his and mine,\nWhose loves I may not drop, but wail his fall\nWho I myself struck down: and thence it is\nThat I to your assistance do make love,\nMasking the business from the common eye\nFor sundry weighty reasons.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He’s mine too. We are such deadly enemies that every minute he lives is like a stab near my heart. I could openly use my power to sweep him out of my sight, and say it was simply my wish. But I mustn’t, because he and I share certain friends whose love I can’t afford to lose. I must weep for the death of the man I myself struck down. That’s why I’m asking for your help, and hiding this business from the public for several important reasons."
     },
     {
       "id": "p40",
       "text": "We shall, my lord,\nPerform what you command us.",
       "speaker": "Second Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ll do what you order us to, my lord."
     },
     {
       "id": "p41",
       "text": "Though our lives—",
       "speaker": "First Murderer",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Even if our lives—"
     },
     {
       "id": "p42",
       "text": "Your spirits shine through you. Within this hour at most,\nI will advise you where to plant yourselves,\nAcquaint you with the perfect spy o’ th’ time,\nThe moment on’t; for’t must be done tonight\nAnd something from the palace; always thought\nThat I require a clearness. And with him\n(To leave no rubs nor botches in the work)\nFleance his son, that keeps him company,\nWhose absence is no less material to me\nThan is his father’s, must embrace the fate\nOf that dark hour. Resolve yourselves apart.\nI’ll come to you anon.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I can see your spirit shining through. Within an hour at most, I’ll tell you where to hide, and exactly when to watch for him and strike, because it must be done tonight, and some way from the palace. Always remember that nobody must suspect me. And so that the job isn’t left rough or half finished, his son Fleance, who is with him, must meet the same fate in that dark hour. Getting rid of him matters to me as much as getting rid of his father. Go and make up your minds in private. I’ll come to you soon."
     },
     {
       "id": "p43",
       "text": "We are resolv’d, my lord.",
       "speaker": "Both Murderers",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We have made up our minds, my lord."
     },
     {
       "id": "p44",
       "text": "I’ll call upon you straight: abide within.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll come for you right away. Wait inside."
     },
     {
       "id": "p45",
@@ -262,12 +304,76 @@
     {
       "id": "p46",
       "text": "It is concluded. Banquo, thy soul’s flight,\nIf it find heaven, must find it out tonight.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macbeth",
+      "modern": "It’s settled. Banquo, if your soul is going to fly to heaven, it must find its way there tonight."
     },
     {
       "id": "p47",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Macbeth is now king. Banquo suspects he cheated to get the crown, but keeps quiet and hopes the witches’ promise to him will come true as well. Macbeth invites him to a feast and learns when he will be out riding with Fleance. Afraid that Banquo’s descendants will take the throne, Macbeth persuades two desperate men that Banquo ruined their lives, and hires them to kill father and son that night.",
+  "characters": [
+    {
+      "name": "Macbeth",
+      "note": "The newly crowned King of Scotland."
+    },
+    {
+      "name": "Banquo",
+      "note": "Macbeth’s old companion, who also heard the witches’ promises."
+    },
+    {
+      "name": "Lady Macbeth",
+      "note": "Now the Queen of Scotland."
+    },
+    {
+      "name": "Fleance",
+      "note": "Banquo’s son, who is going riding with his father."
+    },
+    {
+      "name": "Two Murderers",
+      "note": "Two poor, bitter men whom Macbeth has asked to see."
+    }
+  ],
+  "glossary": {
+    "foully": "in a wicked, dishonest way.",
+    "posterity": "your descendants.",
+    "verities": "truths.",
+    "oracles": "people or messages that reveal the future.",
+    "sennet": "a trumpet call for an important entrance.",
+    "unbecoming": "not proper or suitable.",
+    "indissoluble": "impossible to break or undo.",
+    "twain": "two.",
+    "bestow’d": "here, staying somewhere.",
+    "parricide": "the killing of one’s own father.",
+    "hie": "hurry.",
+    "sirrah": "a way of speaking to a servant or someone of lower rank.",
+    "dauntless": "without fear.",
+    "valour": "great courage.",
+    "rebuk’d": "here, put in its place, held back.",
+    "chid": "scolded.",
+    "barren": "unable to produce children or fruit.",
+    "sceptre": "a decorated rod that shows a ruler’s power.",
+    "unlineal": "not from the same family line.",
+    "issue": "here, children.",
+    "rancours": "bitter feelings.",
+    "utterance": "here, the very end; to the death.",
+    "probation": "here, proof.",
+    "predominant": "strongest, most powerful.",
+    "mongrels": "dogs of mixed breed.",
+    "curs": "bad-tempered, worthless dogs.",
+    "clept": "called, named.",
+    "bounteous": "generous.",
+    "vile": "horrible, disgusting.",
+    "buffets": "here, blows or knocks.",
+    "incens’d": "made very angry.",
+    "reckless": "not caring about danger or results.",
+    "avouch": "here, justify or take responsibility for.",
+    "sundry": "several, various.",
+    "botches": "badly done parts of a job.",
+    "abide": "here, wait."
+  },
+  "difficulty": "hard"
 }

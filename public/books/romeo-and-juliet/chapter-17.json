@@ -1,5 +1,5 @@
 {
-  "title": "Act III · Scene V. An Open Gallery To Juliet’S Chamber, Overlooking The Garden",
+  "title": "Act III · Scene V. An Open Gallery To Juliet’s Chamber, Overlooking The Garden",
   "format": "play",
   "paragraphs": [
     {
@@ -11,37 +11,43 @@
       "id": "p2",
       "text": "Wilt thou be gone? It is not yet near day.\nIt was the nightingale, and not the lark,\nThat pierc’d the fearful hollow of thine ear;\nNightly she sings on yond pomegranate tree.\nBelieve me, love, it was the nightingale.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Must you go? It isn’t nearly day yet. It was the nightingale, not the lark, that you heard and that frightened you. She sings every night in that pomegranate tree. Believe me, love, it was the nightingale."
     },
     {
       "id": "p3",
       "text": "It was the lark, the herald of the morn,\nNo nightingale. Look, love, what envious streaks\nDo lace the severing clouds in yonder east.\nNight’s candles are burnt out, and jocund day\nStands tiptoe on the misty mountain tops.\nI must be gone and live, or stay and die.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It was the lark, who announces the morning, not the nightingale. Look, love, at the spiteful streaks of light that edge the parting clouds in the east. The stars, night’s candles, have burned out, and cheerful day is standing on tiptoe on the misty mountain tops. I must go and live, or stay and die."
     },
     {
       "id": "p4",
       "text": "Yond light is not daylight, I know it, I.\nIt is some meteor that the sun exhales\nTo be to thee this night a torchbearer\nAnd light thee on thy way to Mantua.\nTherefore stay yet, thou need’st not to be gone.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That light isn’t daylight, I know it isn’t. It’s some meteor breathed out by the sun to carry a torch for you tonight and light your way to Mantua. So stay a while. You don’t need to go yet."
     },
     {
       "id": "p5",
       "text": "Let me be ta’en, let me be put to death,\nI am content, so thou wilt have it so.\nI’ll say yon grey is not the morning’s eye,\n’Tis but the pale reflex of Cynthia’s brow.\nNor that is not the lark whose notes do beat\nThe vaulty heaven so high above our heads.\nI have more care to stay than will to go.\nCome, death, and welcome. Juliet wills it so.\nHow is’t, my soul? Let’s talk. It is not day.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let them catch me, let them put me to death! I’m happy, if that’s what you want. I’ll say that grey light isn’t the eye of morning, but only the pale reflection of the moon. And it isn’t the lark whose song echoes in the sky so high above our heads. I’d rather stay than go. Come, death, and welcome! Juliet wants it so.—How are you, my soul? Let’s talk. It isn’t day."
     },
     {
       "id": "p6",
       "text": "It is, it is! Hie hence, be gone, away.\nIt is the lark that sings so out of tune,\nStraining harsh discords and unpleasing sharps.\nSome say the lark makes sweet division;\nThis doth not so, for she divideth us.\nSome say the lark and loathed toad change eyes.\nO, now I would they had chang’d voices too,\nSince arm from arm that voice doth us affray,\nHunting thee hence with hunt’s-up to the day.\nO now be gone, more light and light it grows.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It is, it is! Hurry, go, get away! It’s the lark that’s singing so out of tune, with harsh, unpleasant notes. Some people say the lark makes sweet divisions in its music. That’s not true, because she’s dividing us. Some people say the lark and the ugly toad exchanged eyes. Oh, now I wish they had exchanged voices too, since that voice pulls us out of each other’s arms and hunts you away with its morning call. Oh, go now! It’s getting lighter and lighter."
     },
     {
       "id": "p7",
       "text": "More light and light, more dark and dark our woes.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Lighter and lighter, and darker and darker our sorrows!"
     },
     {
       "id": "p8",
@@ -52,19 +58,22 @@
       "id": "p9",
       "text": "Madam.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Madam!"
     },
     {
       "id": "p10",
       "text": "Nurse?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Nurse?"
     },
     {
       "id": "p11",
       "text": "Your lady mother is coming to your chamber.\nThe day is broke, be wary, look about.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your mother is coming to your room. It’s daybreak. Be careful, look out."
     },
     {
       "id": "p12",
@@ -75,13 +84,15 @@
       "id": "p13",
       "text": "Then, window, let day in, and let life out.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then, window, let day in and let my life out."
     },
     {
       "id": "p14",
       "text": "Farewell, farewell, one kiss, and I’ll descend.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Goodbye, goodbye! One kiss, and I’ll climb down."
     },
     {
       "id": "p15",
@@ -92,37 +103,43 @@
       "id": "p16",
       "text": "Art thou gone so? Love, lord, ay husband, friend,\nI must hear from thee every day in the hour,\nFor in a minute there are many days.\nO, by this count I shall be much in years\nEre I again behold my Romeo.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Have you gone like that? My love, my lord, my husband, my friend! I must hear from you every day of every hour, because there are many days in a minute. Oh, counting like that, I’ll be old before I see my Romeo again!"
     },
     {
       "id": "p17",
       "text": "Farewell!\nI will omit no opportunity\nThat may convey my greetings, love, to thee.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Goodbye! I won’t miss any chance to send you my greetings, love."
     },
     {
       "id": "p18",
       "text": "O thinkest thou we shall ever meet again?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, do you think we’ll ever meet again?"
     },
     {
       "id": "p19",
       "text": "I doubt it not, and all these woes shall serve\nFor sweet discourses in our time to come.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I don’t doubt it, and we’ll look back on all these sorrows in sweet conversations one day."
     },
     {
       "id": "p20",
       "text": "O God! I have an ill-divining soul!\nMethinks I see thee, now thou art so low,\nAs one dead in the bottom of a tomb.\nEither my eyesight fails, or thou look’st pale.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh God, my soul expects something bad! Now that you’re down there, I seem to see you like a dead man at the bottom of a tomb. Either my eyes are failing or you look pale."
     },
     {
       "id": "p21",
       "text": "And trust me, love, in my eye so do you.\nDry sorrow drinks our blood. Adieu, adieu.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Believe me, love, you look pale to me too. Sorrow is drinking our blood. Goodbye, goodbye!"
     },
     {
       "id": "p22",
@@ -133,19 +150,22 @@
       "id": "p23",
       "text": "O Fortune, Fortune! All men call thee fickle,\nIf thou art fickle, what dost thou with him\nThat is renown’d for faith? Be fickle, Fortune;\nFor then, I hope thou wilt not keep him long\nBut send him back.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh Fortune, Fortune, everyone calls you changeable! If you are, what do you want with him, who is famous for being faithful? Be changeable, Fortune, because then I hope you won’t keep him long, but will send him back."
     },
     {
       "id": "p24",
       "text": "[Within.] Ho, daughter, are you up?",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(From inside) Hey, daughter, are you up?"
     },
     {
       "id": "p25",
       "text": "Who is’t that calls? Is it my lady mother?\nIs she not down so late, or up so early?\nWhat unaccustom’d cause procures her hither?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who’s calling? Is it my mother? Has she not gone to bed yet, or is she up so early? What unusual reason brings her here?"
     },
     {
       "id": "p26",
@@ -156,127 +176,148 @@
       "id": "p27",
       "text": "Why, how now, Juliet?",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, what is it, Juliet?"
     },
     {
       "id": "p28",
       "text": "Madam, I am not well.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Madam, I’m not well."
     },
     {
       "id": "p29",
       "text": "Evermore weeping for your cousin’s death?\nWhat, wilt thou wash him from his grave with tears?\nAnd if thou couldst, thou couldst not make him live.\nTherefore have done: some grief shows much of love,\nBut much of grief shows still some want of wit.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Still crying over your cousin’s death? What, do you want to wash him out of his grave with tears? Even if you could, you couldn’t bring him back to life. So stop. Some grief shows a lot of love, but a lot of grief shows a lack of sense."
     },
     {
       "id": "p30",
       "text": "Yet let me weep for such a feeling loss.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But let me cry for such a painful loss."
     },
     {
       "id": "p31",
       "text": "So shall you feel the loss, but not the friend\nWhich you weep for.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That way you’ll feel the loss, but not the friend you’re crying for."
     },
     {
       "id": "p32",
       "text": "Feeling so the loss,\nI cannot choose but ever weep the friend.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Feeling the loss like this, I can’t help crying for him forever."
     },
     {
       "id": "p33",
       "text": "Well, girl, thou weep’st not so much for his death\nAs that the villain lives which slaughter’d him.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, girl, you’re not crying so much for his death as because the villain who killed him is still alive."
     },
     {
       "id": "p34",
       "text": "What villain, madam?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What villain, madam?"
     },
     {
       "id": "p35",
       "text": "That same villain Romeo.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That villain Romeo."
     },
     {
       "id": "p36",
       "text": "Villain and he be many miles asunder.\nGod pardon him. I do, with all my heart.\nAnd yet no man like he doth grieve my heart.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(Aside) He and a villain are many miles apart.—(Aloud) God forgive him! I do, with all my heart. And yet no man makes my heart ache as he does."
     },
     {
       "id": "p37",
       "text": "That is because the traitor murderer lives.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s because the treacherous murderer is alive."
     },
     {
       "id": "p38",
       "text": "Ay madam, from the reach of these my hands.\nWould none but I might venge my cousin’s death.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, madam, where these hands of mine can’t reach him. I wish nobody but me could take revenge for my cousin’s death!"
     },
     {
       "id": "p39",
       "text": "We will have vengeance for it, fear thou not.\nThen weep no more. I’ll send to one in Mantua,\nWhere that same banish’d runagate doth live,\nShall give him such an unaccustom’d dram\nThat he shall soon keep Tybalt company:\nAnd then I hope thou wilt be satisfied.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’ll have our revenge, don’t worry. So don’t cry any more. I’ll send word to someone in Mantua, where that banished runaway lives. He’ll give him such an unusual drink that he’ll soon be keeping Tybalt company. And then I hope you’ll be satisfied."
     },
     {
       "id": "p40",
       "text": "Indeed I never shall be satisfied\nWith Romeo till I behold him—dead—\nIs my poor heart so for a kinsman vex’d.\nMadam, if you could find out but a man\nTo bear a poison, I would temper it,\nThat Romeo should upon receipt thereof,\nSoon sleep in quiet. O, how my heart abhors\nTo hear him nam’d, and cannot come to him,\nTo wreak the love I bore my cousin\nUpon his body that hath slaughter’d him.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Indeed, I’ll never be satisfied with Romeo until I see him—dead—is how my poor heart feels, so upset for a relative. Madam, if you could find a man to carry the poison, I’d mix it myself, so that when Romeo took it he’d soon sleep quietly. Oh, how my heart hates to hear his name and not be able to go to him, to pour out the love I felt for my cousin on the man who killed him! (Juliet chooses her words so that her mother hears hatred, while she secretly means love.)"
     },
     {
       "id": "p41",
       "text": "Find thou the means, and I’ll find such a man.\nBut now I’ll tell thee joyful tidings, girl.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You find the poison, and I’ll find the man. But now I’ll tell you some joyful news, girl."
     },
     {
       "id": "p42",
       "text": "And joy comes well in such a needy time.\nWhat are they, I beseech your ladyship?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Joy is welcome at a time when it’s needed so much. What is it, please, your ladyship?"
     },
     {
       "id": "p43",
       "text": "Well, well, thou hast a careful father, child;\nOne who to put thee from thy heaviness,\nHath sorted out a sudden day of joy,\nThat thou expects not, nor I look’d not for.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, well, you have a caring father, child. To take you out of your sadness, he has suddenly arranged a day of joy that you weren’t expecting, and neither was I."
     },
     {
       "id": "p44",
       "text": "Madam, in happy time, what day is that?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How lucky, madam! What day is that?"
     },
     {
       "id": "p45",
       "text": "Marry, my child, early next Thursday morn\nThe gallant, young, and noble gentleman,\nThe County Paris, at Saint Peter’s Church,\nShall happily make thee there a joyful bride.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, my child, early next Thursday morning the brave, young and noble gentleman Count Paris will happily make you a joyful bride at Saint Peter’s Church."
     },
     {
       "id": "p46",
       "text": "Now by Saint Peter’s Church, and Peter too,\nHe shall not make me there a joyful bride.\nI wonder at this haste, that I must wed\nEre he that should be husband comes to woo.\nI pray you tell my lord and father, madam,\nI will not marry yet; and when I do, I swear\nIt shall be Romeo, whom you know I hate,\nRather than Paris. These are news indeed.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Now, by Saint Peter’s Church, and by Peter too, he won’t make me a joyful bride there! I’m amazed at this hurry, that I must marry before the man who is to be my husband has even come to court me. Please tell my father, madam, that I won’t marry yet. And when I do, I swear it’ll be Romeo, whom you know I hate, rather than Paris. This is news indeed!"
     },
     {
       "id": "p47",
       "text": "Here comes your father, tell him so yourself,\nAnd see how he will take it at your hands.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Here comes your father. Tell him so yourself, and see how he takes it from you."
     },
     {
       "id": "p48",
@@ -287,97 +328,113 @@
       "id": "p49",
       "text": "When the sun sets, the air doth drizzle dew;\nBut for the sunset of my brother’s son\nIt rains downright.\nHow now? A conduit, girl? What, still in tears?\nEvermore showering? In one little body\nThou counterfeits a bark, a sea, a wind.\nFor still thy eyes, which I may call the sea,\nDo ebb and flow with tears; the bark thy body is,\nSailing in this salt flood, the winds, thy sighs,\nWho raging with thy tears and they with them,\nWithout a sudden calm will overset\nThy tempest-tossed body. How now, wife?\nHave you deliver’d to her our decree?",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "When the sun sets, the air drizzles with dew, but for the sunset of my brother’s son it’s really pouring. What’s this? Are you a fountain, girl? What, still crying? Always raining? Your one little body is like a boat, a sea and a wind. Your eyes, which I may call the sea, rise and fall with tears. Your body is the boat sailing on this salty flood. The winds are your sighs, which fight with your tears, and unless there’s a sudden calm, they’ll sink your storm-tossed body.—Well, wife, have you told her what we’ve decided?"
     },
     {
       "id": "p50",
       "text": "Ay, sir; but she will none, she gives you thanks.\nI would the fool were married to her grave.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, sir, but she won’t have it, thank you very much. I wish the fool were married to her grave!"
     },
     {
       "id": "p51",
       "text": "Soft. Take me with you, take me with you, wife.\nHow, will she none? Doth she not give us thanks?\nIs she not proud? Doth she not count her blest,\nUnworthy as she is, that we have wrought\nSo worthy a gentleman to be her bridegroom?",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Wait, explain that to me, explain it, wife. What, she won’t have it? Doesn’t she thank us? Isn’t she proud? Doesn’t she think she’s lucky that we’ve persuaded such a worthy gentleman to marry her, unworthy as she is?"
     },
     {
       "id": "p52",
       "text": "Not proud you have, but thankful that you have.\nProud can I never be of what I hate;\nBut thankful even for hate that is meant love.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m not proud of what you’ve done, but I’m thankful for it. I can never be proud of something I hate, but I’m thankful even for something I hate when it was done out of love."
     },
     {
       "id": "p53",
       "text": "How now, how now, chopp’d logic? What is this?\nProud, and, I thank you, and I thank you not;\nAnd yet not proud. Mistress minion you,\nThank me no thankings, nor proud me no prouds,\nBut fettle your fine joints ’gainst Thursday next\nTo go with Paris to Saint Peter’s Church,\nOr I will drag thee on a hurdle thither.\nOut, you green-sickness carrion! Out, you baggage!\nYou tallow-face!",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What, what, what, what! Playing with words? What’s this? “Proud,” and “I thank you,” and “I don’t thank you,” and yet “not proud”? You spoiled little miss, don’t thank me with your thanks or proud me with your prouds! Get your fine legs ready for next Thursday, to go with Paris to Saint Peter’s Church, or I’ll drag you there on a prisoner’s cart. Get out, you sickly thing! Get out, you worthless girl, you wax-face!"
     },
     {
       "id": "p54",
       "text": "Fie, fie! What, are you mad?",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Shame, shame! What, are you mad?"
     },
     {
       "id": "p55",
       "text": "Good father, I beseech you on my knees,\nHear me with patience but to speak a word.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good father, I beg you on my knees, listen patiently while I say just one word."
     },
     {
       "id": "p56",
       "text": "Hang thee young baggage, disobedient wretch!\nI tell thee what,—get thee to church a Thursday,\nOr never after look me in the face.\nSpeak not, reply not, do not answer me.\nMy fingers itch. Wife, we scarce thought us blest\nThat God had lent us but this only child;\nBut now I see this one is one too much,\nAnd that we have a curse in having her.\nOut on her, hilding.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hang you, you worthless, disobedient girl! I’ll tell you what: get to church on Thursday, or never look me in the face again. Don’t speak, don’t reply, don’t answer me! My fingers are itching to hit you.—Wife, we thought we were hardly blessed when God gave us only this one child. But now I see that this one is one too many, and that we’re cursed in having her. Get rid of her, the good-for-nothing!"
     },
     {
       "id": "p57",
       "text": "God in heaven bless her.\nYou are to blame, my lord, to rate her so.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God in heaven bless her! You’re wrong, my lord, to scold her like that."
     },
     {
       "id": "p58",
       "text": "And why, my lady wisdom? Hold your tongue,\nGood prudence; smatter with your gossips, go.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And why, my lady know-it-all? Hold your tongue, Miss Wisdom! Go and chatter with your gossiping friends."
     },
     {
       "id": "p59",
       "text": "I speak no treason.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m not saying anything wrong."
     },
     {
       "id": "p60",
       "text": "O God ye good-en!",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, for God’s sake, good night!"
     },
     {
       "id": "p61",
       "text": "May not one speak?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Can’t a person speak?"
     },
     {
       "id": "p62",
       "text": "Peace, you mumbling fool!\nUtter your gravity o’er a gossip’s bowl,\nFor here we need it not.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Quiet, you mumbling fool! Save your wise words for your friends over a drink. We don’t need them here."
     },
     {
       "id": "p63",
       "text": "You are too hot.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You’re too angry."
     },
     {
       "id": "p64",
       "text": "God’s bread, it makes me mad!\nDay, night, hour, ride, time, work, play,\nAlone, in company, still my care hath been\nTo have her match’d, and having now provided\nA gentleman of noble parentage,\nOf fair demesnes, youthful, and nobly allied,\nStuff’d, as they say, with honourable parts,\nProportion’d as one’s thought would wish a man,\nAnd then to have a wretched puling fool,\nA whining mammet, in her fortune’s tender,\nTo answer, ‘I’ll not wed, I cannot love,\nI am too young, I pray you pardon me.’\nBut, and you will not wed, I’ll pardon you.\nGraze where you will, you shall not house with me.\nLook to’t, think on’t, I do not use to jest.\nThursday is near; lay hand on heart, advise.\nAnd you be mine, I’ll give you to my friend;\nAnd you be not, hang, beg, starve, die in the streets,\nFor by my soul, I’ll ne’er acknowledge thee,\nNor what is mine shall never do thee good.\nTrust to’t, bethink you, I’ll not be forsworn.",
       "speaker": "Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God’s bread, it drives me mad! Day and night, at every hour, at work and at play, alone and in company, my one care has been to see her married. And now I’ve found a gentleman from a noble family, with fine lands, young and well connected, full of good qualities, as they say, as well made as anyone could wish. And then to have a miserable, whimpering fool, a whining doll, when good fortune is offered to her, answer, “I won’t marry, I can’t love, I’m too young, please forgive me”! But if you won’t marry, I’ll forgive you, all right! Eat wherever you like, you won’t live in my house. Think about it, I’m not in the habit of joking. Thursday is near. Put your hand on your heart and think. If you’re my daughter, I’ll give you to my friend. If you’re not, then hang, beg, starve, die in the streets, because I swear on my soul I’ll never call you mine, and nothing I own will ever do you any good. Believe me. Think about it. I won’t break my word."
     },
     {
       "id": "p65",
@@ -388,13 +445,15 @@
       "id": "p66",
       "text": "Is there no pity sitting in the clouds,\nThat sees into the bottom of my grief?\nO sweet my mother, cast me not away,\nDelay this marriage for a month, a week,\nOr, if you do not, make the bridal bed\nIn that dim monument where Tybalt lies.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is there no pity in the clouds, that can see to the bottom of my grief? Oh, my sweet mother, don’t throw me away! Delay this marriage for a month, a week. Or if you won’t, make my wedding bed in the dark tomb where Tybalt lies."
     },
     {
       "id": "p67",
       "text": "Talk not to me, for I’ll not speak a word.\nDo as thou wilt, for I have done with thee.",
       "speaker": "Lady Capulet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t talk to me, because I won’t say a word. Do what you like. I’ve finished with you."
     },
     {
       "id": "p68",
@@ -405,49 +464,57 @@
       "id": "p69",
       "text": "O God! O Nurse, how shall this be prevented?\nMy husband is on earth, my faith in heaven.\nHow shall that faith return again to earth,\nUnless that husband send it me from heaven\nBy leaving earth? Comfort me, counsel me.\nAlack, alack, that heaven should practise stratagems\nUpon so soft a subject as myself.\nWhat say’st thou? Hast thou not a word of joy?\nSome comfort, Nurse.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh God! Oh Nurse, how can we stop this? My husband is on earth, and my marriage promise is in heaven. How can that promise come back to earth, unless my husband dies and sends it back to me from heaven? Comfort me, advise me. Oh, how cruel that heaven should play such tricks on someone as weak as me! What do you say? Haven’t you one word of joy? Some comfort, Nurse."
     },
     {
       "id": "p70",
       "text": "Faith, here it is.\nRomeo is banished; and all the world to nothing\nThat he dares ne’er come back to challenge you.\nOr if he do, it needs must be by stealth.\nThen, since the case so stands as now it doth,\nI think it best you married with the County.\nO, he’s a lovely gentleman.\nRomeo’s a dishclout to him. An eagle, madam,\nHath not so green, so quick, so fair an eye\nAs Paris hath. Beshrew my very heart,\nI think you are happy in this second match,\nFor it excels your first: or if it did not,\nYour first is dead, or ’twere as good he were,\nAs living here and you no use of him.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, here it is. Romeo is banished, and I’d bet the whole world to nothing that he’ll never dare come back to claim you, or if he does, it’ll have to be in secret. So as things are now, I think it’s best that you marry the Count. Oh, he’s a lovely gentleman! Romeo’s a dishcloth next to him. An eagle, madam, doesn’t have such green, quick, beautiful eyes as Paris has. Curse my heart, I think you’re lucky in this second marriage, because it’s better than your first. And even if it weren’t, your first husband is dead, or as good as dead, since he’s alive but no use to you."
     },
     {
       "id": "p71",
       "text": "Speakest thou from thy heart?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you say this from your heart?"
     },
     {
       "id": "p72",
       "text": "And from my soul too,\nOr else beshrew them both.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And from my soul too, or curse them both!"
     },
     {
       "id": "p73",
       "text": "Amen.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Amen."
     },
     {
       "id": "p74",
       "text": "What?",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What?"
     },
     {
       "id": "p75",
       "text": "Well, thou hast comforted me marvellous much.\nGo in, and tell my lady I am gone,\nHaving displeas’d my father, to Lawrence’ cell,\nTo make confession and to be absolv’d.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, you’ve comforted me wonderfully. Go in and tell my mother that, because I’ve upset my father, I’ve gone to Friar Lawrence’s room to confess and be forgiven."
     },
     {
       "id": "p76",
       "text": "Marry, I will; and this is wisely done.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I certainly will, and this is a wise thing to do."
     },
     {
       "id": "p77",
@@ -458,12 +525,92 @@
       "id": "p78",
       "text": "Ancient damnation! O most wicked fiend!\nIs it more sin to wish me thus forsworn,\nOr to dispraise my lord with that same tongue\nWhich she hath prais’d him with above compare\nSo many thousand times? Go, counsellor.\nThou and my bosom henceforth shall be twain.\nI’ll to the Friar to know his remedy.\nIf all else fail, myself have power to die.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Damned old woman! Oh, most wicked devil! Which is the greater sin, to want me to break my promise like this, or to insult my husband with the same tongue that has praised him beyond compare so many thousands of times? Go, adviser! From now on you’ll never know what’s in my heart. I’ll go to the friar and see what he can do. If everything else fails, I have the power to die."
     },
     {
       "id": "p79",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "At dawn, Romeo and Juliet say a sad goodbye before he leaves for Mantua. Then Lady Capulet tells Juliet that she must marry Paris on Thursday. When Juliet refuses, her father flies into a rage and threatens to throw her out. Her mother turns away, and even the Nurse advises her to forget Romeo and marry Paris. Feeling betrayed, Juliet stops trusting the Nurse and decides to ask Friar Lawrence for help.",
+  "characters": [
+    {
+      "name": "Juliet",
+      "note": "Secretly married to Romeo, and with more trouble coming."
+    },
+    {
+      "name": "Romeo",
+      "note": "Banished, and in danger if he is still in Verona after sunrise."
+    },
+    {
+      "name": "Lady Capulet",
+      "note": "Juliet’s mother, who thinks Juliet is crying for Tybalt."
+    },
+    {
+      "name": "Capulet",
+      "note": "Juliet’s father, who expects to be obeyed."
+    },
+    {
+      "name": "The Nurse",
+      "note": "Until now, Juliet’s closest friend at home."
+    },
+    {
+      "name": "Paris",
+      "note": "The count Juliet’s parents have chosen."
+    }
+  ],
+  "glossary": {
+    "nightingale": "a bird that sings at night.",
+    "lark": "a bird that sings at dawn.",
+    "herald": "a messenger who announces something.",
+    "severing": "separating.",
+    "jocund": "cheerful.",
+    "exhales": "breathes out.",
+    "cynthia’s": "belonging to Cynthia, a name for the moon goddess.",
+    "discords": "unpleasant notes that don’t go together.",
+    "loathed": "hated.",
+    "affray": "here, frighten away.",
+    "wary": "careful.",
+    "descend": "go down.",
+    "discourses": "conversations.",
+    "divining": "here, sensing the future.",
+    "adieu": "goodbye.",
+    "fickle": "always changing.",
+    "renown’d": "famous.",
+    "asunder": "apart.",
+    "venge": "take revenge for.",
+    "runagate": "a runaway or outlaw.",
+    "dram": "a small drink.",
+    "temper": "here, mix.",
+    "abhors": "hates.",
+    "wreak": "here, carry out or pour out violently.",
+    "tidings": "news.",
+    "beseech": "beg.",
+    "conduit": "here, a fountain.",
+    "bark": "here, a ship.",
+    "ebb": "flow out, as the tide does.",
+    "decree": "an official decision.",
+    "wrought": "here, arranged or persuaded.",
+    "minion": "here, a spoiled, cheeky girl.",
+    "fettle": "get ready.",
+    "hurdle": "here, a frame on which prisoners were dragged to execution.",
+    "carrion": "dead, rotting flesh; here, an insult.",
+    "baggage": "here, an insult for a girl.",
+    "tallow": "animal fat used for candles; here, pale like wax.",
+    "hilding": "a worthless person.",
+    "prudence": "good sense.",
+    "demesnes": "lands belonging to a house.",
+    "puling": "whining weakly.",
+    "mammet": "a doll.",
+    "forsworn": "guilty of breaking a promise.",
+    "stratagems": "clever tricks.",
+    "stealth": "doing something secretly.",
+    "beshrew": "a mild curse.",
+    "absolv’d": "forgiven for sins.",
+    "dispraise": "criticise.",
+    "twain": "two; here, separate."
+  },
+  "difficulty": "hard"
 }

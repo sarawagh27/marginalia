@@ -11,37 +11,43 @@
       "id": "p2",
       "text": "I have two nights watched with you, but can perceive no truth in your\nreport. When was it she last walked?",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have stayed up with you for two nights, but I can’t see any truth in your report. When did she last walk in her sleep?"
     },
     {
       "id": "p3",
       "text": "Since his Majesty went into the field, I have seen her rise from her\nbed, throw her nightgown upon her, unlock her closet, take forth paper,\nfold it, write upon’t, read it, afterwards seal it, and again return to\nbed; yet all this while in a most fast sleep.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Since his Majesty went to war, I have seen her get out of bed, put on her nightgown, unlock her cabinet, take out some paper, fold it, write on it, read it, then seal it and go back to bed. And all this time she was fast asleep."
     },
     {
       "id": "p4",
       "text": "A great perturbation in nature, to receive at once the benefit of\nsleep, and do the effects of watching. In this slumbery agitation,\nbesides her walking and other actual performances, what, at any time,\nhave you heard her say?",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s a great disturbance of nature to have the benefit of sleep and act as if awake at the same time! In this restless sleep, besides walking and the other things she does, what have you ever heard her say?"
     },
     {
       "id": "p5",
       "text": "That, sir, which I will not report after her.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Something, sir, that I won’t repeat."
     },
     {
       "id": "p6",
       "text": "You may to me; and ’tis most meet you should.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You can tell me, and it’s only right that you should."
     },
     {
       "id": "p7",
       "text": "Neither to you nor anyone; having no witness to confirm my speech.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I won’t tell you or anyone else, because I have no witness to back up what I say."
     },
     {
       "id": "p8",
@@ -51,139 +57,163 @@
     {
       "id": "p9",
       "text": "Lo you, here she comes! This is her very guise; and, upon my life, fast\nasleep. Observe her; stand close.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Gentlewoman",
+      "modern": "Look, here she comes! This is just how she always does it and, I swear on my life, she’s fast asleep. Watch her, and stay hidden."
     },
     {
       "id": "p10",
       "text": "How came she by that light?",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How did she get that light?"
     },
     {
       "id": "p11",
       "text": "Why, it stood by her: she has light by her continually; ’tis her\ncommand.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, it was beside her bed. She always has a light near her. Those are her orders."
     },
     {
       "id": "p12",
       "text": "You see, her eyes are open.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You see, her eyes are open."
     },
     {
       "id": "p13",
       "text": "Ay, but their sense are shut.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, but they don’t see anything."
     },
     {
       "id": "p14",
       "text": "What is it she does now? Look how she rubs her hands.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is she doing now? Look how she rubs her hands."
     },
     {
       "id": "p15",
       "text": "It is an accustomed action with her, to seem thus washing her hands. I\nhave known her continue in this a quarter of an hour.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She often does that, as if she were washing her hands. I have known her keep it up for a quarter of an hour."
     },
     {
       "id": "p16",
       "text": "Yet here’s a spot.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There’s still a spot here."
     },
     {
       "id": "p17",
       "text": "Hark, she speaks. I will set down what comes from her, to satisfy my\nremembrance the more strongly.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Listen, she’s speaking. I’ll write down what she says, to help me remember it better."
     },
     {
       "id": "p18",
       "text": "Out, damned spot! out, I say! One; two. Why, then ’tis time to do’t.\nHell is murky! Fie, my lord, fie! a soldier, and afeard? What need we\nfear who knows it, when none can call our power to account? Yet who\nwould have thought the old man to have had so much blood in him?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Out, damned spot! Out, I say! One, two. Well then, it’s time to do it. Hell is dark! Shame, my lord, shame! You’re a soldier, and you’re afraid? Why should we fear who knows about it, when nobody can make us answer for it, now that we have the power? But who would have thought the old man had so much blood in him?"
     },
     {
       "id": "p19",
       "text": "Do you mark that?",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you hear that?"
     },
     {
       "id": "p20",
       "text": "The Thane of Fife had a wife. Where is she now?—What, will these hands\nne’er be clean? No more o’ that, my lord, no more o’ that: you mar all\nwith this starting.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The Thane of Fife had a wife. Where is she now?—What, will these hands never be clean? No more of that, my lord, no more of that. You’ll ruin everything if you keep jumping with fear."
     },
     {
       "id": "p21",
       "text": "Go to, go to. You have known what you should not.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh dear, oh dear. You have learned something you shouldn’t know."
     },
     {
       "id": "p22",
       "text": "She has spoke what she should not, I am sure of that: heaven knows what\nshe has known.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She has said something she shouldn’t say, I’m sure of that. Heaven knows what she knows."
     },
     {
       "id": "p23",
       "text": "Here’s the smell of the blood still: all the perfumes of Arabia will\nnot sweeten this little hand. Oh, oh, oh!",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I can still smell the blood. All the perfumes of Arabia won’t make this little hand smell sweet. Oh, oh, oh!"
     },
     {
       "id": "p24",
       "text": "What a sigh is there! The heart is sorely charged.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a sigh that was! Her heart is heavily burdened."
     },
     {
       "id": "p25",
       "text": "I would not have such a heart in my bosom for the dignity of the whole\nbody.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I wouldn’t want a heart like that in my chest, even to be a queen."
     },
     {
       "id": "p26",
       "text": "Well, well, well.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, well, well."
     },
     {
       "id": "p27",
       "text": "Pray God it be, sir.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I pray to God that all will be well, sir."
     },
     {
       "id": "p28",
       "text": "This disease is beyond my practice: yet I have known those which have\nwalked in their sleep, who have died holily in their beds.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I can’t treat this illness. But I have known people who walked in their sleep and still died in their beds without guilt."
     },
     {
       "id": "p29",
       "text": "Wash your hands, put on your nightgown; look not so pale. I tell you\nyet again, Banquo’s buried; he cannot come out on’s grave.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Wash your hands, put on your nightgown, don’t look so pale. I’m telling you again, Banquo is buried. He can’t come out of his grave."
     },
     {
       "id": "p30",
       "text": "Even so?",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "So that’s it?"
     },
     {
       "id": "p31",
       "text": "To bed, to bed. There’s knocking at the gate. Come, come, come, come,\ngive me your hand. What’s done cannot be undone. To bed, to bed, to\nbed.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To bed, to bed. Someone’s knocking at the gate. Come, come, come, come, give me your hand. What’s done can’t be undone. To bed, to bed, to bed."
     },
     {
       "id": "p32",
@@ -194,30 +224,69 @@
       "id": "p33",
       "text": "Will she go now to bed?",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Will she go to bed now?"
     },
     {
       "id": "p34",
       "text": "Directly.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Straight away."
     },
     {
       "id": "p35",
       "text": "Foul whisp’rings are abroad. Unnatural deeds\nDo breed unnatural troubles: infected minds\nTo their deaf pillows will discharge their secrets.\nMore needs she the divine than the physician.—\nGod, God, forgive us all! Look after her;\nRemove from her the means of all annoyance,\nAnd still keep eyes upon her. So, good night:\nMy mind she has mated, and amaz’d my sight.\nI think, but dare not speak.",
       "speaker": "Doctor",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There are ugly rumours going around. Unnatural acts lead to unnatural troubles, and sick minds tell their secrets to pillows that can’t hear. She needs a priest more than a doctor.—God, God, forgive us all! Look after her. Take away anything she could use to hurt herself, and keep watching her all the time. So, good night. She has confused my mind and amazed my eyes. I have my thoughts, but I don’t dare to say them."
     },
     {
       "id": "p36",
       "text": "Good night, good doctor.",
       "speaker": "Gentlewoman",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good night, good doctor."
     },
     {
       "id": "p37",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "A doctor and a gentlewoman secretly watch Lady Macbeth walk in her sleep. She tries to rub imaginary blood off her hands and talks about Duncan, Lady Macduff and Banquo, giving away the crimes. The doctor says he can’t cure a guilty mind. He tells the gentlewoman to keep Lady Macbeth away from anything she could hurt herself with, and is too frightened to say what he thinks.",
+  "characters": [
+    {
+      "name": "Lady Macbeth",
+      "note": "The Queen, whose nights have been troubled since the King went to war."
+    },
+    {
+      "name": "The Doctor",
+      "note": "A Scottish doctor called in to watch the Queen at night."
+    },
+    {
+      "name": "The Gentlewoman",
+      "note": "The Queen’s waiting-woman, who is worried about her."
+    }
+  ],
+  "glossary": {
+    "physic": "medicine.",
+    "perceive": "see or notice.",
+    "closet": "here, a private cabinet or chest.",
+    "perturbation": "a disturbance or upset.",
+    "watching": "here, staying awake.",
+    "agitation": "restless movement or worry.",
+    "meet": "here, right and proper.",
+    "taper": "a thin candle.",
+    "guise": "here, usual manner.",
+    "accustomed": "usual.",
+    "murky": "dark and gloomy.",
+    "fie": "a word of disgust or disapproval.",
+    "mar": "spoil, ruin.",
+    "sorely": "here, very heavily.",
+    "divine": "here, a priest.",
+    "annoyance": "here, harm.",
+    "mated": "here, confused and stunned."
+  },
+  "difficulty": "hard"
 }

@@ -11,25 +11,29 @@
       "id": "p2",
       "text": "Is Banquo gone from court?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Has Banquo left the court?"
     },
     {
       "id": "p3",
       "text": "Ay, madam, but returns again tonight.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, madam, but he’s coming back tonight."
     },
     {
       "id": "p4",
       "text": "Say to the King, I would attend his leisure\nFor a few words.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Tell the King I would like a few words with him when he is free."
     },
     {
       "id": "p5",
       "text": "Madam, I will.",
       "speaker": "Servant",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I will, madam."
     },
     {
       "id": "p6",
@@ -40,7 +44,8 @@
       "id": "p7",
       "text": "Naught’s had, all’s spent,\nWhere our desire is got without content:\n’Tis safer to be that which we destroy,\nThan by destruction dwell in doubtful joy.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We have gained nothing and spent everything when we get what we want but aren’t happy. It would be safer to be the person we destroyed than to live, because of that destruction, in a joy full of worry."
     },
     {
       "id": "p8",
@@ -50,66 +55,123 @@
     {
       "id": "p9",
       "text": "How now, my lord, why do you keep alone,\nOf sorriest fancies your companions making,\nUsing those thoughts which should indeed have died\nWith them they think on? Things without all remedy\nShould be without regard: what’s done is done.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Lady Macbeth",
+      "modern": "What is it, my lord? Why do you keep to yourself, with only your most miserable imaginings for company, holding on to thoughts that should have died with the people they are about? If something can’t be put right, we shouldn’t think about it. What’s done is done."
     },
     {
       "id": "p10",
       "text": "We have scorch’d the snake, not kill’d it.\nShe’ll close, and be herself; whilst our poor malice\nRemains in danger of her former tooth.\nBut let the frame of things disjoint,\nBoth the worlds suffer,\nEre we will eat our meal in fear, and sleep\nIn the affliction of these terrible dreams\nThat shake us nightly. Better be with the dead,\nWhom we, to gain our peace, have sent to peace,\nThan on the torture of the mind to lie\nIn restless ecstasy. Duncan is in his grave;\nAfter life’s fitful fever he sleeps well;\nTreason has done his worst: nor steel, nor poison,\nMalice domestic, foreign levy, nothing\nCan touch him further.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We have cut the snake, not killed it. She’ll heal and be herself again, and our feeble attack will leave us in danger from her fangs, just as before. But let the universe fall apart, and let heaven and earth both suffer, before we go on eating our meals in fear and sleeping with these terrible dreams that shake us every night. It would be better to be with the dead man, whom we sent to his peace to gain our own, than to lie tortured by our minds in restless madness. Duncan is in his grave. After the troubled fever of life, he sleeps well. Treason has done its worst to him. No sword, no poison, no hatred at home, no foreign army, nothing can touch him any more."
     },
     {
       "id": "p11",
       "text": "Come on,\nGently my lord, sleek o’er your rugged looks;\nBe bright and jovial among your guests tonight.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come on, my gentle lord, smooth over that troubled face. Be bright and cheerful with your guests tonight."
     },
     {
       "id": "p12",
       "text": "So shall I, love; and so, I pray, be you.\nLet your remembrance apply to Banquo;\nPresent him eminence, both with eye and tongue:\nUnsafe the while, that we\nMust lave our honours in these flattering streams,\nAnd make our faces vizards to our hearts,\nDisguising what they are.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I will, my love, and I hope you will too. Pay special attention to Banquo. Honour him with your looks and your words. We’re not safe while we have to wash our honour in these streams of flattery and make our faces into masks for our hearts, hiding what they really are."
     },
     {
       "id": "p13",
       "text": "You must leave this.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You must stop this."
     },
     {
       "id": "p14",
       "text": "O, full of scorpions is my mind, dear wife!\nThou know’st that Banquo, and his Fleance, lives.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, my mind is full of scorpions, dear wife! You know that Banquo and his son Fleance are still alive."
     },
     {
       "id": "p15",
       "text": "But in them nature’s copy’s not eterne.",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But nature hasn’t given them a lease to live forever."
     },
     {
       "id": "p16",
       "text": "There’s comfort yet; they are assailable.\nThen be thou jocund. Ere the bat hath flown\nHis cloister’d flight, ere to black Hecate’s summons\nThe shard-born beetle, with his drowsy hums,\nHath rung night’s yawning peal, there shall be done\nA deed of dreadful note.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "That’s some comfort. They can be attacked. So be cheerful. Before the bat has flown through the dark arches, before the flying beetle with its sleepy hum has answered black Hecate’s call and rung the bell for bedtime, a dreadful thing will be done."
     },
     {
       "id": "p17",
       "text": "What’s to be done?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What’s going to be done?"
     },
     {
       "id": "p18",
       "text": "Be innocent of the knowledge, dearest chuck,\nTill thou applaud the deed. Come, seeling night,\nScarf up the tender eye of pitiful day,\nAnd with thy bloody and invisible hand\nCancel and tear to pieces that great bond\nWhich keeps me pale!—Light thickens; and the crow\nMakes wing to th’ rooky wood.\nGood things of day begin to droop and drowse,\nWhiles night’s black agents to their preys do rouse.\nThou marvell’st at my words: but hold thee still;\nThings bad begun make strong themselves by ill.\nSo, pr’ythee, go with me.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Stay innocent and don’t ask, dearest darling, until you can applaud it. Come, night that sews eyes shut, blindfold the tender eye of kind-hearted day, and with your bloody, invisible hand cancel and tear to pieces the great bond that keeps me pale with fear!—The light is growing dim, and the crow is flying to the woods where the rooks gather. The good things of day begin to droop and doze, while night’s dark creatures wake to hunt their prey. You wonder at my words, but be patient. Things that begin badly grow strong through more evil. So please, come with me."
     },
     {
       "id": "p19",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Lady Macbeth admits to herself that being queen has not made them happy or safe. Macbeth is tortured by bad dreams and even envies Duncan, who is at peace in his grave. She tells him to look cheerful at the feast. He hints that something dreadful will happen to Banquo and Fleance before the night is over, but for the first time he won’t tell her his plan.",
+  "characters": [
+    {
+      "name": "Lady Macbeth",
+      "note": "The Queen, worried about her husband’s mood."
+    },
+    {
+      "name": "Macbeth",
+      "note": "The King, who keeps to himself and sleeps badly."
+    },
+    {
+      "name": "Banquo",
+      "note": "The guest expected at tonight’s feast."
+    }
+  ],
+  "glossary": {
+    "naught’s": "short for ‘naught is’: nothing is.",
+    "content": "here, happiness and satisfaction.",
+    "fancies": "here, imaginings.",
+    "scorch’d": "here, cut or slashed.",
+    "malice": "the wish to do harm.",
+    "disjoint": "fall apart.",
+    "affliction": "great suffering.",
+    "ecstasy": "here, a state of madness.",
+    "fitful": "stopping and starting; restless.",
+    "levy": "here, an army that has been gathered.",
+    "sleek": "here, make smooth.",
+    "jovial": "cheerful and friendly.",
+    "eminence": "here, special honour.",
+    "lave": "wash.",
+    "vizards": "masks.",
+    "eterne": "lasting forever.",
+    "assailable": "able to be attacked.",
+    "jocund": "cheerful.",
+    "cloister’d": "here, in dark, enclosed places.",
+    "hecate’s": "belonging to Hecate, the goddess of witchcraft.",
+    "drowsy": "sleepy.",
+    "peal": "the ringing of bells.",
+    "chuck": "here, a pet name like ‘darling’.",
+    "seeling": "sewing shut, as was done to a hawk’s eyes in training.",
+    "bond": "here, a legal agreement; the promise of life or fate.",
+    "rooky": "full of rooks, which are black birds like crows.",
+    "droop": "hang down or grow weak.",
+    "drowse": "be half asleep."
+  },
+  "difficulty": "hard"
 }

@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "Here’s a knocking indeed! If a man were porter of hell gate, he should\nhave old turning the key. [Knocking.] Knock, knock, knock. Who’s\nthere, i’ th’ name of Belzebub? Here’s a farmer that hanged himself on\nthe expectation of plenty: come in time; have napkins enow about you;\nhere you’ll sweat for’t. [Knocking.] Knock, knock! Who’s there, i’\nth’ other devil’s name? Faith, here’s an equivocator, that could swear\nin both the scales against either scale, who committed treason enough\nfor God’s sake, yet could not equivocate to heaven: O, come in,\nequivocator. [Knocking.] Knock, knock, knock! Who’s there? Faith,\nhere’s an English tailor come hither, for stealing out of a French\nhose: come in, tailor; here you may roast your goose. [Knocking.]\nKnock, knock. Never at quiet! What are you?—But this place is too cold\nfor hell. I’ll devil-porter it no further: I had thought to have let in\nsome of all professions, that go the primrose way to th’ everlasting\nbonfire. [Knocking.] Anon, anon! I pray you, remember the porter.",
       "speaker": "Porter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Now that’s what I call knocking! A man who was gatekeeper of hell would be turning the key all day long. (Knocking) Knock, knock, knock. Who’s there, in the devil’s name? Here’s a farmer who stored up his crops to sell at a high price, and hanged himself when a good harvest was expected. Come in, you’re just in time. Bring plenty of handkerchiefs, because you’ll sweat for it here. (Knocking) Knock, knock! Who’s there, in the other devil’s name? Ah, here’s a two-faced talker who could swear to both sides of any argument. He committed plenty of treason in God’s name, but he couldn’t talk his way into heaven. Oh, come in, two-faced talker. (Knocking) Knock, knock, knock! Who’s there? Ah, here’s an English tailor, sent here for stealing cloth while making French breeches. Come in, tailor, you can heat your iron here. (Knocking) Knock, knock. Never any peace! Who are you?—But this place is too cold for hell. I won’t be the devil’s gatekeeper any longer. I meant to let in a few people from every profession who take the pleasant, flowery path to the everlasting bonfire. (Knocking) Coming, coming! Please don’t forget to tip the gatekeeper."
     },
     {
       "id": "p3",
@@ -27,43 +28,50 @@
       "id": "p5",
       "text": "Was it so late, friend, ere you went to bed,\nThat you do lie so late?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Did you go to bed so late, my friend, that you’re still lying in at this hour?"
     },
     {
       "id": "p6",
       "text": "Faith, sir, we were carousing till the second cock; and drink, sir, is\na great provoker of three things.",
       "speaker": "Porter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, sir, we were drinking until the cock crowed a second time, at about three. And drink, sir, is a great cause of three things."
     },
     {
       "id": "p7",
       "text": "What three things does drink especially provoke?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What three things does drink cause in particular?"
     },
     {
       "id": "p8",
       "text": "Marry, sir, nose-painting, sleep, and urine. Lechery, sir, it provokes\nand unprovokes; it provokes the desire, but it takes away the\nperformance. Therefore much drink may be said to be an equivocator with\nlechery: it makes him, and it mars him; it sets him on, and it takes\nhim off; it persuades him, and disheartens him; makes him stand to, and\nnot stand to; in conclusion, equivocates him in a sleep, and giving him\nthe lie, leaves him.",
       "speaker": "Porter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Well, sir, a red nose, sleep and urine. As for lust, sir, it both starts it and stops it. It gives a man the desire but takes away his ability. So you could say that too much drink plays a double game with lust. It makes him and ruins him, spurs him on and holds him back, encourages him and discourages him, gets him up and lets him down. In the end it tricks him into falling asleep, lays him flat and leaves him."
     },
     {
       "id": "p9",
       "text": "I believe drink gave thee the lie last night.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I think drink laid you flat last night."
     },
     {
       "id": "p10",
       "text": "That it did, sir, i’ the very throat on me; but I requited him for his\nlie; and (I think) being too strong for him, though he took up my legs\nsometime, yet I made a shift to cast him.",
       "speaker": "Porter",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It did, sir, right by the throat. But I paid it back for its trick. I think I was too strong for it, and although it took my legs from under me for a while, I managed to throw it off, by throwing it up."
     },
     {
       "id": "p11",
       "text": "Is thy master stirring?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is your master awake?"
     },
     {
       "id": "p12",
@@ -73,61 +81,72 @@
     {
       "id": "p13",
       "text": "Our knocking has awak’d him; here he comes.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macduff",
+      "modern": "Our knocking has woken him. Here he comes."
     },
     {
       "id": "p14",
       "text": "Good morrow, noble sir!",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good morning, noble sir!"
     },
     {
       "id": "p15",
       "text": "Good morrow, both!",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good morning to you both!"
     },
     {
       "id": "p16",
       "text": "Is the King stirring, worthy thane?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is the King awake, noble thane?"
     },
     {
       "id": "p17",
       "text": "Not yet.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not yet."
     },
     {
       "id": "p18",
       "text": "He did command me to call timely on him.\nI have almost slipp’d the hour.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He ordered me to wake him early, and I have almost missed the time."
     },
     {
       "id": "p19",
       "text": "I’ll bring you to him.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll take you to him."
     },
     {
       "id": "p20",
       "text": "I know this is a joyful trouble to you;\nBut yet ’tis one.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I know this trouble is a pleasure to you, but it is still trouble."
     },
     {
       "id": "p21",
       "text": "The labour we delight in physics pain.\nThis is the door.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Work we enjoy cures its own pain. This is the door."
     },
     {
       "id": "p22",
       "text": "I’ll make so bold to call.\nFor ’tis my limited service.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll be bold and go in, since that is the duty I was given."
     },
     {
       "id": "p23",
@@ -138,31 +157,36 @@
       "id": "p24",
       "text": "Goes the King hence today?",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Is the King leaving today?"
     },
     {
       "id": "p25",
       "text": "He does. He did appoint so.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He is. That was his plan."
     },
     {
       "id": "p26",
       "text": "The night has been unruly: where we lay,\nOur chimneys were blown down and, as they say,\nLamentings heard i’ th’ air, strange screams of death,\nAnd prophesying, with accents terrible,\nOf dire combustion and confus’d events,\nNew hatch’d to the woeful time. The obscure bird\nClamour’d the live-long night. Some say the earth\nWas feverous, and did shake.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It was a wild night. Where we were sleeping, the chimneys were blown down. People say they heard crying in the air, strange screams of death, and terrible voices predicting dreadful fires and confusion, newly born into this unhappy time. The owl, the bird of darkness, cried all night long. Some say that the earth had a fever and shook."
     },
     {
       "id": "p27",
       "text": "’Twas a rough night.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It was a rough night."
     },
     {
       "id": "p28",
       "text": "My young remembrance cannot parallel\nA fellow to it.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m young, but I can’t remember another night like it."
     },
     {
       "id": "p29",
@@ -173,36 +197,43 @@
       "id": "p30",
       "text": "O horror, horror, horror!\nTongue nor heart cannot conceive nor name thee!",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh horror, horror, horror! No tongue can name you, and no heart can imagine you!"
     },
     {
       "id": "p31",
-      "text": "MACBETH, LENNOX.\nWhat’s the matter?",
-      "kind": "speech"
+      "text": "What’s the matter?",
+      "kind": "speech",
+      "speaker": "Macbeth, Lennox",
+      "modern": "What’s the matter?"
     },
     {
       "id": "p32",
       "text": "Confusion now hath made his masterpiece!\nMost sacrilegious murder hath broke ope\nThe Lord’s anointed temple, and stole thence\nThe life o’ th’ building.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Destruction has now made its masterpiece! The most unholy murder has broken open God’s own temple, the body of the King, and stolen the life from inside it."
     },
     {
       "id": "p33",
       "text": "What is’t you say? the life?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What are you saying? The life?"
     },
     {
       "id": "p34",
       "text": "Mean you his majesty?",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do you mean the King?"
     },
     {
       "id": "p35",
       "text": "Approach the chamber, and destroy your sight\nWith a new Gorgon. Do not bid me speak.\nSee, and then speak yourselves.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go into the room and let the sight blind you, like a new Gorgon that turns people to stone. Don’t ask me to speak. Look, and then speak for yourselves."
     },
     {
       "id": "p36",
@@ -212,7 +243,9 @@
     {
       "id": "p37",
       "text": "Awake, awake!—\nRing the alarum bell.—Murder and treason!\nBanquo and Donalbain! Malcolm! awake!\nShake off this downy sleep, death’s counterfeit,\nAnd look on death itself! Up, up, and see\nThe great doom’s image. Malcolm! Banquo!\nAs from your graves rise up, and walk like sprites\nTo countenance this horror!",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macduff",
+      "modern": "Wake up, wake up!—Ring the alarm bell.—Murder and treason! Banquo and Donalbain! Malcolm! Wake up! Shake off this soft sleep, which only looks like death, and see death itself! Get up, get up, and see a picture of the end of the world! Malcolm! Banquo! Rise as if from your graves and walk like ghosts, to match this horror!"
     },
     {
       "id": "p38",
@@ -228,13 +261,15 @@
       "id": "p40",
       "text": "What’s the business,\nThat such a hideous trumpet calls to parley\nThe sleepers of the house? Speak, speak!",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is going on? Why is such a dreadful alarm calling everyone in the house from their sleep? Speak, speak!"
     },
     {
       "id": "p41",
       "text": "O gentle lady,\n’Tis not for you to hear what I can speak:\nThe repetition, in a woman’s ear,\nWould murder as it fell.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, gentle lady, you shouldn’t hear what I have to say. Repeating it to a woman would kill her as she heard it."
     },
     {
       "id": "p42",
@@ -244,19 +279,23 @@
     {
       "id": "p43",
       "text": "O Banquo, Banquo!\nOur royal master’s murder’d!",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Macduff",
+      "modern": "Oh Banquo, Banquo! Our royal master has been murdered!"
     },
     {
       "id": "p44",
       "text": "Woe, alas!\nWhat, in our house?",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh no, how terrible! What, in our house?"
     },
     {
       "id": "p45",
       "text": "Too cruel anywhere.—\nDear Duff, I pr’ythee, contradict thyself,\nAnd say it is not so.",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It would be too cruel anywhere.—Dear Macduff, please, take back what you said and tell me it isn’t true."
     },
     {
       "id": "p46",
@@ -267,7 +306,8 @@
       "id": "p47",
       "text": "Had I but died an hour before this chance,\nI had liv’d a blessed time; for, from this instant\nThere’s nothing serious in mortality.\nAll is but toys: renown and grace is dead;\nThe wine of life is drawn, and the mere lees\nIs left this vault to brag of.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If I had died just an hour before this happened, I would have lived a blessed life. From this moment on, nothing in human life matters. Everything is worthless. Honour and goodness are dead. The wine of life has been poured out, and this world has only the dregs left to boast about."
     },
     {
       "id": "p48",
@@ -278,85 +318,99 @@
       "id": "p49",
       "text": "What is amiss?",
       "speaker": "Donalbain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What is wrong?"
     },
     {
       "id": "p50",
       "text": "You are, and do not know’t:\nThe spring, the head, the fountain of your blood\nIs stopp’d; the very source of it is stopp’d.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You have been wronged, and you don’t know it. The spring, the source, the fountain of your blood has stopped. Its very source has stopped."
     },
     {
       "id": "p51",
       "text": "Your royal father’s murder’d.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your royal father has been murdered."
     },
     {
       "id": "p52",
       "text": "O, by whom?",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, by whom?"
     },
     {
       "id": "p53",
       "text": "Those of his chamber, as it seem’d, had done’t:\nTheir hands and faces were all badg’d with blood;\nSo were their daggers, which, unwip’d, we found\nUpon their pillows. They star’d, and were distracted;\nNo man’s life was to be trusted with them.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It seems that his bedroom servants did it. Their hands and faces were marked all over with blood. So were their daggers, which we found on their pillows, not even wiped. They stared, and were out of their minds. Nobody’s life should have been trusted to them."
     },
     {
       "id": "p54",
       "text": "O, yet I do repent me of my fury,\nThat I did kill them.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, but I’m sorry now that I was so furious that I killed them."
     },
     {
       "id": "p55",
       "text": "Wherefore did you so?",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why did you do that?"
     },
     {
       "id": "p56",
       "text": "Who can be wise, amaz’d, temperate, and furious,\nLoyal and neutral, in a moment? No man:\nTh’ expedition of my violent love\nOutrun the pauser, reason. Here lay Duncan,\nHis silver skin lac’d with his golden blood;\nAnd his gash’d stabs look’d like a breach in nature\nFor ruin’s wasteful entrance: there, the murderers,\nSteep’d in the colours of their trade, their daggers\nUnmannerly breech’d with gore. Who could refrain,\nThat had a heart to love, and in that heart\nCourage to make’s love known?",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who can be wise and shocked, calm and furious, loyal and neutral, all at the same moment? No one. My fierce love moved so fast that it outran reason, which would have made me stop. Here lay Duncan, his silver skin patterned with his golden blood, and his deep wounds looked like a break in nature itself, where destruction had forced its way in. There were the murderers, soaked in the colour of their trade, their daggers indecently clothed in blood. Who could have held back, if he had a heart that loved, and the courage in that heart to show his love?"
     },
     {
       "id": "p57",
       "text": "Help me hence, ho!",
       "speaker": "Lady Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Help me away from here, please!"
     },
     {
       "id": "p58",
       "text": "Look to the lady.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look after the lady."
     },
     {
       "id": "p59",
       "text": "Why do we hold our tongues,\nThat most may claim this argument for ours?",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(To Donalbain) Why are we keeping quiet, when this matter concerns us more than anyone?"
     },
     {
       "id": "p60",
       "text": "What should be spoken here, where our fate,\nHid in an auger hole, may rush, and seize us?\nLet’s away. Our tears are not yet brew’d.",
       "speaker": "Donalbain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(To Malcolm) What can we say here, where our own death may be hiding in some tiny hole, ready to rush out and seize us? Let’s get away. Our tears aren’t ready yet."
     },
     {
       "id": "p61",
       "text": "Nor our strong sorrow\nUpon the foot of motion.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(To Donalbain) And our deep sorrow isn’t ready to act yet either."
     },
     {
       "id": "p62",
       "text": "Look to the lady:—",
       "speaker": "Banquo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look after the lady."
     },
     {
       "id": "p63",
@@ -366,31 +420,37 @@
     {
       "id": "p64",
       "text": "And when we have our naked frailties hid,\nThat suffer in exposure, let us meet,\nAnd question this most bloody piece of work\nTo know it further. Fears and scruples shake us:\nIn the great hand of God I stand; and thence\nAgainst the undivulg’d pretence I fight\nOf treasonous malice.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Banquo",
+      "modern": "And when we have dressed, since we are half naked and suffering in the cold, let’s meet and look into this bloody murder to find out more. Fears and doubts are shaking us. I put myself in God’s great hands, and from there I’ll fight against the secret plan behind this wicked treason."
     },
     {
       "id": "p65",
       "text": "And so do I.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "So will I."
     },
     {
       "id": "p66",
       "text": "So all.",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "So will we all."
     },
     {
       "id": "p67",
       "text": "Let’s briefly put on manly readiness,\nAnd meet i’ th’ hall together.",
       "speaker": "Macbeth",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let’s quickly get dressed and ready like men, and meet in the hall together."
     },
     {
       "id": "p68",
       "text": "Well contented.",
       "speaker": "All",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Agreed."
     },
     {
       "id": "p69",
@@ -401,24 +461,104 @@
       "id": "p70",
       "text": "What will you do? Let’s not consort with them:\nTo show an unfelt sorrow is an office\nWhich the false man does easy. I’ll to England.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What will you do? Let’s not join them. Showing sorrow he doesn’t feel is something a false man does easily. I’ll go to England."
     },
     {
       "id": "p71",
       "text": "To Ireland, I. Our separated fortune\nShall keep us both the safer. Where we are,\nThere’s daggers in men’s smiles: the near in blood,\nThe nearer bloody.",
       "speaker": "Donalbain",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And I’ll go to Ireland. We’ll both be safer if we separate. Here, there are daggers behind men’s smiles. The closer someone is to us in blood, the more likely they are to spill ours."
     },
     {
       "id": "p72",
       "text": "This murderous shaft that’s shot\nHath not yet lighted; and our safest way\nIs to avoid the aim. Therefore to horse;\nAnd let us not be dainty of leave-taking,\nBut shift away. There’s warrant in that theft\nWhich steals itself, when there’s no mercy left.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The arrow of murder that has been shot hasn’t landed yet, and our safest course is to stay out of its way. So let’s get to our horses. We shouldn’t worry about polite goodbyes, but just slip away. It’s no crime to steal away when there is no mercy left."
     },
     {
       "id": "p73",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "A drunken porter pretends to be the gatekeeper of hell before he lets in Macduff and Lennox. Macduff goes to wake the King and finds him murdered. In the confusion, Macbeth says he has killed the two servants out of rage, and Lady Macbeth is carried out after calling for help. Banquo promises to fight the treason behind the murder. Duncan’s sons don’t feel safe, so Malcolm flees to England and Donalbain to Ireland.",
+  "characters": [
+    {
+      "name": "The Porter",
+      "note": "The castle’s gatekeeper, still drunk from the night before."
+    },
+    {
+      "name": "Macduff",
+      "note": "A Scottish nobleman who was told to wake the King early."
+    },
+    {
+      "name": "Lennox",
+      "note": "A young nobleman who arrives with Macduff."
+    },
+    {
+      "name": "Macbeth",
+      "note": "The host, who meets the early visitors."
+    },
+    {
+      "name": "Lady Macbeth",
+      "note": "The hostess, woken by the noise."
+    },
+    {
+      "name": "Banquo",
+      "note": "Macbeth’s fellow captain, staying in the castle."
+    },
+    {
+      "name": "Malcolm",
+      "note": "Duncan’s elder son and heir."
+    },
+    {
+      "name": "Donalbain",
+      "note": "Duncan’s younger son."
+    }
+  ],
+  "glossary": {
+    "porter": "here, a gatekeeper.",
+    "belzebub": "a name for a devil.",
+    "equivocator": "someone who uses words with two meanings to mislead.",
+    "hose": "here, breeches.",
+    "goose": "here, a tailor’s iron.",
+    "primrose": "a pale yellow flower. The ‘primrose way’ is an easy, pleasant path to ruin.",
+    "anon": "right away, at once.",
+    "carousing": "drinking and enjoying yourself noisily.",
+    "lechery": "strong sexual desire.",
+    "mars": "spoils, ruins.",
+    "requited": "paid back.",
+    "physics": "here, cures.",
+    "lamentings": "cries of sorrow.",
+    "combustion": "here, wild disorder; also burning.",
+    "obscure": "here, living in darkness.",
+    "clamour’d": "cried out loudly.",
+    "sacrilegious": "treating something holy without respect.",
+    "anointed": "made holy with oil, as a king was when crowned.",
+    "gorgon": "a monster in Greek myth whose look turned people to stone.",
+    "downy": "soft, like fine feathers.",
+    "counterfeit": "a copy or imitation.",
+    "sprites": "here, ghosts.",
+    "parley": "a meeting to talk, often between enemies.",
+    "amiss": "wrong.",
+    "renown": "fame.",
+    "lees": "the dregs at the bottom of wine.",
+    "temperate": "calm and controlled.",
+    "expedition": "here, speed.",
+    "breach": "a gap or break, as in a wall.",
+    "gore": "thick blood from a wound.",
+    "refrain": "hold yourself back.",
+    "auger": "a tool for making small holes.",
+    "scruples": "here, doubts.",
+    "undivulg’d": "not yet revealed.",
+    "malice": "the wish to do harm.",
+    "consort": "keep company with.",
+    "shaft": "here, an arrow.",
+    "dainty": "here, too careful or polite.",
+    "warrant": "here, a good reason that makes something right."
+  },
+  "difficulty": "hard"
 }

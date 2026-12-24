@@ -1,5 +1,5 @@
 {
-  "title": "Act II · Scene II. Capulet’S Garden",
+  "title": "Act II · Scene II. Capulet’s Garden",
   "format": "play",
   "paragraphs": [
     {
@@ -11,203 +11,237 @@
       "id": "p2",
       "text": "He jests at scars that never felt a wound.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "People who have never been wounded laugh at scars."
     },
     {
       "id": "p3",
       "text": "Juliet appears above at a window.",
-      "kind": "speech"
+      "kind": "stage"
     },
     {
       "id": "p4",
       "text": "But soft, what light through yonder window breaks?\nIt is the east, and Juliet is the sun!\nArise fair sun and kill the envious moon,\nWho is already sick and pale with grief,\nThat thou her maid art far more fair than she.\nBe not her maid since she is envious;\nHer vestal livery is but sick and green,\nAnd none but fools do wear it; cast it off.\nIt is my lady, O it is my love!\nO, that she knew she were!\nShe speaks, yet she says nothing. What of that?\nHer eye discourses, I will answer it.\nI am too bold, ’tis not to me she speaks.\nTwo of the fairest stars in all the heaven,\nHaving some business, do entreat her eyes\nTo twinkle in their spheres till they return.\nWhat if her eyes were there, they in her head?\nThe brightness of her cheek would shame those stars,\nAs daylight doth a lamp; her eyes in heaven\nWould through the airy region stream so bright\nThat birds would sing and think it were not night.\nSee how she leans her cheek upon her hand.\nO that I were a glove upon that hand,\nThat I might touch that cheek.",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Romeo",
+      "modern": "But wait, what light is shining from that window? It is the east, and Juliet is the sun! Rise, beautiful sun, and kill the jealous moon, who is already sick and pale with grief because you, who serve her, are far more beautiful than she is. Don’t serve her, since she’s jealous. The clothes of her servants are a sickly green, and only fools wear them. Throw them off. It’s my lady, oh, it’s my love! Oh, I wish she knew that she is! She’s speaking, yet she says nothing. What does that matter? Her eyes are speaking, and I’ll answer them. No, I’m too bold. She isn’t speaking to me. Two of the most beautiful stars in the sky have some business elsewhere, and are asking her eyes to shine in their places until they come back. What if her eyes were up there, and the stars were in her head? Her bright cheeks would put those stars to shame, as daylight does a lamp. In the sky her eyes would pour out so much light that birds would sing, thinking night was over. Look how she rests her cheek on her hand. Oh, I wish I were a glove on that hand, so that I could touch that cheek!"
     },
     {
       "id": "p5",
       "text": "Ay me.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh dear!"
     },
     {
       "id": "p6",
       "text": "She speaks.\nO speak again bright angel, for thou art\nAs glorious to this night, being o’er my head,\nAs is a winged messenger of heaven\nUnto the white-upturned wondering eyes\nOf mortals that fall back to gaze on him\nWhen he bestrides the lazy-puffing clouds\nAnd sails upon the bosom of the air.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "She’s speaking. Oh, speak again, bright angel! Up there above my head, you’re as glorious to this night as a winged messenger from heaven is to amazed people, who fall back and look up to see him ride the slow clouds and sail through the air."
     },
     {
       "id": "p7",
       "text": "O Romeo, Romeo, wherefore art thou Romeo?\nDeny thy father and refuse thy name.\nOr if thou wilt not, be but sworn my love,\nAnd I’ll no longer be a Capulet.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh Romeo, Romeo, why are you Romeo? Disown your father and give up your name. Or if you won’t, just swear that you love me, and I’ll no longer be a Capulet."
     },
     {
       "id": "p8",
       "text": "[Aside.] Shall I hear more, or shall I speak at this?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(Aside) Shall I listen to more, or shall I answer now?"
     },
     {
       "id": "p9",
       "text": "’Tis but thy name that is my enemy;\nThou art thyself, though not a Montague.\nWhat’s Montague? It is nor hand nor foot,\nNor arm, nor face, nor any other part\nBelonging to a man. O be some other name.\nWhat’s in a name? That which we call a rose\nBy any other name would smell as sweet;\nSo Romeo would, were he not Romeo call’d,\nRetain that dear perfection which he owes\nWithout that title. Romeo, doff thy name,\nAnd for thy name, which is no part of thee,\nTake all myself.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Only your name is my enemy. You would be yourself even if you weren’t a Montague. What is a Montague? It isn’t a hand or a foot, an arm or a face, or any other part of a man. Oh, have some other name! What does a name mean? The flower we call a rose would smell just as sweet with any other name. In the same way Romeo, if he weren’t called Romeo, would still be as dear and perfect as he is without that title. Romeo, take off your name, and in return for your name, which is no part of you, take all of me."
     },
     {
       "id": "p10",
       "text": "I take thee at thy word.\nCall me but love, and I’ll be new baptis’d;\nHenceforth I never will be Romeo.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I take you at your word. Just call me your love, and I’ll be baptised again. From now on I’ll never be Romeo."
     },
     {
       "id": "p11",
       "text": "What man art thou that, thus bescreen’d in night\nSo stumblest on my counsel?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who are you, hiding there in the night and listening to my private thoughts?"
     },
     {
       "id": "p12",
       "text": "By a name\nI know not how to tell thee who I am:\nMy name, dear saint, is hateful to myself,\nBecause it is an enemy to thee.\nHad I it written, I would tear the word.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I don’t know how to tell you who I am by using a name. I hate my name, dear saint, because it’s your enemy. If I had it written down, I’d tear up the word."
     },
     {
       "id": "p13",
       "text": "My ears have yet not drunk a hundred words\nOf thy tongue’s utterance, yet I know the sound.\nArt thou not Romeo, and a Montague?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My ears haven’t yet drunk a hundred words from your tongue, but I know the sound. Aren’t you Romeo, and a Montague?"
     },
     {
       "id": "p14",
       "text": "Neither, fair maid, if either thee dislike.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Neither, beautiful girl, if you dislike them both."
     },
     {
       "id": "p15",
       "text": "How cam’st thou hither, tell me, and wherefore?\nThe orchard walls are high and hard to climb,\nAnd the place death, considering who thou art,\nIf any of my kinsmen find thee here.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How did you get here, tell me, and why? The orchard walls are high and hard to climb, and this place means death for you, being who you are, if any of my family find you here."
     },
     {
       "id": "p16",
       "text": "With love’s light wings did I o’erperch these walls,\nFor stony limits cannot hold love out,\nAnd what love can do, that dares love attempt:\nTherefore thy kinsmen are no stop to me.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I flew over these walls on love’s light wings, because stone can’t keep love out. Love dares to try anything it can do, so your family can’t stop me."
     },
     {
       "id": "p17",
       "text": "If they do see thee, they will murder thee.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If they see you, they’ll murder you."
     },
     {
       "id": "p18",
       "text": "Alack, there lies more peril in thine eye\nThan twenty of their swords. Look thou but sweet,\nAnd I am proof against their enmity.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, there’s more danger in your eyes than in twenty of their swords! Just look at me sweetly, and their hatred can’t hurt me."
     },
     {
       "id": "p19",
       "text": "I would not for the world they saw thee here.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I wouldn’t have them see you here for the whole world."
     },
     {
       "id": "p20",
       "text": "I have night’s cloak to hide me from their eyes,\nAnd but thou love me, let them find me here.\nMy life were better ended by their hate\nThan death prorogued, wanting of thy love.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have night’s cloak to hide me from their eyes. But if you don’t love me, let them find me here. It would be better to die from their hatred than to live on without your love."
     },
     {
       "id": "p21",
       "text": "By whose direction found’st thou out this place?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who showed you the way to this place?"
     },
     {
       "id": "p22",
       "text": "By love, that first did prompt me to enquire;\nHe lent me counsel, and I lent him eyes.\nI am no pilot; yet wert thou as far\nAs that vast shore wash’d with the farthest sea,\nI should adventure for such merchandise.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Love did, which made me look for it in the first place. Love lent me advice, and I lent him my eyes. I’m no sailor, but if you were as far away as the most distant shore of the farthest sea, I’d risk the journey for a treasure like you."
     },
     {
       "id": "p23",
       "text": "Thou knowest the mask of night is on my face,\nElse would a maiden blush bepaint my cheek\nFor that which thou hast heard me speak tonight.\nFain would I dwell on form, fain, fain deny\nWhat I have spoke; but farewell compliment.\nDost thou love me? I know thou wilt say Ay,\nAnd I will take thy word. Yet, if thou swear’st,\nThou mayst prove false. At lovers’ perjuries,\nThey say Jove laughs. O gentle Romeo,\nIf thou dost love, pronounce it faithfully.\nOr if thou thinkest I am too quickly won,\nI’ll frown and be perverse, and say thee nay,\nSo thou wilt woo. But else, not for the world.\nIn truth, fair Montague, I am too fond;\nAnd therefore thou mayst think my ’haviour light:\nBut trust me, gentleman, I’ll prove more true\nThan those that have more cunning to be strange.\nI should have been more strange, I must confess,\nBut that thou overheard’st, ere I was ’ware,\nMy true-love passion; therefore pardon me,\nAnd not impute this yielding to light love,\nWhich the dark night hath so discovered.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You know that night’s mask is on my face, or you would see me blushing because of what you heard me say tonight. I’d like to follow the rules. I’d like, so much, to deny what I said. But goodbye to good manners! Do you love me? I know you’ll say yes, and I’ll believe you. Yet if you swear it, you may turn out to be false. They say Jove, king of the gods, laughs at the lies of lovers. Oh, gentle Romeo, if you love me, say so truly. Or if you think I’m won too quickly, I’ll frown and be difficult and say no, so that you’ll have to court me. Otherwise I wouldn’t do that for the world. The truth is, handsome Montague, I’m too much in love, and so you may think I’m not serious. But trust me, sir, I’ll prove more faithful than girls who are clever at acting cold. I should have been more distant, I admit, but you overheard my true feelings before I knew you were there. So forgive me, and don’t think that I give in because my love is shallow, just because the dark night gave it away."
     },
     {
       "id": "p24",
       "text": "Lady, by yonder blessed moon I vow,\nThat tips with silver all these fruit-tree tops,—",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Lady, I swear by that holy moon, which paints the tops of all these fruit trees silver—"
     },
     {
       "id": "p25",
       "text": "O swear not by the moon, th’inconstant moon,\nThat monthly changes in her circled orb,\nLest that thy love prove likewise variable.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, don’t swear by the moon, the changing moon, which looks different every month as it goes around, in case your love turns out to be just as changeable!"
     },
     {
       "id": "p26",
       "text": "What shall I swear by?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What shall I swear by?"
     },
     {
       "id": "p27",
       "text": "Do not swear at all.\nOr if thou wilt, swear by thy gracious self,\nWhich is the god of my idolatry,\nAnd I’ll believe thee.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t swear at all. Or if you must, swear by your own good self, the god I worship, and I’ll believe you."
     },
     {
       "id": "p28",
       "text": "If my heart’s dear love,—",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "If my heart’s dear love—"
     },
     {
       "id": "p29",
       "text": "Well, do not swear. Although I joy in thee,\nI have no joy of this contract tonight;\nIt is too rash, too unadvis’d, too sudden,\nToo like the lightning, which doth cease to be\nEre one can say “It lightens.” Sweet, good night.\nThis bud of love, by summer’s ripening breath,\nMay prove a beauteous flower when next we meet.\nGood night, good night. As sweet repose and rest\nCome to thy heart as that within my breast.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, don’t swear. Although you make me happy, this promise tonight doesn’t. It’s too hasty, too thoughtless, too sudden, too much like lightning, which is gone before you can say, “Look, lightning.” Good night, sweet one! This bud of love, ripened by summer’s breath, may be a beautiful flower when we next meet. Good night, good night! May the same sweet peace and rest that are in my heart come to yours."
     },
     {
       "id": "p30",
       "text": "O wilt thou leave me so unsatisfied?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, will you leave me so unsatisfied?"
     },
     {
       "id": "p31",
       "text": "What satisfaction canst thou have tonight?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What satisfaction can you have tonight?"
     },
     {
       "id": "p32",
       "text": "Th’exchange of thy love’s faithful vow for mine.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your faithful promise of love in exchange for mine."
     },
     {
       "id": "p33",
       "text": "I gave thee mine before thou didst request it;\nAnd yet I would it were to give again.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I gave you mine before you asked for it, and yet I wish I could still give it."
     },
     {
       "id": "p34",
       "text": "Would’st thou withdraw it? For what purpose, love?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Would you take it back? Why, my love?"
     },
     {
       "id": "p35",
       "text": "But to be frank and give it thee again.\nAnd yet I wish but for the thing I have;\nMy bounty is as boundless as the sea,\nMy love as deep; the more I give to thee,\nThe more I have, for both are infinite.\nI hear some noise within. Dear love, adieu.\n[Nurse calls within.]\nAnon, good Nurse!—Sweet Montague be true.\nStay but a little, I will come again.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Only to be generous and give it to you again. But I’m wishing for something I already have. My generosity is as endless as the sea, and my love is as deep. The more I give you, the more I have, because both go on forever. I hear a noise inside. Goodbye, dear love! (The Nurse calls from inside) Coming, good Nurse!—Sweet Montague, be true. Stay just a little, I’ll come back."
     },
     {
       "id": "p36",
@@ -218,7 +252,8 @@
       "id": "p37",
       "text": "O blessed, blessed night. I am afeard,\nBeing in night, all this is but a dream,\nToo flattering sweet to be substantial.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh blessed, blessed night! Because it’s night, I’m afraid all this is only a dream, too delightful to be real."
     },
     {
       "id": "p38",
@@ -229,43 +264,50 @@
       "id": "p39",
       "text": "Three words, dear Romeo, and good night indeed.\nIf that thy bent of love be honourable,\nThy purpose marriage, send me word tomorrow,\nBy one that I’ll procure to come to thee,\nWhere and what time thou wilt perform the rite,\nAnd all my fortunes at thy foot I’ll lay\nAnd follow thee my lord throughout the world.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A few words, dear Romeo, and then really good night. If your love is honourable and you want to marry me, send me word tomorrow, by someone I’ll send to you, saying where and when the wedding will be. Then I’ll lay everything I have at your feet and follow you, my lord, all over the world."
     },
     {
       "id": "p40",
       "text": "[Within.] Madam.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(From inside) Madam!"
     },
     {
       "id": "p41",
       "text": "I come, anon.— But if thou meanest not well,\nI do beseech thee,—",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m coming, just a moment!—But if you don’t mean well, I beg you—"
     },
     {
       "id": "p42",
       "text": "[Within.] Madam.",
       "speaker": "Nurse",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(From inside) Madam!"
     },
     {
       "id": "p43",
       "text": "By and by I come—\nTo cease thy strife and leave me to my grief.\nTomorrow will I send.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’m coming right away!—to stop trying to win me, and leave me to my grief. I’ll send someone tomorrow."
     },
     {
       "id": "p44",
       "text": "So thrive my soul,—",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "As I hope my soul will be saved—"
     },
     {
       "id": "p45",
       "text": "A thousand times good night.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A thousand times good night!"
     },
     {
       "id": "p46",
@@ -276,7 +318,8 @@
       "id": "p47",
       "text": "A thousand times the worse, to want thy light.\nLove goes toward love as schoolboys from their books,\nBut love from love, towards school with heavy looks.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A thousand times worse, without your light! Lovers go towards each other as happily as schoolboys leave their books, but they part as sadly as boys going to school."
     },
     {
       "id": "p48",
@@ -292,79 +335,92 @@
       "id": "p50",
       "text": "Hist! Romeo, hist! O for a falconer’s voice\nTo lure this tassel-gentle back again.\nBondage is hoarse and may not speak aloud,\nElse would I tear the cave where Echo lies,\nAnd make her airy tongue more hoarse than mine\nWith repetition of my Romeo’s name.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Psst! Romeo, psst! Oh, if only I had a falconer’s voice, to call this noble falcon back again! I’m not free here, so I have to whisper. Otherwise I’d shake the cave where Echo lives, and make her voice hoarser than mine by repeating my Romeo’s name."
     },
     {
       "id": "p51",
       "text": "It is my soul that calls upon my name.\nHow silver-sweet sound lovers’ tongues by night,\nLike softest music to attending ears.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s my own soul calling my name. How silver-sweet lovers’ voices sound at night, like the softest music to those who listen!"
     },
     {
       "id": "p52",
       "text": "Romeo.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Romeo!"
     },
     {
       "id": "p53",
       "text": "My dear?",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My dear?"
     },
     {
       "id": "p54",
       "text": "What o’clock tomorrow\nShall I send to thee?",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What time shall I send someone to you tomorrow?"
     },
     {
       "id": "p55",
       "text": "By the hour of nine.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "By nine o’clock."
     },
     {
       "id": "p56",
       "text": "I will not fail. ’Tis twenty years till then.\nI have forgot why I did call thee back.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I won’t fail. It feels like twenty years until then. I’ve forgotten why I called you back."
     },
     {
       "id": "p57",
       "text": "Let me stand here till thou remember it.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Let me stand here until you remember."
     },
     {
       "id": "p58",
       "text": "I shall forget, to have thee still stand there,\nRemembering how I love thy company.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll go on forgetting, to keep you standing there, and remember only how I love your company."
     },
     {
       "id": "p59",
       "text": "And I’ll still stay, to have thee still forget,\nForgetting any other home but this.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And I’ll go on staying, to keep you forgetting, and forget any home but this one."
     },
     {
       "id": "p60",
       "text": "’Tis almost morning; I would have thee gone,\nAnd yet no farther than a wanton’s bird,\nThat lets it hop a little from her hand,\nLike a poor prisoner in his twisted gyves,\nAnd with a silk thread plucks it back again,\nSo loving-jealous of his liberty.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It’s almost morning. I want you to go, but no farther than a spoiled child’s pet bird. She lets it hop a little way from her hand, like a poor prisoner in chains, then pulls it back again with a silk thread, because she loves it and is jealous of its freedom."
     },
     {
       "id": "p61",
       "text": "I would I were thy bird.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I wish I were your bird."
     },
     {
       "id": "p62",
       "text": "Sweet, so would I:\nYet I should kill thee with much cherishing.\nGood night, good night. Parting is such sweet sorrow\nThat I shall say good night till it be morrow.",
       "speaker": "Juliet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "So do I, sweet one, but I’d kill you with too much love. Good night, good night! Parting is such sweet sorrow that I’ll go on saying good night until it’s tomorrow."
     },
     {
       "id": "p63",
@@ -375,12 +431,73 @@
       "id": "p64",
       "text": "Sleep dwell upon thine eyes, peace in thy breast.\nWould I were sleep and peace, so sweet to rest.\nHence will I to my ghostly Sire’s cell,\nHis help to crave and my dear hap to tell.",
       "speaker": "Romeo",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "May sleep rest on your eyes, and peace in your heart! I wish I were sleep and peace, to rest so sweetly. I’ll go now to my priest’s room, to ask for his help and tell him my good luck."
     },
     {
       "id": "p65",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "From the garden, Romeo sees Juliet at her window and hears her wish that he weren’t a Montague. He speaks to her, and they admit that they love each other. Juliet is worried that everything is happening too fast, but neither can bear to part. She says that if he wants to marry her, he should send word the next day. Romeo goes to ask Friar Lawrence for help.",
+  "characters": [
+    {
+      "name": "Romeo",
+      "note": "A Montague, in danger if he is found in this garden."
+    },
+    {
+      "name": "Juliet",
+      "note": "A Capulet, who thinks she is alone at her window."
+    },
+    {
+      "name": "The Nurse",
+      "note": "Juliet’s nurse, who calls her from inside."
+    }
+  ],
+  "glossary": {
+    "jests": "makes jokes.",
+    "soft": "here, wait or be quiet.",
+    "yonder": "over there.",
+    "envious": "jealous.",
+    "vestal": "pure, like the unmarried servants of a goddess.",
+    "livery": "a servant’s uniform.",
+    "discourses": "speaks.",
+    "entreat": "beg.",
+    "mortals": "human beings.",
+    "bestrides": "sits or stands with a leg on each side.",
+    "wherefore": "why. Juliet is asking why he is Romeo, not where he is.",
+    "doff": "take off.",
+    "henceforth": "from now on.",
+    "counsel": "here, private thoughts.",
+    "utterance": "speech.",
+    "peril": "danger.",
+    "enmity": "hatred between enemies.",
+    "prorogued": "delayed.",
+    "merchandise": "goods for sale; here, a treasure.",
+    "fain": "gladly.",
+    "perjuries": "lies told under oath.",
+    "jove": "the king of the Roman gods.",
+    "perverse": "deliberately difficult.",
+    "woo": "try to win someone’s love.",
+    "cunning": "clever trickery.",
+    "impute": "say that something is caused by.",
+    "th’inconstant": "always changing.",
+    "idolatry": "worshipping someone or something as a god.",
+    "rash": "done too quickly, without thinking.",
+    "repose": "rest.",
+    "bounty": "generosity.",
+    "adieu": "goodbye.",
+    "anon": "right away.",
+    "substantial": "here, real.",
+    "procure": "get or arrange for.",
+    "beseech": "beg.",
+    "falconer’s": "belonging to someone who trains hunting birds.",
+    "tassel": "a ‘tassel-gentle’ is a male falcon.",
+    "gyves": "chains for a prisoner’s legs.",
+    "ghostly": "here, spiritual or holy.",
+    "crave": "here, beg for.",
+    "hap": "luck."
+  },
+  "difficulty": "hard"
 }

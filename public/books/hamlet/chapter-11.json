@@ -11,19 +11,22 @@
       "id": "p2",
       "text": "He will come straight. Look you lay home to him,\nTell him his pranks have been too broad to bear with,\nAnd that your Grace hath screen’d and stood between\nMuch heat and him. I’ll silence me e’en here.\nPray you be round with him.",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He’ll be here at once. Be sure to speak hard words to him. Tell him that his wild behaviour has gone too far to be borne, and that you’ve protected him and stood between him and a lot of anger. I’ll be silent right here. Please, be plain with him."
     },
     {
       "id": "p3",
       "text": "[Within.] Mother, mother, mother.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(From offstage) Mother, mother, mother!"
     },
     {
       "id": "p4",
       "text": "I’ll warrant you, Fear me not.\nWithdraw, I hear him coming.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I promise you I will. Don’t worry about me. Hide, I hear him coming."
     },
     {
       "id": "p5",
@@ -39,85 +42,99 @@
       "id": "p7",
       "text": "Now, mother, what’s the matter?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Now, mother, what’s the matter?"
     },
     {
       "id": "p8",
       "text": "Hamlet, thou hast thy father much offended.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hamlet, you’ve offended your father very much."
     },
     {
       "id": "p9",
       "text": "Mother, you have my father much offended.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Mother, you’ve offended my father very much."
     },
     {
       "id": "p10",
       "text": "Come, come, you answer with an idle tongue.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come, come, you’re answering with a foolish tongue."
     },
     {
       "id": "p11",
       "text": "Go, go, you question with a wicked tongue.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Go, go, you’re asking with a wicked tongue."
     },
     {
       "id": "p12",
       "text": "Why, how now, Hamlet?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, what’s this, Hamlet?"
     },
     {
       "id": "p13",
       "text": "What’s the matter now?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What’s the matter now?"
     },
     {
       "id": "p14",
       "text": "Have you forgot me?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Have you forgotten who I am?"
     },
     {
       "id": "p15",
       "text": "No, by the rood, not so.\nYou are the Queen, your husband’s brother’s wife,\nAnd, would it were not so. You are my mother.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, by the holy cross, I haven’t. You’re the Queen, your husband’s brother’s wife, and (I wish it weren’t so) you’re my mother."
     },
     {
       "id": "p16",
       "text": "Nay, then I’ll set those to you that can speak.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Then I’ll send people to you who can make you listen."
     },
     {
       "id": "p17",
       "text": "Come, come, and sit you down, you shall not budge.\nYou go not till I set you up a glass\nWhere you may see the inmost part of you.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Come, come, sit down. You won’t move. You won’t go until I’ve held up a mirror to you, where you can see the deepest part of yourself."
     },
     {
       "id": "p18",
       "text": "What wilt thou do? Thou wilt not murder me?\nHelp, help, ho!",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What are you going to do? You won’t murder me? Help, help, oh!"
     },
     {
       "id": "p19",
       "text": "[Behind.] What, ho! help, help, help!",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(From behind the curtain) Oh! Help, help, help!"
     },
     {
       "id": "p20",
       "text": "How now? A rat? [Draws.]\nDead for a ducat, dead!",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What’s this? A rat? (He pulls out his sword) I’ll bet a gold coin he’s dead, dead!"
     },
     {
       "id": "p21",
@@ -128,7 +145,8 @@
       "id": "p22",
       "text": "[Behind.] O, I am slain!",
       "speaker": "Polonius",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(From behind the curtain) Oh, I’m killed!"
     },
     {
       "id": "p23",
@@ -139,13 +157,15 @@
       "id": "p24",
       "text": "O me, what hast thou done?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh no, what have you done?"
     },
     {
       "id": "p25",
       "text": "Nay, I know not. Is it the King?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I don’t know. Is it the King?"
     },
     {
       "id": "p26",
@@ -156,85 +176,99 @@
       "id": "p27",
       "text": "O what a rash and bloody deed is this!",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, what a reckless and bloody thing to do!"
     },
     {
       "id": "p28",
       "text": "A bloody deed. Almost as bad, good mother,\nAs kill a king and marry with his brother.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A bloody thing. Almost as bad, good mother, as to kill a king and marry his brother."
     },
     {
       "id": "p29",
       "text": "As kill a king?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "To kill a king?"
     },
     {
       "id": "p30",
       "text": "Ay, lady, ’twas my word.—\n[To Polonius.] Thou wretched, rash, intruding fool, farewell!\nI took thee for thy better. Take thy fortune,\nThou find’st to be too busy is some danger.—\nLeave wringing of your hands. Peace, sit you down,\nAnd let me wring your heart, for so I shall,\nIf it be made of penetrable stuff;\nIf damned custom have not braz’d it so,\nThat it is proof and bulwark against sense.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, lady, that’s what I said. (To Polonius) You miserable, reckless, interfering fool, goodbye! I thought you were someone greater. Accept your fate. You see that it’s rather dangerous to be too busy in other people’s business. (To the Queen) Stop twisting your hands. Quiet, sit down, and let me twist your heart. I will, if it’s made of anything that can feel, if wicked habits haven’t made it so hard, like brass, that it’s a wall against all feeling."
     },
     {
       "id": "p31",
       "text": "What have I done, that thou dar’st wag thy tongue\nIn noise so rude against me?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What have I done, that you dare to shout at me so rudely?"
     },
     {
       "id": "p32",
       "text": "Such an act\nThat blurs the grace and blush of modesty,\nCalls virtue hypocrite, takes off the rose\nFrom the fair forehead of an innocent love,\nAnd sets a blister there. Makes marriage vows\nAs false as dicers’ oaths. O such a deed\nAs from the body of contraction plucks\nThe very soul, and sweet religion makes\nA rhapsody of words. Heaven’s face doth glow,\nYea this solidity and compound mass,\nWith tristful visage, as against the doom,\nIs thought-sick at the act.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Something that dirties the beauty and the blush of modesty, that calls goodness a liar, that takes the rose from the fair forehead of pure love and burns an ugly mark there, and that makes marriage promises as false as a gambler’s. Oh, it’s something that tears the very soul out of the marriage bond, and turns sweet religion into a string of empty words. Heaven’s face burns with shame, and this solid earth, with a sad face, as if the last day of the world had come, is sick at the thought of what you did."
     },
     {
       "id": "p33",
       "text": "Ay me, what act,\nThat roars so loud, and thunders in the index?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh dear, what did I do, that roars so loudly and thunders even before you’ve told me?"
     },
     {
       "id": "p34",
       "text": "Look here upon this picture, and on this,\nThe counterfeit presentment of two brothers.\nSee what a grace was seated on this brow,\nHyperion’s curls, the front of Jove himself,\nAn eye like Mars, to threaten and command,\nA station like the herald Mercury\nNew lighted on a heaven-kissing hill:\nA combination and a form indeed,\nWhere every god did seem to set his seal,\nTo give the world assurance of a man.\nThis was your husband. Look you now what follows.\nHere is your husband, like a mildew’d ear\nBlasting his wholesome brother. Have you eyes?\nCould you on this fair mountain leave to feed,\nAnd batten on this moor? Ha! have you eyes?\nYou cannot call it love; for at your age\nThe hey-day in the blood is tame, it’s humble,\nAnd waits upon the judgement: and what judgement\nWould step from this to this? Sense sure you have,\nElse could you not have motion; but sure that sense\nIs apoplex’d, for madness would not err\nNor sense to ecstacy was ne’er so thrall’d\nBut it reserv’d some quantity of choice\nTo serve in such a difference. What devil was’t\nThat thus hath cozen’d you at hoodman-blind?\nEyes without feeling, feeling without sight,\nEars without hands or eyes, smelling sans all,\nOr but a sickly part of one true sense\nCould not so mope. O shame! where is thy blush?\nRebellious hell,\nIf thou canst mutine in a matron’s bones,\nTo flaming youth let virtue be as wax,\nAnd melt in her own fire. Proclaim no shame\nWhen the compulsive ardour gives the charge,\nSince frost itself as actively doth burn,\nAnd reason panders will.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Look here at this picture, and at this one, the painted likenesses of two brothers. See what beauty there was in this face: the sun god’s curls, the forehead of Jove himself, an eye like Mars, to threaten and give orders, and a way of standing like the messenger god Mercury, when he has just landed on a hill that kisses the sky. It was such a perfect mixture that every god seemed to have put his mark on it, to show the world what a man is. This was your husband. Now look at what comes next. Here is your husband, like a rotten ear of corn that infects his healthy brother. Do you have eyes? Could you leave this beautiful mountain where you fed, to grow fat on this swamp? Ha! Do you have eyes? You can’t call it love, because at your age the wild fire in the blood is tame and humble, and obeys good judgement. And what judgement would step from this to this? You must have senses, because otherwise you couldn’t move, but those senses must be paralysed. Even madness wouldn’t make such a mistake, and even a mind that was a slave to madness would keep enough power of choice to see a difference like this. What devil tricked you like this while you were blindfolded? Eyes without touch, touch without sight, ears without hands or eyes, smell without anything else, or even a sick piece of one true sense, couldn’t be so stupid. Oh, shame! Where’s your blush? Hell, if you can start a rebellion in the bones of a grown woman and mother, then let goodness be like wax for burning youth, and melt in its own fire. Don’t call it shame when hot desire attacks the young, since even the old ice burns just as fiercely, and reason serves desire."
     },
     {
       "id": "p35",
       "text": "O Hamlet, speak no more.\nThou turn’st mine eyes into my very soul,\nAnd there I see such black and grained spots\nAs will not leave their tinct.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh Hamlet, don’t say any more. You turn my eyes into my very soul, and there I see such black, deep stains that they’ll never lose their colour."
     },
     {
       "id": "p36",
       "text": "Nay, but to live\nIn the rank sweat of an enseamed bed,\nStew’d in corruption, honeying and making love\nOver the nasty sty.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, and to live in the stinking sweat of a greasy bed, cooked in filth, whispering sweet words and making love in that dirty pigsty—"
     },
     {
       "id": "p37",
       "text": "O speak to me no more;\nThese words like daggers enter in mine ears;\nNo more, sweet Hamlet.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, don’t say any more to me. These words go into my ears like daggers. No more, sweet Hamlet."
     },
     {
       "id": "p38",
       "text": "A murderer and a villain;\nA slave that is not twentieth part the tithe\nOf your precedent lord. A vice of kings,\nA cutpurse of the empire and the rule,\nThat from a shelf the precious diadem stole\nAnd put it in his pocket!",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A murderer and a villain, a slave who isn’t worth a twentieth of a tenth of your first husband, a clown of a king, a thief who stole the country and its crown, who took the precious crown from a shelf and put it in his pocket—"
     },
     {
       "id": "p39",
       "text": "No more.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No more!"
     },
     {
       "id": "p40",
       "text": "A king of shreds and patches!—",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A king made of rags and patches—"
     },
     {
       "id": "p41",
@@ -245,79 +279,92 @@
       "id": "p42",
       "text": "Save me and hover o’er me with your wings,\nYou heavenly guards! What would your gracious figure?",
       "kind": "speech",
-      "speaker": "Hamlet"
+      "speaker": "Hamlet",
+      "modern": "Save me, and spread your wings over me, you guards of heaven! What do you want, my gracious lord?"
     },
     {
       "id": "p43",
       "text": "Alas, he’s mad.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh no, he’s mad!"
     },
     {
       "id": "p44",
       "text": "Do you not come your tardy son to chide,\nThat, laps’d in time and passion, lets go by\nThe important acting of your dread command?\nO say!",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Haven’t you come to scold your slow son, who has let time and strong feeling pass, and hasn’t done the important thing that you so terribly ordered? Oh, tell me!"
     },
     {
       "id": "p45",
       "text": "Do not forget. This visitation\nIs but to whet thy almost blunted purpose.\nBut look, amazement on thy mother sits.\nO step between her and her fighting soul.\nConceit in weakest bodies strongest works.\nSpeak to her, Hamlet.",
       "speaker": "Ghost",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Do not forget. I’ve come only to sharpen your purpose, which has almost lost its edge. But look, your mother is terrified. Oh, step between her and her struggling soul! Imagination works most strongly in the weakest bodies. Speak to her, Hamlet."
     },
     {
       "id": "p46",
       "text": "How is it with you, lady?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "How are you, lady?"
     },
     {
       "id": "p47",
       "text": "Alas, how is’t with you,\nThat you do bend your eye on vacancy,\nAnd with the incorporal air do hold discourse?\nForth at your eyes your spirits wildly peep,\nAnd, as the sleeping soldiers in the alarm,\nYour bedded hairs, like life in excrements,\nStart up and stand an end. O gentle son,\nUpon the heat and flame of thy distemper\nSprinkle cool patience. Whereon do you look?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, how are you? You’re staring at nothing, and talking to the empty air. Your mind looks out wildly through your eyes, and, like sleeping soldiers when an alarm sounds, your smooth hair jumps up and stands on end as if it were alive. Oh, my gentle son, sprinkle cool patience on the heat and flame of your sickness! What are you looking at?"
     },
     {
       "id": "p48",
       "text": "On him, on him! Look you how pale he glares,\nHis form and cause conjoin’d, preaching to stones,\nWould make them capable.—Do not look upon me,\nLest with this piteous action you convert\nMy stern effects. Then what I have to do\nWill want true colour; tears perchance for blood.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "At him, at him! Look how pale he is, how he stares! His face and his cause together, if they preached to stones, could make them feel. (To the Ghost) Don’t look at me, or your pity will turn me away from my hard purpose. Then what I have to do will lose its true colour, and perhaps there’ll be tears instead of blood."
     },
     {
       "id": "p49",
       "text": "To whom do you speak this?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who are you saying this to?"
     },
     {
       "id": "p50",
       "text": "Do you see nothing there?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Don’t you see anything there?"
     },
     {
       "id": "p51",
       "text": "Nothing at all; yet all that is I see.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Nothing at all, and yet I see everything that’s here."
     },
     {
       "id": "p52",
       "text": "Nor did you nothing hear?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "And didn’t you hear anything?"
     },
     {
       "id": "p53",
       "text": "No, nothing but ourselves.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "No, nothing but ourselves."
     },
     {
       "id": "p54",
       "text": "Why, look you there! look how it steals away!\nMy father, in his habit as he liv’d!\nLook where he goes even now out at the portal.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Why, look there! Look how it slips away! My father, in the clothes he wore when he was alive! Look, he’s going out of the door this very moment!"
     },
     {
       "id": "p55",
@@ -328,66 +375,210 @@
       "id": "p56",
       "text": "This is the very coinage of your brain.\nThis bodiless creation ecstasy\nIs very cunning in.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This is only something that your brain has made. Madness is very clever at creating things that aren’t there."
     },
     {
       "id": "p57",
       "text": "Ecstasy!\nMy pulse as yours doth temperately keep time,\nAnd makes as healthful music. It is not madness\nThat I have utter’d. Bring me to the test,\nAnd I the matter will re-word; which madness\nWould gambol from. Mother, for love of grace,\nLay not that flattering unction to your soul\nThat not your trespass, but my madness speaks.\nIt will but skin and film the ulcerous place,\nWhilst rank corruption, mining all within,\nInfects unseen. Confess yourself to heaven,\nRepent what’s past, avoid what is to come;\nAnd do not spread the compost on the weeds,\nTo make them ranker. Forgive me this my virtue;\nFor in the fatness of these pursy times\nVirtue itself of vice must pardon beg,\nYea, curb and woo for leave to do him good.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Madness! My heart keeps time as calmly as yours, and makes music just as healthy. What I’ve said isn’t madness. Test me, and I’ll repeat it all word for word, and a mad person would jump away from it. Mother, for the love of God, don’t put that sweet cream on your soul, and tell yourself that it isn’t your sin that’s speaking, but my madness. It’ll only grow a thin skin over the sore place, while the rotten sickness eats away everything inside and spreads without being seen. Confess to heaven, be sorry for what’s past, and avoid what’s to come. Don’t spread manure on the weeds to make them grow even worse. Forgive me for being good, because in these fat, unhealthy times, goodness itself has to beg evil for forgiveness, yes, and bow and ask permission to do it any good."
     },
     {
       "id": "p58",
       "text": "O Hamlet, thou hast cleft my heart in twain.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh Hamlet, you’ve broken my heart in two."
     },
     {
       "id": "p59",
       "text": "O throw away the worser part of it,\nAnd live the purer with the other half.\nGood night. But go not to mine uncle’s bed.\nAssume a virtue, if you have it not.\nThat monster custom, who all sense doth eat,\nOf habits evil, is angel yet in this,\nThat to the use of actions fair and good\nHe likewise gives a frock or livery\nThat aptly is put on. Refrain tonight,\nAnd that shall lend a kind of easiness\nTo the next abstinence. The next more easy;\nFor use almost can change the stamp of nature,\nAnd either curb the devil, or throw him out\nWith wondrous potency. Once more, good night,\nAnd when you are desirous to be bles’d,\nI’ll blessing beg of you. For this same lord\n[Pointing to Polonius.]\nI do repent; but heaven hath pleas’d it so,\nTo punish me with this, and this with me,\nThat I must be their scourge and minister.\nI will bestow him, and will answer well\nThe death I gave him. So again, good night.\nI must be cruel, only to be kind:\nThus bad begins, and worse remains behind.\nOne word more, good lady.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh, throw away the worse part of it, and live a purer life with the other half! Good night. But don’t go to my uncle’s bed. If you don’t have goodness, act as if you do. Habit is a monster that eats up all our feeling for the evil things we do, but in one way it’s an angel: it also gives good actions a coat that’s easy to put on. Hold back tonight, and that will make it a little easier to hold back the next time, and the next time easier still. Practice can almost change what we’re born with, and either control the devil or throw him out with wonderful strength. Once more, good night, and when you want God to bless you, I’ll ask you for your blessing. As for this lord, (He points to Polonius) I’m sorry. But heaven has wanted it like this, to punish me with this man, and this man with me, so that I must be its whip and its servant. I’ll take him away, and I’ll answer for the death I gave him. So again, good night. I must be cruel, only to be kind. This is a bad beginning, and worse is still to come. One more word, good lady."
     },
     {
       "id": "p60",
       "text": "What shall I do?",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What should I do?"
     },
     {
       "id": "p61",
       "text": "Not this, by no means, that I bid you do:\nLet the bloat King tempt you again to bed,\nPinch wanton on your cheek, call you his mouse,\nAnd let him, for a pair of reechy kisses,\nOr paddling in your neck with his damn’d fingers,\nMake you to ravel all this matter out,\nThat I essentially am not in madness,\nBut mad in craft. ’Twere good you let him know,\nFor who that’s but a queen, fair, sober, wise,\nWould from a paddock, from a bat, a gib,\nSuch dear concernings hide? Who would do so?\nNo, in despite of sense and secrecy,\nUnpeg the basket on the house’s top,\nLet the birds fly, and like the famous ape,\nTo try conclusions, in the basket creep\nAnd break your own neck down.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not this, whatever happens, not what I tell you now. Let the fat, drunken King tempt you to bed again, pinch your cheek like a lover, and call you his mouse. And for a couple of dirty kisses, or for stroking your neck with his damned fingers, let him make you tell him everything: that I’m not really mad at all, but only pretending to be. It would be good if you let him know. What woman who’s only a queen, beautiful, serious and wise, would hide such important things from a toad, from a bat, from a tomcat? Who would do that? No, in spite of good sense and secrecy, open the basket on the top of the house, let the birds fly out, and, like the famous monkey, creep into the basket yourself to see what happens, and break your own neck when you fall."
     },
     {
       "id": "p62",
       "text": "Be thou assur’d, if words be made of breath,\nAnd breath of life, I have no life to breathe\nWhat thou hast said to me.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "You can be sure that if words are made of breath, and breath is made of life, I have no life to breathe what you’ve said to me."
     },
     {
       "id": "p63",
       "text": "I must to England, you know that?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I have to go to England. Do you know that?"
     },
     {
       "id": "p64",
       "text": "Alack,\nI had forgot. ’Tis so concluded on.",
       "speaker": "Queen",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh dear, I’d forgotten. It has been decided."
     },
     {
       "id": "p65",
       "text": "There’s letters seal’d: and my two schoolfellows,\nWhom I will trust as I will adders fang’d,—\nThey bear the mandate, they must sweep my way\nAnd marshal me to knavery. Let it work;\nFor ’tis the sport to have the enginer\nHoist with his own petard, and ’t shall go hard\nBut I will delve one yard below their mines\nAnd blow them at the moon. O, ’tis most sweet,\nWhen in one line two crafts directly meet.\nThis man shall set me packing.\nI’ll lug the guts into the neighbour room.\nMother, good night. Indeed, this counsellor\nIs now most still, most secret, and most grave,\nWho was in life a foolish prating knave.\nCome, sir, to draw toward an end with you.\nGood night, mother.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "There are letters, already sealed, and my two old school friends, whom I trust as I’d trust snakes with poison teeth, are carrying the orders. They’re to clear the way for me and lead me into a trap. Let it happen. It’s fun to see the bomb-maker blown up by his own bomb, and unless my luck is very bad, I’ll dig one yard below their tunnels and blow them to the moon. Oh, it’s sweet when two clever plans run straight into each other! This man will make me leave in a hurry. I’ll drag his body into the next room. Mother, good night. This adviser is now very quiet, very secret and very serious, though in his life he was a foolish, chattering villain. Come, sir, let me finish my business with you. Good night, mother."
     },
     {
       "id": "p66",
       "text": "Exit Hamlet dragging out Polonius.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Polonius hides behind a curtain in the Queen's room. Hamlet is so fierce with his mother that she calls for help, and Polonius shouts too. Hamlet stabs through the curtain, thinking that it may be the King, and kills Polonius. He makes his mother see how wrong her marriage is. The ghost comes to remind him of his revenge, but the Queen cannot see it. She promises to keep his secret, that he is only pretending to be mad. Hamlet knows that the trip to England is a trap. He drags the body away.",
+  "characters": [
+    {
+      "name": "Hamlet",
+      "note": "The Prince, who has now killed a man."
+    },
+    {
+      "name": "The Queen (Gertrude)",
+      "note": "Hamlet's mother, who begins to see what she has done."
+    },
+    {
+      "name": "Polonius",
+      "note": "The King's adviser, whose last plan goes wrong."
+    },
+    {
+      "name": "The Ghost",
+      "note": "Hamlet's father. Only Hamlet can see and hear him."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "lay home": "here, speak very firmly.",
+    "pranks": "here, wild behaviour.",
+    "screen’d": "protected.",
+    "round": "here, plain and direct.",
+    "warrant": "here, promise.",
+    "rood": "the holy cross.",
+    "budge": "move.",
+    "glass": "here, a mirror.",
+    "ducat": "a gold coin.",
+    "rash": "done without thinking.",
+    "intruding": "coming where one is not wanted.",
+    "wringing": "twisting.",
+    "penetrable": "able to be entered or touched.",
+    "braz’d": "made hard like brass.",
+    "bulwark": "a strong wall.",
+    "wag": "move quickly.",
+    "modesty": "here, pure behaviour.",
+    "hypocrite": "a person who pretends to be good.",
+    "dicers": "gamblers who play with dice.",
+    "contraction": "here, the marriage agreement.",
+    "rhapsody": "here, a confused string.",
+    "tristful": "sad.",
+    "visage": "a face.",
+    "doom": "here, the last day of the world.",
+    "index": "here, the introduction.",
+    "counterfeit presentment": "here, a painted picture.",
+    "hyperion": "a Greek god of the sun.",
+    "front": "here, the forehead.",
+    "jove": "the king of the gods.",
+    "mars": "the god of war.",
+    "station": "here, a way of standing.",
+    "herald": "a messenger.",
+    "mercury": "the messenger of the gods.",
+    "assurance": "here, proof.",
+    "mildew’d": "covered with a rotting disease.",
+    "blasting": "here, infecting and killing.",
+    "batten": "grow fat.",
+    "moor": "here, poor, wet land.",
+    "hey-day": "here, the wild excitement of youth.",
+    "apoplex’d": "paralysed.",
+    "ecstacy": "here, madness.",
+    "thrall’d": "made a slave.",
+    "cozen’d": "tricked.",
+    "hoodman-blind": "a game in which a player's eyes are covered.",
+    "sans": "without (from French).",
+    "mope": "here, act stupidly.",
+    "mutine": "rebel.",
+    "matron": "an older married woman.",
+    "compulsive ardour": "here, strong desire.",
+    "panders": "here, serves desire.",
+    "grained": "here, deeply coloured.",
+    "tinct": "a colour.",
+    "enseamed": "greasy.",
+    "sty": "a place where pigs live.",
+    "tithe": "a tenth part.",
+    "precedent": "here, earlier.",
+    "vice": "here, a wicked clown in old plays.",
+    "cutpurse": "a thief.",
+    "diadem": "a crown.",
+    "shreds": "small torn pieces.",
+    "hover": "stay in the air.",
+    "tardy": "slow, late.",
+    "chide": "scold.",
+    "visitation": "a visit.",
+    "whet": "sharpen.",
+    "blunted": "no longer sharp.",
+    "conceit": "here, imagination.",
+    "vacancy": "empty space.",
+    "incorporal": "without a body.",
+    "excrements": "here, things that grow out of the body, like hair.",
+    "distemper": "here, illness of the mind.",
+    "conjoin’d": "joined together.",
+    "piteous": "making people feel pity.",
+    "habit": "here, clothes.",
+    "portal": "a door.",
+    "coinage": "here, something invented.",
+    "ecstasy": "here, madness.",
+    "temperately": "calmly.",
+    "gambol": "here, jump away.",
+    "unction": "a healing cream.",
+    "trespass": "a sin.",
+    "ulcerous": "full of sores.",
+    "mining": "here, eating away from below.",
+    "compost": "rotted plants used to feed a garden.",
+    "pursy": "fat and unhealthy.",
+    "curb": "here, bow; also, hold back.",
+    "cleft": "split.",
+    "livery": "here, clothes.",
+    "refrain": "hold back.",
+    "abstinence": "not doing something you want to do.",
+    "potency": "power.",
+    "scourge": "a whip.",
+    "bestow": "here, put somewhere.",
+    "bloat": "swollen with drink.",
+    "wanton": "here, in a playful, loving way.",
+    "reechy": "dirty, smelling of smoke.",
+    "ravel": "here, tell from beginning to end.",
+    "in craft": "here, as a trick.",
+    "paddock": "here, a toad.",
+    "gib": "a tomcat.",
+    "alack": "a cry of sorrow.",
+    "adders": "poisonous snakes.",
+    "mandate": "an official order.",
+    "marshal": "here, lead.",
+    "knavery": "dishonest tricks.",
+    "enginer": "here, a person who makes bombs.",
+    "hoist": "here, blown into the air.",
+    "petard": "a small bomb.",
+    "delve": "dig.",
+    "lug": "drag.",
+    "counsellor": "an adviser.",
+    "prating": "talking foolishly."
+  }
 }

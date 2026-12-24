@@ -11,49 +11,57 @@
       "id": "p2",
       "text": "What bloody man is that? He can report,\nAs seemeth by his plight, of the revolt\nThe newest state.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Who is that man covered in blood? Judging by the state he’s in, he can give us the latest news of the rebellion."
     },
     {
       "id": "p3",
       "text": "This is the sergeant\nWho, like a good and hardy soldier, fought\n’Gainst my captivity.—Hail, brave friend!\nSay to the King the knowledge of the broil\nAs thou didst leave it.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "This is the sergeant who fought like a good, tough soldier to save me from being captured.—Welcome, brave friend! Tell the King how the battle was going when you left it."
     },
     {
       "id": "p4",
       "text": "Doubtful it stood;\nAs two spent swimmers that do cling together\nAnd choke their art. The merciless Macdonwald\n(Worthy to be a rebel, for to that\nThe multiplying villainies of nature\nDo swarm upon him) from the Western Isles\nOf kerns and gallowglasses is supplied;\nAnd Fortune, on his damned quarrel smiling,\nShow’d like a rebel’s whore. But all’s too weak;\nFor brave Macbeth (well he deserves that name),\nDisdaining Fortune, with his brandish’d steel,\nWhich smok’d with bloody execution,\nLike Valour’s minion, carv’d out his passage,\nTill he fac’d the slave;\nWhich ne’er shook hands, nor bade farewell to him,\nTill he unseam’d him from the nave to the chops,\nAnd fix’d his head upon our battlements.",
       "speaker": "Soldier",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It could have gone either way. The two armies were like two exhausted swimmers who cling to each other and stop each other from swimming. The merciless Macdonwald (who deserves to be called a rebel, because every kind of wickedness swarms over him) had been sent foot soldiers and heavily armed fighters from the Western Isles. Luck smiled on his cursed cause, like a mistress who had taken the rebel’s side. But none of it was enough. Brave Macbeth (and he truly deserves that name) cared nothing for luck. Waving his sword, which steamed with the blood of the men he had killed, he carved his way through like Courage’s own favourite until he stood face to face with that villain. He didn’t shake hands or say goodbye. He ripped him open from the navel to the jaw and stuck his head up on our castle wall."
     },
     {
       "id": "p5",
       "text": "O valiant cousin! worthy gentleman!",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What a brave cousin! What a fine gentleman!"
     },
     {
       "id": "p6",
       "text": "As whence the sun ’gins his reflection\nShipwracking storms and direful thunders break,\nSo from that spring, whence comfort seem’d to come\nDiscomfort swells. Mark, King of Scotland, mark:\nNo sooner justice had, with valour arm’d,\nCompell’d these skipping kerns to trust their heels,\nBut the Norweyan lord, surveying vantage,\nWith furbish’d arms and new supplies of men,\nBegan a fresh assault.",
       "speaker": "Soldier",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But just as terrible thunder and storms that wreck ships can come from the same place where the sun rises, new trouble welled up from what had seemed to bring us comfort. Listen, King of Scotland, listen. No sooner had justice, armed with courage, forced those quick-footed soldiers to run for it than the King of Norway saw his chance. With freshly polished weapons and new troops, he began another attack."
     },
     {
       "id": "p7",
       "text": "Dismay’d not this\nOur captains, Macbeth and Banquo?",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Didn’t this frighten our captains, Macbeth and Banquo?"
     },
     {
       "id": "p8",
       "text": "Yes;\nAs sparrows eagles, or the hare the lion.\nIf I say sooth, I must report they were\nAs cannons overcharg’d with double cracks;\nSo they\nDoubly redoubled strokes upon the foe:\nExcept they meant to bathe in reeking wounds,\nOr memorize another Golgotha,\nI cannot tell—\nBut I am faint, my gashes cry for help.",
       "speaker": "Soldier",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, about as much as sparrows frighten eagles, or a hare frightens a lion! To tell the truth, they were like cannons loaded with a double charge, striking the enemy twice as hard, and then twice as hard again. Unless they wanted to bathe in steaming wounds, or make the place as famous for death as Golgotha, where Christ was crucified, I can’t say what they meant to do— But I feel faint. My wounds are crying out for help."
     },
     {
       "id": "p9",
       "text": "So well thy words become thee as thy wounds:\nThey smack of honour both.—Go, get him surgeons.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your words do you as much credit as your wounds. Both show your honour.—Go, take him to the doctors."
     },
     {
       "id": "p10",
@@ -68,72 +76,140 @@
     {
       "id": "p12",
       "text": "Who comes here?",
-      "kind": "speech"
+      "kind": "speech",
+      "speaker": "Duncan",
+      "modern": "Who is this coming?"
     },
     {
       "id": "p13",
       "text": "The worthy Thane of Ross.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The noble Thane of Ross."
     },
     {
       "id": "p14",
       "text": "What a haste looks through his eyes! So should he look\nThat seems to speak things strange.",
       "speaker": "Lennox",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What urgency there is in his eyes! He looks like a man with strange news to tell."
     },
     {
       "id": "p15",
       "text": "God save the King!",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "God save the King!"
     },
     {
       "id": "p16",
       "text": "Whence cam’st thou, worthy thane?",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where have you come from, noble thane?"
     },
     {
       "id": "p17",
       "text": "From Fife, great King,\nWhere the Norweyan banners flout the sky\nAnd fan our people cold.\nNorway himself, with terrible numbers,\nAssisted by that most disloyal traitor,\nThe Thane of Cawdor, began a dismal conflict;\nTill that Bellona’s bridegroom, lapp’d in proof,\nConfronted him with self-comparisons,\nPoint against point, rebellious arm ’gainst arm,\nCurbing his lavish spirit: and, to conclude,\nThe victory fell on us.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "From Fife, great King, where Norway’s flags insult our sky and chill our people with fear. The King of Norway himself, with a terrifying number of men and the help of that most disloyal traitor, the Thane of Cawdor, began a deadly battle. Then Macbeth, like a husband fit for the goddess of war, dressed in well-tested armour, met him as an equal, sword against sword and arm against rebel arm, and broke his wild spirit. In short, we won."
     },
     {
       "id": "p18",
       "text": "Great happiness!",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What wonderful news!"
     },
     {
       "id": "p19",
       "text": "That now\nSweno, the Norways’ king, craves composition;\nNor would we deign him burial of his men\nTill he disbursed at Saint Colme’s Inch\nTen thousand dollars to our general use.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "So now Sweno, the King of Norway, is begging for peace. We wouldn’t even let him bury his men until he had paid us ten thousand dollars, on the island of Saint Colme’s Inch, for everyone’s benefit."
     },
     {
       "id": "p20",
       "text": "No more that Thane of Cawdor shall deceive\nOur bosom interest. Go pronounce his present death,\nAnd with his former title greet Macbeth.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "The Thane of Cawdor will never again betray my deepest trust. Go and announce that he is to be executed at once, and greet Macbeth with the title that used to be his."
     },
     {
       "id": "p21",
       "text": "I’ll see it done.",
       "speaker": "Ross",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ll see that it’s done."
     },
     {
       "id": "p22",
       "text": "What he hath lost, noble Macbeth hath won.",
       "speaker": "Duncan",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What Cawdor has lost, noble Macbeth has won."
     },
     {
       "id": "p23",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "King Duncan hears from a wounded captain how Macbeth killed the rebel Macdonwald, and how he and Banquo then faced a fresh attack from Norway without fear. Ross brings news of victory. The Thane of Cawdor helped the enemy, so Duncan orders his execution and gives his title to Macbeth, who does not know it yet.",
+  "characters": [
+    {
+      "name": "Duncan",
+      "note": "The King of Scotland, waiting near the battlefield for news."
+    },
+    {
+      "name": "Malcolm",
+      "note": "Duncan’s elder son, whom the wounded captain saved from capture."
+    },
+    {
+      "name": "The Captain",
+      "note": "A badly wounded soldier, also called the sergeant, who describes the battle."
+    },
+    {
+      "name": "Macbeth",
+      "note": "Duncan’s cousin and general. We only hear about him in this scene."
+    },
+    {
+      "name": "Banquo",
+      "note": "The captain who fights beside Macbeth."
+    },
+    {
+      "name": "Ross",
+      "note": "A Scottish nobleman who brings the news from Fife."
+    },
+    {
+      "name": "Thane of Cawdor",
+      "note": "A Scottish lord who secretly helped Norway."
+    }
+  ],
+  "glossary": {
+    "plight": "a bad or difficult condition.",
+    "broil": "a noisy fight or battle.",
+    "kerns": "lightly armed foot soldiers from Ireland and the Western Isles.",
+    "gallowglasses": "heavily armed soldiers who fought with axes.",
+    "disdaining": "treating as not worth caring about.",
+    "minion": "here, a favourite or darling.",
+    "nave": "here, the navel.",
+    "chops": "the jaws.",
+    "battlements": "the low walls with gaps along the top of a castle.",
+    "valiant": "very brave.",
+    "direful": "terrible, dreadful.",
+    "vantage": "here, a good opportunity.",
+    "sooth": "the truth.",
+    "reeking": "here, steaming with fresh blood.",
+    "golgotha": "the place where Christ was crucified, meaning ‘the place of the skull’.",
+    "gashes": "long, deep cuts.",
+    "thane": "a Scottish lord who held land from the king.",
+    "flout": "insult or mock.",
+    "dismal": "here, disastrous and threatening.",
+    "composition": "here, a peace agreement.",
+    "deign": "agree to do something you feel is beneath you.",
+    "disbursed": "paid out."
+  },
+  "difficulty": "hard"
 }

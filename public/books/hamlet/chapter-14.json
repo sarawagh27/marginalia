@@ -11,7 +11,8 @@
       "id": "p2",
       "text": "I have sent to seek him and to find the body.\nHow dangerous is it that this man goes loose!\nYet must not we put the strong law on him:\nHe’s lov’d of the distracted multitude,\nWho like not in their judgement, but their eyes;\nAnd where ’tis so, th’offender’s scourge is weigh’d,\nBut never the offence. To bear all smooth and even,\nThis sudden sending him away must seem\nDeliberate pause. Diseases desperate grown\nBy desperate appliance are reliev’d,\nOr not at all.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I’ve sent people to look for him and to find the body. How dangerous it is that this man is free! But I mustn’t use the full force of the law on him. The foolish crowd loves him. They don’t choose with their judgement, but with their eyes, and when that’s so, people think about how hard the punishment is, and never about the crime. To keep everything smooth and calm, sending him away so suddenly must look like something I’ve planned with care. When a disease has become desperate, only a desperate cure can help it, or nothing can."
     },
     {
       "id": "p3",
@@ -22,37 +23,43 @@
       "id": "p4",
       "text": "How now? What hath befall’n?",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "Well? What has happened?"
     },
     {
       "id": "p5",
       "text": "Where the dead body is bestow’d, my lord,\nWe cannot get from him.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We can’t get him to tell us where he has put the dead body, my lord."
     },
     {
       "id": "p6",
       "text": "But where is he?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "But where is he?"
     },
     {
       "id": "p7",
       "text": "Without, my lord, guarded, to know your pleasure.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Outside, my lord, under guard, waiting to know what you want."
     },
     {
       "id": "p8",
       "text": "Bring him before us.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Bring him to me."
     },
     {
       "id": "p9",
       "text": "Ho, Guildenstern! Bring in my lord.",
       "speaker": "Rosencrantz",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hey, Guildenstern! Bring in my lord."
     },
     {
       "id": "p10",
@@ -63,73 +70,85 @@
       "id": "p11",
       "text": "Now, Hamlet, where’s Polonius?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Now, Hamlet, where’s Polonius?"
     },
     {
       "id": "p12",
       "text": "At supper.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "At supper."
     },
     {
       "id": "p13",
       "text": "At supper? Where?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "At supper? Where?"
     },
     {
       "id": "p14",
       "text": "Not where he eats, but where he is eaten. A certain convocation of\npolitic worms are e’en at him. Your worm is your only emperor for diet.\nWe fat all creatures else to fat us, and we fat ourselves for maggots.\nYour fat king and your lean beggar is but variable service,—two dishes,\nbut to one table. That’s the end.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Not where he eats, but where he’s eaten. A meeting of clever political worms is busy with him right now. When it comes to eating, the worm is the only real emperor. We make all other creatures fat to feed ourselves, and we make ourselves fat to feed the worms. Your fat king and your thin beggar are only different courses, two dishes, but for one table. That’s the end."
     },
     {
       "id": "p15",
       "text": "Alas, alas!",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Oh dear, oh dear!"
     },
     {
       "id": "p16",
       "text": "A man may fish with the worm that hath eat of a king, and eat of the\nfish that hath fed of that worm.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "A man can catch a fish with a worm that has eaten a king, and then eat the fish that ate that worm."
     },
     {
       "id": "p17",
       "text": "What dost thou mean by this?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "What do you mean by this?"
     },
     {
       "id": "p18",
       "text": "Nothing but to show you how a king may go a progress through the guts\nof a beggar.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Nothing, except to show you how a king may make a royal journey through the guts of a beggar."
     },
     {
       "id": "p19",
       "text": "Where is Polonius?",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Where’s Polonius?"
     },
     {
       "id": "p20",
       "text": "In heaven. Send thither to see. If your messenger find him not there,\nseek him i’ th’other place yourself. But indeed, if you find him not\nwithin this month, you shall nose him as you go up the stairs into the\nlobby.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "In heaven. Send someone there to look. If your messenger doesn’t find him there, look for him in the other place yourself. But really, if you don’t find him within this month, you’ll smell him as you go up the stairs into the hall."
     },
     {
       "id": "p21",
       "text": "[To some Attendants.] Go seek him there.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "(To some servants) Go and look for him there."
     },
     {
       "id": "p22",
       "text": "He will stay till you come.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "He’ll wait until you come."
     },
     {
       "id": "p23",
@@ -140,49 +159,57 @@
       "id": "p24",
       "text": "Hamlet, this deed, for thine especial safety,—\nWhich we do tender, as we dearly grieve\nFor that which thou hast done,—must send thee hence\nWith fiery quickness. Therefore prepare thyself;\nThe bark is ready, and the wind at help,\nTh’associates tend, and everything is bent\nFor England.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Hamlet, for this act, and for your own safety, which matters to me as much as I’m deeply sad about what you’ve done, I must send you away from here as fast as fire. So get ready. The ship is waiting, the wind is with us, your companions are ready, and everything is prepared for England."
     },
     {
       "id": "p25",
       "text": "For England?",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "For England?"
     },
     {
       "id": "p26",
       "text": "Ay, Hamlet.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Yes, Hamlet."
     },
     {
       "id": "p27",
       "text": "Good.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good."
     },
     {
       "id": "p28",
       "text": "So is it, if thou knew’st our purposes.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "It is good, if you knew my plans."
     },
     {
       "id": "p29",
       "text": "I see a cherub that sees them. But, come; for England! Farewell, dear\nmother.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "I see an angel who sees them. But come, to England! Goodbye, dear mother."
     },
     {
       "id": "p30",
       "text": "Thy loving father, Hamlet.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Your loving father, Hamlet."
     },
     {
       "id": "p31",
       "text": "My mother. Father and mother is man and wife; man and wife is one\nflesh; and so, my mother. Come, for England.",
       "speaker": "Hamlet",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "My mother. Father and mother are man and wife, and man and wife are one body, and so, my mother. Come, to England!"
     },
     {
       "id": "p32",
@@ -193,7 +220,8 @@
       "id": "p33",
       "text": "Follow him at foot. Tempt him with speed aboard;\nDelay it not; I’ll have him hence tonight.\nAway, for everything is seal’d and done\nThat else leans on th’affair. Pray you make haste.",
       "speaker": "King",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Follow him closely. Get him to go on board quickly. Don’t delay. I want him away from here tonight. Go! Everything else that this business needs is sealed and done. Please hurry."
     },
     {
       "id": "p34",
@@ -204,12 +232,62 @@
       "id": "p35",
       "text": "And England, if my love thou hold’st at aught,—\nAs my great power thereof may give thee sense,\nSince yet thy cicatrice looks raw and red\nAfter the Danish sword, and thy free awe\nPays homage to us,—thou mayst not coldly set\nOur sovereign process, which imports at full,\nBy letters conjuring to that effect,\nThe present death of Hamlet. Do it, England;\nFor like the hectic in my blood he rages,\nAnd thou must cure me. Till I know ’tis done,\nHowe’er my haps, my joys were ne’er begun.",
       "kind": "speech",
-      "speaker": "King"
+      "speaker": "King",
+      "modern": "And now, King of England, if you value my friendship at all, as my great power should teach you to do, since the scar that the Danish sword gave you still looks raw and red, and you still pay us respect out of fear, you mustn’t treat my royal order coldly. My letters ask you, clearly and fully, for Hamlet’s immediate death. Do it, England! He burns like a fever in my blood, and you must cure me. Until I know that it’s done, whatever luck I have, my happiness can’t begin."
     },
     {
       "id": "p36",
       "text": "Exit.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "The King asks Hamlet where Polonius is. Hamlet jokes that he is at supper, where the worms are eating him, and that a king may end up inside a beggar. At last he says where the body is. The King sends him to England at once. When he is alone, the King tells us that his letters order the King of England to kill Hamlet.",
+  "characters": [
+    {
+      "name": "Hamlet",
+      "note": "He makes dark jokes about death to anger the King."
+    },
+    {
+      "name": "The King (Claudius)",
+      "note": "He pretends to care about Hamlet's safety."
+    },
+    {
+      "name": "Rosencrantz and Guildenstern",
+      "note": "They bring Hamlet to the King and must travel with him to England."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "distracted multitude": "here, the foolish crowd.",
+    "scourge": "here, punishment.",
+    "deliberate": "carefully planned.",
+    "appliance": "here, treatment, a cure.",
+    "reliev’d": "made better.",
+    "befall’n": "happened.",
+    "bestow’d": "here, put.",
+    "convocation": "a formal meeting.",
+    "politic": "clever, and busy with politics.",
+    "maggots": "small worms found in rotten meat.",
+    "lean": "thin.",
+    "variable service": "here, different courses of one meal.",
+    "progress": "here, a king's official journey.",
+    "thither": "there, to that place.",
+    "nose": "here, smell.",
+    "lobby": "an entrance hall.",
+    "tender": "here, care about.",
+    "bark": "here, a ship.",
+    "th’associates": "companions.",
+    "cherub": "an angel.",
+    "tempt": "here, persuade.",
+    "aboard": "onto a ship.",
+    "aught": "anything.",
+    "cicatrice": "a scar.",
+    "awe": "deep respect mixed with fear.",
+    "homage": "respect shown to a lord or king.",
+    "sovereign": "royal.",
+    "conjuring": "here, seriously asking.",
+    "present": "here, immediate.",
+    "hectic": "a fever.",
+    "haps": "luck, what happens."
+  }
 }

@@ -190,7 +190,7 @@ export default function IntroStudioShowcase() {
                   onClick={() => setRecapOpen((v) => !v)}
                   className="flex w-full items-center justify-between gap-2 text-left text-xs font-medium text-accent"
                 >
-                  <span>Before you read · Pride and Prejudice, Chapter I</span>
+                  <span>Recap · Pride and Prejudice, Chapter I</span>
                   <ChevronDown
                     className={`h-4 w-4 transition-transform duration-200 ${recapOpen ? 'rotate-180' : ''}`}
                     strokeWidth={1.6}

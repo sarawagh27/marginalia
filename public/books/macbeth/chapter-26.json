@@ -11,24 +11,53 @@
       "id": "p2",
       "text": "Now near enough. Your leafy screens throw down,\nAnd show like those you are.—You, worthy uncle,\nShall with my cousin, your right noble son,\nLead our first battle: worthy Macduff and we\nShall take upon’s what else remains to do,\nAccording to our order.",
       "speaker": "Malcolm",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "We’re close enough now. Throw down your screens of leaves and show who you really are.—You, noble uncle, will lead our first group into battle with my cousin, your brave son. Noble Macduff and I will do everything else that’s left, according to our plan."
     },
     {
       "id": "p3",
       "text": "Fare you well.—\nDo we but find the tyrant’s power tonight,\nLet us be beaten, if we cannot fight.",
       "speaker": "Siward",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Good luck.—If we find the tyrant’s army tonight, let us be beaten if we can’t fight."
     },
     {
       "id": "p4",
       "text": "Make all our trumpets speak; give them all breath,\nThose clamorous harbingers of blood and death.",
       "speaker": "Macduff",
-      "kind": "speech"
+      "kind": "speech",
+      "modern": "Make all our trumpets speak. Blow them as hard as you can, those noisy messengers of blood and death."
     },
     {
       "id": "p5",
       "text": "Exeunt.",
       "kind": "stage"
     }
-  ]
+  ],
+  "recap": "Malcolm’s army reaches Dunsinane and throws down the branches that hid it. He sends Siward and Siward’s son to lead the first attack, while he and Macduff will do the rest. Macduff orders the trumpets to sound, and the battle begins.",
+  "characters": [
+    {
+      "name": "Malcolm",
+      "note": "The leader of the army, ready to attack."
+    },
+    {
+      "name": "Siward",
+      "note": "The English commander."
+    },
+    {
+      "name": "Young Siward",
+      "note": "Siward’s brave son."
+    },
+    {
+      "name": "Macduff",
+      "note": "The Thane of Fife, fighting beside Malcolm."
+    }
+  ],
+  "glossary": {
+    "boughs": "large branches of a tree.",
+    "battle": "here, a division of an army.",
+    "clamorous": "very noisy.",
+    "harbingers": "people or things that announce what is coming."
+  },
+  "difficulty": "hard"
 }

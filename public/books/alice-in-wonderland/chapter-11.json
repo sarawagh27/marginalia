@@ -3,303 +3,456 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "Who Stole the Tarts?"
+      "text": "Who Stole the Tarts?",
+      "modern": "Who Stole the Tarts?"
     },
     {
       "id": "p2",
-      "text": "The King and Queen of Hearts were seated on their throne when they arrived, with a great crowd assembled about them—all sorts of little birds and beasts, as well as the whole pack of cards: the Knave was standing before them, in chains, with a soldier on each side to guard him; and near the King was the White Rabbit, with a trumpet in one hand, and a scroll of parchment in the other. In the very middle of the court was a table, with a large dish of tarts upon it: they looked so good, that it made Alice quite hungry to look at them—“I wish they’d get the trial done,” she thought, “and hand round the refreshments!” But there seemed to be no chance of this, so she began looking at everything about her, to pass away the time."
+      "text": "The King and Queen of Hearts were seated on their throne when they arrived, with a great crowd assembled about them—all sorts of little birds and beasts, as well as the whole pack of cards: the Knave was standing before them, in chains, with a soldier on each side to guard him; and near the King was the White Rabbit, with a trumpet in one hand, and a scroll of parchment in the other. In the very middle of the court was a table, with a large dish of tarts upon it: they looked so good, that it made Alice quite hungry to look at them—“I wish they’d get the trial done,” she thought, “and hand round the refreshments!” But there seemed to be no chance of this, so she began looking at everything about her, to pass away the time.",
+      "modern": "When they arrived, the King and Queen of Hearts were sitting on their throne, with a great crowd around them: all sorts of little birds and animals, as well as the whole pack of cards. The Knave was standing in front of them, in chains, with a soldier on each side to guard him. Near the King was the White Rabbit, with a trumpet in one hand and a rolled-up paper in the other. In the very middle of the court was a table with a large dish of tarts on it. They looked so good that it made Alice quite hungry to look at them. “I wish they’d get the trial finished,” she thought, “and hand around the food!” But there seemed to be no chance of this, so she began to look at everything around her, to pass the time."
     },
     {
       "id": "p3",
-      "text": "Alice had never been in a court of justice before, but she had read about them in books, and she was quite pleased to find that she knew the name of nearly everything there. “That’s the judge,” she said to herself, “because of his great wig.”"
+      "text": "Alice had never been in a court of justice before, but she had read about them in books, and she was quite pleased to find that she knew the name of nearly everything there. “That’s the judge,” she said to herself, “because of his great wig.”",
+      "modern": "Alice had never been in a court before, but she had read about them in books, and she was quite pleased to find that she knew the name of nearly everything there. “That’s the judge,” she said to herself, “because of his great wig.”"
     },
     {
       "id": "p4",
-      "text": "The judge, by the way, was the King; and as he wore his crown over the wig, (look at the frontispiece if you want to see how he did it,) he did not look at all comfortable, and it was certainly not becoming."
+      "text": "The judge, by the way, was the King; and as he wore his crown over the wig, (look at the frontispiece if you want to see how he did it,) he did not look at all comfortable, and it was certainly not becoming.",
+      "modern": "The judge, by the way, was the King. And as he wore his crown over the wig (look at the picture at the front of the book if you want to see how he did it), he did not look at all comfortable, and it certainly did not suit him."
     },
     {
       "id": "p5",
-      "text": "“And that’s the jury-box,” thought Alice, “and those twelve creatures,” (she was obliged to say “creatures,” you see, because some of them were animals, and some were birds,) “I suppose they are the jurors.” She said this last word two or three times over to herself, being rather proud of it: for she thought, and rightly too, that very few little girls of her age knew the meaning of it at all. However, “jury-men” would have done just as well."
+      "text": "“And that’s the jury-box,” thought Alice, “and those twelve creatures,” (she was obliged to say “creatures,” you see, because some of them were animals, and some were birds,) “I suppose they are the jurors.” She said this last word two or three times over to herself, being rather proud of it: for she thought, and rightly too, that very few little girls of her age knew the meaning of it at all. However, “jury-men” would have done just as well.",
+      "modern": "“And that’s the jury box,” thought Alice, “and those twelve creatures” (she had to say “creatures,” you see, because some of them were animals and some were birds), “I suppose they’re the jurors.” She said this last word over to herself two or three times, because she was rather proud of it. She thought, and she was right, that very few little girls of her age knew what it meant at all. However, “jurymen” would have done just as well."
     },
     {
       "id": "p6",
-      "text": "The twelve jurors were all writing very busily on slates. “What are they doing?” Alice whispered to the Gryphon. “They can’t have anything to put down yet, before the trial’s begun.”"
+      "text": "The twelve jurors were all writing very busily on slates. “What are they doing?” Alice whispered to the Gryphon. “They can’t have anything to put down yet, before the trial’s begun.”",
+      "modern": "The twelve jurors were all writing very busily on slates. “What are they doing?” Alice whispered to the Gryphon. “They can’t have anything to write down yet, before the trial has begun.”"
     },
     {
       "id": "p7",
-      "text": "“They’re putting down their names,” the Gryphon whispered in reply, “for fear they should forget them before the end of the trial.”"
+      "text": "“They’re putting down their names,” the Gryphon whispered in reply, “for fear they should forget them before the end of the trial.”",
+      "modern": "“They’re writing down their names,” the Gryphon whispered in reply, “because they’re afraid they’ll forget them before the end of the trial.”"
     },
     {
       "id": "p8",
-      "text": "“Stupid things!” Alice began in a loud, indignant voice, but she stopped hastily, for the White Rabbit cried out, “Silence in the court!” and the King put on his spectacles and looked anxiously round, to make out who was talking."
+      "text": "“Stupid things!” Alice began in a loud, indignant voice, but she stopped hastily, for the White Rabbit cried out, “Silence in the court!” and the King put on his spectacles and looked anxiously round, to make out who was talking.",
+      "modern": "“Stupid things!” Alice began in a loud, angry voice, but she stopped quickly, because the White Rabbit cried out, “Silence in the court!” and the King put on his glasses and looked anxiously around, to see who was talking."
     },
     {
       "id": "p9",
-      "text": "Alice could see, as well as if she were looking over their shoulders, that all the jurors were writing down “stupid things!” on their slates, and she could even make out that one of them didn’t know how to spell “stupid,” and that he had to ask his neighbour to tell him. “A nice muddle their slates’ll be in before the trial’s over!” thought Alice."
+      "text": "Alice could see, as well as if she were looking over their shoulders, that all the jurors were writing down “stupid things!” on their slates, and she could even make out that one of them didn’t know how to spell “stupid,” and that he had to ask his neighbour to tell him. “A nice muddle their slates’ll be in before the trial’s over!” thought Alice.",
+      "modern": "Alice could see, as well as if she were looking over their shoulders, that all the jurors were writing down “stupid things!” on their slates. She could even see that one of them did not know how to spell “stupid,” and had to ask his neighbour to tell him. “Their slates will be in a nice mess before the trial’s over!” thought Alice."
     },
     {
       "id": "p10",
-      "text": "One of the jurors had a pencil that squeaked. This of course, Alice could not stand, and she went round the court and got behind him, and very soon found an opportunity of taking it away. She did it so quickly that the poor little juror (it was Bill, the Lizard) could not make out at all what had become of it; so, after hunting all about for it, he was obliged to write with one finger for the rest of the day; and this was of very little use, as it left no mark on the slate."
+      "text": "One of the jurors had a pencil that squeaked. This of course, Alice could not stand, and she went round the court and got behind him, and very soon found an opportunity of taking it away. She did it so quickly that the poor little juror (it was Bill, the Lizard) could not make out at all what had become of it; so, after hunting all about for it, he was obliged to write with one finger for the rest of the day; and this was of very little use, as it left no mark on the slate.",
+      "modern": "One of the jurors had a pencil that squeaked. Of course, Alice could not bear this, and she went around the court and got behind him, and very soon found a chance to take it away. She did it so quickly that the poor little juror (it was Bill, the Lizard) could not understand at all what had happened to it. So after looking all around for it, he had to write with one finger for the rest of the day. And this was very little use, as it left no mark on the slate."
     },
     {
       "id": "p11",
-      "text": "“Herald, read the accusation!” said the King."
+      "text": "“Herald, read the accusation!” said the King.",
+      "modern": "“Herald, read the accusation!” said the King."
     },
     {
       "id": "p12",
-      "text": "On this the White Rabbit blew three blasts on the trumpet, and then unrolled the parchment scroll, and read as follows:—"
+      "text": "On this the White Rabbit blew three blasts on the trumpet, and then unrolled the parchment scroll, and read as follows:—",
+      "modern": "At this the White Rabbit blew three times on the trumpet, and then unrolled the paper and read as follows:"
     },
     {
       "id": "p13",
-      "text": "“The Queen of Hearts, she made some tarts, All on a summer day: The Knave of Hearts, he stole those tarts, And took them quite away!”"
+      "text": "“The Queen of Hearts, she made some tarts, All on a summer day: The Knave of Hearts, he stole those tarts, And took them quite away!”",
+      "modern": "“The Queen of Hearts, she made some tarts, all on a summer day. The Knave of Hearts, he stole those tarts, and took them right away!”"
     },
     {
       "id": "p14",
-      "text": "“Consider your verdict,” the King said to the jury."
+      "text": "“Consider your verdict,” the King said to the jury.",
+      "modern": "“Decide on your verdict,” the King said to the jury."
     },
     {
       "id": "p15",
-      "text": "“Not yet, not yet!” the Rabbit hastily interrupted. “There’s a great deal to come before that!”"
+      "text": "“Not yet, not yet!” the Rabbit hastily interrupted. “There’s a great deal to come before that!”",
+      "modern": "“Not yet, not yet!” the Rabbit quickly interrupted. “There’s a lot to do before that!”"
     },
     {
       "id": "p16",
-      "text": "“Call the first witness,” said the King; and the White Rabbit blew three blasts on the trumpet, and called out, “First witness!”"
+      "text": "“Call the first witness,” said the King; and the White Rabbit blew three blasts on the trumpet, and called out, “First witness!”",
+      "modern": "“Call the first witness,” said the King. And the White Rabbit blew three times on the trumpet, and called out, “First witness!”"
     },
     {
       "id": "p17",
-      "text": "The first witness was the Hatter. He came in with a teacup in one hand and a piece of bread-and-butter in the other. “I beg pardon, your Majesty,” he began, “for bringing these in: but I hadn’t quite finished my tea when I was sent for.”"
+      "text": "The first witness was the Hatter. He came in with a teacup in one hand and a piece of bread-and-butter in the other. “I beg pardon, your Majesty,” he began, “for bringing these in: but I hadn’t quite finished my tea when I was sent for.”",
+      "modern": "The first witness was the Hatter. He came in with a teacup in one hand and a piece of bread and butter in the other. “I’m sorry, your Majesty,” he began, “for bringing these in, but I hadn’t quite finished my tea when I was sent for.”"
     },
     {
       "id": "p18",
-      "text": "“You ought to have finished,” said the King. “When did you begin?”"
+      "text": "“You ought to have finished,” said the King. “When did you begin?”",
+      "modern": "“You should have finished,” said the King. “When did you begin?”"
     },
     {
       "id": "p19",
-      "text": "The Hatter looked at the March Hare, who had followed him into the court, arm-in-arm with the Dormouse. “Fourteenth of March, I think it was,” he said."
+      "text": "The Hatter looked at the March Hare, who had followed him into the court, arm-in-arm with the Dormouse. “Fourteenth of March, I think it was,” he said.",
+      "modern": "The Hatter looked at the March Hare, who had followed him into the court, arm in arm with the Dormouse. “The fourteenth of March, I think it was,” he said."
     },
     {
       "id": "p20",
-      "text": "“Fifteenth,” said the March Hare."
+      "text": "“Fifteenth,” said the March Hare.",
+      "modern": "“The fifteenth,” said the March Hare."
     },
     {
       "id": "p21",
-      "text": "“Sixteenth,” added the Dormouse."
+      "text": "“Sixteenth,” added the Dormouse.",
+      "modern": "“The sixteenth,” added the Dormouse."
     },
     {
       "id": "p22",
-      "text": "“Write that down,” the King said to the jury, and the jury eagerly wrote down all three dates on their slates, and then added them up, and reduced the answer to shillings and pence."
+      "text": "“Write that down,” the King said to the jury, and the jury eagerly wrote down all three dates on their slates, and then added them up, and reduced the answer to shillings and pence.",
+      "modern": "“Write that down,” the King said to the jury. And the jury eagerly wrote down all three dates on their slates, and then added them up, and changed the answer into shillings and pence."
     },
     {
       "id": "p23",
-      "text": "“Take off your hat,” the King said to the Hatter."
+      "text": "“Take off your hat,” the King said to the Hatter.",
+      "modern": "“Take off your hat,” the King said to the Hatter."
     },
     {
       "id": "p24",
-      "text": "“It isn’t mine,” said the Hatter."
+      "text": "“It isn’t mine,” said the Hatter.",
+      "modern": "“It isn’t mine,” said the Hatter."
     },
     {
       "id": "p25",
-      "text": "“Stolen!” the King exclaimed, turning to the jury, who instantly made a memorandum of the fact."
+      "text": "“Stolen!” the King exclaimed, turning to the jury, who instantly made a memorandum of the fact.",
+      "modern": "“Stolen!” the King cried, turning to the jury, who at once made a note of the fact."
     },
     {
       "id": "p26",
-      "text": "“I keep them to sell,” the Hatter added as an explanation; “I’ve none of my own. I’m a hatter.”"
+      "text": "“I keep them to sell,” the Hatter added as an explanation; “I’ve none of my own. I’m a hatter.”",
+      "modern": "“I keep them to sell,” the Hatter added as an explanation. “I’ve none of my own. I’m a hatter.”"
     },
     {
       "id": "p27",
-      "text": "Here the Queen put on her spectacles, and began staring at the Hatter, who turned pale and fidgeted."
+      "text": "Here the Queen put on her spectacles, and began staring at the Hatter, who turned pale and fidgeted.",
+      "modern": "Here the Queen put on her glasses, and began staring at the Hatter, who turned pale and moved about nervously."
     },
     {
       "id": "p28",
-      "text": "“Give your evidence,” said the King; “and don’t be nervous, or I’ll have you executed on the spot.”"
+      "text": "“Give your evidence,” said the King; “and don’t be nervous, or I’ll have you executed on the spot.”",
+      "modern": "“Give your evidence,” said the King, “and don’t be nervous, or I’ll have you executed right here.”"
     },
     {
       "id": "p29",
-      "text": "This did not seem to encourage the witness at all: he kept shifting from one foot to the other, looking uneasily at the Queen, and in his confusion he bit a large piece out of his teacup instead of the bread-and-butter."
+      "text": "This did not seem to encourage the witness at all: he kept shifting from one foot to the other, looking uneasily at the Queen, and in his confusion he bit a large piece out of his teacup instead of the bread-and-butter.",
+      "modern": "This did not seem to encourage the witness at all. He kept moving from one foot to the other, looking uneasily at the Queen, and in his confusion he bit a large piece out of his teacup instead of the bread and butter."
     },
     {
       "id": "p30",
-      "text": "Just at this moment Alice felt a very curious sensation, which puzzled her a good deal until she made out what it was: she was beginning to grow larger again, and she thought at first she would get up and leave the court; but on second thoughts she decided to remain where she was as long as there was room for her."
+      "text": "Just at this moment Alice felt a very curious sensation, which puzzled her a good deal until she made out what it was: she was beginning to grow larger again, and she thought at first she would get up and leave the court; but on second thoughts she decided to remain where she was as long as there was room for her.",
+      "modern": "Just at this moment Alice had a very strange feeling, which puzzled her a good deal until she understood what it was. She was beginning to grow larger again. At first she thought that she would get up and leave the court, but then she changed her mind and decided to stay where she was as long as there was room for her."
     },
     {
       "id": "p31",
-      "text": "“I wish you wouldn’t squeeze so,” said the Dormouse, who was sitting next to her. “I can hardly breathe.”"
+      "text": "“I wish you wouldn’t squeeze so,” said the Dormouse, who was sitting next to her. “I can hardly breathe.”",
+      "modern": "“I wish you wouldn’t squeeze so much,” said the Dormouse, who was sitting next to her. “I can hardly breathe.”"
     },
     {
       "id": "p32",
-      "text": "“I can’t help it,” said Alice very meekly: “I’m growing.”"
+      "text": "“I can’t help it,” said Alice very meekly: “I’m growing.”",
+      "modern": "“I can’t help it,” said Alice very humbly. “I’m growing.”"
     },
     {
       "id": "p33",
-      "text": "“You’ve no right to grow here,” said the Dormouse."
+      "text": "“You’ve no right to grow here,” said the Dormouse.",
+      "modern": "“You’ve no right to grow here,” said the Dormouse."
     },
     {
       "id": "p34",
-      "text": "“Don’t talk nonsense,” said Alice more boldly: “you know you’re growing too.”"
+      "text": "“Don’t talk nonsense,” said Alice more boldly: “you know you’re growing too.”",
+      "modern": "“Don’t talk nonsense,” said Alice more boldly. “You know you’re growing too.”"
     },
     {
       "id": "p35",
-      "text": "“Yes, but I grow at a reasonable pace,” said the Dormouse: “not in that ridiculous fashion.” And he got up very sulkily and crossed over to the other side of the court."
+      "text": "“Yes, but I grow at a reasonable pace,” said the Dormouse: “not in that ridiculous fashion.” And he got up very sulkily and crossed over to the other side of the court.",
+      "modern": "“Yes, but I grow at a reasonable speed,” said the Dormouse, “not in that ridiculous way.” And he got up very sulkily and crossed over to the other side of the court."
     },
     {
       "id": "p36",
-      "text": "All this time the Queen had never left off staring at the Hatter, and, just as the Dormouse crossed the court, she said to one of the officers of the court, “Bring me the list of the singers in the last concert!” on which the wretched Hatter trembled so, that he shook both his shoes off."
+      "text": "All this time the Queen had never left off staring at the Hatter, and, just as the Dormouse crossed the court, she said to one of the officers of the court, “Bring me the list of the singers in the last concert!” on which the wretched Hatter trembled so, that he shook both his shoes off.",
+      "modern": "All this time the Queen had never stopped staring at the Hatter, and just as the Dormouse crossed the court, she said to one of the officers of the court, “Bring me the list of the singers in the last concert!” At this the unhappy Hatter trembled so much that he shook both his shoes off."
     },
     {
       "id": "p37",
-      "text": "“Give your evidence,” the King repeated angrily, “or I’ll have you executed, whether you’re nervous or not.”"
+      "text": "“Give your evidence,” the King repeated angrily, “or I’ll have you executed, whether you’re nervous or not.”",
+      "modern": "“Give your evidence,” the King repeated angrily, “or I’ll have you executed, whether you’re nervous or not.”"
     },
     {
       "id": "p38",
-      "text": "“I’m a poor man, your Majesty,” the Hatter began, in a trembling voice, “—and I hadn’t begun my tea—not above a week or so—and what with the bread-and-butter getting so thin—and the twinkling of the tea—”"
+      "text": "“I’m a poor man, your Majesty,” the Hatter began, in a trembling voice, “—and I hadn’t begun my tea—not above a week or so—and what with the bread-and-butter getting so thin—and the twinkling of the tea—”",
+      "modern": "“I’m a poor man, your Majesty,” the Hatter began in a trembling voice, “and I hadn’t begun my tea, not more than a week or so ago, and what with the bread and butter getting so thin, and the twinkling of the tea—”"
     },
     {
       "id": "p39",
-      "text": "“The twinkling of the what?” said the King."
+      "text": "“The twinkling of the what?” said the King.",
+      "modern": "“The twinkling of the what?” said the King."
     },
     {
       "id": "p40",
-      "text": "“It began with the tea,” the Hatter replied."
+      "text": "“It began with the tea,” the Hatter replied.",
+      "modern": "“It began with the tea,” the Hatter answered."
     },
     {
       "id": "p41",
-      "text": "“Of course twinkling begins with a T!” said the King sharply. “Do you take me for a dunce? Go on!”"
+      "text": "“Of course twinkling begins with a T!” said the King sharply. “Do you take me for a dunce? Go on!”",
+      "modern": "“Of course twinkling begins with a T!” said the King sharply. “Do you think I’m stupid? Go on!”"
     },
     {
       "id": "p42",
-      "text": "“I’m a poor man,” the Hatter went on, “and most things twinkled after that—only the March Hare said—”"
+      "text": "“I’m a poor man,” the Hatter went on, “and most things twinkled after that—only the March Hare said—”",
+      "modern": "“I’m a poor man,” the Hatter went on, “and most things twinkled after that, only the March Hare said—”"
     },
     {
       "id": "p43",
-      "text": "“I didn’t!” the March Hare interrupted in a great hurry."
+      "text": "“I didn’t!” the March Hare interrupted in a great hurry.",
+      "modern": "“I didn’t!” the March Hare interrupted in a great hurry."
     },
     {
       "id": "p44",
-      "text": "“You did!” said the Hatter."
+      "text": "“You did!” said the Hatter.",
+      "modern": "“You did!” said the Hatter."
     },
     {
       "id": "p45",
-      "text": "“I deny it!” said the March Hare."
+      "text": "“I deny it!” said the March Hare.",
+      "modern": "“I deny it!” said the March Hare."
     },
     {
       "id": "p46",
-      "text": "“He denies it,” said the King: “leave out that part.”"
+      "text": "“He denies it,” said the King: “leave out that part.”",
+      "modern": "“He denies it,” said the King. “Leave out that part.”"
     },
     {
       "id": "p47",
-      "text": "“Well, at any rate, the Dormouse said—” the Hatter went on, looking anxiously round to see if he would deny it too: but the Dormouse denied nothing, being fast asleep."
+      "text": "“Well, at any rate, the Dormouse said—” the Hatter went on, looking anxiously round to see if he would deny it too: but the Dormouse denied nothing, being fast asleep.",
+      "modern": "“Well, anyway, the Dormouse said—” the Hatter went on, looking anxiously around to see if he would deny it too. But the Dormouse denied nothing, because he was fast asleep."
     },
     {
       "id": "p48",
-      "text": "“After that,” continued the Hatter, “I cut some more bread-and-butter—”"
+      "text": "“After that,” continued the Hatter, “I cut some more bread-and-butter—”",
+      "modern": "“After that,” continued the Hatter, “I cut some more bread and butter—”"
     },
     {
       "id": "p49",
-      "text": "“But what did the Dormouse say?” one of the jury asked."
+      "text": "“But what did the Dormouse say?” one of the jury asked.",
+      "modern": "“But what did the Dormouse say?” one of the jury asked."
     },
     {
       "id": "p50",
-      "text": "“That I can’t remember,” said the Hatter."
+      "text": "“That I can’t remember,” said the Hatter.",
+      "modern": "“That I can’t remember,” said the Hatter."
     },
     {
       "id": "p51",
-      "text": "“You must remember,” remarked the King, “or I’ll have you executed.”"
+      "text": "“You must remember,” remarked the King, “or I’ll have you executed.”",
+      "modern": "“You must remember,” remarked the King, “or I’ll have you executed.”"
     },
     {
       "id": "p52",
-      "text": "The miserable Hatter dropped his teacup and bread-and-butter, and went down on one knee. “I’m a poor man, your Majesty,” he began."
+      "text": "The miserable Hatter dropped his teacup and bread-and-butter, and went down on one knee. “I’m a poor man, your Majesty,” he began.",
+      "modern": "The miserable Hatter dropped his teacup and bread and butter, and went down on one knee. “I’m a poor man, your Majesty,” he began."
     },
     {
       "id": "p53",
-      "text": "“You’re a very poor speaker,” said the King."
+      "text": "“You’re a very poor speaker,” said the King.",
+      "modern": "“You’re a very poor speaker,” said the King."
     },
     {
       "id": "p54",
-      "text": "Here one of the guinea-pigs cheered, and was immediately suppressed by the officers of the court. (As that is rather a hard word, I will just explain to you how it was done. They had a large canvas bag, which tied up at the mouth with strings: into this they slipped the guinea-pig, head first, and then sat upon it.)"
+      "text": "Here one of the guinea-pigs cheered, and was immediately suppressed by the officers of the court. (As that is rather a hard word, I will just explain to you how it was done. They had a large canvas bag, which tied up at the mouth with strings: into this they slipped the guinea-pig, head first, and then sat upon it.)",
+      "modern": "Here one of the guinea pigs cheered, and was at once suppressed by the officers of the court. (As that is rather a hard word, I will just explain to you how it was done. They had a large bag of strong cloth, which tied up at the top with strings. They pushed the guinea pig into this, head first, and then sat on it.)"
     },
     {
       "id": "p55",
-      "text": "“I’m glad I’ve seen that done,” thought Alice. “I’ve so often read in the newspapers, at the end of trials, “There was some attempts at applause, which was immediately suppressed by the officers of the court,” and I never understood what it meant till now.”"
+      "text": "“I’m glad I’ve seen that done,” thought Alice. “I’ve so often read in the newspapers, at the end of trials, “There was some attempts at applause, which was immediately suppressed by the officers of the court,” and I never understood what it meant till now.”",
+      "modern": "“I’m glad I’ve seen that done,” thought Alice. “I’ve so often read in the newspapers, at the end of trials, ‘Some people tried to clap, but they were at once suppressed by the officers of the court,’ and I never understood what it meant until now.”"
     },
     {
       "id": "p56",
-      "text": "“If that’s all you know about it, you may stand down,” continued the King."
+      "text": "“If that’s all you know about it, you may stand down,” continued the King.",
+      "modern": "“If that’s all you know about it, you may stand down,” continued the King."
     },
     {
       "id": "p57",
-      "text": "“I can’t go no lower,” said the Hatter: “I’m on the floor, as it is.”"
+      "text": "“I can’t go no lower,” said the Hatter: “I’m on the floor, as it is.”",
+      "modern": "“I can’t go no lower,” said the Hatter. “I’m on the floor already.”"
     },
     {
       "id": "p58",
-      "text": "“Then you may sit down,” the King replied."
+      "text": "“Then you may sit down,” the King replied.",
+      "modern": "“Then you may sit down,” the King answered."
     },
     {
       "id": "p59",
-      "text": "Here the other guinea-pig cheered, and was suppressed."
+      "text": "Here the other guinea-pig cheered, and was suppressed.",
+      "modern": "Here the other guinea pig cheered, and was suppressed."
     },
     {
       "id": "p60",
-      "text": "“Come, that finished the guinea-pigs!” thought Alice. “Now we shall get on better.”"
+      "text": "“Come, that finished the guinea-pigs!” thought Alice. “Now we shall get on better.”",
+      "modern": "“Come, that’s the end of the guinea pigs!” thought Alice. “Now we’ll get on better.”"
     },
     {
       "id": "p61",
-      "text": "“I’d rather finish my tea,” said the Hatter, with an anxious look at the Queen, who was reading the list of singers."
+      "text": "“I’d rather finish my tea,” said the Hatter, with an anxious look at the Queen, who was reading the list of singers.",
+      "modern": "“I’d rather finish my tea,” said the Hatter, looking anxiously at the Queen, who was reading the list of singers."
     },
     {
       "id": "p62",
-      "text": "“You may go,” said the King, and the Hatter hurriedly left the court, without even waiting to put his shoes on."
+      "text": "“You may go,” said the King, and the Hatter hurriedly left the court, without even waiting to put his shoes on.",
+      "modern": "“You may go,” said the King, and the Hatter hurried out of the court, without even waiting to put his shoes on."
     },
     {
       "id": "p63",
-      "text": "“—and just take his head off outside,” the Queen added to one of the officers: but the Hatter was out of sight before the officer could get to the door."
+      "text": "“—and just take his head off outside,” the Queen added to one of the officers: but the Hatter was out of sight before the officer could get to the door.",
+      "modern": "“—and just take his head off outside,” the Queen added to one of the officers. But the Hatter was out of sight before the officer could get to the door."
     },
     {
       "id": "p64",
-      "text": "“Call the next witness!” said the King."
+      "text": "“Call the next witness!” said the King.",
+      "modern": "“Call the next witness!” said the King."
     },
     {
       "id": "p65",
-      "text": "The next witness was the Duchess’s cook. She carried the pepper-box in her hand, and Alice guessed who it was, even before she got into the court, by the way the people near the door began sneezing all at once."
+      "text": "The next witness was the Duchess’s cook. She carried the pepper-box in her hand, and Alice guessed who it was, even before she got into the court, by the way the people near the door began sneezing all at once.",
+      "modern": "The next witness was the Duchess’s cook. She carried the pepper box in her hand, and Alice guessed who it was even before she got into the court, because the people near the door all began sneezing at once."
     },
     {
       "id": "p66",
-      "text": "“Give your evidence,” said the King."
+      "text": "“Give your evidence,” said the King.",
+      "modern": "“Give your evidence,” said the King."
     },
     {
       "id": "p67",
-      "text": "“Shan’t,” said the cook."
+      "text": "“Shan’t,” said the cook.",
+      "modern": "“I won’t,” said the cook."
     },
     {
       "id": "p68",
-      "text": "The King looked anxiously at the White Rabbit, who said in a low voice, “Your Majesty must cross-examine this witness.”"
+      "text": "The King looked anxiously at the White Rabbit, who said in a low voice, “Your Majesty must cross-examine this witness.”",
+      "modern": "The King looked anxiously at the White Rabbit, who said in a low voice, “Your Majesty must cross-examine this witness.”"
     },
     {
       "id": "p69",
-      "text": "“Well, if I must, I must,” the King said, with a melancholy air, and, after folding his arms and frowning at the cook till his eyes were nearly out of sight, he said in a deep voice, “What are tarts made of?”"
+      "text": "“Well, if I must, I must,” the King said, with a melancholy air, and, after folding his arms and frowning at the cook till his eyes were nearly out of sight, he said in a deep voice, “What are tarts made of?”",
+      "modern": "“Well, if I must, I must,” the King said sadly. And after folding his arms and frowning at the cook until his eyes were nearly out of sight, he said in a deep voice, “What are tarts made of?”"
     },
     {
       "id": "p70",
-      "text": "“Pepper, mostly,” said the cook."
+      "text": "“Pepper, mostly,” said the cook.",
+      "modern": "“Pepper, mostly,” said the cook."
     },
     {
       "id": "p71",
-      "text": "“Treacle,” said a sleepy voice behind her."
+      "text": "“Treacle,” said a sleepy voice behind her.",
+      "modern": "“Treacle,” said a sleepy voice behind her."
     },
     {
       "id": "p72",
-      "text": "“Collar that Dormouse,” the Queen shrieked out. “Behead that Dormouse! Turn that Dormouse out of court! Suppress him! Pinch him! Off with his whiskers!”"
+      "text": "“Collar that Dormouse,” the Queen shrieked out. “Behead that Dormouse! Turn that Dormouse out of court! Suppress him! Pinch him! Off with his whiskers!”",
+      "modern": "“Catch that Dormouse!” the Queen screamed. “Cut off that Dormouse’s head! Throw that Dormouse out of court! Suppress him! Pinch him! Off with his whiskers!”"
     },
     {
       "id": "p73",
-      "text": "For some minutes the whole court was in confusion, getting the Dormouse turned out, and, by the time they had settled down again, the cook had disappeared."
+      "text": "For some minutes the whole court was in confusion, getting the Dormouse turned out, and, by the time they had settled down again, the cook had disappeared.",
+      "modern": "For some minutes the whole court was in confusion while they threw the Dormouse out, and by the time they had settled down again, the cook had disappeared."
     },
     {
       "id": "p74",
-      "text": "“Never mind!” said the King, with an air of great relief. “Call the next witness.” And he added in an undertone to the Queen, “Really, my dear, you must cross-examine the next witness. It quite makes my forehead ache!”"
+      "text": "“Never mind!” said the King, with an air of great relief. “Call the next witness.” And he added in an undertone to the Queen, “Really, my dear, you must cross-examine the next witness. It quite makes my forehead ache!”",
+      "modern": "“Never mind!” said the King, looking very relieved. “Call the next witness.” And he added quietly to the Queen, “Really, my dear, you must cross-examine the next witness. It quite makes my head ache!”"
     },
     {
       "id": "p75",
-      "text": "Alice watched the White Rabbit as he fumbled over the list, feeling very curious to see what the next witness would be like, “—for they haven’t got much evidence yet,” she said to herself. Imagine her surprise, when the White Rabbit read out, at the top of his shrill little voice, the name “Alice!”"
+      "text": "Alice watched the White Rabbit as he fumbled over the list, feeling very curious to see what the next witness would be like, “—for they haven’t got much evidence yet,” she said to herself. Imagine her surprise, when the White Rabbit read out, at the top of his shrill little voice, the name “Alice!”",
+      "modern": "Alice watched the White Rabbit as he searched clumsily through the list, feeling very curious to see what the next witness would be like, “because they haven’t got much evidence yet,” she said to herself. Imagine her surprise when the White Rabbit read out, at the top of his high little voice, the name “Alice!”"
     }
-  ]
+  ],
+  "recap": "The Knave of Hearts is on trial for stealing the Queen's tarts. The King is the judge, and the jury are silly animals who write down everything, even nonsense. The Hatter and the cook are called as witnesses, but nobody learns anything from them. Meanwhile, Alice is growing larger again. Then the White Rabbit reads out the name of the next witness, and it is Alice.",
+  "characters": [
+    {
+      "name": "Alice",
+      "note": "A curious little girl who is lost in a strange, magical world."
+    },
+    {
+      "name": "The Knave of Hearts",
+      "note": "The prisoner, who is accused of stealing the tarts."
+    },
+    {
+      "name": "The King of Hearts",
+      "note": "The judge, who does not know how a trial works."
+    },
+    {
+      "name": "The Queen of Hearts",
+      "note": "She wants to punish everyone at once."
+    },
+    {
+      "name": "The White Rabbit",
+      "note": "He is the herald, who calls the witnesses."
+    },
+    {
+      "name": "The Hatter",
+      "note": "The first witness, who is terrified of the Queen."
+    },
+    {
+      "name": "The Dormouse",
+      "note": "It sits beside Alice and complains that she is growing."
+    }
+  ],
+  "difficulty": "easy",
+  "glossary": {
+    "tarts": "small open pies with a sweet filling.",
+    "knave": "here, the jack in a pack of cards; also, a dishonest man.",
+    "scroll": "a long roll of paper.",
+    "parchment": "animal skin used for writing on.",
+    "refreshments": "food and drinks.",
+    "court of justice": "a place where trials are held.",
+    "wig": "false hair; British judges wear one in court.",
+    "frontispiece": "the picture at the front of a book.",
+    "becoming": "here, suiting someone, looking nice.",
+    "jury-box": "the place in court where the jury sits.",
+    "obliged": "here, forced.",
+    "jurors": "the members of a jury, who decide if someone is guilty.",
+    "slates": "flat pieces of dark stone used for writing on.",
+    "indignant": "angry because something is wrong.",
+    "spectacles": "glasses.",
+    "muddle": "a mess.",
+    "squeaked": "made a short, high sound.",
+    "herald": "an official who makes announcements.",
+    "accusation": "a statement that someone has done wrong.",
+    "blasts": "here, loud notes on a trumpet.",
+    "verdict": "the jury's decision.",
+    "witness": "a person who tells the court what they know.",
+    "reduced": "here, changed into a different form.",
+    "shillings and pence": "old British money.",
+    "memorandum": "a written note.",
+    "fidgeted": "made small, nervous movements.",
+    "evidence": "facts given in court.",
+    "on the spot": "right there, at once.",
+    "sensation": "a feeling.",
+    "meekly": "in a quiet, humble way.",
+    "wretched": "very unhappy.",
+    "twinkling": "here, shining with small flashes of light.",
+    "dunce": "a stupid person.",
+    "deny": "say that something is not true.",
+    "suppressed": "stopped by force.",
+    "canvas": "strong, thick cloth.",
+    "stand down": "leave the place where witnesses stand.",
+    "cross-examine": "question a witness closely in court.",
+    "treacle": "a thick, dark, sweet syrup.",
+    "collar": "here, catch.",
+    "behead": "cut off someone's head.",
+    "whiskers": "the long hairs near an animal's mouth.",
+    "undertone": "a low voice.",
+    "fumbled": "searched clumsily."
+  }
 }

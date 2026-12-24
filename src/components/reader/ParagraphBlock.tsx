@@ -4,7 +4,7 @@ import type { Character, Paragraph } from '../../types'
 import type { ModernMode } from '../../lib/sync/storage'
 import type { Highlight } from '../../lib/sync/highlights'
 import { cleanWord, variants } from '../../lib/reader/dictionary'
-import { breakIntoClauses, isCharacterToken } from '../../lib/reader/literaryGuide'
+import { breakIntoClauses, isCharacterToken, isSceneBreak } from '../../lib/reader/literaryGuide'
 import { reportUrl } from '../../config'
 
 interface Props {
@@ -90,6 +90,22 @@ export default function ParagraphBlock({
   const toolsOpen = keepBarVisible || isFirst
 
   const report = showModern ? reportUrl(reportRef) : null
+
+  if (isSceneBreak(paragraph.text)) {
+    return (
+      <div
+        id={`para-${paragraph.id}`}
+        role="separator"
+        className={`my-9 flex scroll-mt-24 justify-center gap-4 text-muted transition-opacity ${
+          isRulerDimmed ? 'opacity-40' : 'opacity-100'
+        }`}
+      >
+        {[0, 1, 2].map((i) => (
+          <span key={i} className="h-1 w-1 rounded-full bg-current" />
+        ))}
+      </div>
+    )
+  }
 
   if (paragraph.kind === 'stage') {
     return (
