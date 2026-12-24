@@ -402,7 +402,7 @@ export default memo(function LowerEditorialShowcase({
             className="relative overflow-hidden border-y border-white/10 text-[#f4efe4]"
           >
             <img
-              src={`${import.meta.env.BASE_URL}covers/shelf/${featureBookA.id}.webp`}
+              src={`${import.meta.env.BASE_URL}covers/shelf/${encodeURIComponent(featureBookA.id)}.webp`}
               alt=""
               aria-hidden="true"
               draggable={false}
@@ -500,7 +500,7 @@ export default memo(function LowerEditorialShowcase({
             className="relative overflow-hidden border-b border-white/10 text-[#f4efe4]"
           >
             <img
-              src={`${import.meta.env.BASE_URL}covers/shelf/${featureBookB.id}.webp`}
+              src={`${import.meta.env.BASE_URL}covers/shelf/${encodeURIComponent(featureBookB.id)}.webp`}
               alt=""
               aria-hidden="true"
               draggable={false}

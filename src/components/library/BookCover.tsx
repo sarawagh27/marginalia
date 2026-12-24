@@ -266,7 +266,7 @@ export default function BookCover({
           }}
         >
           <img
-            src={`${base}covers/shelf/${bookId}.webp`}
+            src={`${base}covers/shelf/${encodeURIComponent(bookId)}.webp`}
             alt=""
             loading={isSm ? 'eager' : 'lazy'}
             decoding="async"

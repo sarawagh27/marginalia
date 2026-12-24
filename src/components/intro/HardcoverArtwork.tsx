@@ -32,7 +32,7 @@ export default function HardcoverArtwork({ book, palette, compact = false, showP
     >
       {/* Bespoke collector-edition cloth & printmaking artwork plate */}
       {showPlate && <img
-        src={`${import.meta.env.BASE_URL}covers/editions/${id}.jpg`}
+        src={`${import.meta.env.BASE_URL}covers/editions/${encodeURIComponent(id)}.jpg`}
         alt=""
         aria-hidden="true"
         draggable={false}
