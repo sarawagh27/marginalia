@@ -170,6 +170,12 @@ export default function QuoteCardModal({ open, input, onClose }: Props) {
           </p>
         )}
 
+        {input.note?.trim() && input.bookId && !input.bookId.startsWith('custom-') && (
+          <p className="text-xs text-muted">
+            A passage link includes your note. Anyone with the link can read it.
+          </p>
+        )}
+
         <div className="flex flex-wrap justify-end gap-2.5 border-t border-line pt-3">
           {input.bookId && !input.bookId.startsWith('custom-') && (
             <button

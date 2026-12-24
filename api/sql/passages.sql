@@ -18,14 +18,6 @@ WHERE id = $1
 RETURNING id, book_id, book_title, author, chapter_index, chapter_title,
           paragraph_id, quote, note, cover, theme, views, created_at;
 
--- name: ListRecentPassagesByBook
-SELECT id, book_id, book_title, author, chapter_index, chapter_title,
-       paragraph_id, quote, note, cover, theme, views, created_at
-FROM shared_passages
-WHERE book_id = $1
-ORDER BY created_at DESC
-LIMIT $2;
-
 -- name: CheckAndIncrementRateLimit
 INSERT INTO passage_rate_limits (bucket_key, hits, window_start)
 VALUES ($1, 1, NOW())

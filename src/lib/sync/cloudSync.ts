@@ -4,9 +4,11 @@ import {
   doc,
   getDoc,
   getDocs,
+  getDocsFromServer,
   onSnapshot,
   query,
   setDoc,
+  waitForPendingWrites,
   where,
   writeBatch,
   type Unsubscribe,
@@ -288,6 +290,17 @@ export async function fetchRemoteSnapshot(uid: string): Promise<RemoteUserSnapsh
   }
 }
 
+/** True once the server has every write made so far; false if that takes too long (e.g. offline). */
+export async function waitForWrites(timeoutMs = 5000): Promise<boolean> {
+  return Promise.race([
+    waitForPendingWrites(db).then(
+      () => true,
+      () => false,
+    ),
+    new Promise<boolean>((resolve) => setTimeout(() => resolve(false), timeoutMs)),
+  ])
+}
+
 export async function pushSettingsCloud(uid: string, settings: Settings): Promise<void> {
   await setDoc(
     doc(db, 'users', uid, 'state', 'settings'),
@@ -402,6 +415,33 @@ export async function removeCustomBookCloud(uid: string, bookId: string): Promis
     const batch = writeBatch(db)
     for (const d of docs.slice(i, i + CHUNK)) batch.delete(d.ref)
     await batch.commit()
+  }
+}
+
+const USER_COLLECTIONS = [
+  'state',
+  'progress',
+  'vocab',
+  'bookmarks',
+  'highlights',
+  'customBooks',
+  'customBookChapters',
+]
+
+/** Delete everything stored for an account. Reads from the server so nothing uncached is missed. */
+export async function deleteUserCloud(uid: string): Promise<void> {
+  const CHUNK = 400
+  for (const name of USER_COLLECTIONS) {
+    // The rules allow 'state' documents by name only, so that collection can't be listed
+    const refs =
+      name === 'state'
+        ? ['settings', 'activity'].map((id) => doc(db, 'users', uid, 'state', id))
+        : (await getDocsFromServer(collection(db, 'users', uid, name))).docs.map((d) => d.ref)
+    for (let i = 0; i < refs.length; i += CHUNK) {
+      const batch = writeBatch(db)
+      for (const ref of refs.slice(i, i + CHUNK)) batch.delete(ref)
+      await batch.commit()
+    }
   }
 }
 

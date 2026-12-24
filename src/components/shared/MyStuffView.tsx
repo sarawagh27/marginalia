@@ -21,6 +21,7 @@ import {
   masteryLabel,
   type VocabEntry,
 } from '../../lib/reader/vocab'
+import { assertImportSize } from '../../lib/books/importLimits'
 import type { Bookmark } from '../../lib/sync/bookmarks'
 import { HIGHLIGHT_COLORS, type Highlight, type HighlightColor } from '../../lib/sync/highlights'
 import { downloadText, exportBackup, exportNotesMarkdown, exportVocabCsv, importBackup } from '../../lib/sync/backup'
@@ -244,6 +245,7 @@ function Backup({
   const onImport = async (file: File | undefined) => {
     if (!file) return
     try {
+      assertImportSize(file, 'backup')
       const count = importBackup(await file.text())
       setMessage(`Restored ${count} items. Reloading…`)
       window.setTimeout(() => window.location.reload(), 800)

@@ -18,39 +18,6 @@ function cleanStr(value: unknown, maxLen: number): string {
   return value.trim().slice(0, maxLen)
 }
 
-export async function GET(request: Request): Promise<Response> {
-  const sql = getSql()
-  if (!sql) {
-    return Response.json({ configured: false, passages: [] })
-  }
-
-  try {
-    await ensurePassageSchema(sql)
-    const url = new URL(request.url)
-    const bookId = cleanStr(url.searchParams.get('bookId'), 64)
-    const rows = bookId
-      ? await sql`
-          SELECT id, book_id, book_title, author, chapter_index, chapter_title,
-                 paragraph_id, quote, note, cover, theme, views, created_at
-          FROM shared_passages
-          WHERE book_id = ${bookId}
-          ORDER BY created_at DESC
-          LIMIT 20
-        `
-      : await sql`
-          SELECT id, book_id, book_title, author, chapter_index, chapter_title,
-                 paragraph_id, quote, note, cover, theme, views, created_at
-          FROM shared_passages
-          ORDER BY created_at DESC
-          LIMIT 20
-        `
-    return Response.json({ configured: true, passages: rows })
-  } catch (err) {
-    console.error('GET /api/passages failed:', err)
-    return Response.json({ error: 'Database query failed' }, { status: 500 })
-  }
-}
-
 export async function POST(request: Request): Promise<Response> {
   const sql = getSql()
   if (!sql) {

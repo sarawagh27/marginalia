@@ -5,8 +5,7 @@ import { ArrowLeft, Bookmark, LibraryBig, Search, SlidersHorizontal, User as Use
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { BookMeta, Chapter } from './types'
 import {
-  clearAllReaderData,
-  DEFAULT_SETTINGS,
+  beginSignOutCleanup,
   loadAllProgress,
   loadOnboarded,
   loadProgress,
@@ -14,6 +13,8 @@ import {
   saveAllProgress,
   saveOnboarded,
   saveSettings,
+  SIGN_OUT_KEY,
+  signOutCleanupPending,
   type ModernMode,
   type Progress,
   type Settings,
@@ -162,7 +163,9 @@ export default function App() {
   const [lastSyncedAt, setLastSyncedAt] = useState<number | null>(null)
   const [syncNonce, setSyncNonce] = useState(0)
   // Firebase is large, so guests only download it if they open sign-in
-  const [cloudWanted, setCloudWanted] = useState(landingUrl.includes('oobCode'))
+  const [cloudWanted, setCloudWanted] = useState(
+    () => landingUrl.includes('oobCode') || signOutCleanupPending(),
+  )
   if (showAuth && !cloudWanted) setCloudWanted(true)
   const [view, setView] = useState<View>(initialRoute.kind === 'saved' ? 'saved' : 'read')
   const savedScroll = useRef(0)
@@ -175,6 +178,11 @@ export default function App() {
   const dirtyActivityRef = useRef(false)
   const checkedReturnRef = useRef(false)
   const progressPushTimerRef = useRef<number | undefined>(undefined)
+  const pendingProgressRef = useRef<{ bookId: string; progress: Progress } | null>(null)
+  /** Account whose first merge has fully uploaded; until then this device may hold the only copy */
+  const uploadedUidRef = useRef<string | null>(null)
+  /** Set while an account is being deleted, so background sync can't write data back */
+  const deletingRef = useRef(false)
 
   const latestRef = useRef({
     settings,
@@ -270,6 +278,15 @@ export default function App() {
     return () => window.clearTimeout(timer)
   }, [cloudWanted])
 
+  // Signed out in another tab: reload so this one drops the old reader's data too
+  useEffect(() => {
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === SIGN_OUT_KEY && e.newValue === 'data') window.location.reload()
+    }
+    window.addEventListener('storage', onStorage)
+    return () => window.removeEventListener('storage', onStorage)
+  }, [])
+
   // Load Firebase, observe Auth and run initial merge + realtime cross-device sync
   useEffect(() => {
     if (!cloudWanted) return
@@ -285,12 +302,18 @@ export default function App() {
     }
 
     const start = async () => {
-      const [{ auth, firebaseConfigured, EMAIL_LINK_STORAGE_KEY }, fb, cloud] = await Promise.all([
+      const [
+        { auth, clearSignedOutCache, firebaseConfigured, EMAIL_LINK_STORAGE_KEY },
+        fb,
+        cloud,
+      ] = await Promise.all([
         import('./lib/sync/firebase'),
         import('firebase/auth'),
         import('./lib/sync/cloudSync'),
       ])
       if (cancelled || !firebaseConfigured) return
+      await clearSignedOutCache()
+      if (cancelled) return
 
       if (!checkedReturnRef.current) {
         checkedReturnRef.current = true
@@ -329,11 +352,13 @@ export default function App() {
 
         setSyncStatus(navigator.onLine ? 'syncing' : 'offline')
         setSyncError(null)
+        // The reader may sign out or switch account while the first sync is still running
+        const stale = () => cancelled || auth.currentUser?.uid !== nextUser.uid
 
         void (async () => {
           try {
             const remote = await cloud.fetchRemoteSnapshot(nextUser.uid)
-            if (cancelled) return
+            if (stale()) return
             const cur = latestRef.current
             const mergeResult = cloud.mergeSnapshots(
               { ...cur, progress: loadAllProgress() },
@@ -360,7 +385,8 @@ export default function App() {
             }
 
             await cloud.uploadMergedDeltas(nextUser.uid, mergeResult, loadAllCustomChapters)
-            if (cancelled) return
+            if (stale()) return
+            uploadedUidRef.current = nextUser.uid
 
             unsubCloud = cloud.subscribeUserCloud(nextUser.uid, {
               onSettings: (s) => setSettings((prev) => ({ ...s, ambientSound: prev.ambientSound })),
@@ -379,7 +405,7 @@ export default function App() {
             setSyncStatus(navigator.onLine ? 'synced' : 'offline')
             if (navigator.onLine) setLastSyncedAt(Date.now())
           } catch (err) {
-            if (cancelled) return
+            if (stale()) return
             setSyncStatus(navigator.onLine ? 'error' : 'offline')
             if (navigator.onLine) {
               setSyncError(err instanceof Error ? err.message : 'Cloud sync unavailable')
@@ -402,7 +428,7 @@ export default function App() {
   useEffect(() => {
     if (!user) return
     const flush = () => {
-      if (!dirtyActivityRef.current) return
+      if (!dirtyActivityRef.current || deletingRef.current) return
       dirtyActivityRef.current = false
       const cur = latestRef.current
       void pushActivityCloud(user.uid, cur.stats, cur.freezes, cur.completed).catch(() => {
@@ -688,34 +714,53 @@ export default function App() {
     (bookId: string, progress: Progress) => {
       if (!user) return
       window.clearTimeout(progressPushTimerRef.current)
+      pendingProgressRef.current = { bookId, progress }
       progressPushTimerRef.current = window.setTimeout(() => {
+        pendingProgressRef.current = null
+        if (deletingRef.current) return
         void pushProgressCloud(user.uid, bookId, progress).catch(() => {})
       }, 1500)
     },
     [user],
   )
 
-  const handleBeforeSignOut = async () => {
-    if (!user) return
+  /** Sends anything unsent. Resolves to whether the account now has everything on this device. */
+  const handleBeforeSignOut = async (): Promise<boolean> => {
+    if (!user) return true
+    const cloud = await import('./lib/sync/cloudSync')
+    // Not awaited one by one: offline, a Firestore write never settles. waitForWrites has a time limit.
+    window.clearTimeout(progressPushTimerRef.current)
+    const pending = pendingProgressRef.current
+    pendingProgressRef.current = null
+    if (pending) {
+      void cloud.pushProgressCloud(user.uid, pending.bookId, pending.progress).catch(() => {})
+    }
     if (dirtyActivityRef.current) {
       dirtyActivityRef.current = false
       const cur = latestRef.current
-      await pushActivityCloud(user.uid, cur.stats, cur.freezes, cur.completed).catch(() => {})
+      void cloud.pushActivityCloud(user.uid, cur.stats, cur.freezes, cur.completed).catch(() => {
+        dirtyActivityRef.current = true
+      })
+    }
+    return (await cloud.waitForWrites()) && uploadedUidRef.current === user.uid
+  }
+
+  const handleDeleteCloudData = async () => {
+    if (!user) return
+    deletingRef.current = true
+    try {
+      const cloud = await import('./lib/sync/cloudSync')
+      await cloud.deleteUserCloud(user.uid)
+    } catch (err) {
+      deletingRef.current = false
+      throw err
     }
   }
 
   const handleAfterSignOut = () => {
-    clearAllReaderData()
-    setVocab([])
-    setBookmarks([])
-    setHighlights([])
-    setStats({})
-    setFreezes([])
-    setCompleted([])
-    setCustomBooks([])
-    setSettings(DEFAULT_SETTINGS)
-    setOpen(null)
-    setView('read')
+    beginSignOutCleanup()
+    // A fresh page is the only point where Firestore lets its offline copy be deleted
+    window.location.reload()
   }
 
   const finishOnboarding = useCallback((openBookId?: string) => {
@@ -1115,6 +1160,7 @@ export default function App() {
             }}
             onBeforeSignOut={handleBeforeSignOut}
             onAfterSignOut={handleAfterSignOut}
+            onDeleteCloudData={handleDeleteCloudData}
             onRetrySync={() => setSyncNonce((n) => n + 1)}
             onClose={() => setShowAuth(false)}
           />
