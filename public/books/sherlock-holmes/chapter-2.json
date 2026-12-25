@@ -3,863 +3,1216 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "I had called upon my friend, Mr. Sherlock Holmes, one day in the autumn of last year and found him in deep conversation with a very stout, florid-faced, elderly gentleman with fiery red hair. With an apology for my intrusion, I was about to withdraw when Holmes pulled me abruptly into the room and closed the door behind me."
+      "text": "I had called upon my friend, Mr. Sherlock Holmes, one day in the autumn of last year and found him in deep conversation with a very stout, florid-faced, elderly gentleman with fiery red hair. With an apology for my intrusion, I was about to withdraw when Holmes pulled me abruptly into the room and closed the door behind me.",
+      "modern": "One day in the autumn of last year, I went to visit my friend, Mr. Sherlock Holmes. I found him talking deeply with a very thick, red-faced, older man who had bright red hair. I said sorry for walking in on them and started to leave. But Holmes suddenly pulled me into the room and shut the door behind me."
     },
     {
       "id": "p2",
-      "text": "“You could not possibly have come at a better time, my dear Watson,” he said cordially."
+      "text": "“You could not possibly have come at a better time, my dear Watson,” he said cordially.",
+      "modern": "“You could not have arrived at a better time, my dear Watson,” he said in a friendly way."
     },
     {
       "id": "p3",
-      "text": "“I was afraid that you were engaged.”"
+      "text": "“I was afraid that you were engaged.”",
+      "modern": "“I was worried that you were busy.”"
     },
     {
       "id": "p4",
-      "text": "“So I am. Very much so.”"
+      "text": "“So I am. Very much so.”",
+      "modern": "“I am. Very busy indeed.”"
     },
     {
       "id": "p5",
-      "text": "“Then I can wait in the next room.”"
+      "text": "“Then I can wait in the next room.”",
+      "modern": "“Then I can wait in the next room.”"
     },
     {
       "id": "p6",
-      "text": "“Not at all. This gentleman, Mr. Wilson, has been my partner and helper in many of my most successful cases, and I have no doubt that he will be of the utmost use to me in yours also.”"
+      "text": "“Not at all. This gentleman, Mr. Wilson, has been my partner and helper in many of my most successful cases, and I have no doubt that he will be of the utmost use to me in yours also.”",
+      "modern": "“Not at all. This gentleman, Mr. Wilson, has worked with me and helped me in many of my best cases. I am sure he will be very useful in your case too.”"
     },
     {
       "id": "p7",
-      "text": "The stout gentleman half rose from his chair and gave a bob of greeting, with a quick little questioning glance from his small fat-encircled eyes."
+      "text": "The stout gentleman half rose from his chair and gave a bob of greeting, with a quick little questioning glance from his small fat-encircled eyes.",
+      "modern": "The thick gentleman half stood up from his chair and gave a quick nod to say hello. He shot a fast, questioning look with his small eyes that were surrounded by fat."
     },
     {
       "id": "p8",
-      "text": "“Try the settee,” said Holmes, relapsing into his armchair and putting his fingertips together, as was his custom when in judicial moods. “I know, my dear Watson, that you share my love of all that is bizarre and outside the conventions and humdrum routine of everyday life. You have shown your relish for it by the enthusiasm which has prompted you to chronicle, and, if you will excuse my saying so, somewhat to embellish so many of my own little adventures.”"
+      "text": "“Try the settee,” said Holmes, relapsing into his armchair and putting his fingertips together, as was his custom when in judicial moods. “I know, my dear Watson, that you share my love of all that is bizarre and outside the conventions and humdrum routine of everyday life. You have shown your relish for it by the enthusiasm which has prompted you to chronicle, and, if you will excuse my saying so, somewhat to embellish so many of my own little adventures.”",
+      "modern": "“Sit on the sofa,” said Holmes. He sat back down in his armchair and put the tips of his fingers together, which he always did when he was thinking deeply. “I know, my dear Watson, that you love strange things as much as I do. You love things that are far away from normal, boring everyday life. You have shown how much you like this by the excitement that made you write down—and, if you do not mind me saying so, make a bit more exciting—so many of my own small adventures.”"
     },
     {
       "id": "p9",
-      "text": "“Your cases have indeed been of the greatest interest to me,” I observed."
+      "text": "“Your cases have indeed been of the greatest interest to me,” I observed.",
+      "modern": "\"Your cases have truly interested me very much,\" I remarked."
     },
     {
       "id": "p10",
-      "text": "“You will remember that I remarked the other day, just before we went into the very simple problem presented by Miss Mary Sutherland, that for strange effects and extraordinary combinations we must go to life itself, which is always far more daring than any effort of the imagination.”"
+      "text": "“You will remember that I remarked the other day, just before we went into the very simple problem presented by Miss Mary Sutherland, that for strange effects and extraordinary combinations we must go to life itself, which is always far more daring than any effort of the imagination.”",
+      "modern": "\"You will recall that I said the other day, right before we looked at Miss Mary Sutherland's very simple problem, that for strange effects and unusual mixes we must look at real life. Real life is always much bolder than any imagination.\""
     },
     {
       "id": "p11",
-      "text": "“A proposition which I took the liberty of doubting.”"
+      "text": "“A proposition which I took the liberty of doubting.”",
+      "modern": "\"That is an idea that I dared to doubt.\""
     },
     {
       "id": "p12",
-      "text": "“You did, Doctor, but none the less you must come round to my view, for otherwise I shall keep on piling fact upon fact on you until your reason breaks down under them and acknowledges me to be right. Now, Mr. Jabez Wilson here has been good enough to call upon me this morning, and to begin a narrative which promises to be one of the most singular which I have listened to for some time. You have heard me remark that the strangest and most unique things are very often connected not with the larger but with the smaller crimes, and occasionally, indeed, where there is room for doubt whether any positive crime has been committed. As far as I have heard, it is impossible for me to say whether the present case is an instance of crime or not, but the course of events is certainly among the most singular that I have ever listened to. Perhaps, Mr. Wilson, you would have the great kindness to recommence your narrative. I ask you not merely because my friend Dr. Watson has not heard the opening part but also because the peculiar nature of the story makes me anxious to have every possible detail from your lips. As a rule, when I have heard some slight indication of the course of events, I am able to guide myself by the thousands of other similar cases which occur to my memory. In the present instance I am forced to admit that the facts are, to the best of my belief, unique.”"
+      "text": "“You did, Doctor, but none the less you must come round to my view, for otherwise I shall keep on piling fact upon fact on you until your reason breaks down under them and acknowledges me to be right. Now, Mr. Jabez Wilson here has been good enough to call upon me this morning, and to begin a narrative which promises to be one of the most singular which I have listened to for some time. You have heard me remark that the strangest and most unique things are very often connected not with the larger but with the smaller crimes, and occasionally, indeed, where there is room for doubt whether any positive crime has been committed. As far as I have heard, it is impossible for me to say whether the present case is an instance of crime or not, but the course of events is certainly among the most singular that I have ever listened to. Perhaps, Mr. Wilson, you would have the great kindness to recommence your narrative. I ask you not merely because my friend Dr. Watson has not heard the opening part but also because the peculiar nature of the story makes me anxious to have every possible detail from your lips. As a rule, when I have heard some slight indication of the course of events, I am able to guide myself by the thousands of other similar cases which occur to my memory. In the present instance I am forced to admit that the facts are, to the best of my belief, unique.”",
+      "modern": "\"You did, Doctor, but you still must agree with my point of view. If you do not, I will keep giving you fact after fact until your mind breaks down under them and admits that I am right. Now, Mr. Jabez Wilson here has been kind enough to visit me this morning. He has started a story that promises to be one of the strangest I have heard for a while. You have heard me say that the strangest and most unusual things are very often connected not to big crimes, but to smaller ones. Sometimes, indeed, they are connected to cases where we can doubt if a real crime has even happened. As far as I have heard, I cannot say yet if this case is a crime or not. But the way things have happened is certainly among the most unusual that I have ever heard. Mr. Wilson, perhaps you would be so very kind as to start your story again. I ask this not only because my friend Dr. Watson missed the beginning, but also because the strange nature of the story makes me want every single detail from you. Usually, when I hear a small hint about how events are going, I can guide myself by thousands of other similar cases in my memory. In this case, I must admit that the facts are, as far as I believe, one of a kind.\""
     },
     {
       "id": "p13",
-      "text": "The portly client puffed out his chest with an appearance of some little pride and pulled a dirty and wrinkled newspaper from the inside pocket of his greatcoat. As he glanced down the advertisement column, with his head thrust forward and the paper flattened out upon his knee, I took a good look at the man and endeavoured, after the fashion of my companion, to read the indications which might be presented by his dress or appearance."
+      "text": "The portly client puffed out his chest with an appearance of some little pride and pulled a dirty and wrinkled newspaper from the inside pocket of his greatcoat. As he glanced down the advertisement column, with his head thrust forward and the paper flattened out upon his knee, I took a good look at the man and endeavoured, after the fashion of my companion, to read the indications which might be presented by his dress or appearance.",
+      "modern": "\"The heavy client puffed out his chest looking somewhat proud and pulled a dirty, wrinkled newspaper from the inside pocket of his heavy coat. As he looked down the advertisements with his head pushed forward and the paper flat on his knee, I looked the man over well. I tried, like my companion, to read any clues shown by his clothes or looks.\""
     },
     {
       "id": "p14",
-      "text": "I did not gain very much, however, by my inspection. Our visitor bore every mark of being an average commonplace British tradesman, obese, pompous, and slow. He wore rather baggy grey shepherd’s check trousers, a not over-clean black frock-coat, unbuttoned in the front, and a drab waistcoat with a heavy brassy Albert chain, and a square pierced bit of metal dangling down as an ornament. A frayed top-hat and a faded brown overcoat with a wrinkled velvet collar lay upon a chair beside him. Altogether, look as I would, there was nothing remarkable about the man save his blazing red head, and the expression of extreme chagrin and discontent upon his features."
+      "text": "I did not gain very much, however, by my inspection. Our visitor bore every mark of being an average commonplace British tradesman, obese, pompous, and slow. He wore rather baggy grey shepherd’s check trousers, a not over-clean black frock-coat, unbuttoned in the front, and a drab waistcoat with a heavy brassy Albert chain, and a square pierced bit of metal dangling down as an ornament. A frayed top-hat and a faded brown overcoat with a wrinkled velvet collar lay upon a chair beside him. Altogether, look as I would, there was nothing remarkable about the man save his blazing red head, and the expression of extreme chagrin and discontent upon his features.",
+      "modern": "\"However, I did not learn very much from my look. Our visitor looked like an ordinary, everyday British shopkeeper. He was fat, full of his own importance, and slow. He wore rather loose grey checked trousers, a black coat that was not very clean and was left open at the front, and a dull waistcoat with a heavy, brass-coloured watch chain. A square piece of pierced metal hung down from it as an ornament. A worn top-hat and a faded brown coat with a wrinkled velvet collar lay on a chair next to him. All in all, no matter how I looked, there was nothing unusual about the man except for his bright red hair and the look of deep annoyance and unhappiness on his face.\""
     },
     {
       "id": "p15",
-      "text": "Sherlock Holmes’ quick eye took in my occupation, and he shook his head with a smile as he noticed my questioning glances. “Beyond the obvious facts that he has at some time done manual labour, that he takes snuff, that he is a Freemason, that he has been in China, and that he has done a considerable amount of writing lately, I can deduce nothing else.”"
+      "text": "Sherlock Holmes’ quick eye took in my occupation, and he shook his head with a smile as he noticed my questioning glances. “Beyond the obvious facts that he has at some time done manual labour, that he takes snuff, that he is a Freemason, that he has been in China, and that he has done a considerable amount of writing lately, I can deduce nothing else.”",
+      "modern": "\"Sherlock Holmes' sharp eye saw what I was doing. He shook his head with a smile when he saw my questioning looks. \"Aside from the obvious facts that he has done hard physical work at some time, that he takes snuff, that he is a Freemason, that he has been to China, and that he has done a lot of writing recently, I can guess nothing else.\""
     },
     {
       "id": "p16",
-      "text": "Mr. Jabez Wilson started up in his chair, with his forefinger upon the paper, but his eyes upon my companion."
+      "text": "Mr. Jabez Wilson started up in his chair, with his forefinger upon the paper, but his eyes upon my companion.",
+      "modern": "\"Mr. Jabez Wilson jumped up in his chair. His index finger was on the paper, but his eyes were on my companion.\""
     },
     {
       "id": "p17",
-      "text": "“How, in the name of good-fortune, did you know all that, Mr. Holmes?” he asked. “How did you know, for example, that I did manual labour. It’s as true as gospel, for I began as a ship’s carpenter.”"
+      "text": "“How, in the name of good-fortune, did you know all that, Mr. Holmes?” he asked. “How did you know, for example, that I did manual labour. It’s as true as gospel, for I began as a ship’s carpenter.”",
+      "modern": "\"How on earth did you know all that, Mr. Holmes?\" he asked. \"How did you know, for instance, that I did physical work? That is completely true, because I started out as a ship's carpenter.\""
     },
     {
       "id": "p18",
-      "text": "“Your hands, my dear sir. Your right hand is quite a size larger than your left. You have worked with it, and the muscles are more developed.”"
+      "text": "“Your hands, my dear sir. Your right hand is quite a size larger than your left. You have worked with it, and the muscles are more developed.”",
+      "modern": "\"Your hands, my dear sir. Your right hand is quite a bit larger than your left. You have worked with it, and the muscles are bigger.\""
     },
     {
       "id": "p19",
-      "text": "“Well, the snuff, then, and the Freemasonry?”"
+      "text": "“Well, the snuff, then, and the Freemasonry?”",
+      "modern": "\"Well, what about the snuff and the Freemasonry?\""
     },
     {
       "id": "p20",
-      "text": "“I won’t insult your intelligence by telling you how I read that, especially as, rather against the strict rules of your order, you use an arc-and-compass breastpin.”"
+      "text": "“I won’t insult your intelligence by telling you how I read that, especially as, rather against the strict rules of your order, you use an arc-and-compass breastpin.”",
+      "modern": "\"I will not insult your intelligence by telling you how I figured that out, especially since you wear a pin shaped like a compass and square, which goes somewhat against the strict rules of your group.\""
     },
     {
       "id": "p21",
-      "text": "“Ah, of course, I forgot that. But the writing?”"
+      "text": "“Ah, of course, I forgot that. But the writing?”",
+      "modern": "\"Ah, of course, I forgot about that. But what about the writing?\""
     },
     {
       "id": "p22",
-      "text": "“What else can be indicated by that right cuff so very shiny for five inches, and the left one with the smooth patch near the elbow where you rest it upon the desk?”"
+      "text": "“What else can be indicated by that right cuff so very shiny for five inches, and the left one with the smooth patch near the elbow where you rest it upon the desk?”",
+      "modern": "\"What else could be shown by your right cuff being very shiny for five inches, and your left one having a smooth worn spot near the elbow where you lean it on the desk?\""
     },
     {
       "id": "p23",
-      "text": "“Well, but China?”"
+      "text": "“Well, but China?”",
+      "modern": "\"All right, but what about China?\""
     },
     {
       "id": "p24",
-      "text": "“The fish that you have tattooed immediately above your right wrist could only have been done in China. I have made a small study of tattoo marks and have even contributed to the literature of the subject. That trick of staining the fishes’ scales of a delicate pink is quite peculiar to China. When, in addition, I see a Chinese coin hanging from your watch-chain, the matter becomes even more simple.”"
+      "text": "“The fish that you have tattooed immediately above your right wrist could only have been done in China. I have made a small study of tattoo marks and have even contributed to the literature of the subject. That trick of staining the fishes’ scales of a delicate pink is quite peculiar to China. When, in addition, I see a Chinese coin hanging from your watch-chain, the matter becomes even more simple.”",
+      "modern": "\"The fish tattooed right above your right wrist could only have been done in China. I have made a small study of tattoos and have even written about the subject. That trick of making the fish scales a soft pink colour belongs entirely to China. When I also see a Chinese coin hanging from your watch chain, the mystery becomes even easier.\""
     },
     {
       "id": "p25",
-      "text": "Mr. Jabez Wilson laughed heavily. “Well, I never!” said he. “I thought at first that you had done something clever, but I see that there was nothing in it after all.”"
+      "text": "Mr. Jabez Wilson laughed heavily. “Well, I never!” said he. “I thought at first that you had done something clever, but I see that there was nothing in it after all.”",
+      "modern": "Mr Jabez Wilson gave a heavy laugh. He said, \"Well, I never! I thought at first that you had done something clever, but I see that there was nothing in it after all.\""
     },
     {
       "id": "p26",
-      "text": "“I begin to think, Watson,” said Holmes, “that I make a mistake in explaining. ‘Omne ignotum pro magnifico,’ you know, and my poor little reputation, such as it is, will suffer shipwreck if I am so candid. Can you not find the advertisement, Mr. Wilson?”"
+      "text": "“I begin to think, Watson,” said Holmes, “that I make a mistake in explaining. ‘Omne ignotum pro magnifico,’ you know, and my poor little reputation, such as it is, will suffer shipwreck if I am so candid. Can you not find the advertisement, Mr. Wilson?”",
+      "modern": "Holmes said, \"I begin to think, Watson, that I make a mistake in explaining. As the Latin saying goes, we think unknown things are grand, and my poor little reputation will be ruined if I am so honest. Can you not find the advertisement, Mr Wilson?\""
     },
     {
       "id": "p27",
-      "text": "“Yes, I have got it now,” he answered with his thick red finger planted halfway down the column. “Here it is. This is what began it all. You just read it for yourself, sir.”"
+      "text": "“Yes, I have got it now,” he answered with his thick red finger planted halfway down the column. “Here it is. This is what began it all. You just read it for yourself, sir.”",
+      "modern": "He answered with his thick red finger pointing halfway down the column, \"Yes, I have got it now. Here it is. This is what started it all. You just read it for yourself, sir.\""
     },
     {
       "id": "p28",
-      "text": "I took the paper from him and read as follows:"
+      "text": "I took the paper from him and read as follows:",
+      "modern": "I took the paper from him and read these words:"
     },
     {
       "id": "p29",
-      "text": "“TO THE RED-HEADED LEAGUE: On account of the bequest of the late Ezekiah Hopkins, of Lebanon, Pennsylvania, U.S.A., there is now another vacancy open which entitles a member of the League to a salary of £ 4 a week for purely nominal services. All red-headed men who are sound in body and mind and above the age of twenty-one years, are eligible. Apply in person on Monday, at eleven o’clock, to Duncan Ross, at the offices of the League, 7 Pope’s Court, Fleet Street.”"
+      "text": "“TO THE RED-HEADED LEAGUE: On account of the bequest of the late Ezekiah Hopkins, of Lebanon, Pennsylvania, U.S.A., there is now another vacancy open which entitles a member of the League to a salary of £ 4 a week for purely nominal services. All red-headed men who are sound in body and mind and above the age of twenty-one years, are eligible. Apply in person on Monday, at eleven o’clock, to Duncan Ross, at the offices of the League, 7 Pope’s Court, Fleet Street.”",
+      "modern": "\"TO THE RED-HEADED LEAGUE: Because of the money left by the late Ezekiah Hopkins, of Lebanon, Pennsylvania, USA, there is now another open spot which lets a member of the League earn four pounds a week for almost no real work. All red-headed men who are healthy in body and mind and over twenty-one years old can apply. Apply in person on Monday at eleven o'clock to Duncan Ross at the offices of the League, 7 Pope's Court, Fleet Street.\""
     },
     {
       "id": "p30",
-      "text": "“What on earth does this mean?” I ejaculated after I had twice read over the extraordinary announcement."
+      "text": "“What on earth does this mean?” I ejaculated after I had twice read over the extraordinary announcement.",
+      "modern": "I cried out after I had read the strange notice twice, \"What on earth does this mean?\""
     },
     {
       "id": "p31",
-      "text": "Holmes chuckled and wriggled in his chair, as was his habit when in high spirits. “It is a little off the beaten track, isn’t it?” said he. “And now, Mr. Wilson, off you go at scratch and tell us all about yourself, your household, and the effect which this advertisement had upon your fortunes. You will first make a note, Doctor, of the paper and the date.”"
+      "text": "Holmes chuckled and wriggled in his chair, as was his habit when in high spirits. “It is a little off the beaten track, isn’t it?” said he. “And now, Mr. Wilson, off you go at scratch and tell us all about yourself, your household, and the effect which this advertisement had upon your fortunes. You will first make a note, Doctor, of the paper and the date.”",
+      "modern": "Holmes laughed softly and wriggled in his chair, which he usually did when he was very happy. He said, \"It is a bit unusual, isn't it? Now, Mr Wilson, please start from the very beginning and tell us all about yourself, your home, and how this advertisement changed your life. First, Doctor, make a note of the paper and the date.\""
     },
     {
       "id": "p32",
-      "text": "“It is The Morning Chronicle of April 27, 1890. Just two months ago.”"
+      "text": "“It is The Morning Chronicle of April 27, 1890. Just two months ago.”",
+      "modern": "I said, \"It is The Morning Chronicle of 27 April 1890. Exactly two months ago.\""
     },
     {
       "id": "p33",
-      "text": "“Very good. Now, Mr. Wilson?”"
+      "text": "“Very good. Now, Mr. Wilson?”",
+      "modern": "“Very good. Now, Mr. Wilson?”"
     },
     {
       "id": "p34",
-      "text": "“Well, it is just as I have been telling you, Mr. Sherlock Holmes,” said Jabez Wilson, mopping his forehead; “I have a small pawnbroker’s business at Coburg Square, near the City. It’s not a very large affair, and of late years it has not done more than just give me a living. I used to be able to keep two assistants, but now I only keep one; and I would have a job to pay him but that he is willing to come for half wages so as to learn the business.”"
+      "text": "“Well, it is just as I have been telling you, Mr. Sherlock Holmes,” said Jabez Wilson, mopping his forehead; “I have a small pawnbroker’s business at Coburg Square, near the City. It’s not a very large affair, and of late years it has not done more than just give me a living. I used to be able to keep two assistants, but now I only keep one; and I would have a job to pay him but that he is willing to come for half wages so as to learn the business.”",
+      "modern": "“Well, it is just as I have been telling you, Mr. Sherlock Holmes,” said Jabez Wilson, wiping his forehead. “I have a small pawnbroker’s shop at Coburg Square, near the City. It is not very big, and lately it has only made just enough money for me to live on. I used to be able to pay two helpers, but now I only have one. I would struggle to pay him too, but he is willing to work for half pay so he can learn the trade.”"
     },
     {
       "id": "p35",
-      "text": "“What is the name of this obliging youth?” asked Sherlock Holmes."
+      "text": "“What is the name of this obliging youth?” asked Sherlock Holmes.",
+      "modern": "“What is the name of this helpful young man?” asked Sherlock Holmes."
     },
     {
       "id": "p36",
-      "text": "“His name is Vincent Spaulding, and he’s not such a youth, either. It’s hard to say his age. I should not wish a smarter assistant, Mr. Holmes; and I know very well that he could better himself and earn twice what I am able to give him. But, after all, if he is satisfied, why should I put ideas in his head?”"
+      "text": "“His name is Vincent Spaulding, and he’s not such a youth, either. It’s hard to say his age. I should not wish a smarter assistant, Mr. Holmes; and I know very well that he could better himself and earn twice what I am able to give him. But, after all, if he is satisfied, why should I put ideas in his head?”",
+      "modern": "“His name is Vincent Spaulding, and he is not all that young, really. It is hard to guess his age. I could not wish for a sharper helper, Mr. Holmes, and I know very well that he could find a better job and earn twice what I am able to pay him. But, after all, if he is happy, why should I put ideas in his head?”"
     },
     {
       "id": "p37",
-      "text": "“Why, indeed? You seem most fortunate in having an employé who comes under the full market price. It is not a common experience among employers in this age. I don’t know that your assistant is not as remarkable as your advertisement.”"
+      "text": "“Why, indeed? You seem most fortunate in having an employé who comes under the full market price. It is not a common experience among employers in this age. I don’t know that your assistant is not as remarkable as your advertisement.”",
+      "modern": "“Why, indeed? You seem very lucky to have a worker who costs less than the going rate. That does not happen often to bosses nowadays. I am not sure that your assistant is not as strange as your newspaper advert.” (This is sarcastic.)"
     },
     {
       "id": "p38",
-      "text": "“Oh, he has his faults, too,” said Mr. Wilson. “Never was such a fellow for photography. Snapping away with a camera when he ought to be improving his mind, and then diving down into the cellar like a rabbit into its hole to develop his pictures. That is his main fault, but on the whole he’s a good worker. There’s no vice in him.”"
+      "text": "“Oh, he has his faults, too,” said Mr. Wilson. “Never was such a fellow for photography. Snapping away with a camera when he ought to be improving his mind, and then diving down into the cellar like a rabbit into its hole to develop his pictures. That is his main fault, but on the whole he’s a good worker. There’s no vice in him.”",
+      "modern": "“Oh, he has his bad points, too,” said Mr. Wilson. “There never was a man so keen on photography. He takes photos with a camera when he should be improving his mind, and then he dives down into the cellar like a rabbit into its hole to develop his pictures. That is his main fault, but on the whole he is a good worker. He has no bad habits.”"
     },
     {
       "id": "p39",
-      "text": "“He is still with you, I presume?”"
+      "text": "“He is still with you, I presume?”",
+      "modern": "“He is still with you, I suppose?”"
     },
     {
       "id": "p40",
-      "text": "“Yes, sir. He and a girl of fourteen, who does a bit of simple cooking and keeps the place clean—that’s all I have in the house, for I am a widower and never had any family. We live very quietly, sir, the three of us; and we keep a roof over our heads and pay our debts, if we do nothing more."
+      "text": "“Yes, sir. He and a girl of fourteen, who does a bit of simple cooking and keeps the place clean—that’s all I have in the house, for I am a widower and never had any family. We live very quietly, sir, the three of us; and we keep a roof over our heads and pay our debts, if we do nothing more.",
+      "modern": "“Yes, sir. He and a fourteen-year-old girl, who does a little simple cooking and keeps the place clean—that is all I have in the house. I am a widower and never had any children. The three of us live very quietly, sir, and we keep a roof over our heads and pay our debts, even if we do not make much more.”"
     },
     {
       "id": "p41",
-      "text": "“The first thing that put us out was that advertisement. Spaulding, he came down into the office just this day eight weeks, with this very paper in his hand, and he says:"
+      "text": "“The first thing that put us out was that advertisement. Spaulding, he came down into the office just this day eight weeks, with this very paper in his hand, and he says:",
+      "modern": "\"The first thing that upset us was that newspaper advertisement. Exactly eight weeks ago today, Spaulding came down into the office holding this very paper and said:"
     },
     {
       "id": "p42",
-      "text": "“‘I wish to the Lord, Mr. Wilson, that I was a red-headed man.’"
+      "text": "“‘I wish to the Lord, Mr. Wilson, that I was a red-headed man.’",
+      "modern": "\"'I truly wish, Mr. Wilson, that I had red hair.'\""
     },
     {
       "id": "p43",
-      "text": "“‘Why that?’ I asks."
+      "text": "“‘Why that?’ I asks.",
+      "modern": "\"'Why do you say that?' I asked."
     },
     {
       "id": "p44",
-      "text": "“‘Why,’ says he, ‘here’s another vacancy on the League of the Red-headed Men. It’s worth quite a little fortune to any man who gets it, and I understand that there are more vacancies than there are men, so that the trustees are at their wits’ end what to do with the money. If my hair would only change colour, here’s a nice little crib all ready for me to step into.’"
+      "text": "“‘Why,’ says he, ‘here’s another vacancy on the League of the Red-headed Men. It’s worth quite a little fortune to any man who gets it, and I understand that there are more vacancies than there are men, so that the trustees are at their wits’ end what to do with the money. If my hair would only change colour, here’s a nice little crib all ready for me to step into.’",
+      "modern": "\"'Well,' he said, 'look at this. There is another empty spot on the Red-headed League. It pays quite a lot of money to whoever gets it, and I hear there are more empty spots than there are men to fill them. Because of this, the managers do not know what to do with the cash. If only my hair changed colour, here is a nice, easy job waiting for me.'\""
     },
     {
       "id": "p45",
-      "text": "“‘Why, what is it, then?’ I asked. You see, Mr. Holmes, I am a very stay-at-home man, and as my business came to me instead of my having to go to it, I was often weeks on end without putting my foot over the door-mat. In that way I didn’t know much of what was going on outside, and I was always glad of a bit of news."
+      "text": "“‘Why, what is it, then?’ I asked. You see, Mr. Holmes, I am a very stay-at-home man, and as my business came to me instead of my having to go to it, I was often weeks on end without putting my foot over the door-mat. In that way I didn’t know much of what was going on outside, and I was always glad of a bit of news.",
+      "modern": "\"'Well, what is it then?' I asked. You see, Mr. Holmes, I am a man who rarely leaves the house. My work comes to me instead of me having to go out to find it, so I often went weeks without stepping outside my front door. Because of that, I did not know much about the outside world, and I was always happy to hear some news."
     },
     {
       "id": "p46",
-      "text": "“‘Have you never heard of the League of the Red-headed Men?’ he asked with his eyes open."
+      "text": "“‘Have you never heard of the League of the Red-headed Men?’ he asked with his eyes open.",
+      "modern": "\"'Have you never heard of the Red-headed League?' he asked with wide eyes."
     },
     {
       "id": "p47",
-      "text": "“‘Never.’"
+      "text": "“‘Never.’",
+      "modern": "\"'Never.'\""
     },
     {
       "id": "p48",
-      "text": "“‘Why, I wonder at that, for you are eligible yourself for one of the vacancies.’"
+      "text": "“‘Why, I wonder at that, for you are eligible yourself for one of the vacancies.’",
+      "modern": "\"'Well, that surprises me, because you qualify for one of the empty spots yourself.'\""
     },
     {
       "id": "p49",
-      "text": "“‘And what are they worth?’ I asked."
+      "text": "“‘And what are they worth?’ I asked.",
+      "modern": "\"And what are they worth?\" I asked."
     },
     {
       "id": "p50",
-      "text": "“‘Oh, merely a couple of hundred a year, but the work is slight, and it need not interfere very much with one’s other occupations.’"
+      "text": "“‘Oh, merely a couple of hundred a year, but the work is slight, and it need not interfere very much with one’s other occupations.’",
+      "modern": "\"Oh, just about two hundred pounds a year, but the work is easy, and it does not get in the way of a person's other work.\""
     },
     {
       "id": "p51",
-      "text": "“Well, you can easily think that that made me prick up my ears, for the business has not been over good for some years, and an extra couple of hundred would have been very handy."
+      "text": "“Well, you can easily think that that made me prick up my ears, for the business has not been over good for some years, and an extra couple of hundred would have been very handy.",
+      "modern": "“Well, you can easily imagine that made me pay close attention, because my shop had not been doing very well for several years, and an extra two hundred pounds would have been very useful."
     },
     {
       "id": "p52",
-      "text": "“‘Tell me all about it,’ said I."
+      "text": "“‘Tell me all about it,’ said I.",
+      "modern": "\"Tell me all about it,\" I said."
     },
     {
       "id": "p53",
-      "text": "“‘Well,’ said he, showing me the advertisement, ‘you can see for yourself that the League has a vacancy, and there is the address where you should apply for particulars. As far as I can make out, the League was founded by an American millionaire, Ezekiah Hopkins, who was very peculiar in his ways. He was himself red-headed, and he had a great sympathy for all red-headed men; so, when he died, it was found that he had left his enormous fortune in the hands of trustees, with instructions to apply the interest to the providing of easy berths to men whose hair is of that colour. From all I hear it is splendid pay and very little to do.’"
+      "text": "“‘Well,’ said he, showing me the advertisement, ‘you can see for yourself that the League has a vacancy, and there is the address where you should apply for particulars. As far as I can make out, the League was founded by an American millionaire, Ezekiah Hopkins, who was very peculiar in his ways. He was himself red-headed, and he had a great sympathy for all red-headed men; so, when he died, it was found that he had left his enormous fortune in the hands of trustees, with instructions to apply the interest to the providing of easy berths to men whose hair is of that colour. From all I hear it is splendid pay and very little to do.’",
+      "modern": "\"Well,\" he said, showing me the advertisement, \"you can see for yourself that the League has an empty job, and there is the address where you should ask for details. As far as I can tell, the League was set up by an American millionaire, Ezekiah Hopkins, who was very strange in his habits. He had red hair himself, and he felt great pity for all red-headed men; so, when he died, it turned out that he had left his huge fortune with managers, with orders to use the money to provide easy jobs for men with that hair colour. From what I hear, it pays very well and has very little to do.\""
     },
     {
       "id": "p54",
-      "text": "“‘But,’ said I, ‘there would be millions of red-headed men who would apply.’"
+      "text": "“‘But,’ said I, ‘there would be millions of red-headed men who would apply.’",
+      "modern": "\"But,\" I said, \"there would be millions of red-headed men who would apply.\""
     },
     {
       "id": "p55",
-      "text": "“‘Not so many as you might think,’ he answered. ‘You see it is really confined to Londoners, and to grown men. This American had started from London when he was young, and he wanted to do the old town a good turn. Then, again, I have heard it is no use your applying if your hair is light red, or dark red, or anything but real bright, blazing, fiery red. Now, if you cared to apply, Mr. Wilson, you would just walk in; but perhaps it would hardly be worth your while to put yourself out of the way for the sake of a few hundred pounds.’"
+      "text": "“‘Not so many as you might think,’ he answered. ‘You see it is really confined to Londoners, and to grown men. This American had started from London when he was young, and he wanted to do the old town a good turn. Then, again, I have heard it is no use your applying if your hair is light red, or dark red, or anything but real bright, blazing, fiery red. Now, if you cared to apply, Mr. Wilson, you would just walk in; but perhaps it would hardly be worth your while to put yourself out of the way for the sake of a few hundred pounds.’",
+      "modern": "\"Not as many as you might think,\" he answered. \"You see, it is really only for people living in London, and for grown men. This American had left London when he was young, and he wanted to do the old city a good turn. Also, I have heard it is no use applying if your hair is light red, or dark red, or anything except real bright, blazing, fiery red. Now, if you wanted to apply, Mr Wilson, you would easily get in; but perhaps it would hardly be worth your trouble to put yourself out for the sake of a few hundred pounds.\""
     },
     {
       "id": "p56",
-      "text": "“Now, it is a fact, gentlemen, as you may see for yourselves, that my hair is of a very full and rich tint, so that it seemed to me that if there was to be any competition in the matter I stood as good a chance as any man that I had ever met. Vincent Spaulding seemed to know so much about it that I thought he might prove useful, so I just ordered him to put up the shutters for the day and to come right away with me. He was very willing to have a holiday, so we shut the business up and started off for the address that was given us in the advertisement."
+      "text": "“Now, it is a fact, gentlemen, as you may see for yourselves, that my hair is of a very full and rich tint, so that it seemed to me that if there was to be any competition in the matter I stood as good a chance as any man that I had ever met. Vincent Spaulding seemed to know so much about it that I thought he might prove useful, so I just ordered him to put up the shutters for the day and to come right away with me. He was very willing to have a holiday, so we shut the business up and started off for the address that was given us in the advertisement.",
+      "modern": "“Now, it is a fact, gentlemen, as you can see for yourselves, that my hair is of a very full and rich shade, so it seemed to me that if there was any competition, I had as good a chance as any man I had ever met. Vincent Spaulding seemed to know so much about it that I thought he might be helpful, so I simply told him to put up the shop shutters for the day and to come away with me at once. He was very happy to have a holiday, so we closed the shop and set off for the address given in the advertisement."
     },
     {
       "id": "p57",
-      "text": "“I never hope to see such a sight as that again, Mr. Holmes. From north, south, east, and west every man who had a shade of red in his hair had tramped into the city to answer the advertisement. Fleet Street was choked with red-headed folk, and Pope’s Court looked like a coster’s orange barrow. I should not have thought there were so many in the whole country as were brought together by that single advertisement. Every shade of colour they were—straw, lemon, orange, brick, Irish-setter, liver, clay; but, as Spaulding said, there were not many who had the real vivid flame-coloured tint. When I saw how many were waiting, I would have given it up in despair; but Spaulding would not hear of it. How he did it I could not imagine, but he pushed and pulled and butted until he got me through the crowd, and right up to the steps which led to the office. There was a double stream upon the stair, some going up in hope, and some coming back dejected; but we wedged in as well as we could and soon found ourselves in the office.”"
+      "text": "“I never hope to see such a sight as that again, Mr. Holmes. From north, south, east, and west every man who had a shade of red in his hair had tramped into the city to answer the advertisement. Fleet Street was choked with red-headed folk, and Pope’s Court looked like a coster’s orange barrow. I should not have thought there were so many in the whole country as were brought together by that single advertisement. Every shade of colour they were—straw, lemon, orange, brick, Irish-setter, liver, clay; but, as Spaulding said, there were not many who had the real vivid flame-coloured tint. When I saw how many were waiting, I would have given it up in despair; but Spaulding would not hear of it. How he did it I could not imagine, but he pushed and pulled and butted until he got me through the crowd, and right up to the steps which led to the office. There was a double stream upon the stair, some going up in hope, and some coming back dejected; but we wedged in as well as we could and soon found ourselves in the office.”",
+      "modern": "“Mr. Holmes, I hope I never see a sight like that again. Men with any red in their hair came into the city from all directions to answer the advert. Fleet Street was full of red-haired people. Pope's Court looked like a fruit cart full of oranges. I did not think there were that many in the whole land. They had every shade of red: straw, lemon, orange, brick, Irish-setter, liver, and clay. But Spaulding said true bright red hair was rare. When I saw the long queue, I wanted to give up. Spaulding would not let me. I do not know how he did it, but he pushed and shoved until he got me through the crowd and up to the office steps. People were moving up and down the stairs. Some went up with hope, and some came down sad. We squeezed in and soon reached the office.”"
     },
     {
       "id": "p58",
-      "text": "“Your experience has been a most entertaining one,” remarked Holmes as his client paused and refreshed his memory with a huge pinch of snuff. “Pray continue your very interesting statement.”"
+      "text": "“Your experience has been a most entertaining one,” remarked Holmes as his client paused and refreshed his memory with a huge pinch of snuff. “Pray continue your very interesting statement.”",
+      "modern": "“Your story has been a most entertaining one,” said Holmes, while his client stopped to refresh his memory with a large pinch of snuff. “Please go on with it. It is very interesting.”"
     },
     {
       "id": "p59",
-      "text": "“There was nothing in the office but a couple of wooden chairs and a deal table, behind which sat a small man with a head that was even redder than mine. He said a few words to each candidate as he came up, and then he always managed to find some fault in them which would disqualify them. Getting a vacancy did not seem to be such a very easy matter, after all. However, when our turn came the little man was much more favourable to me than to any of the others, and he closed the door as we entered, so that he might have a private word with us."
+      "text": "“There was nothing in the office but a couple of wooden chairs and a deal table, behind which sat a small man with a head that was even redder than mine. He said a few words to each candidate as he came up, and then he always managed to find some fault in them which would disqualify them. Getting a vacancy did not seem to be such a very easy matter, after all. However, when our turn came the little man was much more favourable to me than to any of the others, and he closed the door as we entered, so that he might have a private word with us.",
+      "modern": "“The office only had two wooden chairs and a cheap table. A small man sat behind the table. His head was even redder than mine. He spoke to each man who walked up. Then he always found a reason to reject him. Getting the job did not seem very easy after all. But when it was our turn, the little man liked me much more than the others. He shut the door behind us so we could talk in private."
     },
     {
       "id": "p60",
-      "text": "“‘This is Mr. Jabez Wilson,’ said my assistant, ‘and he is willing to fill a vacancy in the League.’"
+      "text": "“‘This is Mr. Jabez Wilson,’ said my assistant, ‘and he is willing to fill a vacancy in the League.’",
+      "modern": "“‘This is Mr. Jabez Wilson,’ said my assistant, ‘and he is willing to take the job in the League.’"
     },
     {
       "id": "p61",
-      "text": "“‘And he is admirably suited for it,’ the other answered. ‘He has every requirement. I cannot recall when I have seen anything so fine.’ He took a step backward, cocked his head on one side, and gazed at my hair until I felt quite bashful. Then suddenly he plunged forward, wrung my hand, and congratulated me warmly on my success."
+      "text": "“‘And he is admirably suited for it,’ the other answered. ‘He has every requirement. I cannot recall when I have seen anything so fine.’ He took a step backward, cocked his head on one side, and gazed at my hair until I felt quite bashful. Then suddenly he plunged forward, wrung my hand, and congratulated me warmly on my success.",
+      "modern": "“‘And he is a very good fit for it,’ the other man replied. ‘He has everything we need. I cannot remember when I last saw anything so fine.’ He stepped back, tilted his head, and stared at my hair until I felt quite shy. Then he suddenly jumped forward, shook my hand hard, and congratulated me warmly on my success."
     },
     {
       "id": "p62",
-      "text": "“‘It would be injustice to hesitate,’ said he. ‘You will, however, I am sure, excuse me for taking an obvious precaution.’ With that he seized my hair in both his hands, and tugged until I yelled with the pain. ‘There is water in your eyes,’ said he as he released me. ‘I perceive that all is as it should be. But we have to be careful, for we have twice been deceived by wigs and once by paint. I could tell you tales of cobbler’s wax which would disgust you with human nature.’ He stepped over to the window and shouted through it at the top of his voice that the vacancy was filled. A groan of disappointment came up from below, and the folk all trooped away in different directions until there was not a red-head to be seen except my own and that of the manager."
+      "text": "“‘It would be injustice to hesitate,’ said he. ‘You will, however, I am sure, excuse me for taking an obvious precaution.’ With that he seized my hair in both his hands, and tugged until I yelled with the pain. ‘There is water in your eyes,’ said he as he released me. ‘I perceive that all is as it should be. But we have to be careful, for we have twice been deceived by wigs and once by paint. I could tell you tales of cobbler’s wax which would disgust you with human nature.’ He stepped over to the window and shouted through it at the top of his voice that the vacancy was filled. A groan of disappointment came up from below, and the folk all trooped away in different directions until there was not a red-head to be seen except my own and that of the manager.",
+      "modern": "“‘It would be wrong to wait,’ he said. ‘But I am sure you will forgive me for checking.’ Then he grabbed my hair with both hands and pulled until I cried out in pain. ‘Your eyes are watering,’ he said as he let go. ‘I can see that everything is as it should be. But we must be careful, because people have tricked us twice with wigs and once with paint. I could tell you stories about shoemaker’s wax that would make you disgusted with people.’ He walked to the window and shouted out that the job was taken. People groaned from down below. Then they all walked away in different directions. Soon the only red hair left was mine and the manager’s."
     },
     {
       "id": "p63",
-      "text": "“‘My name,’ said he, ‘is Mr. Duncan Ross, and I am myself one of the pensioners upon the fund left by our noble benefactor. Are you a married man, Mr. Wilson? Have you a family?’"
+      "text": "“‘My name,’ said he, ‘is Mr. Duncan Ross, and I am myself one of the pensioners upon the fund left by our noble benefactor. Are you a married man, Mr. Wilson? Have you a family?’",
+      "modern": "“‘My name,’ he said, ‘is Mr. Duncan Ross, and I myself get money from the fund left by our kind benefactor. Are you a married man, Mr. Wilson? Do you have a family?’"
     },
     {
       "id": "p64",
-      "text": "“I answered that I had not."
+      "text": "“I answered that I had not.",
+      "modern": "“I said that I did not."
     },
     {
       "id": "p65",
-      "text": "“His face fell immediately."
+      "text": "“His face fell immediately.",
+      "modern": "“His face dropped at once."
     },
     {
       "id": "p66",
-      "text": "“‘Dear me!’ he said gravely, ‘that is very serious indeed! I am sorry to hear you say that. The fund was, of course, for the propagation and spread of the red-heads as well as for their maintenance. It is exceedingly unfortunate that you should be a bachelor.’"
+      "text": "“‘Dear me!’ he said gravely, ‘that is very serious indeed! I am sorry to hear you say that. The fund was, of course, for the propagation and spread of the red-heads as well as for their maintenance. It is exceedingly unfortunate that you should be a bachelor.’",
+      "modern": "\"Good gracious!\" he said seriously. \"That is very serious indeed! I am sorry to hear you say that. The fund was meant for the growth and spread of red-haired people, as well as for their care. It is very bad luck that you are an unmarried man.\""
     },
     {
       "id": "p67",
-      "text": "“My face lengthened at this, Mr. Holmes, for I thought that I was not to have the vacancy after all; but after thinking it over for a few minutes he said that it would be all right."
+      "text": "“My face lengthened at this, Mr. Holmes, for I thought that I was not to have the vacancy after all; but after thinking it over for a few minutes he said that it would be all right.",
+      "modern": "“My face fell at this, Mr Holmes, because I thought I was not going to get the job after all; but after thinking about it for a few minutes, he said it would be fine."
     },
     {
       "id": "p68",
-      "text": "“‘In the case of another,’ said he, ‘the objection might be fatal, but we must stretch a point in favour of a man with such a head of hair as yours. When shall you be able to enter upon your new duties?’"
+      "text": "“‘In the case of another,’ said he, ‘the objection might be fatal, but we must stretch a point in favour of a man with such a head of hair as yours. When shall you be able to enter upon your new duties?’",
+      "modern": "\"For someone else,\" he said, \"this problem might stop us from hiring them, but we must make an exception for a man with hair like yours. When can you start your new work?\""
     },
     {
       "id": "p69",
-      "text": "“‘Well, it is a little awkward, for I have a business already,’ said I."
+      "text": "“‘Well, it is a little awkward, for I have a business already,’ said I.",
+      "modern": "\"Well, it is a bit tricky, because I already have a shop,\" I said."
     },
     {
       "id": "p70",
-      "text": "“‘Oh, never mind about that, Mr. Wilson!’ said Vincent Spaulding. ‘I should be able to look after that for you.’"
+      "text": "“‘Oh, never mind about that, Mr. Wilson!’ said Vincent Spaulding. ‘I should be able to look after that for you.’",
+      "modern": "\"Oh, do not worry about that, Mr Wilson!\" said Vincent Spaulding. \"I can look after that for you.\""
     },
     {
       "id": "p71",
-      "text": "“‘What would be the hours?’ I asked."
+      "text": "“‘What would be the hours?’ I asked.",
+      "modern": "\"What would the working hours be?\" I asked."
     },
     {
       "id": "p72",
-      "text": "“‘Ten to two.’"
+      "text": "“‘Ten to two.’",
+      "modern": "\"Ten until two.\""
     },
     {
       "id": "p73",
-      "text": "“Now a pawnbroker’s business is mostly done of an evening, Mr. Holmes, especially Thursday and Friday evening, which is just before pay-day; so it would suit me very well to earn a little in the mornings. Besides, I knew that my assistant was a good man, and that he would see to anything that turned up."
+      "text": "“Now a pawnbroker’s business is mostly done of an evening, Mr. Holmes, especially Thursday and Friday evening, which is just before pay-day; so it would suit me very well to earn a little in the mornings. Besides, I knew that my assistant was a good man, and that he would see to anything that turned up.",
+      "modern": "“Mr Holmes, a pawn shop is mostly busy in the evening. This is especially true on Thursday and Friday nights, right before people get paid. So, earning a little money in the mornings would suit me very well. Also, I knew my assistant was a good worker, and that he would take care of anything that happened."
     },
     {
       "id": "p74",
-      "text": "“‘That would suit me very well,’ said I. ‘And the pay?’"
+      "text": "“‘That would suit me very well,’ said I. ‘And the pay?’",
+      "modern": "“‘That would suit me very well,’ I said. ‘And what about the pay?’"
     },
     {
       "id": "p75",
-      "text": "“‘Is £ 4 a week.’"
+      "text": "“‘Is £ 4 a week.’",
+      "modern": "“‘It is four pounds a week.’"
     },
     {
       "id": "p76",
-      "text": "“‘And the work?’"
+      "text": "“‘And the work?’",
+      "modern": "“‘And what is the work?’"
     },
     {
       "id": "p77",
-      "text": "“‘Is purely nominal.’"
+      "text": "“‘Is purely nominal.’",
+      "modern": "“‘It is hardly any work at all.’"
     },
     {
       "id": "p78",
-      "text": "“‘What do you call purely nominal?’"
+      "text": "“‘What do you call purely nominal?’",
+      "modern": "“‘What do you mean by hardly any work at all?’"
     },
     {
       "id": "p79",
-      "text": "“‘Well, you have to be in the office, or at least in the building, the whole time. If you leave, you forfeit your whole position forever. The will is very clear upon that point. You don’t comply with the conditions if you budge from the office during that time.’"
+      "text": "“‘Well, you have to be in the office, or at least in the building, the whole time. If you leave, you forfeit your whole position forever. The will is very clear upon that point. You don’t comply with the conditions if you budge from the office during that time.’",
+      "modern": "“‘Well, you must stay in the office, or at least in the building, the whole time. If you leave, you lose your job forever. The will is very clear about that. You do not follow the rules if you move away from the office during those hours.’”"
     },
     {
       "id": "p80",
-      "text": "“‘It’s only four hours a day, and I should not think of leaving,’ said I."
+      "text": "“‘It’s only four hours a day, and I should not think of leaving,’ said I.",
+      "modern": "“‘It is only four hours a day, and I would not think of leaving,’ I said."
     },
     {
       "id": "p81",
-      "text": "“‘No excuse will avail,’ said Mr. Duncan Ross; ‘neither sickness nor business nor anything else. There you must stay, or you lose your billet.’"
+      "text": "“‘No excuse will avail,’ said Mr. Duncan Ross; ‘neither sickness nor business nor anything else. There you must stay, or you lose your billet.’",
+      "modern": "Mr Duncan Ross said, \"No excuse will work. This means no sickness, no business, and nothing else. You must stay there, or you will lose your job.\""
     },
     {
       "id": "p82",
-      "text": "“‘And the work?’"
+      "text": "“‘And the work?’",
+      "modern": "\"And what is the work?\" I asked."
     },
     {
       "id": "p83",
-      "text": "“‘Is to copy out the Encyclopædia Britannica. There is the first volume of it in that press. You must find your own ink, pens, and blotting-paper, but we provide this table and chair. Will you be ready to-morrow?’"
+      "text": "“‘Is to copy out the Encyclopædia Britannica. There is the first volume of it in that press. You must find your own ink, pens, and blotting-paper, but we provide this table and chair. Will you be ready to-morrow?’",
+      "modern": "\"It is to copy out the Encyclopædia Britannica. The first volume is in that cupboard. You must bring your own ink, pens, and blotting-paper, but we provide this table and chair. Will you be ready tomorrow?\""
     },
     {
       "id": "p84",
-      "text": "“‘Certainly,’ I answered."
+      "text": "“‘Certainly,’ I answered.",
+      "modern": "\"Certainly,\" I answered."
     },
     {
       "id": "p85",
-      "text": "“‘Then, good-bye, Mr. Jabez Wilson, and let me congratulate you once more on the important position which you have been fortunate enough to gain.’ He bowed me out of the room and I went home with my assistant, hardly knowing what to say or do, I was so pleased at my own good fortune."
+      "text": "“‘Then, good-bye, Mr. Jabez Wilson, and let me congratulate you once more on the important position which you have been fortunate enough to gain.’ He bowed me out of the room and I went home with my assistant, hardly knowing what to say or do, I was so pleased at my own good fortune.",
+      "modern": "\"Then goodbye, Mr Jabez Wilson, and let me congratulate you again on the important job you are lucky enough to get.\" He bowed as he showed me out of the room, and I went home with my assistant. I hardly knew what to say or do, because I was so happy about my good luck."
     },
     {
       "id": "p86",
-      "text": "“Well, I thought over the matter all day, and by evening I was in low spirits again; for I had quite persuaded myself that the whole affair must be some great hoax or fraud, though what its object might be I could not imagine. It seemed altogether past belief that anyone could make such a will, or that they would pay such a sum for doing anything so simple as copying out the Encyclopædia Britannica. Vincent Spaulding did what he could to cheer me up, but by bedtime I had reasoned myself out of the whole thing. However, in the morning I determined to have a look at it anyhow, so I bought a penny bottle of ink, and with a quill-pen, and seven sheets of foolscap paper, I started off for Pope’s Court."
+      "text": "“Well, I thought over the matter all day, and by evening I was in low spirits again; for I had quite persuaded myself that the whole affair must be some great hoax or fraud, though what its object might be I could not imagine. It seemed altogether past belief that anyone could make such a will, or that they would pay such a sum for doing anything so simple as copying out the Encyclopædia Britannica. Vincent Spaulding did what he could to cheer me up, but by bedtime I had reasoned myself out of the whole thing. However, in the morning I determined to have a look at it anyhow, so I bought a penny bottle of ink, and with a quill-pen, and seven sheets of foolscap paper, I started off for Pope’s Court.",
+      "modern": "“Well, I thought about it all day, and by evening I felt sad again. I had almost convinced myself that the whole thing must be a big trick or a fraud, though I could not guess what the purpose might be. It seemed totally hard to believe that anyone could make such a will, or that they would pay such a large sum of money for doing something as simple as copying the Encyclopædia Britannica. Vincent Spaulding tried to cheer me up, but by bedtime I had talked myself out of believing in the whole thing. However, in the morning I decided to go and see for myself anyway. So I bought a penny bottle of ink, a quill pen, and seven sheets of large paper, and I set off for Pope’s Court."
     },
     {
       "id": "p87",
-      "text": "“Well, to my surprise and delight, everything was as right as possible. The table was set out ready for me, and Mr. Duncan Ross was there to see that I got fairly to work. He started me off upon the letter A, and then he left me; but he would drop in from time to time to see that all was right with me. At two o’clock he bade me good-day, complimented me upon the amount that I had written, and locked the door of the office after me."
+      "text": "“Well, to my surprise and delight, everything was as right as possible. The table was set out ready for me, and Mr. Duncan Ross was there to see that I got fairly to work. He started me off upon the letter A, and then he left me; but he would drop in from time to time to see that all was right with me. At two o’clock he bade me good-day, complimented me upon the amount that I had written, and locked the door of the office after me.",
+      "modern": "“Well, to my surprise and joy, everything was completely right. The table was ready for me, and Mr Duncan Ross was there to make sure I started work properly. He set me to work on the letter A and then left me. But he would drop in from time to time to check that everything was fine with me. At two o'clock he said goodbye, praised me for how much I had written, and locked the office door after me."
     },
     {
       "id": "p88",
-      "text": "“This went on day after day, Mr. Holmes, and on Saturday the manager came in and planked down four golden sovereigns for my week’s work. It was the same next week, and the same the week after. Every morning I was there at ten, and every afternoon I left at two. By degrees Mr. Duncan Ross took to coming in only once of a morning, and then, after a time, he did not come in at all. Still, of course, I never dared to leave the room for an instant, for I was not sure when he might come, and the billet was such a good one, and suited me so well, that I would not risk the loss of it."
+      "text": "“This went on day after day, Mr. Holmes, and on Saturday the manager came in and planked down four golden sovereigns for my week’s work. It was the same next week, and the same the week after. Every morning I was there at ten, and every afternoon I left at two. By degrees Mr. Duncan Ross took to coming in only once of a morning, and then, after a time, he did not come in at all. Still, of course, I never dared to leave the room for an instant, for I was not sure when he might come, and the billet was such a good one, and suited me so well, that I would not risk the loss of it.",
+      "modern": "“This continued day after day, Mr Holmes. On Saturday the manager came in and put down four gold sovereigns for my week's work. It was the same the next week, and the same the week after that. Every morning I was there at ten o'clock, and every afternoon I left at two. Gradually, Mr Duncan Ross began to come in only once in the morning, and after a while, he stopped coming in at all. Even so, I never dared to leave the room for a single moment, because I was not sure when he might arrive. The job was so good, and suited me so well, that I did not want to risk losing it."
     },
     {
       "id": "p89",
-      "text": "“Eight weeks passed away like this, and I had written about Abbots and Archery and Armour and Architecture and Attica, and hoped with diligence that I might get on to the B’s before very long. It cost me something in foolscap, and I had pretty nearly filled a shelf with my writings. And then suddenly the whole business came to an end.”"
+      "text": "“Eight weeks passed away like this, and I had written about Abbots and Archery and Armour and Architecture and Attica, and hoped with diligence that I might get on to the B’s before very long. It cost me something in foolscap, and I had pretty nearly filled a shelf with my writings. And then suddenly the whole business came to an end.”",
+      "modern": "“Eight weeks passed by in this way. I had written about Abbots, Archery, Armour, Architecture, and Attica. I hoped that with hard work I might soon move on to the letter B. It used up a lot of paper, and I had almost filled a whole shelf with my work. Then, all at once, the whole thing stopped.”"
     },
     {
       "id": "p90",
-      "text": "“To an end?”"
+      "text": "“To an end?”",
+      "modern": "“Stopped?”"
     },
     {
       "id": "p91",
-      "text": "“Yes, sir. And no later than this morning. I went to my work as usual at ten o’clock, but the door was shut and locked, with a little square of cardboard hammered on to the middle of the panel with a tack. Here it is, and you can read for yourself.”"
+      "text": "“Yes, sir. And no later than this morning. I went to my work as usual at ten o’clock, but the door was shut and locked, with a little square of cardboard hammered on to the middle of the panel with a tack. Here it is, and you can read for yourself.”",
+      "modern": "“Yes, sir. And just this morning. I went to work as usual at ten o'clock, but the door was closed and locked. A small square of cardboard was nailed to the middle of the wood with a tack. Here it is, and you can read it yourself.”"
     },
     {
       "id": "p92",
-      "text": "He held up a piece of white cardboard about the size of a sheet of note-paper. It read in this fashion:"
+      "text": "He held up a piece of white cardboard about the size of a sheet of note-paper. It read in this fashion:",
+      "modern": "He held up a piece of white cardboard about the size of a piece of writing paper. It said this:"
     },
     {
       "id": "p93",
-      "text": "“THE RED-HEADED LEAGUE IS DISSOLVED. October 9, 1890.”"
+      "text": "“THE RED-HEADED LEAGUE IS DISSOLVED. October 9, 1890.”",
+      "modern": "“THE RED-HEADED LEAGUE IS DISSOLVED. October 9, 1890.”"
     },
     {
       "id": "p94",
-      "text": "Sherlock Holmes and I surveyed this curt announcement and the rueful face behind it, until the comical side of the affair so completely overtopped every other consideration that we both burst out into a roar of laughter."
+      "text": "Sherlock Holmes and I surveyed this curt announcement and the rueful face behind it, until the comical side of the affair so completely overtopped every other consideration that we both burst out into a roar of laughter.",
+      "modern": "Sherlock Holmes and I looked at this short notice and the sad face behind it. The funny side of the matter soon became so strong that we both burst out laughing loudly."
     },
     {
       "id": "p95",
-      "text": "“I cannot see that there is anything very funny,” cried our client, flushing up to the roots of his flaming head. “If you can do nothing better than laugh at me, I can go elsewhere.”"
+      "text": "“I cannot see that there is anything very funny,” cried our client, flushing up to the roots of his flaming head. “If you can do nothing better than laugh at me, I can go elsewhere.”",
+      "modern": "\"I cannot see that there is anything very funny,\" shouted our client. He turned red all the way up to his flaming red hair. \"If you can do nothing better than laugh at me, I can go somewhere else.\""
     },
     {
       "id": "p96",
-      "text": "“No, no,” cried Holmes, shoving him back into the chair from which he had half risen. “I really wouldn’t miss your case for the world. It is most refreshingly unusual. But there is, if you will excuse my saying so, something just a little funny about it. Pray what steps did you take when you found the card upon the door?”"
+      "text": "“No, no,” cried Holmes, shoving him back into the chair from which he had half risen. “I really wouldn’t miss your case for the world. It is most refreshingly unusual. But there is, if you will excuse my saying so, something just a little funny about it. Pray what steps did you take when you found the card upon the door?”",
+      "modern": "\"No, no,\" cried Holmes, pushing him back down into the chair he had started to rise from. \"I really would not miss your case for the world. It is unusually refreshing. But there is, if you will excuse me saying so, just a little something funny about it. Please, what did you do when you found the card on the door?\" (This last sentence is slightly sarcastic.)"
     },
     {
       "id": "p97",
-      "text": "“I was staggered, sir. I did not know what to do. Then I called at the offices round, but none of them seemed to know anything about it. Finally, I went to the landlord, who is an accountant living on the ground floor, and I asked him if he could tell me what had become of the Red-headed League. He said that he had never heard of any such body. Then I asked him who Mr. Duncan Ross was. He answered that the name was new to him."
+      "text": "“I was staggered, sir. I did not know what to do. Then I called at the offices round, but none of them seemed to know anything about it. Finally, I went to the landlord, who is an accountant living on the ground floor, and I asked him if he could tell me what had become of the Red-headed League. He said that he had never heard of any such body. Then I asked him who Mr. Duncan Ross was. He answered that the name was new to him.",
+      "modern": "“I was shocked, sir. I did not know what to do. Then I visited the nearby offices, but none of them seemed to know anything about it. At last, I went to the landlord, an accountant who lived on the ground floor, and asked him if he knew what had happened to the Red-headed League. He said he had never heard of such a group. Then I asked him who Mr. Duncan Ross was. He replied that the name was new to him."
     },
     {
       "id": "p98",
-      "text": "“‘Well,’ said I, ‘the gentleman at No. 4.’"
+      "text": "“‘Well,’ said I, ‘the gentleman at No. 4.’",
+      "modern": "“Well,” I said, “the gentleman at number four.”"
     },
     {
       "id": "p99",
-      "text": "“‘What, the red-headed man?’"
+      "text": "“‘What, the red-headed man?’",
+      "modern": "“What, the red-headed man?”"
     },
     {
       "id": "p100",
-      "text": "“‘Yes.’"
+      "text": "“‘Yes.’",
+      "modern": "“Yes.”"
     },
     {
       "id": "p101",
-      "text": "“‘Oh,’ said he, ‘his name was William Morris. He was a solicitor and was using my room as a temporary convenience until his new premises were ready. He moved out yesterday.’"
+      "text": "“‘Oh,’ said he, ‘his name was William Morris. He was a solicitor and was using my room as a temporary convenience until his new premises were ready. He moved out yesterday.’",
+      "modern": "“Oh,” he said, “his name was William Morris. He was a lawyer and was using my room for a short time until his new office was ready. He moved out yesterday.”"
     },
     {
       "id": "p102",
-      "text": "“‘Where could I find him?’"
+      "text": "“‘Where could I find him?’",
+      "modern": "“Where could I find him?”"
     },
     {
       "id": "p103",
-      "text": "“‘Oh, at his new offices. He did tell me the address. Yes, 17 King Edward Street, near St. Paul’s.’"
+      "text": "“‘Oh, at his new offices. He did tell me the address. Yes, 17 King Edward Street, near St. Paul’s.’",
+      "modern": "“Oh, at his new office. He did tell me the address. Yes, 17 King Edward Street, near St. Paul’s.”"
     },
     {
       "id": "p104",
-      "text": "“I started off, Mr. Holmes, but when I got to that address it was a manufactory of artificial knee-caps, and no one in it had ever heard of either Mr. William Morris or Mr. Duncan Ross.”"
+      "text": "“I started off, Mr. Holmes, but when I got to that address it was a manufactory of artificial knee-caps, and no one in it had ever heard of either Mr. William Morris or Mr. Duncan Ross.”",
+      "modern": "“I set off, Mr. Holmes, but when I reached that address it was a factory for artificial knee-caps, and no one inside had ever heard of Mr. William Morris or Mr. Duncan Ross.”"
     },
     {
       "id": "p105",
-      "text": "“And what did you do then?” asked Holmes."
+      "text": "“And what did you do then?” asked Holmes.",
+      "modern": "\"And what did you do next?\" asked Holmes."
     },
     {
       "id": "p106",
-      "text": "“I went home to Saxe-Coburg Square, and I took the advice of my assistant. But he could not help me in any way. He could only say that if I waited I should hear by post. But that was not quite good enough, Mr. Holmes. I did not wish to lose such a place without a struggle, so, as I had heard that you were good enough to give advice to poor folk who were in need of it, I came right away to you.”"
+      "text": "“I went home to Saxe-Coburg Square, and I took the advice of my assistant. But he could not help me in any way. He could only say that if I waited I should hear by post. But that was not quite good enough, Mr. Holmes. I did not wish to lose such a place without a struggle, so, as I had heard that you were good enough to give advice to poor folk who were in need of it, I came right away to you.”",
+      "modern": "\"I went home to Saxe-Coburg Square, and I asked my assistant for advice. But he could not help me at all. He only said that if I waited, I would hear from them by post. But that was not quite good enough for me, Mr. Holmes. I did not want to lose such a good job without a fight. Since I had heard that you are kind enough to give advice to poor people who need it, I came straight to you.\""
     },
     {
       "id": "p107",
-      "text": "“And you did very wisely,” said Holmes. “Your case is an exceedingly remarkable one, and I shall be happy to look into it. From what you have told me I think that it is possible that graver issues hang from it than might at first sight appear.”"
+      "text": "“And you did very wisely,” said Holmes. “Your case is an exceedingly remarkable one, and I shall be happy to look into it. From what you have told me I think that it is possible that graver issues hang from it than might at first sight appear.”",
+      "modern": "\"And you did a very wise thing,\" said Holmes. \"Your case is very unusual, and I will gladly look into it. From what you have told me, I think it is possible that more serious matters depend on this than it seems at first.\""
     },
     {
       "id": "p108",
-      "text": "“Grave enough!” said Mr. Jabez Wilson. “Why, I have lost four pound a week.”"
+      "text": "“Grave enough!” said Mr. Jabez Wilson. “Why, I have lost four pound a week.”",
+      "modern": "\"Serious enough!\" said Mr Jabez Wilson. \"After all, I have lost four pounds a week.\""
     },
     {
       "id": "p109",
-      "text": "“As far as you are personally concerned,” remarked Holmes, “I do not see that you have any grievance against this extraordinary league. On the contrary, you are, as I understand, richer by some £ 30, to say nothing of the minute knowledge which you have gained on every subject which comes under the letter A. You have lost nothing by them.”"
+      "text": "“As far as you are personally concerned,” remarked Holmes, “I do not see that you have any grievance against this extraordinary league. On the contrary, you are, as I understand, richer by some £ 30, to say nothing of the minute knowledge which you have gained on every subject which comes under the letter A. You have lost nothing by them.”",
+      "modern": "\"As far as you personally are concerned,\" said Holmes, \"I do not see that you have any reason to be angry with this strange club. Instead, as I understand it, you are about thirty pounds richer, not to mention the detailed knowledge you have gained about every subject that starts with the letter A. You have lost nothing by them.\""
     },
     {
       "id": "p110",
-      "text": "“No, sir. But I want to find out about them, and who they are, and what their object was in playing this prank—if it was a prank—upon me. It was a pretty expensive joke for them, for it cost them two and thirty pounds.”"
+      "text": "“No, sir. But I want to find out about them, and who they are, and what their object was in playing this prank—if it was a prank—upon me. It was a pretty expensive joke for them, for it cost them two and thirty pounds.”",
+      "modern": "\"No, sir. But I want to find out about them, who they are, and why they played this trick on me—if it was a trick. It was a rather expensive joke for them, because it cost them thirty-two pounds.\""
     },
     {
       "id": "p111",
-      "text": "“We shall endeavour to clear up these points for you. And, first, one or two questions, Mr. Wilson. This assistant of yours who first called your attention to the advertisement—how long had he been with you?”"
+      "text": "“We shall endeavour to clear up these points for you. And, first, one or two questions, Mr. Wilson. This assistant of yours who first called your attention to the advertisement—how long had he been with you?”",
+      "modern": "\"We shall try to clear up these points for you. First, I have one or two questions, Mr Wilson. This assistant of yours who first showed you the advertisement—how long had he worked for you?\""
     },
     {
       "id": "p112",
-      "text": "“About a month then.”"
+      "text": "“About a month then.”",
+      "modern": "\"About a month at that time.\""
     },
     {
       "id": "p113",
-      "text": "“How did he come?”"
+      "text": "“How did he come?”",
+      "modern": "“How did he arrive?”"
     },
     {
       "id": "p114",
-      "text": "“In answer to an advertisement.”"
+      "text": "“In answer to an advertisement.”",
+      "modern": "“By answering an advertisement.”"
     },
     {
       "id": "p115",
-      "text": "“Was he the only applicant?”"
+      "text": "“Was he the only applicant?”",
+      "modern": "“Was he the only person who applied?”"
     },
     {
       "id": "p116",
-      "text": "“No, I had a dozen.”"
+      "text": "“No, I had a dozen.”",
+      "modern": "“No, I had about twelve applicants.”"
     },
     {
       "id": "p117",
-      "text": "“Why did you pick him?”"
+      "text": "“Why did you pick him?”",
+      "modern": "“Why did you choose him?”"
     },
     {
       "id": "p118",
-      "text": "“Because he was handy and would come cheap.”"
+      "text": "“Because he was handy and would come cheap.”",
+      "modern": "“Because he was useful and would work for little money.”"
     },
     {
       "id": "p119",
-      "text": "“At half wages, in fact.”"
+      "text": "“At half wages, in fact.”",
+      "modern": "“For half pay, actually.”"
     },
     {
       "id": "p120",
-      "text": "“Yes.”"
+      "text": "“Yes.”",
+      "modern": "“Yes.”"
     },
     {
       "id": "p121",
-      "text": "“What is he like, this Vincent Spaulding?”"
+      "text": "“What is he like, this Vincent Spaulding?”",
+      "modern": "“What is this Vincent Spaulding like?”"
     },
     {
       "id": "p122",
-      "text": "“Small, stout-built, very quick in his ways, no hair on his face, though he’s not short of thirty. Has a white splash of acid upon his forehead.”"
+      "text": "“Small, stout-built, very quick in his ways, no hair on his face, though he’s not short of thirty. Has a white splash of acid upon his forehead.”",
+      "modern": "“He is short, strongly built, and moves very fast. He has no facial hair, even though he is over thirty. He has a white acid mark on his forehead.”"
     },
     {
       "id": "p123",
-      "text": "Holmes sat up in his chair in considerable excitement. “I thought as much,” said he. “Have you ever observed that his ears are pierced for earrings?”"
+      "text": "Holmes sat up in his chair in considerable excitement. “I thought as much,” said he. “Have you ever observed that his ears are pierced for earrings?”",
+      "modern": "Holmes sat up in his chair and looked quite excited. “I thought as much,” he said. “Have you ever noticed if his ears have holes for earrings?”"
     },
     {
       "id": "p124",
-      "text": "“Yes, sir. He told me that a gipsy had done it for him when he was a lad.”"
+      "text": "“Yes, sir. He told me that a gipsy had done it for him when he was a lad.”",
+      "modern": "“Yes, sir. He told me a gipsy pierced them for him when he was a boy.”"
     },
     {
       "id": "p125",
-      "text": "“Hum!” said Holmes, sinking back in deep thought. “He is still with you?”"
+      "text": "“Hum!” said Holmes, sinking back in deep thought. “He is still with you?”",
+      "modern": "“Hmm!” said Holmes, leaning back and thinking deeply. “Is he still working for you?”"
     },
     {
       "id": "p126",
-      "text": "“Oh, yes, sir; I have only just left him.”"
+      "text": "“Oh, yes, sir; I have only just left him.”",
+      "modern": "“Oh, yes, sir; I only just left him.”"
     },
     {
       "id": "p127",
-      "text": "“And has your business been attended to in your absence?”"
+      "text": "“And has your business been attended to in your absence?”",
+      "modern": "“And has your business been looked after while you were away?”"
     },
     {
       "id": "p128",
-      "text": "“Nothing to complain of, sir. There’s never very much to do of a morning.”"
+      "text": "“Nothing to complain of, sir. There’s never very much to do of a morning.”",
+      "modern": "“I have nothing to complain about, sir. There is never very much to do in the morning.”"
     },
     {
       "id": "p129",
-      "text": "“That will do, Mr. Wilson. I shall be happy to give you an opinion upon the subject in the course of a day or two. To-day is Saturday, and I hope that by Monday we may come to a conclusion.”"
+      "text": "“That will do, Mr. Wilson. I shall be happy to give you an opinion upon the subject in the course of a day or two. To-day is Saturday, and I hope that by Monday we may come to a conclusion.”",
+      "modern": "“That is enough, Mr. Wilson. I will gladly give you my opinion on this matter in a day or two. Today is Saturday, and I hope we can reach a decision by Monday.”"
     },
     {
       "id": "p130",
-      "text": "“Well, Watson,” said Holmes when our visitor had left us, “what do you make of it all?”"
+      "text": "“Well, Watson,” said Holmes when our visitor had left us, “what do you make of it all?”",
+      "modern": "“Well, Watson,” said Holmes after our visitor had gone, “what do you make of all this?”"
     },
     {
       "id": "p131",
-      "text": "“I make nothing of it,” I answered frankly. “It is a most mysterious business.”"
+      "text": "“I make nothing of it,” I answered frankly. “It is a most mysterious business.”",
+      "modern": "“I make nothing of it,” I answered honestly. “It is a very mysterious affair.”"
     },
     {
       "id": "p132",
-      "text": "“As a rule,” said Holmes, “the more bizarre a thing is the less mysterious it proves to be. It is your commonplace, featureless crimes which are really puzzling, just as a commonplace face is the most difficult to identify. But I must be prompt over this matter.”"
+      "text": "“As a rule,” said Holmes, “the more bizarre a thing is the less mysterious it proves to be. It is your commonplace, featureless crimes which are really puzzling, just as a commonplace face is the most difficult to identify. But I must be prompt over this matter.”",
+      "modern": "“Usually,” said Holmes, “the stranger a thing is, the less mysterious it turns out to be. Ordinary, plain crimes are the ones that really puzzle us, just like an ordinary face is the hardest to recognise. But I must act quickly on this case.”"
     },
     {
       "id": "p133",
-      "text": "“What are you going to do, then?” I asked."
+      "text": "“What are you going to do, then?” I asked.",
+      "modern": "“What are you going to do, then?” I asked."
     },
     {
       "id": "p134",
-      "text": "“To smoke,” he answered. “It is quite a three pipe problem, and I beg that you won’t speak to me for fifty minutes.” He curled himself up in his chair, with his thin knees drawn up to his hawk-like nose, and there he sat with his eyes closed and his black clay pipe thrusting out like the bill of some strange bird. I had come to the conclusion that he had dropped asleep, and indeed was nodding myself, when he suddenly sprang out of his chair with the gesture of a man who has made up his mind and put his pipe down upon the mantelpiece."
+      "text": "“To smoke,” he answered. “It is quite a three pipe problem, and I beg that you won’t speak to me for fifty minutes.” He curled himself up in his chair, with his thin knees drawn up to his hawk-like nose, and there he sat with his eyes closed and his black clay pipe thrusting out like the bill of some strange bird. I had come to the conclusion that he had dropped asleep, and indeed was nodding myself, when he suddenly sprang out of his chair with the gesture of a man who has made up his mind and put his pipe down upon the mantelpiece.",
+      "modern": "“I am going to smoke,” he answered. “This is a problem that requires three pipes, and I ask you not to speak to me for fifty minutes.” He curled up in his chair, pulling his thin knees up near his sharp nose, and sat there with his eyes closed and his black clay pipe sticking out like the beak of an odd bird. I had decided he had fallen asleep, and I was even nodding off myself, when he suddenly jumped up from his chair like a man who has made a decision and placed his pipe on the mantelpiece."
     },
     {
       "id": "p135",
-      "text": "“Sarasate plays at the St. James’s Hall this afternoon,” he remarked. “What do you think, Watson? Could your patients spare you for a few hours?”"
+      "text": "“Sarasate plays at the St. James’s Hall this afternoon,” he remarked. “What do you think, Watson? Could your patients spare you for a few hours?”",
+      "modern": "“Sarasate is playing at St. James’s Hall this afternoon,” he noted. “What do you think, Watson? Can your patients do without you for a few hours?”"
     },
     {
       "id": "p136",
-      "text": "“I have nothing to do to-day. My practice is never very absorbing.”"
+      "text": "“I have nothing to do to-day. My practice is never very absorbing.”",
+      "modern": "“I have nothing to do today. My medical practice is never very busy.”"
     },
     {
       "id": "p137",
-      "text": "“Then put on your hat and come. I am going through the City first, and we can have some lunch on the way. I observe that there is a good deal of German music on the programme, which is rather more to my taste than Italian or French. It is introspective, and I want to introspect. Come along!”"
+      "text": "“Then put on your hat and come. I am going through the City first, and we can have some lunch on the way. I observe that there is a good deal of German music on the programme, which is rather more to my taste than Italian or French. It is introspective, and I want to introspect. Come along!”",
+      "modern": "“Then put on your hat and come. I am going through the City first, and we can eat some lunch on the way. I see that there is a lot of German music on the programme. That suits my taste more than Italian or French music. It makes you look inside your own mind, and I want to look inside my own mind. Come along!”"
     },
     {
       "id": "p138",
-      "text": "We travelled by the Underground as far as Aldersgate; and a short walk took us to Saxe-Coburg Square, the scene of the singular story which we had listened to in the morning. It was a poky, little, shabby-genteel place, where four lines of dingy two-storied brick houses looked out into a small railed-in enclosure, where a lawn of weedy grass and a few clumps of faded laurel bushes made a hard fight against a smoke-laden and uncongenial atmosphere. Three gilt balls and a brown board with “JABEZ WILSON” in white letters, upon a corner house, announced the place where our red-headed client carried on his business. Sherlock Holmes stopped in front of it with his head on one side and looked it all over, with his eyes shining brightly between puckered lids. Then he walked slowly up the street, and then down again to the corner, still looking keenly at the houses. Finally he returned to the pawnbroker’s, and, having thumped vigorously upon the pavement with his stick two or three times, he went up to the door and knocked. It was instantly opened by a bright-looking, clean-shaven young fellow, who asked him to step in."
+      "text": "We travelled by the Underground as far as Aldersgate; and a short walk took us to Saxe-Coburg Square, the scene of the singular story which we had listened to in the morning. It was a poky, little, shabby-genteel place, where four lines of dingy two-storied brick houses looked out into a small railed-in enclosure, where a lawn of weedy grass and a few clumps of faded laurel bushes made a hard fight against a smoke-laden and uncongenial atmosphere. Three gilt balls and a brown board with “JABEZ WILSON” in white letters, upon a corner house, announced the place where our red-headed client carried on his business. Sherlock Holmes stopped in front of it with his head on one side and looked it all over, with his eyes shining brightly between puckered lids. Then he walked slowly up the street, and then down again to the corner, still looking keenly at the houses. Finally he returned to the pawnbroker’s, and, having thumped vigorously upon the pavement with his stick two or three times, he went up to the door and knocked. It was instantly opened by a bright-looking, clean-shaven young fellow, who asked him to step in.",
+      "modern": "We travelled on the Underground train as far as Aldersgate. A short walk brought us to Saxe-Coburg Square, where the strange story we heard in the morning took place. It was a cramped, shabby, yet respectable little place. Four rows of dull, two-storey brick houses faced a small enclosed patch of land. A lawn of weedy grass and a few clumps of tired laurel bushes struggled hard against the smoky and unfriendly air. Three golden balls and a brown board with the white letters \\\"JABEZ WILSON\\\" on a corner house showed us where our red-haired client ran his shop. Sherlock Holmes stopped in front of it. He tilted his head to one side and looked all over the shop, his eyes bright between his narrowed eyelids. Then he walked slowly up the street, and down again to the corner, still looking closely at the houses. Finally, he went back to the pawnbroker's shop. He hit the pavement hard with his walking stick two or three times, went up to the door, and knocked. A smart-looking, clean-shaven young man opened the door at once and asked him to step inside."
     },
     {
       "id": "p139",
-      "text": "“Thank you,” said Holmes, “I only wished to ask you how you would go from here to the Strand.”"
+      "text": "“Thank you,” said Holmes, “I only wished to ask you how you would go from here to the Strand.”",
+      "modern": "“Thank you,” said Holmes. “I only wanted to ask you the best way to walk from here to the Strand.”"
     },
     {
       "id": "p140",
-      "text": "“Third right, fourth left,” answered the assistant promptly, closing the door."
+      "text": "“Third right, fourth left,” answered the assistant promptly, closing the door.",
+      "modern": "“Take the third turning on the right, and the fourth on the left,” the assistant answered quickly. Then he shut the door."
     },
     {
       "id": "p141",
-      "text": "“Smart fellow, that,” observed Holmes as we walked away. “He is, in my judgment, the fourth smartest man in London, and for daring I am not sure that he has not a claim to be third. I have known something of him before.”"
+      "text": "“Smart fellow, that,” observed Holmes as we walked away. “He is, in my judgment, the fourth smartest man in London, and for daring I am not sure that he has not a claim to be third. I have known something of him before.”",
+      "modern": "“That is a clever man,” said Holmes as we walked away. “In my opinion, he is the fourth cleverest man in London. As for daring, he may even be the third. I have known something about him before.”"
     },
     {
       "id": "p142",
-      "text": "“Evidently,” said I, “Mr. Wilson’s assistant counts for a good deal in this mystery of the Red-headed League. I am sure that you inquired your way merely in order that you might see him.”"
+      "text": "“Evidently,” said I, “Mr. Wilson’s assistant counts for a good deal in this mystery of the Red-headed League. I am sure that you inquired your way merely in order that you might see him.”",
+      "modern": "“Clearly,” I said, “Mr. Wilson's assistant is very important in this mystery of the Red-headed League. I am sure you only asked for directions so that you could look at him.”"
     },
     {
       "id": "p143",
-      "text": "“Not him.”"
+      "text": "“Not him.”",
+      "modern": "“Not him.”"
     },
     {
       "id": "p144",
-      "text": "“What then?”"
+      "text": "“What then?”",
+      "modern": "“What did you look at then?”"
     },
     {
       "id": "p145",
-      "text": "“The knees of his trousers.”"
+      "text": "“The knees of his trousers.”",
+      "modern": "“The knees of his trousers.”"
     },
     {
       "id": "p146",
-      "text": "“And what did you see?”"
+      "text": "“And what did you see?”",
+      "modern": "“And what did you see?”"
     },
     {
       "id": "p147",
-      "text": "“What I expected to see.”"
+      "text": "“What I expected to see.”",
+      "modern": "“What I expected to see.”"
     },
     {
       "id": "p148",
-      "text": "“Why did you beat the pavement?”"
+      "text": "“Why did you beat the pavement?”",
+      "modern": "“Why did you beat the pavement?”"
     },
     {
       "id": "p149",
-      "text": "“My dear doctor, this is a time for observation, not for talk. We are spies in an enemy’s country. We know something of Saxe-Coburg Square. Let us now explore the parts which lie behind it.”"
+      "text": "“My dear doctor, this is a time for observation, not for talk. We are spies in an enemy’s country. We know something of Saxe-Coburg Square. Let us now explore the parts which lie behind it.”",
+      "modern": "“My dear doctor, this is a time to watch, not to speak. We are spies in an enemy land. We know a little about Saxe-Coburg Square. Now let us explore the streets behind it.”"
     },
     {
       "id": "p150",
-      "text": "The road in which we found ourselves as we turned round the corner from the retired Saxe-Coburg Square presented as great a contrast to it as the front of a picture does to the back. It was one of the main arteries which conveyed the traffic of the City to the north and west. The roadway was blocked with the immense stream of commerce flowing in a double tide inward and outward, while the footpaths were black with the hurrying swarm of pedestrians. It was difficult to realise as we looked at the line of fine shops and stately business premises that they really abutted on the other side upon the faded and stagnant square which we had just quitted."
+      "text": "The road in which we found ourselves as we turned round the corner from the retired Saxe-Coburg Square presented as great a contrast to it as the front of a picture does to the back. It was one of the main arteries which conveyed the traffic of the City to the north and west. The roadway was blocked with the immense stream of commerce flowing in a double tide inward and outward, while the footpaths were black with the hurrying swarm of pedestrians. It was difficult to realise as we looked at the line of fine shops and stately business premises that they really abutted on the other side upon the faded and stagnant square which we had just quitted.",
+      "modern": "When we turned the corner away from quiet Saxe-Coburg Square, the new street was as different from it as the front of a picture is from the back. It was one of the main roads carrying city traffic north and west. The street was jammed with a huge flow of business traffic moving both in and out, and the pavements were packed with crowds of walking people. Looking at the line of fine shops and grand offices, it was hard to believe they backed onto the dull and quiet square we had just left."
     },
     {
       "id": "p151",
-      "text": "“Let me see,” said Holmes, standing at the corner and glancing along the line, “I should like just to remember the order of the houses here. It is a hobby of mine to have an exact knowledge of London. There is Mortimer’s, the tobacconist, the little newspaper shop, the Coburg branch of the City and Suburban Bank, the Vegetarian Restaurant, and McFarlane’s carriage-building depot. That carries us right on to the other block. And now, Doctor, we’ve done our work, so it’s time we had some play. A sandwich and a cup of coffee, and then off to violin-land, where all is sweetness and delicacy and harmony, and there are no red-headed clients to vex us with their conundrums.”"
+      "text": "“Let me see,” said Holmes, standing at the corner and glancing along the line, “I should like just to remember the order of the houses here. It is a hobby of mine to have an exact knowledge of London. There is Mortimer’s, the tobacconist, the little newspaper shop, the Coburg branch of the City and Suburban Bank, the Vegetarian Restaurant, and McFarlane’s carriage-building depot. That carries us right on to the other block. And now, Doctor, we’ve done our work, so it’s time we had some play. A sandwich and a cup of coffee, and then off to violin-land, where all is sweetness and delicacy and harmony, and there are no red-headed clients to vex us with their conundrums.”",
+      "modern": "“Let me see,” said Holmes, standing at the corner and looking down the street, “I want to remember the order of these houses. It is a hobby of mine to know London perfectly. There is Mortimer the tobacconist, the small newsagent, the Coburg branch of the City and Suburban Bank, the Vegetarian Restaurant, and McFarlane’s carriage shop. That takes us to the next block. And now, Doctor, our work is done, so it is time for some fun. A sandwich and a cup of coffee, and then off to the world of the violin, where everything is sweet, delicate, and harmonious, and there are no red-headed clients to bother us with their puzzles.”"
     },
     {
       "id": "p152",
-      "text": "My friend was an enthusiastic musician, being himself not only a very capable performer but a composer of no ordinary merit. All the afternoon he sat in the stalls wrapped in the most perfect happiness, gently waving his long, thin fingers in time to the music, while his gently smiling face and his languid, dreamy eyes were as unlike those of Holmes the sleuth-hound, Holmes the relentless, keen-witted, ready-handed criminal agent, as it was possible to conceive. In his singular character the dual nature alternately asserted itself, and his extreme exactness and astuteness represented, as I have often thought, the reaction against the poetic and contemplative mood which occasionally predominated in him. The swing of his nature took him from extreme languor to devouring energy; and, as I knew well, he was never so truly formidable as when, for days on end, he had been lounging in his armchair amid his improvisations and his black-letter editions. Then it was that the lust of the chase would suddenly come upon him, and that his brilliant reasoning power would rise to the level of intuition, until those who were unacquainted with his methods would look askance at him as on a man whose knowledge was not that of other mortals. When I saw him that afternoon so enwrapped in the music at St. James’s Hall I felt that an evil time might be coming upon those whom he had set himself to hunt down."
+      "text": "My friend was an enthusiastic musician, being himself not only a very capable performer but a composer of no ordinary merit. All the afternoon he sat in the stalls wrapped in the most perfect happiness, gently waving his long, thin fingers in time to the music, while his gently smiling face and his languid, dreamy eyes were as unlike those of Holmes the sleuth-hound, Holmes the relentless, keen-witted, ready-handed criminal agent, as it was possible to conceive. In his singular character the dual nature alternately asserted itself, and his extreme exactness and astuteness represented, as I have often thought, the reaction against the poetic and contemplative mood which occasionally predominated in him. The swing of his nature took him from extreme languor to devouring energy; and, as I knew well, he was never so truly formidable as when, for days on end, he had been lounging in his armchair amid his improvisations and his black-letter editions. Then it was that the lust of the chase would suddenly come upon him, and that his brilliant reasoning power would rise to the level of intuition, until those who were unacquainted with his methods would look askance at him as on a man whose knowledge was not that of other mortals. When I saw him that afternoon so enwrapped in the music at St. James’s Hall I felt that an evil time might be coming upon those whom he had set himself to hunt down.",
+      "modern": "My friend loved music deeply. He was not only a very skilled player, but also a talented composer. All afternoon he sat in the front seats in total happiness, softly waving his long, thin fingers to the beat of the music. His gentle smile and dreamy eyes looked nothing like Holmes the detective, Holmes the sharp, clever, and ready hunter of criminals. His unusual personality shifted between two different sides. His extreme precision and cleverness were, as I often thought, a balance to the poetic and thoughtful mood that sometimes took over him. His personality swung from extreme laziness to huge energy. As I well knew, he was never more dangerous than when he had spent days lounging in his armchair, playing music and reading old books. That was when the thrill of the hunt would suddenly hit him, and his brilliant reasoning power would become almost magical, making people who did not know his methods look at him with suspicion, as if he knew things ordinary people did not. When I saw him that afternoon so lost in the music at St James's Hall, I felt that bad times might soon come for the people he had decided to hunt down."
     },
     {
       "id": "p153",
-      "text": "“You want to go home, no doubt, Doctor,” he remarked as we emerged."
+      "text": "“You want to go home, no doubt, Doctor,” he remarked as we emerged.",
+      "modern": "“You want to go home, no doubt, Doctor,” he said as we came out."
     },
     {
       "id": "p154",
-      "text": "“Yes, it would be as well.”"
+      "text": "“Yes, it would be as well.”",
+      "modern": "“Yes, that would be best.”"
     },
     {
       "id": "p155",
-      "text": "“And I have some business to do which will take some hours. This business at Coburg Square is serious.”"
+      "text": "“And I have some business to do which will take some hours. This business at Coburg Square is serious.”",
+      "modern": "“And I have some work to do that will take a few hours. This business at Coburg Square is serious.”"
     },
     {
       "id": "p156",
-      "text": "“Why serious?”"
+      "text": "“Why serious?”",
+      "modern": "“Why is it serious?”"
     },
     {
       "id": "p157",
-      "text": "“A considerable crime is in contemplation. I have every reason to believe that we shall be in time to stop it. But to-day being Saturday rather complicates matters. I shall want your help to-night.”"
+      "text": "“A considerable crime is in contemplation. I have every reason to believe that we shall be in time to stop it. But to-day being Saturday rather complicates matters. I shall want your help to-night.”",
+      "modern": "“A big crime is being planned. I have every reason to think we will arrive in time to stop it. But today being Saturday makes things a bit harder. I will need your help tonight.”"
     },
     {
       "id": "p158",
-      "text": "“At what time?”"
+      "text": "“At what time?”",
+      "modern": "“At what time?”"
     },
     {
       "id": "p159",
-      "text": "“Ten will be early enough.”"
+      "text": "“Ten will be early enough.”",
+      "modern": "“Ten o'clock will be early enough.”"
     },
     {
       "id": "p160",
-      "text": "“I shall be at Baker Street at ten.”"
+      "text": "“I shall be at Baker Street at ten.”",
+      "modern": "“I will be at Baker Street at ten.”"
     },
     {
       "id": "p161",
-      "text": "“Very well. And, I say, Doctor, there may be some little danger, so kindly put your army revolver in your pocket.” He waved his hand, turned on his heel, and disappeared in an instant among the crowd."
+      "text": "“Very well. And, I say, Doctor, there may be some little danger, so kindly put your army revolver in your pocket.” He waved his hand, turned on his heel, and disappeared in an instant among the crowd.",
+      "modern": "\"Very well. Also, Doctor, there might be a little danger, so please put your army pistol in your pocket.\" He waved his hand, spun around, and vanished into the crowd at once."
     },
     {
       "id": "p162",
-      "text": "I trust that I am not more dense than my neighbours, but I was always oppressed with a sense of my own stupidity in my dealings with Sherlock Holmes. Here I had heard what he had heard, I had seen what he had seen, and yet from his words it was evident that he saw clearly not only what had happened but what was about to happen, while to me the whole business was still confused and grotesque. As I drove home to my house in Kensington I thought over it all, from the extraordinary story of the red-headed copier of the Encyclopædia down to the visit to Saxe-Coburg Square, and the ominous words with which he had parted from me. What was this nocturnal expedition, and why should I go armed? Where were we going, and what were we to do? I had the hint from Holmes that this smooth-faced pawnbroker’s assistant was a formidable man—a man who might play a deep game. I tried to puzzle it out, but gave it up in despair and set the matter aside until night should bring an explanation."
+      "text": "I trust that I am not more dense than my neighbours, but I was always oppressed with a sense of my own stupidity in my dealings with Sherlock Holmes. Here I had heard what he had heard, I had seen what he had seen, and yet from his words it was evident that he saw clearly not only what had happened but what was about to happen, while to me the whole business was still confused and grotesque. As I drove home to my house in Kensington I thought over it all, from the extraordinary story of the red-headed copier of the Encyclopædia down to the visit to Saxe-Coburg Square, and the ominous words with which he had parted from me. What was this nocturnal expedition, and why should I go armed? Where were we going, and what were we to do? I had the hint from Holmes that this smooth-faced pawnbroker’s assistant was a formidable man—a man who might play a deep game. I tried to puzzle it out, but gave it up in despair and set the matter aside until night should bring an explanation.",
+      "modern": "I hope I am not more thick-headed than other people, but I always felt weighed down by my own lack of sense when dealing with Sherlock Holmes. I had heard what he heard and seen what he saw, yet his words showed he clearly understood both what had happened and what was about to happen. Meanwhile, the whole affair still seemed mixed up and absurd to me. As I drove home to my house in Kensington, I thought about all of it. I thought of the strange tale of the red-haired man copying the encyclopedia, the visit to Saxe-Coburg Square, and the dark words Holmes used when he left me. What was this trip at night, and why should I carry a weapon? Where were we going, and what were we supposed to do? Holmes had hinted that the smooth-faced assistant to the pawnbroker was a dangerous man—a man who might play a clever game. I tried to figure it out, but gave up in despair and put the matter out of my mind until the night brought answers."
     },
     {
       "id": "p163",
-      "text": "It was a quarter-past nine when I started from home and made my way across the Park, and so through Oxford Street to Baker Street. Two hansoms were standing at the door, and as I entered the passage I heard the sound of voices from above. On entering his room, I found Holmes in animated conversation with two men, one of whom I recognised as Peter Jones, the official police agent, while the other was a long, thin, sad-faced man, with a very shiny hat and oppressively respectable frock-coat."
+      "text": "It was a quarter-past nine when I started from home and made my way across the Park, and so through Oxford Street to Baker Street. Two hansoms were standing at the door, and as I entered the passage I heard the sound of voices from above. On entering his room, I found Holmes in animated conversation with two men, one of whom I recognised as Peter Jones, the official police agent, while the other was a long, thin, sad-faced man, with a very shiny hat and oppressively respectable frock-coat.",
+      "modern": "It was a quarter past nine when I left home, walked across the Park, and went through Oxford Street to Baker Street. Two horse-drawn cabs stood at the door, and as I walked into the hallway, I heard voices coming from upstairs. When I went into his room, I found Holmes talking lively with two men. I knew one of them as Peter Jones, the official police detective. The other was a tall, thin, sad-looking man with a very shiny hat and a heavily proper long coat."
     },
     {
       "id": "p164",
-      "text": "“Ha! Our party is complete,” said Holmes, buttoning up his pea-jacket and taking his heavy hunting crop from the rack. “Watson, I think you know Mr. Jones, of Scotland Yard? Let me introduce you to Mr. Merryweather, who is to be our companion in to-night’s adventure.”"
+      "text": "“Ha! Our party is complete,” said Holmes, buttoning up his pea-jacket and taking his heavy hunting crop from the rack. “Watson, I think you know Mr. Jones, of Scotland Yard? Let me introduce you to Mr. Merryweather, who is to be our companion in to-night’s adventure.”",
+      "modern": "\"Ah! Our group is together now,\" said Holmes, buttoning his short heavy coat and taking his heavy riding whip from the rack. \"Watson, I think you know Mr. Jones from Scotland Yard? Let me introduce you to Mr. Merryweather, who will join us in tonight's adventure.\""
     },
     {
       "id": "p165",
-      "text": "“We’re hunting in couples again, Doctor, you see,” said Jones in his consequential way. “Our friend here is a wonderful man for starting a chase. All he wants is an old dog to help him to do the running down.”"
+      "text": "“We’re hunting in couples again, Doctor, you see,” said Jones in his consequential way. “Our friend here is a wonderful man for starting a chase. All he wants is an old dog to help him to do the running down.”",
+      "modern": "\"We are working as a team again, Doctor, you see,\" said Jones in his self-important way. \"Our friend here is wonderful at starting a hunt. All he needs is an experienced dog to help him catch the prey.\""
     },
     {
       "id": "p166",
-      "text": "“I hope a wild goose may not prove to be the end of our chase,” observed Mr. Merryweather gloomily."
+      "text": "“I hope a wild goose may not prove to be the end of our chase,” observed Mr. Merryweather gloomily.",
+      "modern": "\"I hope our hunt does not turn out to be a waste of time,\" remarked Mr. Merryweather unhappily."
     },
     {
       "id": "p167",
-      "text": "“You may place considerable confidence in Mr. Holmes, sir,” said the police agent loftily. “He has his own little methods, which are, if he won’t mind my saying so, just a little too theoretical and fantastic, but he has the makings of a detective in him. It is not too much to say that once or twice, as in that business of the Sholto murder and the Agra treasure, he has been more nearly correct than the official force.”"
+      "text": "“You may place considerable confidence in Mr. Holmes, sir,” said the police agent loftily. “He has his own little methods, which are, if he won’t mind my saying so, just a little too theoretical and fantastic, but he has the makings of a detective in him. It is not too much to say that once or twice, as in that business of the Sholto murder and the Agra treasure, he has been more nearly correct than the official force.”",
+      "modern": "\"You can have a good deal of trust in Mr. Holmes, sir,\" said the police detective in a proud tone. \"He has his own little methods, which are—if he does not mind me saying so—a bit too focused on theory and wild ideas, but he has the skills of a detective in him. It is fair to say that once or twice, like in that business of the Sholto murder and the Agra treasure, he has been closer to the truth than the official police force.\""
     },
     {
       "id": "p168",
-      "text": "“Oh, if you say so, Mr. Jones, it is all right,” said the stranger with deference. “Still, I confess that I miss my rubber. It is the first Saturday night for seven-and-twenty years that I have not had my rubber.”"
+      "text": "“Oh, if you say so, Mr. Jones, it is all right,” said the stranger with deference. “Still, I confess that I miss my rubber. It is the first Saturday night for seven-and-twenty years that I have not had my rubber.”",
+      "modern": "\"Oh, if you say so, Mr. Jones, it is fine,\" said the stranger respectfully. \"Still, I must admit that I miss my card game. This is the first Saturday night in twenty-seven years that I have not played my card game.\""
     },
     {
       "id": "p169",
-      "text": "“I think you will find,” said Sherlock Holmes, “that you will play for a higher stake to-night than you have ever done yet, and that the play will be more exciting. For you, Mr. Merryweather, the stake will be some £ 30,000; and for you, Jones, it will be the man upon whom you wish to lay your hands.”"
+      "text": "“I think you will find,” said Sherlock Holmes, “that you will play for a higher stake to-night than you have ever done yet, and that the play will be more exciting. For you, Mr. Merryweather, the stake will be some £ 30,000; and for you, Jones, it will be the man upon whom you wish to lay your hands.”",
+      "modern": "“I think you will find,” said Sherlock Holmes, “that you will play for a higher stake to-night than you have ever done yet, and that the game will be more exciting. For you, Mr. Merryweather, the prize will be about thirty thousand pounds; and for you, Jones, it will be the man you want to catch.”"
     },
     {
       "id": "p170",
-      "text": "“John Clay, the murderer, thief, smasher, and forger. He’s a young man, Mr. Merryweather, but he is at the head of his profession, and I would rather have my bracelets on him than on any criminal in London. He’s a remarkable man, is young John Clay. His grandfather was a royal duke, and he himself has been to Eton and Oxford. His brain is as cunning as his fingers, and though we meet signs of him at every turn, we never know where to find the man himself. He’ll crack a crib in Scotland one week, and be raising money to build an orphanage in Cornwall the next. I’ve been on his track for years and have never set eyes on him yet.”"
+      "text": "“John Clay, the murderer, thief, smasher, and forger. He’s a young man, Mr. Merryweather, but he is at the head of his profession, and I would rather have my bracelets on him than on any criminal in London. He’s a remarkable man, is young John Clay. His grandfather was a royal duke, and he himself has been to Eton and Oxford. His brain is as cunning as his fingers, and though we meet signs of him at every turn, we never know where to find the man himself. He’ll crack a crib in Scotland one week, and be raising money to build an orphanage in Cornwall the next. I’ve been on his track for years and have never set eyes on him yet.”",
+      "modern": "“John Clay, the murderer, thief, coin-forger, and document-forger. He is a young man, Mr. Merryweather, but he is the best at his job, and I would rather put handcuffs on him than on any criminal in London. He is an amazing man, young John Clay. His grandfather was a royal duke, and he himself went to Eton and Oxford schools. His mind is as clever as his hands, and though we see signs of him everywhere, we never know where to find the man himself. He will rob a house in Scotland one week, and collect money to build an orphanage in Cornwall the next. I have hunted him for years and have never laid eyes on him yet.”"
     },
     {
       "id": "p171",
-      "text": "“I hope that I may have the pleasure of introducing you to-night. I’ve had one or two little turns also with Mr. John Clay, and I agree with you that he is at the head of his profession. It is past ten, however, and quite time that we started. If you two will take the first hansom, Watson and I will follow in the second.”"
+      "text": "“I hope that I may have the pleasure of introducing you to-night. I’ve had one or two little turns also with Mr. John Clay, and I agree with you that he is at the head of his profession. It is past ten, however, and quite time that we started. If you two will take the first hansom, Watson and I will follow in the second.”",
+      "modern": "“I hope that I may have the pleasure of introducing you to him to-night. I have also had a couple of small run-ins with Mr. John Clay, and I agree with you that he is the best at his job. It is past ten o'clock, however, and quite time that we left. If you two take the first horse-cab, Watson and I will follow in the second.”"
     },
     {
       "id": "p172",
-      "text": "Sherlock Holmes was not very communicative during the long drive and lay back in the cab humming the tunes which he had heard in the afternoon. We rattled through an endless labyrinth of gas-lit streets until we emerged into Farrington Street."
+      "text": "Sherlock Holmes was not very communicative during the long drive and lay back in the cab humming the tunes which he had heard in the afternoon. We rattled through an endless labyrinth of gas-lit streets until we emerged into Farrington Street.",
+      "modern": "Sherlock Holmes did not talk much during the long drive. He leaned back in the cab and hummed the tunes he had heard in the afternoon. We drove fast through a never-ending maze of streets lit by gas lamps until we came out into Farrington Street."
     },
     {
       "id": "p173",
-      "text": "“We are close there now,” my friend remarked. “This fellow Merryweather is a bank director, and personally interested in the matter. I thought it as well to have Jones with us also. He is not a bad fellow, though an absolute imbecile in his profession. He has one positive virtue. He is as brave as a bulldog and as tenacious as a lobster if he gets his claws upon anyone. Here we are, and they are waiting for us.”"
+      "text": "“We are close there now,” my friend remarked. “This fellow Merryweather is a bank director, and personally interested in the matter. I thought it as well to have Jones with us also. He is not a bad fellow, though an absolute imbecile in his profession. He has one positive virtue. He is as brave as a bulldog and as tenacious as a lobster if he gets his claws upon anyone. Here we are, and they are waiting for us.”",
+      "modern": "“We are close to our destination now,” my friend said. “This fellow Merryweather is a bank director, and has a personal stake in the business. I thought it was a good idea to have Jones with us as well. He is not a bad person, even though he is a complete fool at his job. He has one good quality. He is as brave as a bulldog and as stubborn as a lobster if he gets his grip on anyone. Here we are, and they are waiting for us.”"
     },
     {
       "id": "p174",
-      "text": "We had reached the same crowded thoroughfare in which we had found ourselves in the morning. Our cabs were dismissed, and, following the guidance of Mr. Merryweather, we passed down a narrow passage and through a side door, which he opened for us. Within there was a small corridor, which ended in a very massive iron gate. This also was opened, and led down a flight of winding stone steps, which terminated at another formidable gate. Mr. Merryweather stopped to light a lantern, and then conducted us down a dark, earth-smelling passage, and so, after opening a third door, into a huge vault or cellar, which was piled all round with crates and massive boxes."
+      "text": "We had reached the same crowded thoroughfare in which we had found ourselves in the morning. Our cabs were dismissed, and, following the guidance of Mr. Merryweather, we passed down a narrow passage and through a side door, which he opened for us. Within there was a small corridor, which ended in a very massive iron gate. This also was opened, and led down a flight of winding stone steps, which terminated at another formidable gate. Mr. Merryweather stopped to light a lantern, and then conducted us down a dark, earth-smelling passage, and so, after opening a third door, into a huge vault or cellar, which was piled all round with crates and massive boxes.",
+      "modern": "We had reached the same busy street where we had been in the morning. We paid off our cabs, and, following Mr. Merryweather, we went down a narrow walkway and through a side door that he unlocked for us. Inside there was a short hallway that ended in a very heavy iron gate. This gate was also opened, and it led down a spiral stone staircase that ended at another strong gate. Mr. Merryweather stopped to light a lantern, and then led us down a dark, earthy-smelling hallway. After opening a third door, we entered a huge underground room or cellar. It was stacked all around with wooden crates and heavy boxes."
     },
     {
       "id": "p175",
-      "text": "“You are not very vulnerable from above,” Holmes remarked as he held up the lantern and gazed about him."
+      "text": "“You are not very vulnerable from above,” Holmes remarked as he held up the lantern and gazed about him.",
+      "modern": "“You are not very easy to attack from above,” Holmes said as he held up the lantern and looked around him."
     },
     {
       "id": "p176",
-      "text": "“Nor from below,” said Mr. Merryweather, striking his stick upon the flags which lined the floor. “Why, dear me, it sounds quite hollow!” he remarked, looking up in surprise."
+      "text": "“Nor from below,” said Mr. Merryweather, striking his stick upon the flags which lined the floor. “Why, dear me, it sounds quite hollow!” he remarked, looking up in surprise.",
+      "modern": "“Nor from below,” said Mr. Merryweather, hitting his walking stick against the stone slabs on the floor. “Well, bless me, it sounds quite hollow!” he said, looking up in surprise."
     },
     {
       "id": "p177",
-      "text": "“I must really ask you to be a little more quiet!” said Holmes severely. “You have already imperilled the whole success of our expedition. Might I beg that you would have the goodness to sit down upon one of those boxes, and not to interfere?”"
+      "text": "“I must really ask you to be a little more quiet!” said Holmes severely. “You have already imperilled the whole success of our expedition. Might I beg that you would have the goodness to sit down upon one of those boxes, and not to interfere?”",
+      "modern": "“I must really ask you to be a little quieter!” said Holmes sternly. “You have already put our whole plan in danger. May I please ask you to sit down on one of those boxes and not get in the way?”"
     },
     {
       "id": "p178",
-      "text": "The solemn Mr. Merryweather perched himself upon a crate, with a very injured expression upon his face, while Holmes fell upon his knees upon the floor and, with the lantern and a magnifying lens, began to examine minutely the cracks between the stones. A few seconds sufficed to satisfy him, for he sprang to his feet again and put his glass in his pocket."
+      "text": "The solemn Mr. Merryweather perched himself upon a crate, with a very injured expression upon his face, while Holmes fell upon his knees upon the floor and, with the lantern and a magnifying lens, began to examine minutely the cracks between the stones. A few seconds sufficed to satisfy him, for he sprang to his feet again and put his glass in his pocket.",
+      "modern": "The serious Mr. Merryweather sat on a crate looking very offended. At the same time, Holmes dropped to his knees on the floor. He used his lantern and a magnifying glass to look very closely at the cracks between the stones. A few seconds were enough for him, as he quickly stood up and put his glass back in his pocket."
     },
     {
       "id": "p179",
-      "text": "“We have at least an hour before us,” he remarked, “for they can hardly take any steps until the good pawnbroker is safely in bed. Then they will not lose a minute, for the sooner they do their work the longer time they will have for their escape. We are at present, Doctor—as no doubt you have divined—in the cellar of the City branch of one of the principal London banks. Mr. Merryweather is the chairman of directors, and he will explain to you that there are reasons why the more daring criminals of London should take a considerable interest in this cellar at present.”"
+      "text": "“We have at least an hour before us,” he remarked, “for they can hardly take any steps until the good pawnbroker is safely in bed. Then they will not lose a minute, for the sooner they do their work the longer time they will have for their escape. We are at present, Doctor—as no doubt you have divined—in the cellar of the City branch of one of the principal London banks. Mr. Merryweather is the chairman of directors, and he will explain to you that there are reasons why the more daring criminals of London should take a considerable interest in this cellar at present.”",
+      "modern": "“We have at least an hour left,” he said, “because they can hardly do anything until the good pawnbroker is safely in bed. Then they will not waste a minute, because the sooner they finish their work, the more time they will have to escape. Doctor, as you have surely guessed, we are currently in the cellar of the City branch of one of the main London banks. Mr. Merryweather is the head of the directors, and he will explain to you why the boldest criminals in London are very interested in this cellar right now.”"
     },
     {
       "id": "p180",
-      "text": "“It is our French gold,” whispered the director. “We have had several warnings that an attempt might be made upon it.”"
+      "text": "“It is our French gold,” whispered the director. “We have had several warnings that an attempt might be made upon it.”",
+      "modern": "“It is our French gold,” whispered the director. “We have received several warnings that someone might try to steal it.”"
     },
     {
       "id": "p181",
-      "text": "“Your French gold?”"
+      "text": "“Your French gold?”",
+      "modern": "“Your French gold?”"
     },
     {
       "id": "p182",
-      "text": "“Yes. We had occasion some months ago to strengthen our resources and borrowed for that purpose 30,000 napoleons from the Bank of France. It has become known that we have never had occasion to unpack the money, and that it is still lying in our cellar. The crate upon which I sit contains 2,000 napoleons packed between layers of lead foil. Our reserve of bullion is much larger at present than is usually kept in a single branch office, and the directors have had misgivings upon the subject.”"
+      "text": "“Yes. We had occasion some months ago to strengthen our resources and borrowed for that purpose 30,000 napoleons from the Bank of France. It has become known that we have never had occasion to unpack the money, and that it is still lying in our cellar. The crate upon which I sit contains 2,000 napoleons packed between layers of lead foil. Our reserve of bullion is much larger at present than is usually kept in a single branch office, and the directors have had misgivings upon the subject.”",
+      "modern": "“Yes. A few months ago, we needed to make our funds stronger. For that reason, we borrowed 30,000 gold napoleons from the Bank of France. It has become known that we have never needed to open the money boxes, and that the gold is still sitting in our cellar. The crate I am sitting on holds 2,000 napoleons packed between layers of lead foil. Our gold reserve is much larger right now than a single branch office usually keeps, and the directors have been worried about it.”"
     },
     {
       "id": "p183",
-      "text": "“Which were very well justified,” observed Holmes. “And now it is time that we arranged our little plans. I expect that within an hour matters will come to a head. In the meantime Mr. Merryweather, we must put the screen over that dark lantern.”"
+      "text": "“Which were very well justified,” observed Holmes. “And now it is time that we arranged our little plans. I expect that within an hour matters will come to a head. In the meantime Mr. Merryweather, we must put the screen over that dark lantern.”",
+      "modern": "“Those worries were very right,” noted Holmes. “And now it is time to arrange our little plans. I expect that things will happen within an hour. Until then, Mr. Merryweather, we must put the cover over that dark lantern.”"
     },
     {
       "id": "p184",
-      "text": "“And sit in the dark?”"
+      "text": "“And sit in the dark?”",
+      "modern": "\"And sit in the dark?\""
     },
     {
       "id": "p185",
-      "text": "“I am afraid so. I had brought a pack of cards in my pocket, and I thought that, as we were a partie carrée, you might have your rubber after all. But I see that the enemy’s preparations have gone so far that we cannot risk the presence of a light. And, first of all, we must choose our positions. These are daring men, and though we shall take them at a disadvantage, they may do us some harm unless we are careful. I shall stand behind this crate, and do you conceal yourselves behind those. Then, when I flash a light upon them, close in swiftly. If they fire, Watson, have no compunction about shooting them down.”"
+      "text": "“I am afraid so. I had brought a pack of cards in my pocket, and I thought that, as we were a partie carrée, you might have your rubber after all. But I see that the enemy’s preparations have gone so far that we cannot risk the presence of a light. And, first of all, we must choose our positions. These are daring men, and though we shall take them at a disadvantage, they may do us some harm unless we are careful. I shall stand behind this crate, and do you conceal yourselves behind those. Then, when I flash a light upon them, close in swiftly. If they fire, Watson, have no compunction about shooting them down.”",
+      "modern": "\"I am afraid so. I brought a pack of cards in my pocket. I thought that, since there are four of us, you could still play your game of cards. But I see that the enemy is so well prepared that we cannot risk using a light. First of all, we must choose where to stand. These are bold men. Even though we will catch them off guard, they might hurt us if we are not careful. I will stand behind this wooden crate. You two hide behind those crates. Then, when I shine my light on them, move in quickly. If they shoot, Watson, do not hesitate to shoot them down.\""
     },
     {
       "id": "p186",
-      "text": "I placed my revolver, cocked, upon the top of the wooden case behind which I crouched. Holmes shot the slide across the front of his lantern and left us in pitch darkness—such an absolute darkness as I have never before experienced. The smell of hot metal remained to assure us that the light was still there, ready to flash out at a moment’s notice. To me, with my nerves worked up to a pitch of expectancy, there was something depressing and subduing in the sudden gloom, and in the cold dank air of the vault."
+      "text": "I placed my revolver, cocked, upon the top of the wooden case behind which I crouched. Holmes shot the slide across the front of his lantern and left us in pitch darkness—such an absolute darkness as I have never before experienced. The smell of hot metal remained to assure us that the light was still there, ready to flash out at a moment’s notice. To me, with my nerves worked up to a pitch of expectancy, there was something depressing and subduing in the sudden gloom, and in the cold dank air of the vault.",
+      "modern": "I put my pistol, with the hammer pulled back, on top of the wooden box where I hid. Holmes closed the front cover of his lantern. This left us in total darkness—a complete darkness like I had never felt before. The smell of hot metal told us the light was still inside, ready to turn on at any second. My nerves were on edge, waiting for what would happen next. The sudden darkness and the cold, damp air of the cellar made me feel down and quiet."
     },
     {
       "id": "p187",
-      "text": "“They have but one retreat,” whispered Holmes. “That is back through the house into Saxe-Coburg Square. I hope that you have done what I asked you, Jones?”"
+      "text": "“They have but one retreat,” whispered Holmes. “That is back through the house into Saxe-Coburg Square. I hope that you have done what I asked you, Jones?”",
+      "modern": "\"They only have one way to escape,\" Holmes whispered. \"That is back through the house to Saxe-Coburg Square. Jones, I hope you did what I asked?\""
     },
     {
       "id": "p188",
-      "text": "“I have an inspector and two officers waiting at the front door.”"
+      "text": "“I have an inspector and two officers waiting at the front door.”",
+      "modern": "\"I have an inspector and two police officers waiting at the front door.\""
     },
     {
       "id": "p189",
-      "text": "“Then we have stopped all the holes. And now we must be silent and wait.”"
+      "text": "“Then we have stopped all the holes. And now we must be silent and wait.”",
+      "modern": "\"Then we have blocked all the exits. Now we must stay quiet and wait.\""
     },
     {
       "id": "p190",
-      "text": "What a time it seemed! From comparing notes afterwards it was but an hour and a quarter, yet it appeared to me that the night must have almost gone, and the dawn be breaking above us. My limbs were weary and stiff, for I feared to change my position; yet my nerves were worked up to the highest pitch of tension, and my hearing was so acute that I could not only hear the gentle breathing of my companions, but I could distinguish the deeper, heavier in-breath of the bulky Jones from the thin, sighing note of the bank director. From my position I could look over the case in the direction of the floor. Suddenly my eyes caught the glint of a light."
+      "text": "What a time it seemed! From comparing notes afterwards it was but an hour and a quarter, yet it appeared to me that the night must have almost gone, and the dawn be breaking above us. My limbs were weary and stiff, for I feared to change my position; yet my nerves were worked up to the highest pitch of tension, and my hearing was so acute that I could not only hear the gentle breathing of my companions, but I could distinguish the deeper, heavier in-breath of the bulky Jones from the thin, sighing note of the bank director. From my position I could look over the case in the direction of the floor. Suddenly my eyes caught the glint of a light.",
+      "modern": "It felt like such a long time! When we talked about it later, it was only an hour and a quarter. But to me, it felt like the night was almost over and the sun was about to rise. My arms and legs were tired and stiff because I was afraid to move. Yet my nerves were stretched as far as they could go. My hearing was so sharp that I could not only hear my friends breathing softly, but I could tell the heavy breathing of the large Jones apart from the thin, sighing breath of the bank director. From where I hid, I could look over the wooden box toward the floor. Suddenly, I saw a flash of light."
     },
     {
       "id": "p191",
-      "text": "At first it was but a lurid spark upon the stone pavement. Then it lengthened out until it became a yellow line, and then, without any warning or sound, a gash seemed to open and a hand appeared, a white, almost womanly hand, which felt about in the centre of the little area of light. For a minute or more the hand, with its writhing fingers, protruded out of the floor. Then it was withdrawn as suddenly as it appeared, and all was dark again save the single lurid spark which marked a chink between the stones."
+      "text": "At first it was but a lurid spark upon the stone pavement. Then it lengthened out until it became a yellow line, and then, without any warning or sound, a gash seemed to open and a hand appeared, a white, almost womanly hand, which felt about in the centre of the little area of light. For a minute or more the hand, with its writhing fingers, protruded out of the floor. Then it was withdrawn as suddenly as it appeared, and all was dark again save the single lurid spark which marked a chink between the stones.",
+      "modern": "At first it was just a dull red spark on the stone floor. Then it grew into a yellow line. Without any warning or sound, a crack seemed to open and a hand appeared. It was a white, almost womanly hand that felt around in the middle of the small lit space. For a minute or more, the hand stuck out of the floor with its fingers moving. Then it pulled back as fast as it had appeared. Everything went dark again except for the single red spark that showed a crack between the stones."
     },
     {
       "id": "p192",
-      "text": "Its disappearance, however, was but momentary. With a rending, tearing sound, one of the broad, white stones turned over upon its side and left a square, gaping hole, through which streamed the light of a lantern. Over the edge there peeped a clean-cut, boyish face, which looked keenly about it, and then, with a hand on either side of the aperture, drew itself shoulder-high and waist-high, until one knee rested upon the edge. In another instant he stood at the side of the hole and was hauling after him a companion, lithe and small like himself, with a pale face and a shock of very red hair."
+      "text": "Its disappearance, however, was but momentary. With a rending, tearing sound, one of the broad, white stones turned over upon its side and left a square, gaping hole, through which streamed the light of a lantern. Over the edge there peeped a clean-cut, boyish face, which looked keenly about it, and then, with a hand on either side of the aperture, drew itself shoulder-high and waist-high, until one knee rested upon the edge. In another instant he stood at the side of the hole and was hauling after him a companion, lithe and small like himself, with a pale face and a shock of very red hair.",
+      "modern": "It was only gone for a moment, though. With a ripping, tearing sound, one of the wide, white stones flipped onto its side. It left a square, open hole where the light of a lantern poured through. Over the edge peered a sharp, youthful face that looked carefully around. Then, with a hand on each side of the opening, the person pulled themselves up until they were at shoulder and waist height, and rested one knee on the edge. A second later, he stood beside the hole and began pulling up a partner. This partner was thin and small like him, with a pale face and a mass of very red hair."
     },
     {
       "id": "p193",
-      "text": "“It’s all clear,” he whispered. “Have you the chisel and the bags? Great Scott! Jump, Archie, jump, and I’ll swing for it!”"
+      "text": "“It’s all clear,” he whispered. “Have you the chisel and the bags? Great Scott! Jump, Archie, jump, and I’ll swing for it!”",
+      "modern": "\"Everything is clear,\" he whispered. \"Do you have the chisel and the bags? Goodness me! Jump, Archie, jump, and I will be hanged for this!\""
     },
     {
       "id": "p194",
-      "text": "Sherlock Holmes had sprung out and seized the intruder by the collar. The other dived down the hole, and I heard the sound of rending cloth as Jones clutched at his skirts. The light flashed upon the barrel of a revolver, but Holmes’ hunting crop came down on the man’s wrist, and the pistol clinked upon the stone floor."
+      "text": "Sherlock Holmes had sprung out and seized the intruder by the collar. The other dived down the hole, and I heard the sound of rending cloth as Jones clutched at his skirts. The light flashed upon the barrel of a revolver, but Holmes’ hunting crop came down on the man’s wrist, and the pistol clinked upon the stone floor.",
+      "modern": "Sherlock Holmes had leaped out and grabbed the intruder by the collar. The other man dived down the hole, and I heard the sound of ripping cloth as Jones grabbed at the skirts of his coat. The light shone on the barrel of a gun, but Holmes hit the man's wrist with his riding whip, and the pistol hit the stone floor with a clink."
     },
     {
       "id": "p195",
-      "text": "“It’s no use, John Clay,” said Holmes blandly. “You have no chance at all.”"
+      "text": "“It’s no use, John Clay,” said Holmes blandly. “You have no chance at all.”",
+      "modern": "\"It is no use, John Clay,\" Holmes said pleasantly. \"You have no chance at all.\""
     },
     {
       "id": "p196",
-      "text": "“So I see,” the other answered with the utmost coolness. “I fancy that my pal is all right, though I see you have got his coat-tails.”"
+      "text": "“So I see,” the other answered with the utmost coolness. “I fancy that my pal is all right, though I see you have got his coat-tails.”",
+      "modern": "\"So I see,\" the other man replied very calmly. \"I think that my friend has got away safely, although I see you have his coat-tails.\""
     },
     {
       "id": "p197",
-      "text": "“There are three men waiting for him at the door,” said Holmes."
+      "text": "“There are three men waiting for him at the door,” said Holmes.",
+      "modern": "\"There are three men waiting for him at the door,\" Holmes said."
     },
     {
       "id": "p198",
-      "text": "“Oh, indeed! You seem to have done the thing very completely. I must compliment you.”"
+      "text": "“Oh, indeed! You seem to have done the thing very completely. I must compliment you.”",
+      "modern": "\"Oh, really! You seem to have managed this very thoroughly. I must praise you.\""
     },
     {
       "id": "p199",
-      "text": "“And I you,” Holmes answered. “Your red-headed idea was very new and effective.”"
+      "text": "“And I you,” Holmes answered. “Your red-headed idea was very new and effective.”",
+      "modern": "\"And I praise you,\" Holmes answered. \"Your idea with the red hair was very original and worked well.\""
     },
     {
       "id": "p200",
-      "text": "“You’ll see your pal again presently,” said Jones. “He’s quicker at climbing down holes than I am. Just hold out while I fix the derbies.”"
+      "text": "“You’ll see your pal again presently,” said Jones. “He’s quicker at climbing down holes than I am. Just hold out while I fix the derbies.”",
+      "modern": "\"You will see your friend again soon,\" Jones said. \"He is faster at climbing down holes than I am. Just stay still while I put the handcuffs on.\""
     },
     {
       "id": "p201",
-      "text": "“I beg that you will not touch me with your filthy hands,” remarked our prisoner as the handcuffs clattered upon his wrists. “You may not be aware that I have royal blood in my veins. Have the goodness, also, when you address me always to say ‘sir’ and ‘please.’”"
+      "text": "“I beg that you will not touch me with your filthy hands,” remarked our prisoner as the handcuffs clattered upon his wrists. “You may not be aware that I have royal blood in my veins. Have the goodness, also, when you address me always to say ‘sir’ and ‘please.’”",
+      "modern": "“Please do not touch me with your dirty hands,” said our prisoner as the handcuffs clicked onto his wrists. (He said this sarcastically.) “You might not know that I have royal blood. Also, please be so good as to say ‘sir’ and ‘please’ whenever you speak to me.”"
     },
     {
       "id": "p202",
-      "text": "“All right,” said Jones with a stare and a snigger. “Well, would you please, sir, march upstairs, where we can get a cab to carry your Highness to the police-station?”"
+      "text": "“All right,” said Jones with a stare and a snigger. “Well, would you please, sir, march upstairs, where we can get a cab to carry your Highness to the police-station?”",
+      "modern": "“All right,” said Jones, staring and laughing. “Well, would you please, sir, walk upstairs so we can get a cab to take your Highness to the police station?”"
     },
     {
       "id": "p203",
-      "text": "“That is better,” said John Clay serenely. He made a sweeping bow to the three of us and walked quietly off in the custody of the detective."
+      "text": "“That is better,” said John Clay serenely. He made a sweeping bow to the three of us and walked quietly off in the custody of the detective.",
+      "modern": "“That is better,” John Clay said calmly. He bowed low to the three of us and walked away quietly with the detective."
     },
     {
       "id": "p204",
-      "text": "“Really, Mr. Holmes,” said Mr. Merryweather as we followed them from the cellar, “I do not know how the bank can thank you or repay you. There is no doubt that you have detected and defeated in the most complete manner one of the most determined attempts at bank robbery that have ever come within my experience.”"
+      "text": "“Really, Mr. Holmes,” said Mr. Merryweather as we followed them from the cellar, “I do not know how the bank can thank you or repay you. There is no doubt that you have detected and defeated in the most complete manner one of the most determined attempts at bank robbery that have ever come within my experience.”",
+      "modern": "“Really, Mr. Holmes,” Mr. Merryweather said as we followed them out of the cellar, “I do not know how the bank can thank you or repay you. You have clearly found and stopped one of the most serious bank robberies I have ever seen, and you did it in the best possible way.”"
     },
     {
       "id": "p205",
-      "text": "“I have had one or two little scores of my own to settle with Mr. John Clay,” said Holmes. “I have been at some small expense over this matter, which I shall expect the bank to refund, but beyond that I am amply repaid by having had an experience which is in many ways unique, and by hearing the very remarkable narrative of the Red-headed League.”"
+      "text": "“I have had one or two little scores of my own to settle with Mr. John Clay,” said Holmes. “I have been at some small expense over this matter, which I shall expect the bank to refund, but beyond that I am amply repaid by having had an experience which is in many ways unique, and by hearing the very remarkable narrative of the Red-headed League.”",
+      "modern": "“I had a few small scores of my own to settle with Mr. John Clay,” Holmes said. “I spent a little money on this case, and I expect the bank to pay me back. Other than that, I am fully paid by having an experience that is very unusual, and by hearing the very strange story of the Red-headed League.”"
     },
     {
       "id": "p206",
-      "text": "“You see, Watson,” he explained in the early hours of the morning as we sat over a glass of whisky and soda in Baker Street, “it was perfectly obvious from the first that the only possible object of this rather fantastic business of the advertisement of the League, and the copying of the Encyclopædia, must be to get this not over-bright pawnbroker out of the way for a number of hours every day. It was a curious way of managing it, but, really, it would be difficult to suggest a better. The method was no doubt suggested to Clay’s ingenious mind by the colour of his accomplice’s hair. The £ 4 a week was a lure which must draw him, and what was it to them, who were playing for thousands? They put in the advertisement, one rogue has the temporary office, the other rogue incites the man to apply for it, and together they manage to secure his absence every morning in the week. From the time that I heard of the assistant having come for half wages, it was obvious to me that he had some strong motive for securing the situation.”"
+      "text": "“You see, Watson,” he explained in the early hours of the morning as we sat over a glass of whisky and soda in Baker Street, “it was perfectly obvious from the first that the only possible object of this rather fantastic business of the advertisement of the League, and the copying of the Encyclopædia, must be to get this not over-bright pawnbroker out of the way for a number of hours every day. It was a curious way of managing it, but, really, it would be difficult to suggest a better. The method was no doubt suggested to Clay’s ingenious mind by the colour of his accomplice’s hair. The £ 4 a week was a lure which must draw him, and what was it to them, who were playing for thousands? They put in the advertisement, one rogue has the temporary office, the other rogue incites the man to apply for it, and together they manage to secure his absence every morning in the week. From the time that I heard of the assistant having come for half wages, it was obvious to me that he had some strong motive for securing the situation.”",
+      "modern": "“You see, Watson,” he explained in the early hours of the morning while we drank whisky and soda in Baker Street, “it was completely clear from the start. The only possible reason for the strange advertisement about the League and copying the encyclopaedia was to get this not very clever pawnbroker out of the shop for several hours every day. It was a strange way to do it, but it is hard to think of a better one. Clay has a clever mind, and his partner’s hair colour no doubt gave him the idea. The four pounds a week was a trap that was sure to catch him. What was four pounds to men who were trying to steal thousands? They placed the advertisement, one criminal used the temporary office, and the other made the man apply for the job. Together, they made sure he was away every morning of the week. From the time I heard that the assistant took the job for half wages, I knew he had a strong reason for wanting to work there.”"
     },
     {
       "id": "p207",
-      "text": "“But how could you guess what the motive was?”"
+      "text": "“But how could you guess what the motive was?”",
+      "modern": "“But how could you guess what his reason was?”"
     },
     {
       "id": "p208",
-      "text": "“Had there been women in the house, I should have suspected a mere vulgar intrigue. That, however, was out of the question. The man’s business was a small one, and there was nothing in his house which could account for such elaborate preparations, and such an expenditure as they were at. It must, then, be something out of the house. What could it be? I thought of the assistant’s fondness for photography, and his trick of vanishing into the cellar. The cellar! There was the end of this tangled clue. Then I made inquiries as to this mysterious assistant and found that I had to deal with one of the coolest and most daring criminals in London. He was doing something in the cellar—something which took many hours a day for months on end. What could it be, once more? I could think of nothing save that he was running a tunnel to some other building."
+      "text": "“Had there been women in the house, I should have suspected a mere vulgar intrigue. That, however, was out of the question. The man’s business was a small one, and there was nothing in his house which could account for such elaborate preparations, and such an expenditure as they were at. It must, then, be something out of the house. What could it be? I thought of the assistant’s fondness for photography, and his trick of vanishing into the cellar. The cellar! There was the end of this tangled clue. Then I made inquiries as to this mysterious assistant and found that I had to deal with one of the coolest and most daring criminals in London. He was doing something in the cellar—something which took many hours a day for months on end. What could it be, once more? I could think of nothing save that he was running a tunnel to some other building.",
+      "modern": "“If there were women in the house, I would have thought it was just a simple love affair. But that was not possible. The man’s business was small, and there was nothing in his house to explain such careful plans and so much money spent. So it had to be something outside the house. What could it be? I thought about the assistant’s love of photography and his habit of disappearing into the cellar. The cellar! That was the end of the tangled clue. Then I asked questions about this mysterious assistant and found out I was dealing with one of the calmest and boldest criminals in London. He was doing something in the cellar—something that took many hours a day for months. What else could it be? I could only think that he was digging a tunnel to another building.”"
     },
     {
       "id": "p209",
-      "text": "“So far I had got when we went to visit the scene of action. I surprised you by beating upon the pavement with my stick. I was ascertaining whether the cellar stretched out in front or behind. It was not in front. Then I rang the bell, and, as I hoped, the assistant answered it. We have had some skirmishes, but we had never set eyes upon each other before. I hardly looked at his face. His knees were what I wished to see. You must yourself have remarked how worn, wrinkled, and stained they were. They spoke of those hours of burrowing. The only remaining point was what they were burrowing for. I walked round the corner, saw the City and Suburban Bank abutted on our friend’s premises, and felt that I had solved my problem. When you drove home after the concert I called upon Scotland Yard and upon the chairman of the bank directors, with the result that you have seen.”"
+      "text": "“So far I had got when we went to visit the scene of action. I surprised you by beating upon the pavement with my stick. I was ascertaining whether the cellar stretched out in front or behind. It was not in front. Then I rang the bell, and, as I hoped, the assistant answered it. We have had some skirmishes, but we had never set eyes upon each other before. I hardly looked at his face. His knees were what I wished to see. You must yourself have remarked how worn, wrinkled, and stained they were. They spoke of those hours of burrowing. The only remaining point was what they were burrowing for. I walked round the corner, saw the City and Suburban Bank abutted on our friend’s premises, and felt that I had solved my problem. When you drove home after the concert I called upon Scotland Yard and upon the chairman of the bank directors, with the result that you have seen.”",
+      "modern": "“I had reached this point when we went to visit the place where the crime happened. I surprised you by hitting the pavement with my walking stick. I was checking to see if the cellar went out under the front or the back. It did not go out under the front. Then I rang the doorbell, and the assistant answered it, just as I had hoped. We had exchanged a few sharp words before, but we had never seen each other in person. I barely looked at his face. I wanted to see his knees. You must have noticed how worn, wrinkled, and dirty they were. They showed that he had spent hours digging underground. The only question left was what they were digging for. I walked around the corner and saw that the City and Suburban Bank shared a wall with our friend's shop, and I knew I had solved the mystery. When you drove home after the concert, I visited Scotland Yard and the head of the bank directors, which led to what you saw tonight.”"
     },
     {
       "id": "p210",
-      "text": "“And how could you tell that they would make their attempt to-night?” I asked."
+      "text": "“And how could you tell that they would make their attempt to-night?” I asked.",
+      "modern": "“And how could you tell that they would try to rob the bank tonight?” I asked."
     },
     {
       "id": "p211",
-      "text": "“Well, when they closed their League offices that was a sign that they cared no longer about Mr. Jabez Wilson’s presence—in other words, that they had completed their tunnel. But it was essential that they should use it soon, as it might be discovered, or the bullion might be removed. Saturday would suit them better than any other day, as it would give them two days for their escape. For all these reasons I expected them to come to-night.”"
+      "text": "“Well, when they closed their League offices that was a sign that they cared no longer about Mr. Jabez Wilson’s presence—in other words, that they had completed their tunnel. But it was essential that they should use it soon, as it might be discovered, or the bullion might be removed. Saturday would suit them better than any other day, as it would give them two days for their escape. For all these reasons I expected them to come to-night.”",
+      "modern": "“Well, when they shut down their League office, it was a sign that they no longer cared about keeping Mr. Jabez Wilson busy. In other words, they had finished their tunnel. But they had to use it soon because it might be found out, or the gold might be moved. Saturday was better for them than any other day because it gave them two days to get away. For all these reasons, I expected them to come tonight.”"
     },
     {
       "id": "p212",
-      "text": "“You reasoned it out beautifully,” I exclaimed in unfeigned admiration. “It is so long a chain, and yet every link rings true.”"
+      "text": "“You reasoned it out beautifully,” I exclaimed in unfeigned admiration. “It is so long a chain, and yet every link rings true.”",
+      "modern": "“You worked it all out brilliantly,” I said, truly amazed. “It is such a long chain of reasoning, and yet every single part of it is correct.”"
     },
     {
       "id": "p213",
-      "text": "“It saved me from ennui,” he answered, yawning. “Alas! I already feel it closing in upon me. My life is spent in one long effort to escape from the commonplaces of existence. These little problems help me to do so.”"
+      "text": "“It saved me from ennui,” he answered, yawning. “Alas! I already feel it closing in upon me. My life is spent in one long effort to escape from the commonplaces of existence. These little problems help me to do so.”",
+      "modern": "“It saved me from boredom,” he answered, yawning. “Alas! I can already feel it coming back over me. My life is one long struggle to escape from ordinary, everyday life. These little problems help me do that.”"
     },
     {
       "id": "p214",
-      "text": "“And you are a benefactor of the race,” said I."
+      "text": "“And you are a benefactor of the race,” said I.",
+      "modern": "“And you are a helper of mankind,” I said."
     },
     {
       "id": "p215",
-      "text": "He shrugged his shoulders. “Well, perhaps, after all, it is of some little use,” he remarked. “‘L’homme c’est rien—l’œuvre c’est tout,’ as Gustave Flaubert wrote to George Sand.”"
+      "text": "He shrugged his shoulders. “Well, perhaps, after all, it is of some little use,” he remarked. “‘L’homme c’est rien—l’œuvre c’est tout,’ as Gustave Flaubert wrote to George Sand.”",
+      "modern": "He shrugged his shoulders. “Well, perhaps, after all, it is of some little use,” he said. “As Gustave Flaubert wrote to George Sand, ‘Man is nothing—the work is everything.’”"
     }
-  ]
+  ],
+  "recap": "Mr. Jabez Wilson visits Sherlock Holmes to report the bizarre dissolution of the \"Red-headed League,\" an organization that paid him weekly to copy the Encyclopædia Britannica for four hours every morning. Holmes deduces that the job was an elaborate trick to lure Wilson away from his pawnbroker shop so that his clever assistant, actually a notorious criminal named John Clay, could tunnel into a nearby bank vault. Holmes, Watson, a police agent, and the bank director stake out the cellar that night and successfully capture John Clay and his accomplice in the act of robbing the bank.",
+  "characters": [
+    {
+      "name": "Sherlock Holmes",
+      "note": "A brilliant, cold, and precise consulting detective living in Baker Street who uses extraordinary powers of observation and reasoning."
+    },
+    {
+      "name": "Dr. John Watson",
+      "note": "Holmes's close friend, former roommate, and chronicler, who has recently married and returned to practicing medicine."
+    },
+    {
+      "name": "Irene Adler",
+      "note": "A clever and beautiful American-born former opera singer living in London who holds a dangerous photograph threatening the King of Bohemia."
+    },
+    {
+      "name": "Wilhelm Gottsreich Sigismond von Ormstein",
+      "note": "The towering, wealthy hereditary King of Bohemia who visits Holmes in disguise under the fake name Count Von Kramm."
+    },
+    {
+      "name": "Godfrey Norton",
+      "note": "A handsome lawyer from the Inner Temple who visits Irene Adler frequently."
+    },
+    {
+      "name": "Mr. Jabez Wilson",
+      "note": "A stout, red-headed London pawnbroker who falls victim to a strange scheme involving the Red-headed League."
+    },
+    {
+      "name": "Vincent Spaulding",
+      "note": "Jabez Wilson's clever and hardworking assistant who is later revealed to be the notorious criminal John Clay in disguise."
+    },
+    {
+      "name": "Duncan Ross",
+      "note": "The man who runs the fictitious Red-headed League office, actually one of John Clay's criminal accomplices."
+    },
+    {
+      "name": "Peter Jones",
+      "note": "An official police agent from Scotland Yard who assists in catching criminals."
+    },
+    {
+      "name": "Mr. Merryweather",
+      "note": "The gloomy chairman of directors for the city bank targeted by the thieves."
+    },
+    {
+      "name": "John Clay",
+      "note": "A brilliant, aristocratic, and dangerous young criminal, thief, forger, and murderer also known as Vincent Spaulding."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "florid-faced": "having a red or flushed face.",
+    "intrusion": "entering without permission.",
+    "withdraw": "to step back or leave.",
+    "cordially": "in a warm and friendly way.",
+    "bob": "a quick, short movement of the head.",
+    "settee": "a long upholstered seat for more than one person.",
+    "judicial": "wise and careful like a judge.",
+    "bizarre": "very strange or unusual.",
+    "humdrum": "boring and ordinary.",
+    "relish": "great enjoyment.",
+    "chronicle": "to write down the history of events.",
+    "embellish": "to add false or exaggerated details.",
+    "proposition": "an idea or statement put forward.",
+    "singular": "strangely unusual.",
+    "portly": "rather fat and heavy.",
+    "endeavoured": "tried hard.",
+    "obese": "very fat.",
+    "pompous": "acting too proud and important.",
+    "frock-coat": "a man's long coat worn in the past.",
+    "drab": "dull brown or grey in colour.",
+    "albert chain": "a chain worn across the chest for a pocket watch.",
+    "frayed": "worn out at the edges.",
+    "chagrin": "annoyance or distress at failing.",
+    "manual labour": "work done with the hands.",
+    "snuff": "powdered tobacco sniffed up the nose.",
+    "freemason": "member of a secret brotherhood.",
+    "deduce": "to figure something out from clues.",
+    "gospel": "the absolute truth.",
+    "arc-and-compass": "a symbol used by freemasons.",
+    "bequest": "money or property left in a will.",
+    "eligible": "having the right to do or apply for something.",
+    "ejaculated": "said suddenly and loudly.",
+    "pawnbroker": "someone who lends money in exchange for items.",
+    "obliging": "helpful and willing to do favours.",
+    "employé": "a person who works for someone else.",
+    "crib": "here, an easy job or position.",
+    "stay-at-home": "someone who rarely leaves the house.",
+    "berths": "jobs or positions.",
+    "coster's orange barrow": "a street seller's cart full of oranges.",
+    "deal table": "a plain wooden table.",
+    "bashful": "shy.",
+    "cobbler’s wax": "a sticky wax used by shoemakers.",
+    "pensioners": "people receiving regular money from a fund.",
+    "propagation": "spreading or increasing in number.",
+    "bachelor": "an unmarried man.",
+    "billet": "a job or position.",
+    "encyclopædia britannica": "a large set of books containing all human knowledge.",
+    "press": "a large cupboard for storing things.",
+    "hoax": "a trick or practical joke.",
+    "foolscap": "an old size of writing paper.",
+    "sovereigns": "old British gold coins.",
+    "diligence": "careful and hard work.",
+    "dissolved": "officially ended or broken up.",
+    "surveyed": "looked over carefully.",
+    "rueful": "showing sorrow or pity.",
+    "overtopped": "became greater than everything else.",
+    "staggered": "greatly shocked or surprised.",
+    "solicitor": "a type of lawyer.",
+    "prank": "a playful trick.",
+    "grievance": "a complaint against an unfair situation.",
+    "ennui": "a feeling of weariness and boredom.",
+    "shabby-genteel": "looking poor but trying to appear upper-class.",
+    "consequential": "pompous and acting very important.",
+    "tenacious": "holding tightly and not letting go.",
+    "vault": "an underground room or cellar.",
+    "vulnerable": "open to attack or harm.",
+    "flags": "large flat paving stones on the floor.",
+    "imperilled": "put in danger.",
+    "divined": "guessed or figured out.",
+    "napoleons": "old French gold coins.",
+    "bullion": "gold or silver in bars or coins.",
+    "misgivings": "feelings of doubt or worry.",
+    "partie carrée": "a group of four people.",
+    "compunction": "a guilty feeling about doing something wrong.",
+    "lurid": "bright and glowing in a shocking way.",
+    "lithe": "thin, flexible, and graceful.",
+    "chisel": "a sharp metal tool for cutting wood or stone.",
+    "aperture": "an opening or hole.",
+    "blandly": "in a smooth, calm, and polite way.",
+    "derbies": "slang for handcuffs.",
+    "serenely": "calmly and peacefully.",
+    "custody": "being kept by the police.",
+    "refund": "to pay money back.",
+    "ingenious": "very clever and original.",
+    "lure": "something that tempts or attracts.",
+    "intrigue": "a secret romantic affair.",
+    "ascertaining": "finding out for sure.",
+    "unfeigned": "genuine and sincere."
+  }
 }

@@ -3,399 +3,607 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "At half-past twelve next day Lord Henry Wotton strolled from Curzon Street over to the Albany to call on his uncle, Lord Fermor, a genial if somewhat rough-mannered old bachelor, whom the outside world called selfish because it derived no particular benefit from him, but who was considered generous by Society as he fed the people who amused him. His father had been our ambassador at Madrid when Isabella was young and Prim unthought of, but had retired from the diplomatic service in a capricious moment of annoyance on not being offered the Embassy at Paris, a post to which he considered that he was fully entitled by reason of his birth, his indolence, the good English of his dispatches, and his inordinate passion for pleasure. The son, who had been his father’s secretary, had resigned along with his chief, somewhat foolishly as was thought at the time, and on succeeding some months later to the title, had set himself to the serious study of the great aristocratic art of doing absolutely nothing. He had two large town houses, but preferred to live in chambers as it was less trouble, and took most of his meals at his club. He paid some attention to the management of his collieries in the Midland counties, excusing himself for this taint of industry on the ground that the one advantage of having coal was that it enabled a gentleman to afford the decency of burning wood on his own hearth. In politics he was a Tory, except when the Tories were in office, during which period he roundly abused them for being a pack of Radicals. He was a hero to his valet, who bullied him, and a terror to most of his relations, whom he bullied in turn. Only England could have produced him, and he always said that the country was going to the dogs. His principles were out of date, but there was a good deal to be said for his prejudices."
+      "text": "At half-past twelve next day Lord Henry Wotton strolled from Curzon Street over to the Albany to call on his uncle, Lord Fermor, a genial if somewhat rough-mannered old bachelor, whom the outside world called selfish because it derived no particular benefit from him, but who was considered generous by Society as he fed the people who amused him. His father had been our ambassador at Madrid when Isabella was young and Prim unthought of, but had retired from the diplomatic service in a capricious moment of annoyance on not being offered the Embassy at Paris, a post to which he considered that he was fully entitled by reason of his birth, his indolence, the good English of his dispatches, and his inordinate passion for pleasure. The son, who had been his father’s secretary, had resigned along with his chief, somewhat foolishly as was thought at the time, and on succeeding some months later to the title, had set himself to the serious study of the great aristocratic art of doing absolutely nothing. He had two large town houses, but preferred to live in chambers as it was less trouble, and took most of his meals at his club. He paid some attention to the management of his collieries in the Midland counties, excusing himself for this taint of industry on the ground that the one advantage of having coal was that it enabled a gentleman to afford the decency of burning wood on his own hearth. In politics he was a Tory, except when the Tories were in office, during which period he roundly abused them for being a pack of Radicals. He was a hero to his valet, who bullied him, and a terror to most of his relations, whom he bullied in turn. Only England could have produced him, and he always said that the country was going to the dogs. His principles were out of date, but there was a good deal to be said for his prejudices.",
+      "modern": "At twelve-thirty the next day, Lord Henry Wotton walked from Curzon Street to the Albany to visit his uncle, Lord Fermor. His uncle was a friendly, though a bit rude, old bachelor. People outside high society called him selfish because he did not help them. However, high society thought he was generous because he gave food to people who amused him. His father had been our ambassador in Madrid when Isabella was young and before anyone knew of Prim. But his father left the diplomatic service in a sudden fit of anger because he was not given the Paris Embassy. He felt he deserved this job because of his birth, his laziness, the good English in his official letters, and his huge love for pleasure. Lord Henry had been his father's secretary and had quit at the same time, which people at the time thought was rather foolish. A few months later, he inherited the title and decided to make a serious study of the great noble art of doing nothing at all. He owned two big town houses, but chose to live in a set of rooms because it was easier, and he ate most of his meals at his club. He paid some attention to running his coal mines in the Midland counties. He excused this bit of hard work by saying the only good thing about owning coal was that it let a gentleman afford the polite habit of burning wood in his own fireplace. In politics, he was a Tory, except when the Tories were in power. During those times, he strongly yelled at them for being a bunch of Radicals. He was a hero to his valet, who bossed him around, and a scary person to most of his family members, whom he bossed around in return. Only England could have made a man like him, and he always said the country was going to ruin. His ideas were old-fashioned, but there was a lot of truth in his strong dislikes."
     },
     {
       "id": "p2",
-      "text": "When Lord Henry entered the room, he found his uncle sitting in a rough shooting-coat, smoking a cheroot and grumbling over The Times. “Well, Harry,” said the old gentleman, “what brings you out so early? I thought you dandies never got up till two, and were not visible till five.”"
+      "text": "When Lord Henry entered the room, he found his uncle sitting in a rough shooting-coat, smoking a cheroot and grumbling over The Times. “Well, Harry,” said the old gentleman, “what brings you out so early? I thought you dandies never got up till two, and were not visible till five.”",
+      "modern": "When Lord Henry walked into the room, he saw his uncle wearing a rough shooting coat, smoking a thin cigar, and complaining about The Times newspaper. \"Well, Harry,\" the old man said, \"what brings you out so early? I thought you fancy gentlemen never got out of bed until two, and nobody saw you until five.\""
     },
     {
       "id": "p3",
-      "text": "“Pure family affection, I assure you, Uncle George. I want to get something out of you.”"
+      "text": "“Pure family affection, I assure you, Uncle George. I want to get something out of you.”",
+      "modern": "\"It is pure family love, I promise you, Uncle George. I want to get something from you.\""
     },
     {
       "id": "p4",
-      "text": "“Money, I suppose,” said Lord Fermor, making a wry face. “Well, sit down and tell me all about it. Young people, nowadays, imagine that money is everything.”"
+      "text": "“Money, I suppose,” said Lord Fermor, making a wry face. “Well, sit down and tell me all about it. Young people, nowadays, imagine that money is everything.”",
+      "modern": "\"Money, I guess,\" Lord Fermor said, making a face. \"Well, sit down and tell me all about it. Young people today think money is everything.\""
     },
     {
       "id": "p5",
-      "text": "“Yes,” murmured Lord Henry, settling his button-hole in his coat; “and when they grow older they know it. But I don’t want money. It is only people who pay their bills who want that, Uncle George, and I never pay mine. Credit is the capital of a younger son, and one lives charmingly upon it. Besides, I always deal with Dartmoor’s tradesmen, and consequently they never bother me. What I want is information: not useful information, of course; useless information.”"
+      "text": "“Yes,” murmured Lord Henry, settling his button-hole in his coat; “and when they grow older they know it. But I don’t want money. It is only people who pay their bills who want that, Uncle George, and I never pay mine. Credit is the capital of a younger son, and one lives charmingly upon it. Besides, I always deal with Dartmoor’s tradesmen, and consequently they never bother me. What I want is information: not useful information, of course; useless information.”",
+      "modern": "\"Yes,\" Lord Henry whispered, fixing the flower in his coat hole; \"and when they get older, they know it is. But I do not want money. Only people who pay their bills want that, Uncle George, and I never pay mine. Debt is the money of a younger son, and a person can live wonderfully on it. Also, I always buy from Lord Dartmoor's shopkeepers, so they never trouble me. What I want is facts: not useful facts, of course; useless facts.\""
     },
     {
       "id": "p6",
-      "text": "“Well, I can tell you anything that is in an English Blue Book, Harry, although those fellows nowadays write a lot of nonsense. When I was in the Diplomatic, things were much better. But I hear they let them in now by examination. What can you expect? Examinations, sir, are pure humbug from beginning to end. If a man is a gentleman, he knows quite enough, and if he is not a gentleman, whatever he knows is bad for him.”"
+      "text": "“Well, I can tell you anything that is in an English Blue Book, Harry, although those fellows nowadays write a lot of nonsense. When I was in the Diplomatic, things were much better. But I hear they let them in now by examination. What can you expect? Examinations, sir, are pure humbug from beginning to end. If a man is a gentleman, he knows quite enough, and if he is not a gentleman, whatever he knows is bad for him.”",
+      "modern": "\"Well, I can tell you anything that is in a government report, Harry, even though those fellows today write a lot of nonsense. When I was in the diplomatic service, things were much better. But I hear they let men in now by taking tests. What else can you expect? Tests, sir, are total nonsense from start to finish. If a man is a gentleman, he knows quite enough, and if he is not a gentleman, whatever he knows is bad for him.\""
     },
     {
       "id": "p7",
-      "text": "“Mr. Dorian Gray does not belong to Blue Books, Uncle George,” said Lord Henry languidly."
+      "text": "“Mr. Dorian Gray does not belong to Blue Books, Uncle George,” said Lord Henry languidly.",
+      "modern": "\"Mr Dorian Gray is not in any government report, Uncle George,\" Lord Henry said in a lazy tone."
     },
     {
       "id": "p8",
-      "text": "“Mr. Dorian Gray? Who is he?” asked Lord Fermor, knitting his bushy white eyebrows."
+      "text": "“Mr. Dorian Gray? Who is he?” asked Lord Fermor, knitting his bushy white eyebrows.",
+      "modern": "\"Mr Dorian Gray? Who is he?\" Lord Fermor asked, pulling down his thick white eyebrows."
     },
     {
       "id": "p9",
-      "text": "“That is what I have come to learn, Uncle George. Or rather, I know who he is. He is the last Lord Kelso’s grandson. His mother was a Devereux, Lady Margaret Devereux. I want you to tell me about his mother. What was she like? Whom did she marry? You have known nearly everybody in your time, so you might have known her. I am very much interested in Mr. Gray at present. I have only just met him.”"
+      "text": "“That is what I have come to learn, Uncle George. Or rather, I know who he is. He is the last Lord Kelso’s grandson. His mother was a Devereux, Lady Margaret Devereux. I want you to tell me about his mother. What was she like? Whom did she marry? You have known nearly everybody in your time, so you might have known her. I am very much interested in Mr. Gray at present. I have only just met him.”",
+      "modern": "“That is what I have come to find out, Uncle George. Or rather, I know who he is. He is the grandson of the late Lord Kelso. His mother was a Devereux, Lady Margaret Devereux. I want you to tell me about her. What was she like? Who did she marry? You have known almost everyone in your time, so you might have known her. I am very interested in Mr. Gray right now. I have only just met him.”"
     },
     {
       "id": "p10",
-      "text": "“Kelso’s grandson!” echoed the old gentleman. “Kelso’s grandson! ... Of course.... I knew his mother intimately. I believe I was at her christening. She was an extraordinarily beautiful girl, Margaret Devereux, and made all the men frantic by running away with a penniless young fellow—a mere nobody, sir, a subaltern in a foot regiment, or something of that kind. Certainly. I remember the whole thing as if it happened yesterday. The poor chap was killed in a duel at Spa a few months after the marriage. There was an ugly story about it. They said Kelso got some rascally adventurer, some Belgian brute, to insult his son-in-law in public—paid him, sir, to do it, paid him—and that the fellow spitted his man as if he had been a pigeon. The thing was hushed up, but, egad, Kelso ate his chop alone at the club for some time afterwards. He brought his daughter back with him, I was told, and she never spoke to him again. Oh, yes; it was a bad business. The girl died, too, died within a year. So she left a son, did she? I had forgotten that. What sort of boy is he? If he is like his mother, he must be a good-looking chap.”"
+      "text": "“Kelso’s grandson!” echoed the old gentleman. “Kelso’s grandson! ... Of course.... I knew his mother intimately. I believe I was at her christening. She was an extraordinarily beautiful girl, Margaret Devereux, and made all the men frantic by running away with a penniless young fellow—a mere nobody, sir, a subaltern in a foot regiment, or something of that kind. Certainly. I remember the whole thing as if it happened yesterday. The poor chap was killed in a duel at Spa a few months after the marriage. There was an ugly story about it. They said Kelso got some rascally adventurer, some Belgian brute, to insult his son-in-law in public—paid him, sir, to do it, paid him—and that the fellow spitted his man as if he had been a pigeon. The thing was hushed up, but, egad, Kelso ate his chop alone at the club for some time afterwards. He brought his daughter back with him, I was told, and she never spoke to him again. Oh, yes; it was a bad business. The girl died, too, died within a year. So she left a son, did she? I had forgotten that. What sort of boy is he? If he is like his mother, he must be a good-looking chap.”",
+      "modern": "“Kelso’s grandson!” repeated the old man. “Kelso’s grandson! ... Of course.... I knew his mother very well. I think I was at her christening. Margaret Devereux was a very beautiful girl. She drove all the men crazy by running away with a poor young man—a complete nobody, sir, a low-ranking officer in an infantry regiment, or something like that. Yes. I remember the whole thing as if it happened yesterday. The poor fellow was killed in a duel at Spa a few months after they married. There was an unpleasant story about it. People said Kelso hired some criminal adventurer, some Belgian brute, to insult his son-in-law in public—paid him, sir, to do it, paid him—and that the man killed his opponent easily. The matter was kept quiet, but, by Jove, Kelso ate his meals alone at the club for a while afterwards. I was told he brought his daughter back home, and she never spoke to him again. Oh, yes; it was a bad affair. The girl died too, within a year. So she left a son, did she? I had forgotten that. What kind of boy is he? If he looks like his mother, he must be a handsome fellow.”"
     },
     {
       "id": "p11",
-      "text": "“He is very good-looking,” assented Lord Henry."
+      "text": "“He is very good-looking,” assented Lord Henry.",
+      "modern": "“He is very handsome,” agreed Lord Henry."
     },
     {
       "id": "p12",
-      "text": "“I hope he will fall into proper hands,” continued the old man. “He should have a pot of money waiting for him if Kelso did the right thing by him. His mother had money, too. All the Selby property came to her, through her grandfather. Her grandfather hated Kelso, thought him a mean dog. He was, too. Came to Madrid once when I was there. Egad, I was ashamed of him. The Queen used to ask me about the English noble who was always quarrelling with the cabmen about their fares. They made quite a story of it. I didn’t dare show my face at Court for a month. I hope he treated his grandson better than he did the jarvies.”"
+      "text": "“I hope he will fall into proper hands,” continued the old man. “He should have a pot of money waiting for him if Kelso did the right thing by him. His mother had money, too. All the Selby property came to her, through her grandfather. Her grandfather hated Kelso, thought him a mean dog. He was, too. Came to Madrid once when I was there. Egad, I was ashamed of him. The Queen used to ask me about the English noble who was always quarrelling with the cabmen about their fares. They made quite a story of it. I didn’t dare show my face at Court for a month. I hope he treated his grandson better than he did the jarvies.”",
+      "modern": "“I hope he is looked after properly,” the old man went on. “He should have a lot of money waiting for him if Kelso treated him fairly. His mother had money too. All the Selby estate came to her through her grandfather. Her grandfather hated Kelso and thought he was a mean person. He was, too. He came to Madrid once when I was there. By Jove, I was ashamed of him. The Queen used to ask me about the English nobleman who was always fighting with cab drivers about their prices. It became quite a joke. I did not dare show my face at the royal court for a month. I hope he treated his grandson better than he treated the cabmen.”"
     },
     {
       "id": "p13",
-      "text": "“I don’t know,” answered Lord Henry. “I fancy that the boy will be well off. He is not of age yet. He has Selby, I know. He told me so. And ... his mother was very beautiful?”"
+      "text": "“I don’t know,” answered Lord Henry. “I fancy that the boy will be well off. He is not of age yet. He has Selby, I know. He told me so. And ... his mother was very beautiful?”",
+      "modern": "“I do not know,” replied Lord Henry. “I think the boy will be rich. He is not twenty-one yet. I know he has Selby. He told me so. And ... his mother was very beautiful?”"
     },
     {
       "id": "p14",
-      "text": "“Margaret Devereux was one of the loveliest creatures I ever saw, Harry. What on earth induced her to behave as she did, I never could understand. She could have married anybody she chose. Carlington was mad after her. She was romantic, though. All the women of that family were. The men were a poor lot, but, egad! the women were wonderful. Carlington went on his knees to her. Told me so himself. She laughed at him, and there wasn’t a girl in London at the time who wasn’t after him. And by the way, Harry, talking about silly marriages, what is this humbug your father tells me about Dartmoor wanting to marry an American? Ain’t English girls good enough for him?”"
+      "text": "“Margaret Devereux was one of the loveliest creatures I ever saw, Harry. What on earth induced her to behave as she did, I never could understand. She could have married anybody she chose. Carlington was mad after her. She was romantic, though. All the women of that family were. The men were a poor lot, but, egad! the women were wonderful. Carlington went on his knees to her. Told me so himself. She laughed at him, and there wasn’t a girl in London at the time who wasn’t after him. And by the way, Harry, talking about silly marriages, what is this humbug your father tells me about Dartmoor wanting to marry an American? Ain’t English girls good enough for him?”",
+      "modern": "“Margaret Devereux was one of the prettiest women I ever saw, Harry. I could never understand why she acted the way she did. She could have married anyone she wanted. Carlington was crazy about her. She was romantic, though. All the women in that family were. The men were not very good, but, by Jove! the women were amazing. Carlington got down on his knees for her. He told me so himself. She laughed at him, even though every girl in London at the time wanted to marry him. And by the way, Harry, speaking of foolish marriages, what is this nonsense your father tells me about Dartmoor wanting to marry an American? Are English girls not good enough for him?”"
     },
     {
       "id": "p15",
-      "text": "“It is rather fashionable to marry Americans just now, Uncle George.”"
+      "text": "“It is rather fashionable to marry Americans just now, Uncle George.”",
+      "modern": "“It is rather fashionable to marry Americans right now, Uncle George.”"
     },
     {
       "id": "p16",
-      "text": "“I’ll back English women against the world, Harry,” said Lord Fermor, striking the table with his fist."
+      "text": "“I’ll back English women against the world, Harry,” said Lord Fermor, striking the table with his fist.",
+      "modern": "“I will bet on English women against the whole world, Harry,” said Lord Fermor, hitting the table with his fist."
     },
     {
       "id": "p17",
-      "text": "“The betting is on the Americans.”"
+      "text": "“The betting is on the Americans.”",
+      "modern": "“People are betting on the Americans.”"
     },
     {
       "id": "p18",
-      "text": "“They don’t last, I am told,” muttered his uncle."
+      "text": "“They don’t last, I am told,” muttered his uncle.",
+      "modern": "“I am told they do not last,” his uncle muttered."
     },
     {
       "id": "p19",
-      "text": "“A long engagement exhausts them, but they are capital at a steeplechase. They take things flying. I don’t think Dartmoor has a chance.”"
+      "text": "“A long engagement exhausts them, but they are capital at a steeplechase. They take things flying. I don’t think Dartmoor has a chance.”",
+      "modern": "“A long engagement wears them out, but they are great at a steeplechase. They do things in a rush. I do not think Dartmoor has a chance.”"
     },
     {
       "id": "p20",
-      "text": "“Who are her people?” grumbled the old gentleman. “Has she got any?”"
+      "text": "“Who are her people?” grumbled the old gentleman. “Has she got any?”",
+      "modern": "“Who are her family?” the old man grumbled. “Does she have any?”"
     },
     {
       "id": "p21",
-      "text": "Lord Henry shook his head. “American girls are as clever at concealing their parents, as English women are at concealing their past,” he said, rising to go."
+      "text": "Lord Henry shook his head. “American girls are as clever at concealing their parents, as English women are at concealing their past,” he said, rising to go.",
+      "modern": "Lord Henry shook his head. “American girls are as good at hiding their parents as English women are at hiding their past,” he said, standing up to leave."
     },
     {
       "id": "p22",
-      "text": "“They are pork-packers, I suppose?”"
+      "text": "“They are pork-packers, I suppose?”",
+      "modern": "“They pack pork, I expect?”"
     },
     {
       "id": "p23",
-      "text": "“I hope so, Uncle George, for Dartmoor’s sake. I am told that pork-packing is the most lucrative profession in America, after politics.”"
+      "text": "“I hope so, Uncle George, for Dartmoor’s sake. I am told that pork-packing is the most lucrative profession in America, after politics.”",
+      "modern": "“I hope so, Uncle George, for Dartmoor’s good. I hear that pork-packing is the most profitable job in America, next to politics.”"
     },
     {
       "id": "p24",
-      "text": "“Is she pretty?”"
+      "text": "“Is she pretty?”",
+      "modern": "“Is she pretty?”"
     },
     {
       "id": "p25",
-      "text": "“She behaves as if she was beautiful. Most American women do. It is the secret of their charm.”"
+      "text": "“She behaves as if she was beautiful. Most American women do. It is the secret of their charm.”",
+      "modern": "“She acts as if she were good-looking. Most American women do. That is the secret of their charm.”"
     },
     {
       "id": "p26",
-      "text": "“Why can’t these American women stay in their own country? They are always telling us that it is the paradise for women.”"
+      "text": "“Why can’t these American women stay in their own country? They are always telling us that it is the paradise for women.”",
+      "modern": "“Why cannot these American women stay in their own country? They are always telling us that it is a paradise for women.”"
     },
     {
       "id": "p27",
-      "text": "“It is. That is the reason why, like Eve, they are so excessively anxious to get out of it,” said Lord Henry. “Good-bye, Uncle George. I shall be late for lunch, if I stop any longer. Thanks for giving me the information I wanted. I always like to know everything about my new friends, and nothing about my old ones.”"
+      "text": "“It is. That is the reason why, like Eve, they are so excessively anxious to get out of it,” said Lord Henry. “Good-bye, Uncle George. I shall be late for lunch, if I stop any longer. Thanks for giving me the information I wanted. I always like to know everything about my new friends, and nothing about my old ones.”",
+      "modern": "“It is. That is the reason why, like Eve, they are so very eager to get out of it,” said Lord Henry. “Goodbye, Uncle George. I will be late for lunch if I stay any longer. Thanks for giving me the information I wanted. I always like to know everything about my new friends, and nothing about my old ones.”"
     },
     {
       "id": "p28",
-      "text": "“Where are you lunching, Harry?”"
+      "text": "“Where are you lunching, Harry?”",
+      "modern": "“Where are you having lunch, Harry?”"
     },
     {
       "id": "p29",
-      "text": "“At Aunt Agatha’s. I have asked myself and Mr. Gray. He is her latest protégé.”"
+      "text": "“At Aunt Agatha’s. I have asked myself and Mr. Gray. He is her latest protégé.”",
+      "modern": "“At Aunt Agatha’s. I have invited myself and Mr. Gray. He is her newest favourite.”"
     },
     {
       "id": "p30",
-      "text": "“Humph! tell your Aunt Agatha, Harry, not to bother me any more with her charity appeals. I am sick of them. Why, the good woman thinks that I have nothing to do but to write cheques for her silly fads.”"
+      "text": "“Humph! tell your Aunt Agatha, Harry, not to bother me any more with her charity appeals. I am sick of them. Why, the good woman thinks that I have nothing to do but to write cheques for her silly fads.”",
+      "modern": "“Humph! Tell your Aunt Agatha, Harry, not to bother me any more with her requests for charity. I am sick of them. Why, the good woman thinks I have nothing to do but write cheques for her silly hobbies.”"
     },
     {
       "id": "p31",
-      "text": "“All right, Uncle George, I’ll tell her, but it won’t have any effect. Philanthropic people lose all sense of humanity. It is their distinguishing characteristic.”"
+      "text": "“All right, Uncle George, I’ll tell her, but it won’t have any effect. Philanthropic people lose all sense of humanity. It is their distinguishing characteristic.”",
+      "modern": "“Alright, Uncle George, I will tell her, but it will not make any difference. People who do charity lose all sense of humanity. That is what makes them stand out.”"
     },
     {
       "id": "p32",
-      "text": "The old gentleman growled approvingly and rang the bell for his servant. Lord Henry passed up the low arcade into Burlington Street and turned his steps in the direction of Berkeley Square."
+      "text": "The old gentleman growled approvingly and rang the bell for his servant. Lord Henry passed up the low arcade into Burlington Street and turned his steps in the direction of Berkeley Square.",
+      "modern": "The old gentleman growled in agreement and rang the bell for his servant. Lord Henry walked through the low arcade into Burlington Street and headed towards Berkeley Square."
     },
     {
       "id": "p33",
-      "text": "So that was the story of Dorian Gray’s parentage. Crudely as it had been told to him, it had yet stirred him by its suggestion of a strange, almost modern romance. A beautiful woman risking everything for a mad passion. A few wild weeks of happiness cut short by a hideous, treacherous crime. Months of voiceless agony, and then a child born in pain. The mother snatched away by death, the boy left to solitude and the tyranny of an old and loveless man. Yes; it was an interesting background. It posed the lad, made him more perfect, as it were. Behind every exquisite thing that existed, there was something tragic. Worlds had to be in travail, that the meanest flower might blow.... And how charming he had been at dinner the night before, as with startled eyes and lips parted in frightened pleasure he had sat opposite to him at the club, the red candleshades staining to a richer rose the wakening wonder of his face. Talking to him was like playing upon an exquisite violin. He answered to every touch and thrill of the bow.... There was something terribly enthralling in the exercise of influence. No other activity was like it. To project one’s soul into some gracious form, and let it tarry there for a moment; to hear one’s own intellectual views echoed back to one with all the added music of passion and youth; to convey one’s temperament into another as though it were a subtle fluid or a strange perfume: there was a real joy in that—perhaps the most satisfying joy left to us in an age so limited and vulgar as our own, an age grossly carnal in its pleasures, and grossly common in its aims.... He was a marvellous type, too, this lad, whom by so curious a chance he had met in Basil’s studio, or could be fashioned into a marvellous type, at any rate. Grace was his, and the white purity of boyhood, and beauty such as old Greek marbles kept for us. There was nothing that one could not do with him. He could be made a Titan or a toy. What a pity it was that such beauty was destined to fade! ... And Basil? From a psychological point of view, how interesting he was! The new manner in art, the fresh mode of looking at life, suggested so strangely by the merely visible presence of one who was unconscious of it all; the silent spirit that dwelt in dim woodland, and walked unseen in open field, suddenly showing herself, Dryadlike and not afraid, because in his soul who sought for her there had been wakened that wonderful vision to which alone are wonderful things revealed; the mere shapes and patterns of things becoming, as it were, refined, and gaining a kind of symbolical value, as though they were themselves patterns of some other and more perfect form whose shadow they made real: how strange it all was! He remembered something like it in history. Was it not Plato, that artist in thought, who had first analyzed it? Was it not Buonarotti who had carved it in the coloured marbles of a sonnet-sequence? But in our own century it was strange.... Yes; he would try to be to Dorian Gray what, without knowing it, the lad was to the painter who had fashioned the wonderful portrait. He would seek to dominate him—had already, indeed, half done so. He would make that wonderful spirit his own. There was something fascinating in this son of love and death."
+      "text": "So that was the story of Dorian Gray’s parentage. Crudely as it had been told to him, it had yet stirred him by its suggestion of a strange, almost modern romance. A beautiful woman risking everything for a mad passion. A few wild weeks of happiness cut short by a hideous, treacherous crime. Months of voiceless agony, and then a child born in pain. The mother snatched away by death, the boy left to solitude and the tyranny of an old and loveless man. Yes; it was an interesting background. It posed the lad, made him more perfect, as it were. Behind every exquisite thing that existed, there was something tragic. Worlds had to be in travail, that the meanest flower might blow.... And how charming he had been at dinner the night before, as with startled eyes and lips parted in frightened pleasure he had sat opposite to him at the club, the red candleshades staining to a richer rose the wakening wonder of his face. Talking to him was like playing upon an exquisite violin. He answered to every touch and thrill of the bow.... There was something terribly enthralling in the exercise of influence. No other activity was like it. To project one’s soul into some gracious form, and let it tarry there for a moment; to hear one’s own intellectual views echoed back to one with all the added music of passion and youth; to convey one’s temperament into another as though it were a subtle fluid or a strange perfume: there was a real joy in that—perhaps the most satisfying joy left to us in an age so limited and vulgar as our own, an age grossly carnal in its pleasures, and grossly common in its aims.... He was a marvellous type, too, this lad, whom by so curious a chance he had met in Basil’s studio, or could be fashioned into a marvellous type, at any rate. Grace was his, and the white purity of boyhood, and beauty such as old Greek marbles kept for us. There was nothing that one could not do with him. He could be made a Titan or a toy. What a pity it was that such beauty was destined to fade! ... And Basil? From a psychological point of view, how interesting he was! The new manner in art, the fresh mode of looking at life, suggested so strangely by the merely visible presence of one who was unconscious of it all; the silent spirit that dwelt in dim woodland, and walked unseen in open field, suddenly showing herself, Dryadlike and not afraid, because in his soul who sought for her there had been wakened that wonderful vision to which alone are wonderful things revealed; the mere shapes and patterns of things becoming, as it were, refined, and gaining a kind of symbolical value, as though they were themselves patterns of some other and more perfect form whose shadow they made real: how strange it all was! He remembered something like it in history. Was it not Plato, that artist in thought, who had first analyzed it? Was it not Buonarotti who had carved it in the coloured marbles of a sonnet-sequence? But in our own century it was strange.... Yes; he would try to be to Dorian Gray what, without knowing it, the lad was to the painter who had fashioned the wonderful portrait. He would seek to dominate him—had already, indeed, half done so. He would make that wonderful spirit his own. There was something fascinating in this son of love and death.",
+      "modern": "So that was the story of Dorian Gray's birth. Even though it was told to him simply, it still moved him because it sounded like a strange, almost modern romance. A beautiful woman risked everything for a crazy passion. A few wild weeks of happiness were cut short by a cruel and traitorous crime. There were months of silent agony, and then a child was born in pain. The mother was taken away by death, and the boy was left alone with the strict rule of an old man who did not love him. Yes, it was an interesting background. It gave the boy a dramatic setting and made him seem even more perfect. Behind every lovely thing that existed, there was some tragedy. The world had to suffer so that even the smallest flower could bloom. And how charming Dorian had been at dinner the night before! He had sat across from him at the club with wide, startled eyes and lips parted in frightened pleasure, while the red candle shades made the growing wonder on his face look even more rosy. Talking to him was like playing a fine violin. He reacted to every touch and thrill of the bow. There is something terribly exciting about having influence over someone. No other activity is like it. Putting your own soul into a lovely body and letting it stay there for a moment; hearing your own intellectual thoughts echoed back with all the added music of passion and youth; passing your personality into someone else like a gentle liquid or a strange perfume—there was real joy in that. It is perhaps the most satisfying joy left to us in an age as limited and vulgar as our own, an age that cares too much for bodily pleasures and has low, common goals. This boy was also a marvellous type, whom he had met by such a strange chance in Basil's studio, or at least he could be shaped into a marvellous type. He had grace, the white purity of boyhood, and a beauty like the old Greek marble statues. You could do anything with him. He could be made into a giant or a toy. What a pity that such beauty was meant to fade! And Basil? From a psychological point of view, how interesting he was! The new style in art and the fresh way of looking at life came so strangely from the mere presence of a boy who was not even aware of it. It was like a silent spirit that lived in a dim wood and walked unseen in an open field, suddenly showing herself like a wood nymph without fear, because the person looking for her had woken up to that wonderful vision which is the only way wonderful things are revealed. The mere shapes and patterns of things seemed to become more refined, gaining a kind of symbolical value, as if they were patterns of some other, more perfect form that they made real. How strange it all was! He remembered something like it in history. Wasn't it Plato, that artist in thought, who first analyzed it? Wasn't it Michelangelo who carved it into the coloured marbles of a sonnet sequence? But it was strange in our own century. Yes, he would try to be to Dorian Gray what the boy, without knowing it, was to the painter who made that wonderful portrait. He would try to control him, and had indeed already half done so. He would make that wonderful spirit his own. There was something fascinating about this son of love and death."
     },
     {
       "id": "p34",
-      "text": "Suddenly he stopped and glanced up at the houses. He found that he had passed his aunt’s some distance, and, smiling to himself, turned back. When he entered the somewhat sombre hall, the butler told him that they had gone in to lunch. He gave one of the footmen his hat and stick and passed into the dining-room."
+      "text": "Suddenly he stopped and glanced up at the houses. He found that he had passed his aunt’s some distance, and, smiling to himself, turned back. When he entered the somewhat sombre hall, the butler told him that they had gone in to lunch. He gave one of the footmen his hat and stick and passed into the dining-room.",
+      "modern": "Suddenly he stopped and looked up at the houses. He realised he had walked past his aunt's house quite a bit, and smiling to himself, he turned back. When he went into the rather dark hall, the butler told him that the others had already gone in to lunch. He gave his hat and stick to one of the footmen and walked into the dining-room."
     },
     {
       "id": "p35",
-      "text": "“Late as usual, Harry,” cried his aunt, shaking her head at him."
+      "text": "“Late as usual, Harry,” cried his aunt, shaking her head at him.",
+      "modern": "“Late as usual, Harry,” cried his aunt, shaking her head at him."
     },
     {
       "id": "p36",
-      "text": "He invented a facile excuse, and having taken the vacant seat next to her, looked round to see who was there. Dorian bowed to him shyly from the end of the table, a flush of pleasure stealing into his cheek. Opposite was the Duchess of Harley, a lady of admirable good-nature and good temper, much liked by every one who knew her, and of those ample architectural proportions that in women who are not duchesses are described by contemporary historians as stoutness. Next to her sat, on her right, Sir Thomas Burdon, a Radical member of Parliament, who followed his leader in public life and in private life followed the best cooks, dining with the Tories and thinking with the Liberals, in accordance with a wise and well-known rule. The post on her left was occupied by Mr. Erskine of Treadley, an old gentleman of considerable charm and culture, who had fallen, however, into bad habits of silence, having, as he explained once to Lady Agatha, said everything that he had to say before he was thirty. His own neighbour was Mrs. Vandeleur, one of his aunt’s oldest friends, a perfect saint amongst women, but so dreadfully dowdy that she reminded one of a badly bound hymn-book. Fortunately for him she had on the other side Lord Faudel, a most intelligent middle-aged mediocrity, as bald as a ministerial statement in the House of Commons, with whom she was conversing in that intensely earnest manner which is the one unpardonable error, as he remarked once himself, that all really good people fall into, and from which none of them ever quite escape."
+      "text": "He invented a facile excuse, and having taken the vacant seat next to her, looked round to see who was there. Dorian bowed to him shyly from the end of the table, a flush of pleasure stealing into his cheek. Opposite was the Duchess of Harley, a lady of admirable good-nature and good temper, much liked by every one who knew her, and of those ample architectural proportions that in women who are not duchesses are described by contemporary historians as stoutness. Next to her sat, on her right, Sir Thomas Burdon, a Radical member of Parliament, who followed his leader in public life and in private life followed the best cooks, dining with the Tories and thinking with the Liberals, in accordance with a wise and well-known rule. The post on her left was occupied by Mr. Erskine of Treadley, an old gentleman of considerable charm and culture, who had fallen, however, into bad habits of silence, having, as he explained once to Lady Agatha, said everything that he had to say before he was thirty. His own neighbour was Mrs. Vandeleur, one of his aunt’s oldest friends, a perfect saint amongst women, but so dreadfully dowdy that she reminded one of a badly bound hymn-book. Fortunately for him she had on the other side Lord Faudel, a most intelligent middle-aged mediocrity, as bald as a ministerial statement in the House of Commons, with whom she was conversing in that intensely earnest manner which is the one unpardonable error, as he remarked once himself, that all really good people fall into, and from which none of them ever quite escape.",
+      "modern": "He made up a quick excuse, took the empty seat next to her, and looked around to see who was there. Dorian bowed to him shyly from the end of the table, and a flush of pleasure appeared on his cheek. Sitting opposite was the Duchess of Harley, a very kind-natured and good-tempered lady. Everyone who knew her liked her. She had a large frame, which historians call stoutness when it belongs to women who are not duchesses. Next to her on the right sat Sir Thomas Burdon, a Radical member of Parliament. In public life, he followed his leader, but in private life, he followed the best cooks. He dined with the Tories and thought with the Liberals, which was a wise and well-known rule. The seat on her left belonged to Mr. Erskine of Treadley. He was an old gentleman with a lot of charm and culture, but he had fallen into the bad habit of being silent. As he once explained to Lady Agatha, he had said everything he had to say before he was thirty. Lord Henry's own neighbour was Mrs. Vandeleur, one of his aunt's oldest friends. She was a complete saint among women, but she dressed so terribly old-fashioned that she reminded him of a badly bound hymn book. Luckily for him, she had Lord Faudel on her other side. Lord Faudel was a very intelligent, middle-aged, ordinary man, as bald as a government report in the House of Commons. She was talking to him with that intense seriousness which, as he once remarked himself, is the one unforgivable mistake that all truly good people make and never quite escape from."
     },
     {
       "id": "p37",
-      "text": "“We are talking about poor Dartmoor, Lord Henry,” cried the duchess, nodding pleasantly to him across the table. “Do you think he will really marry this fascinating young person?”"
+      "text": "“We are talking about poor Dartmoor, Lord Henry,” cried the duchess, nodding pleasantly to him across the table. “Do you think he will really marry this fascinating young person?”",
+      "modern": "“We are talking about poor Dartmoor, Lord Henry,” cried the duchess, nodding pleasantly to him across the table. “Do you think he will really marry this fascinating young person?”"
     },
     {
       "id": "p38",
-      "text": "“I believe she has made up her mind to propose to him, Duchess.”"
+      "text": "“I believe she has made up her mind to propose to him, Duchess.”",
+      "modern": "“I believe she has made up her mind to propose to him, Duchess.”"
     },
     {
       "id": "p39",
-      "text": "“How dreadful!” exclaimed Lady Agatha. “Really, some one should interfere.”"
+      "text": "“How dreadful!” exclaimed Lady Agatha. “Really, some one should interfere.”",
+      "modern": "“How dreadful!” exclaimed Lady Agatha. “Really, someone should interfere.”"
     },
     {
       "id": "p40",
-      "text": "“I am told, on excellent authority, that her father keeps an American dry-goods store,” said Sir Thomas Burdon, looking supercilious."
+      "text": "“I am told, on excellent authority, that her father keeps an American dry-goods store,” said Sir Thomas Burdon, looking supercilious.",
+      "modern": "“I am told on very good authority that her father owns an American dry-goods store,” said Sir Thomas Burdon, looking proud and stuck-up. (He cared deeply about proper social standing.)"
     },
     {
       "id": "p41",
-      "text": "“My uncle has already suggested pork-packing, Sir Thomas.”"
+      "text": "“My uncle has already suggested pork-packing, Sir Thomas.”",
+      "modern": "\"My uncle has already suggested the pork-packing business, Sir Thomas.\""
     },
     {
       "id": "p42",
-      "text": "“Dry-goods! What are American dry-goods?” asked the duchess, raising her large hands in wonder and accentuating the verb."
+      "text": "“Dry-goods! What are American dry-goods?” asked the duchess, raising her large hands in wonder and accentuating the verb.",
+      "modern": "\"Dry-goods! What are American dry-goods?\" asked the duchess, lifting her large hands in surprise and stressing the verb."
     },
     {
       "id": "p43",
-      "text": "“American novels,” answered Lord Henry, helping himself to some quail."
+      "text": "“American novels,” answered Lord Henry, helping himself to some quail.",
+      "modern": "\"American novels,\" replied Lord Henry, as he served himself some quail."
     },
     {
       "id": "p44",
-      "text": "The duchess looked puzzled."
+      "text": "The duchess looked puzzled.",
+      "modern": "The duchess looked confused."
     },
     {
       "id": "p45",
-      "text": "“Don’t mind him, my dear,” whispered Lady Agatha. “He never means anything that he says.”"
+      "text": "“Don’t mind him, my dear,” whispered Lady Agatha. “He never means anything that he says.”",
+      "modern": "\"Do not pay attention to him, my dear,\" whispered Lady Agatha. \"He never means anything that he says.\" (This is ironic.)"
     },
     {
       "id": "p46",
-      "text": "“When America was discovered,” said the Radical member—and he began to give some wearisome facts. Like all people who try to exhaust a subject, he exhausted his listeners. The duchess sighed and exercised her privilege of interruption. “I wish to goodness it never had been discovered at all!” she exclaimed. “Really, our girls have no chance nowadays. It is most unfair.”"
+      "text": "“When America was discovered,” said the Radical member—and he began to give some wearisome facts. Like all people who try to exhaust a subject, he exhausted his listeners. The duchess sighed and exercised her privilege of interruption. “I wish to goodness it never had been discovered at all!” she exclaimed. “Really, our girls have no chance nowadays. It is most unfair.”",
+      "modern": "\"When America was discovered,\" said the Radical member, and he started to share some boring facts. Just like everyone who tries to cover every detail of a topic, he bored the people listening. The duchess sighed and used her right to interrupt. \"I truly wish it had never been discovered at all!\" she cried out. \"Honestly, our girls have no chance nowadays. It is very unfair.\""
     },
     {
       "id": "p47",
-      "text": "“Perhaps, after all, America never has been discovered,” said Mr. Erskine; “I myself would say that it had merely been detected.”"
+      "text": "“Perhaps, after all, America never has been discovered,” said Mr. Erskine; “I myself would say that it had merely been detected.”",
+      "modern": "\"Perhaps, after all, America has never been discovered,\" said Mr. Erskine; \"I would say myself that it has merely been spotted.\""
     },
     {
       "id": "p48",
-      "text": "“Oh! but I have seen specimens of the inhabitants,” answered the duchess vaguely. “I must confess that most of them are extremely pretty. And they dress well, too. They get all their dresses in Paris. I wish I could afford to do the same.”"
+      "text": "“Oh! but I have seen specimens of the inhabitants,” answered the duchess vaguely. “I must confess that most of them are extremely pretty. And they dress well, too. They get all their dresses in Paris. I wish I could afford to do the same.”",
+      "modern": "\"Oh! But I have seen examples of the people who live there,\" replied the duchess in an unclear way. \"I must admit that most of them are very pretty. And they dress well, too. They buy all their dresses in Paris. I wish I could afford to do the same.\""
     },
     {
       "id": "p49",
-      "text": "“They say that when good Americans die they go to Paris,” chuckled Sir Thomas, who had a large wardrobe of Humour’s cast-off clothes."
+      "text": "“They say that when good Americans die they go to Paris,” chuckled Sir Thomas, who had a large wardrobe of Humour’s cast-off clothes.",
+      "modern": "“They say that when good Americans die they go to Paris,” laughed Sir Thomas, who liked to reuse old jokes."
     },
     {
       "id": "p50",
-      "text": "“Really! And where do bad Americans go to when they die?” inquired the duchess."
+      "text": "“Really! And where do bad Americans go to when they die?” inquired the duchess.",
+      "modern": "“Really! And where do bad Americans go to when they die?” asked the duchess."
     },
     {
       "id": "p51",
-      "text": "“They go to America,” murmured Lord Henry."
+      "text": "“They go to America,” murmured Lord Henry.",
+      "modern": "“They go to America,” whispered Lord Henry."
     },
     {
       "id": "p52",
-      "text": "Sir Thomas frowned. “I am afraid that your nephew is prejudiced against that great country,” he said to Lady Agatha. “I have travelled all over it in cars provided by the directors, who, in such matters, are extremely civil. I assure you that it is an education to visit it.”"
+      "text": "Sir Thomas frowned. “I am afraid that your nephew is prejudiced against that great country,” he said to Lady Agatha. “I have travelled all over it in cars provided by the directors, who, in such matters, are extremely civil. I assure you that it is an education to visit it.”",
+      "modern": "Sir Thomas frowned. “I am afraid that your nephew is biased against that great country,” he said to Lady Agatha. “I have travelled all over it in railway carriages given by the company directors, who are very polite in such matters. I assure you that visiting it is an education.”"
     },
     {
       "id": "p53",
-      "text": "“But must we really see Chicago in order to be educated?” asked Mr. Erskine plaintively. “I don’t feel up to the journey.”"
+      "text": "“But must we really see Chicago in order to be educated?” asked Mr. Erskine plaintively. “I don’t feel up to the journey.”",
+      "modern": "“But do we really have to see Chicago to be educated?” asked Mr. Erskine in a sad voice. “I do not feel strong enough for the journey.”"
     },
     {
       "id": "p54",
-      "text": "Sir Thomas waved his hand. “Mr. Erskine of Treadley has the world on his shelves. We practical men like to see things, not to read about them. The Americans are an extremely interesting people. They are absolutely reasonable. I think that is their distinguishing characteristic. Yes, Mr. Erskine, an absolutely reasonable people. I assure you there is no nonsense about the Americans.”"
+      "text": "Sir Thomas waved his hand. “Mr. Erskine of Treadley has the world on his shelves. We practical men like to see things, not to read about them. The Americans are an extremely interesting people. They are absolutely reasonable. I think that is their distinguishing characteristic. Yes, Mr. Erskine, an absolutely reasonable people. I assure you there is no nonsense about the Americans.”",
+      "modern": "Sir Thomas waved his hand. “Mr. Erskine of Treadley has the world in his books. We practical men like to see things, not to read about them. The Americans are a very interesting people. They are completely sensible. I think that is what makes them special. Yes, Mr. Erskine, a completely sensible people. I assure you there is no nonsense about the Americans.”"
     },
     {
       "id": "p55",
-      "text": "“How dreadful!” cried Lord Henry. “I can stand brute force, but brute reason is quite unbearable. There is something unfair about its use. It is hitting below the intellect.”"
+      "text": "“How dreadful!” cried Lord Henry. “I can stand brute force, but brute reason is quite unbearable. There is something unfair about its use. It is hitting below the intellect.”",
+      "modern": "“How awful!” cried Lord Henry. (He was being sarcastic.) “I can stand brute force, but brute reason is quite unbearable. There is something unfair about using it. It is like hitting below the intellect.”"
     },
     {
       "id": "p56",
-      "text": "“I do not understand you,” said Sir Thomas, growing rather red."
+      "text": "“I do not understand you,” said Sir Thomas, growing rather red.",
+      "modern": "“I do not understand you,” said Sir Thomas, turning rather red."
     },
     {
       "id": "p57",
-      "text": "“I do, Lord Henry,” murmured Mr. Erskine, with a smile."
+      "text": "“I do, Lord Henry,” murmured Mr. Erskine, with a smile.",
+      "modern": "“I do, Lord Henry,” said Mr. Erskine softly, with a smile."
     },
     {
       "id": "p58",
-      "text": "“Paradoxes are all very well in their way....” rejoined the baronet."
+      "text": "“Paradoxes are all very well in their way....” rejoined the baronet.",
+      "modern": "“Contradictory statements are all very well in their own way,” replied the baronet."
     },
     {
       "id": "p59",
-      "text": "“Was that a paradox?” asked Mr. Erskine. “I did not think so. Perhaps it was. Well, the way of paradoxes is the way of truth. To test reality we must see it on the tight rope. When the verities become acrobats, we can judge them.”"
+      "text": "“Was that a paradox?” asked Mr. Erskine. “I did not think so. Perhaps it was. Well, the way of paradoxes is the way of truth. To test reality we must see it on the tight rope. When the verities become acrobats, we can judge them.”",
+      "modern": "“Was that a contradictory statement?” asked Mr. Erskine. “I did not think so. Perhaps it was. Well, the path of contradictions is the path of truth. To test what is real, we must see it walk a tightrope. When the truths become acrobats, we can judge them.”"
     },
     {
       "id": "p60",
-      "text": "“Dear me!” said Lady Agatha, “how you men argue! I am sure I never can make out what you are talking about. Oh! Harry, I am quite vexed with you. Why do you try to persuade our nice Mr. Dorian Gray to give up the East End? I assure you he would be quite invaluable. They would love his playing.”"
+      "text": "“Dear me!” said Lady Agatha, “how you men argue! I am sure I never can make out what you are talking about. Oh! Harry, I am quite vexed with you. Why do you try to persuade our nice Mr. Dorian Gray to give up the East End? I assure you he would be quite invaluable. They would love his playing.”",
+      "modern": "“Dear me!” said Lady Agatha, “how you men argue! I am sure I can never understand what you are talking about. Oh! Harry, I am quite annoyed with you. Why do you try to persuade our nice Mr. Dorian Gray to give up the East End? I assure you he would be quite useful. They would love his playing.”"
     },
     {
       "id": "p61",
-      "text": "“I want him to play to me,” cried Lord Henry, smiling, and he looked down the table and caught a bright answering glance."
+      "text": "“I want him to play to me,” cried Lord Henry, smiling, and he looked down the table and caught a bright answering glance.",
+      "modern": "“I want him to play to me,” cried Lord Henry with a smile, and he looked down the table and caught a bright answering look."
     },
     {
       "id": "p62",
-      "text": "“But they are so unhappy in Whitechapel,” continued Lady Agatha."
+      "text": "“But they are so unhappy in Whitechapel,” continued Lady Agatha.",
+      "modern": "“But they are so unhappy in Whitechapel,” continued Lady Agatha."
     },
     {
       "id": "p63",
-      "text": "“I can sympathize with everything except suffering,” said Lord Henry, shrugging his shoulders. “I cannot sympathize with that. It is too ugly, too horrible, too distressing. There is something terribly morbid in the modern sympathy with pain. One should sympathize with the colour, the beauty, the joy of life. The less said about life’s sores, the better.”"
+      "text": "“I can sympathize with everything except suffering,” said Lord Henry, shrugging his shoulders. “I cannot sympathize with that. It is too ugly, too horrible, too distressing. There is something terribly morbid in the modern sympathy with pain. One should sympathize with the colour, the beauty, the joy of life. The less said about life’s sores, the better.”",
+      "modern": "“I can feel for everything except suffering,” said Lord Henry, lifting his shoulders. “I cannot feel for that. It is too ugly, too horrible, too distressing. There is something terribly sick in modern pity for pain. We should feel for the colour, the beauty, and the joy of life. The less said about life’s wounds, the better.”"
     },
     {
       "id": "p64",
-      "text": "“Still, the East End is a very important problem,” remarked Sir Thomas with a grave shake of the head."
+      "text": "“Still, the East End is a very important problem,” remarked Sir Thomas with a grave shake of the head.",
+      "modern": "“Still, the East End is a very important problem,” said Sir Thomas, shaking his head seriously."
     },
     {
       "id": "p65",
-      "text": "“Quite so,” answered the young lord. “It is the problem of slavery, and we try to solve it by amusing the slaves.”"
+      "text": "“Quite so,” answered the young lord. “It is the problem of slavery, and we try to solve it by amusing the slaves.”",
+      "modern": "“That is right,” the young lord replied. “It is the problem of slavery, and we try to solve it by keeping the slaves entertained.”"
     },
     {
       "id": "p66",
-      "text": "The politician looked at him keenly. “What change do you propose, then?” he asked."
+      "text": "The politician looked at him keenly. “What change do you propose, then?” he asked.",
+      "modern": "The politician looked at him closely. “What change do you suggest, then?” he asked."
     },
     {
       "id": "p67",
-      "text": "Lord Henry laughed. “I don’t desire to change anything in England except the weather,” he answered. “I am quite content with philosophic contemplation. But, as the nineteenth century has gone bankrupt through an over-expenditure of sympathy, I would suggest that we should appeal to science to put us straight. The advantage of the emotions is that they lead us astray, and the advantage of science is that it is not emotional.”"
+      "text": "Lord Henry laughed. “I don’t desire to change anything in England except the weather,” he answered. “I am quite content with philosophic contemplation. But, as the nineteenth century has gone bankrupt through an over-expenditure of sympathy, I would suggest that we should appeal to science to put us straight. The advantage of the emotions is that they lead us astray, and the advantage of science is that it is not emotional.”",
+      "modern": "Lord Henry laughed. “I do not want to change anything in England except the weather,” he answered. “I am quite happy just thinking about things. But, because the nineteenth century has ruined itself by feeling too much pity, I suggest that we ask science to fix us. The good thing about feelings is that they lead us the wrong way, and the good thing about science is that it has no feelings.”"
     },
     {
       "id": "p68",
-      "text": "“But we have such grave responsibilities,” ventured Mrs. Vandeleur timidly."
+      "text": "“But we have such grave responsibilities,” ventured Mrs. Vandeleur timidly.",
+      "modern": "“But we have such serious duties,” Mrs Vandeleur said shyly."
     },
     {
       "id": "p69",
-      "text": "“Terribly grave,” echoed Lady Agatha."
+      "text": "“Terribly grave,” echoed Lady Agatha.",
+      "modern": "“Terribly serious,” Lady Agatha agreed."
     },
     {
       "id": "p70",
-      "text": "Lord Henry looked over at Mr. Erskine. “Humanity takes itself too seriously. It is the world’s original sin. If the caveman had known how to laugh, history would have been different.”"
+      "text": "Lord Henry looked over at Mr. Erskine. “Humanity takes itself too seriously. It is the world’s original sin. If the caveman had known how to laugh, history would have been different.”",
+      "modern": "Lord Henry looked over at Mr Erskine. “People take themselves too seriously. It is the first sin of the world. If the caveman had known how to laugh, history would have been different.”"
     },
     {
       "id": "p71",
-      "text": "“You are really very comforting,” warbled the duchess. “I have always felt rather guilty when I came to see your dear aunt, for I take no interest at all in the East End. For the future I shall be able to look her in the face without a blush.”"
+      "text": "“You are really very comforting,” warbled the duchess. “I have always felt rather guilty when I came to see your dear aunt, for I take no interest at all in the East End. For the future I shall be able to look her in the face without a blush.”",
+      "modern": "\"You are really very kind,\" sang out the duchess. \"I have always felt a bit guilty when visiting your dear aunt, because I care nothing at all about the East End. From now on, I can look her in the face without blushing.\" (She is being sarcastic.)"
     },
     {
       "id": "p72",
-      "text": "“A blush is very becoming, Duchess,” remarked Lord Henry."
+      "text": "“A blush is very becoming, Duchess,” remarked Lord Henry.",
+      "modern": "“A blush suits you very well, Duchess,” Lord Henry said."
     },
     {
       "id": "p73",
-      "text": "“Only when one is young,” she answered. “When an old woman like myself blushes, it is a very bad sign. Ah! Lord Henry, I wish you would tell me how to become young again.”"
+      "text": "“Only when one is young,” she answered. “When an old woman like myself blushes, it is a very bad sign. Ah! Lord Henry, I wish you would tell me how to become young again.”",
+      "modern": "\"Only when you are young,\" she replied. \"When an old woman like me blushes, it is a very bad sign. Oh! Lord Henry, I wish you could tell me how to be young again.\""
     },
     {
       "id": "p74",
-      "text": "He thought for a moment. “Can you remember any great error that you committed in your early days, Duchess?” he asked, looking at her across the table."
+      "text": "He thought for a moment. “Can you remember any great error that you committed in your early days, Duchess?” he asked, looking at her across the table.",
+      "modern": "He thought for a short time. \"Can you remember any big mistake you made when you were young, Duchess?\" he asked, looking at her across the table."
     },
     {
       "id": "p75",
-      "text": "“A great many, I fear,” she cried."
+      "text": "“A great many, I fear,” she cried.",
+      "modern": "\"A great many, I am afraid,\" she shouted."
     },
     {
       "id": "p76",
-      "text": "“Then commit them over again,” he said gravely. “To get back one’s youth, one has merely to repeat one’s follies.”"
+      "text": "“Then commit them over again,” he said gravely. “To get back one’s youth, one has merely to repeat one’s follies.”",
+      "modern": "\"Then do them again,\" he said seriously. \"To get your youth back, you simply have to repeat your foolish acts.\""
     },
     {
       "id": "p77",
-      "text": "“A delightful theory!” she exclaimed. “I must put it into practice.”"
+      "text": "“A delightful theory!” she exclaimed. “I must put it into practice.”",
+      "modern": "\"A wonderful idea!\" she cried. \"I must try it out.\""
     },
     {
       "id": "p78",
-      "text": "“A dangerous theory!” came from Sir Thomas’s tight lips. Lady Agatha shook her head, but could not help being amused. Mr. Erskine listened."
+      "text": "“A dangerous theory!” came from Sir Thomas’s tight lips. Lady Agatha shook her head, but could not help being amused. Mr. Erskine listened.",
+      "modern": "\"A dangerous idea!\" said Sir Thomas through tight lips. Lady Agatha shook her head, but she could not help finding it funny. Mr. Erskine listened."
     },
     {
       "id": "p79",
-      "text": "“Yes,” he continued, “that is one of the great secrets of life. Nowadays most people die of a sort of creeping common sense, and discover when it is too late that the only things one never regrets are one’s mistakes.”"
+      "text": "“Yes,” he continued, “that is one of the great secrets of life. Nowadays most people die of a sort of creeping common sense, and discover when it is too late that the only things one never regrets are one’s mistakes.”",
+      "modern": "\"Yes,\" he went on, \"that is one of the big secrets of life. Today most people die from a kind of slow common sense, and find out when it is too late that the only things you never feel sorry for are your mistakes.\""
     },
     {
       "id": "p80",
-      "text": "A laugh ran round the table."
+      "text": "A laugh ran round the table.",
+      "modern": "A laugh went around the table."
     },
     {
       "id": "p81",
-      "text": "He played with the idea and grew wilful; tossed it into the air and transformed it; let it escape and recaptured it; made it iridescent with fancy and winged it with paradox. The praise of folly, as he went on, soared into a philosophy, and philosophy herself became young, and catching the mad music of pleasure, wearing, one might fancy, her wine-stained robe and wreath of ivy, danced like a Bacchante over the hills of life, and mocked the slow Silenus for being sober. Facts fled before her like frightened forest things. Her white feet trod the huge press at which wise Omar sits, till the seething grape-juice rose round her bare limbs in waves of purple bubbles, or crawled in red foam over the vat’s black, dripping, sloping sides. It was an extraordinary improvisation. He felt that the eyes of Dorian Gray were fixed on him, and the consciousness that amongst his audience there was one whose temperament he wished to fascinate seemed to give his wit keenness and to lend colour to his imagination. He was brilliant, fantastic, irresponsible. He charmed his listeners out of themselves, and they followed his pipe, laughing. Dorian Gray never took his gaze off him, but sat like one under a spell, smiles chasing each other over his lips and wonder growing grave in his darkening eyes."
+      "text": "He played with the idea and grew wilful; tossed it into the air and transformed it; let it escape and recaptured it; made it iridescent with fancy and winged it with paradox. The praise of folly, as he went on, soared into a philosophy, and philosophy herself became young, and catching the mad music of pleasure, wearing, one might fancy, her wine-stained robe and wreath of ivy, danced like a Bacchante over the hills of life, and mocked the slow Silenus for being sober. Facts fled before her like frightened forest things. Her white feet trod the huge press at which wise Omar sits, till the seething grape-juice rose round her bare limbs in waves of purple bubbles, or crawled in red foam over the vat’s black, dripping, sloping sides. It was an extraordinary improvisation. He felt that the eyes of Dorian Gray were fixed on him, and the consciousness that amongst his audience there was one whose temperament he wished to fascinate seemed to give his wit keenness and to lend colour to his imagination. He was brilliant, fantastic, irresponsible. He charmed his listeners out of themselves, and they followed his pipe, laughing. Dorian Gray never took his gaze off him, but sat like one under a spell, smiles chasing each other over his lips and wonder growing grave in his darkening eyes.",
+      "modern": "He played with the idea and became stubborn. He tossed it in the air and changed it. He let it go and caught it again. He made it colourful with imagination and gave it wings with paradox. As he continued, his praise of foolishness rose into a philosophy. Philosophy herself grew young. She caught the wild music of pleasure. You might imagine her wearing a wine-stained dress and an ivy crown. She danced like a follower of Bacchus over the hills of life. She made fun of slow Silenus for being sober. Facts ran away from her like scared forest animals. Her white feet stepped into the huge wine press where wise Omar sits. The boiling grape juice rose around her bare legs in waves of purple bubbles. It crawled in red foam over the black, wet, sloping sides of the vat. It was an amazing made-up speech. He felt that Dorian Gray was staring at him. Knowing that someone in his audience had a personality he wanted to charm seemed to make his wit sharper. It added colour to his imagination. He was brilliant, strange, and carefree. He made his listeners forget themselves. They followed his lead, laughing. Dorian Gray never looked away. He sat like someone under a spell. Smiles chased each other across his lips. Wonder grew serious in his darkening eyes."
     },
     {
       "id": "p82",
-      "text": "At last, liveried in the costume of the age, reality entered the room in the shape of a servant to tell the duchess that her carriage was waiting. She wrung her hands in mock despair. “How annoying!” she cried. “I must go. I have to call for my husband at the club, to take him to some absurd meeting at Willis’s Rooms, where he is going to be in the chair. If I am late he is sure to be furious, and I couldn’t have a scene in this bonnet. It is far too fragile. A harsh word would ruin it. No, I must go, dear Agatha. Good-bye, Lord Henry, you are quite delightful and dreadfully demoralizing. I am sure I don’t know what to say about your views. You must come and dine with us some night. Tuesday? Are you disengaged Tuesday?”"
+      "text": "At last, liveried in the costume of the age, reality entered the room in the shape of a servant to tell the duchess that her carriage was waiting. She wrung her hands in mock despair. “How annoying!” she cried. “I must go. I have to call for my husband at the club, to take him to some absurd meeting at Willis’s Rooms, where he is going to be in the chair. If I am late he is sure to be furious, and I couldn’t have a scene in this bonnet. It is far too fragile. A harsh word would ruin it. No, I must go, dear Agatha. Good-bye, Lord Henry, you are quite delightful and dreadfully demoralizing. I am sure I don’t know what to say about your views. You must come and dine with us some night. Tuesday? Are you disengaged Tuesday?”",
+      "modern": "At last, dressed in the uniform of the times, reality walked into the room as a servant. The servant told the duchess that her carriage was waiting. She wrung her hands in fake despair. “How annoying!” she cried. “I must go. I have to pick up my husband at his club. I need to take him to some silly meeting at Willis’s Rooms where he is going to lead the talk. If I am late, he will definitely be angry. And I could not have a fight while wearing this bonnet. It is far too delicate. A harsh word would ruin it. No, I must go, dear Agatha. Good-bye, Lord Henry. You are quite charming and terribly bad for morals. I am sure I do not know what to say about your opinions. You must come and have dinner with us one night. Tuesday? Are you free on Tuesday?”"
     },
     {
       "id": "p83",
-      "text": "“For you I would throw over anybody, Duchess,” said Lord Henry with a bow."
+      "text": "“For you I would throw over anybody, Duchess,” said Lord Henry with a bow.",
+      "modern": "“For you, I would cancel plans with anyone, Duchess,” said Lord Henry with a bow."
     },
     {
       "id": "p84",
-      "text": "“Ah! that is very nice, and very wrong of you,” she cried; “so mind you come”; and she swept out of the room, followed by Lady Agatha and the other ladies."
+      "text": "“Ah! that is very nice, and very wrong of you,” she cried; “so mind you come”; and she swept out of the room, followed by Lady Agatha and the other ladies.",
+      "modern": "“Ah! That is very nice, and very wrong of you,” she cried. “So make sure you come.” And she hurried out of the room. Lady Agatha and the other ladies followed her."
     },
     {
       "id": "p85",
-      "text": "When Lord Henry had sat down again, Mr. Erskine moved round, and taking a chair close to him, placed his hand upon his arm."
+      "text": "When Lord Henry had sat down again, Mr. Erskine moved round, and taking a chair close to him, placed his hand upon his arm.",
+      "modern": "When Lord Henry sat down again, Mr. Erskine moved across the room. He took a chair close to him and put his hand on his arm."
     },
     {
       "id": "p86",
-      "text": "“You talk books away,” he said; “why don’t you write one?”"
+      "text": "“You talk books away,” he said; “why don’t you write one?”",
+      "modern": "“You talk away books,” he said. “Why do you not write one?”"
     },
     {
       "id": "p87",
-      "text": "“I am too fond of reading books to care to write them, Mr. Erskine. I should like to write a novel certainly, a novel that would be as lovely as a Persian carpet and as unreal. But there is no literary public in England for anything except newspapers, primers, and encyclopaedias. Of all people in the world the English have the least sense of the beauty of literature.”"
+      "text": "“I am too fond of reading books to care to write them, Mr. Erskine. I should like to write a novel certainly, a novel that would be as lovely as a Persian carpet and as unreal. But there is no literary public in England for anything except newspapers, primers, and encyclopaedias. Of all people in the world the English have the least sense of the beauty of literature.”",
+      "modern": "“I like reading books too much to care about writing them, Mr. Erskine. I would certainly like to write a novel. It would be a novel as lovely as a Persian carpet and as unreal. But there is no reading public in England for anything except newspapers, school books, and encyclopaedias. Of all the people in the world, the English have the least sense of the beauty of literature.”"
     },
     {
       "id": "p88",
-      "text": "“I fear you are right,” answered Mr. Erskine. “I myself used to have literary ambitions, but I gave them up long ago. And now, my dear young friend, if you will allow me to call you so, may I ask if you really meant all that you said to us at lunch?”"
+      "text": "“I fear you are right,” answered Mr. Erskine. “I myself used to have literary ambitions, but I gave them up long ago. And now, my dear young friend, if you will allow me to call you so, may I ask if you really meant all that you said to us at lunch?”",
+      "modern": "“I am afraid you are right,” answered Mr. Erskine. “I used to have literary ambitions myself, but I gave them up a long time ago. And now, my dear young friend, if you will let me call you so, may I ask if you really meant everything you said to us at lunch?”"
     },
     {
       "id": "p89",
-      "text": "“I quite forget what I said,” smiled Lord Henry. “Was it all very bad?”"
+      "text": "“I quite forget what I said,” smiled Lord Henry. “Was it all very bad?”",
+      "modern": "“I quite forget what I said,” smiled Lord Henry. “Was it all very bad?”"
     },
     {
       "id": "p90",
-      "text": "“Very bad indeed. In fact I consider you extremely dangerous, and if anything happens to our good duchess, we shall all look on you as being primarily responsible. But I should like to talk to you about life. The generation into which I was born was tedious. Some day, when you are tired of London, come down to Treadley and expound to me your philosophy of pleasure over some admirable Burgundy I am fortunate enough to possess.”"
+      "text": "“Very bad indeed. In fact I consider you extremely dangerous, and if anything happens to our good duchess, we shall all look on you as being primarily responsible. But I should like to talk to you about life. The generation into which I was born was tedious. Some day, when you are tired of London, come down to Treadley and expound to me your philosophy of pleasure over some admirable Burgundy I am fortunate enough to possess.”",
+      "modern": "“Very bad indeed. In fact I consider you extremely dangerous, and if anything happens to our good duchess, we shall all look on you as being primarily responsible. But I should like to talk to you about life. The generation into which I was born was tedious. Some day, when you are tired of London, come down to Treadley and expound to me your philosophy of pleasure over some admirable Burgundy I am fortunate enough to possess.”"
     },
     {
       "id": "p91",
-      "text": "“I shall be charmed. A visit to Treadley would be a great privilege. It has a perfect host, and a perfect library.”"
+      "text": "“I shall be charmed. A visit to Treadley would be a great privilege. It has a perfect host, and a perfect library.”",
+      "modern": "“I shall be charmed. A visit to Treadley would be a great privilege. It has a perfect host, and a perfect library.”"
     },
     {
       "id": "p92",
-      "text": "“You will complete it,” answered the old gentleman with a courteous bow. “And now I must bid good-bye to your excellent aunt. I am due at the Athenaeum. It is the hour when we sleep there.”"
+      "text": "“You will complete it,” answered the old gentleman with a courteous bow. “And now I must bid good-bye to your excellent aunt. I am due at the Athenaeum. It is the hour when we sleep there.”",
+      "modern": "“You will complete it,” answered the old gentleman with a courteous bow. “And now I must bid good-bye to your excellent aunt. I am due at the Athenaeum. It is the hour when we sleep there.”"
     },
     {
       "id": "p93",
-      "text": "“All of you, Mr. Erskine?”"
+      "text": "“All of you, Mr. Erskine?”",
+      "modern": "“All of you, Mr. Erskine?”"
     },
     {
       "id": "p94",
-      "text": "“Forty of us, in forty arm-chairs. We are practising for an English Academy of Letters.”"
+      "text": "“Forty of us, in forty arm-chairs. We are practising for an English Academy of Letters.”",
+      "modern": "“Forty of us, in forty arm-chairs. We are practising for an English Academy of Letters.”"
     },
     {
       "id": "p95",
-      "text": "Lord Henry laughed and rose. “I am going to the park,” he cried."
+      "text": "Lord Henry laughed and rose. “I am going to the park,” he cried.",
+      "modern": "Lord Henry laughed and rose. “I am going to the park,” he cried."
     },
     {
       "id": "p96",
-      "text": "As he was passing out of the door, Dorian Gray touched him on the arm. “Let me come with you,” he murmured."
+      "text": "As he was passing out of the door, Dorian Gray touched him on the arm. “Let me come with you,” he murmured.",
+      "modern": "As he was passing out of the door, Dorian Gray touched him on the arm. “Let me come with you,” he murmured."
     },
     {
       "id": "p97",
-      "text": "“But I thought you had promised Basil Hallward to go and see him,” answered Lord Henry."
+      "text": "“But I thought you had promised Basil Hallward to go and see him,” answered Lord Henry.",
+      "modern": "\"But I thought you had promised Basil Hallward that you would go and visit him,\" Lord Henry replied."
     },
     {
       "id": "p98",
-      "text": "“I would sooner come with you; yes, I feel I must come with you. Do let me. And you will promise to talk to me all the time? No one talks so wonderfully as you do.”"
+      "text": "“I would sooner come with you; yes, I feel I must come with you. Do let me. And you will promise to talk to me all the time? No one talks so wonderfully as you do.”",
+      "modern": "\"I would rather come with you. Yes, I feel I have to come with you. Please let me. And will you promise to talk to me the whole time? No one talks as wonderfully as you do.\""
     },
     {
       "id": "p99",
-      "text": "“Ah! I have talked quite enough for to-day,” said Lord Henry, smiling. “All I want now is to look at life. You may come and look at it with me, if you care to.”"
+      "text": "“Ah! I have talked quite enough for to-day,” said Lord Henry, smiling. “All I want now is to look at life. You may come and look at it with me, if you care to.”",
+      "modern": "\"Ah, I have talked quite enough for today,\" Lord Henry said with a smile. \"All I want to do now is to observe life. You may come and observe it with me, if you want to.\""
     }
-  ]
+  ],
+  "recap": "Lord Henry visits his cynical uncle, Lord Fermor, to learn about Dorian Gray's tragic family background, discovering that Dorian's mother was a beautiful, rebellious noblewoman who died young after a scandal. Later, Lord Henry attends a lunch at his Aunt Agatha's house, where he dazzles the guests with witty, cynical paradoxes about youth, society, and pleasure while Dorian listens under a spell. Afterward, instead of visiting Basil, Dorian begs to accompany Lord Henry to the park to hear him talk more.",
+  "characters": [
+    {
+      "name": "Basil Hallward",
+      "note": "A serious painter devoted to his art and deeply fascinated by Dorian Gray."
+    },
+    {
+      "name": "Lord Henry Wotton (Harry)",
+      "note": "A witty, cynical nobleman who loves shocking people and decides to exert a powerful, mesmerizing influence over Dorian."
+    },
+    {
+      "name": "Dorian Gray",
+      "note": "A remarkably handsome, innocent young man who is captivated by Lord Henry's talk."
+    },
+    {
+      "name": "Lady Brandon",
+      "note": "A loud society hostess where Basil first met Dorian."
+    },
+    {
+      "name": "Lady Agatha",
+      "note": "Lord Henry's aunt who is involved in charity work and likes Dorian."
+    },
+    {
+      "name": "Parker",
+      "note": "Basil's butler."
+    },
+    {
+      "name": "Lord Fermor",
+      "note": "Lord Henry's rough-mannered, cynical uncle who knows the secrets of London high society."
+    },
+    {
+      "name": "Margaret Devereux",
+      "note": "Dorian's remarkably beautiful mother who eloped and died young."
+    },
+    {
+      "name": "Lord Kelso",
+      "note": "Dorian's cold, wealthy grandfather who mistreated his daughter."
+    },
+    {
+      "name": "Duchess of Harley",
+      "note": "A good-natured, stout guest at Lady Agatha's lunch."
+    },
+    {
+      "name": "Sir Thomas Burdon",
+      "note": "A serious-minded, hypocritical Radical member of Parliament."
+    },
+    {
+      "name": "Mr. Erskine of Treadley",
+      "note": "An intelligent, cultured older gentleman who gave up talking much early in life."
+    },
+    {
+      "name": "Mrs. Vandeleur",
+      "note": "An old, unfashionable, but very kind friend of Lady Agatha."
+    },
+    {
+      "name": "Lord Faudel",
+      "note": "An intelligent, completely bald middle-aged man at the lunch."
+    }
+  ],
+  "difficulty": "medium",
+  "glossary": {
+    "albany": "a building with apartments in London.",
+    "bachelor": "an unmarried man.",
+    "diplomatic": "relating to government relations with other countries.",
+    "capricious": "changing one's mind very suddenly.",
+    "indolence": "laziness.",
+    "dispatches": "official written messages.",
+    "inordinate": "much too large; excessive.",
+    "chambers": "private rooms or an apartment.",
+    "collieries": "coal mines.",
+    "taint": "a trace of a bad quality.",
+    "tory": "a member of the conservative political party.",
+    "radicals": "people who want major political change.",
+    "valet": "a man's personal male servant.",
+    "cheroot": "a type of cigar cut flat at both ends.",
+    "dandies": "men who care too much about clothes.",
+    "credit": "buying things now and paying later.",
+    "blue book": "an official government report book.",
+    "humbug": "nonsense; deceit.",
+    "languidly": "in a slow, lazy way.",
+    "subaltern": "a low-ranking military officer.",
+    "spitted": "pierced with a sharp weapon.",
+    "egad": "an old exclamation of surprise.",
+    "jarvies": "drivers of horse-drawn cabs.",
+    "lucrative": "producing a lot of money.",
+    "protégé": "a young person helped by someone older.",
+    "philanthropic": "seeking to help others; charitable.",
+    "fads": "short-lived popular interests.",
+    "travail": "painful or hard work.",
+    "carve": "cut stone or wood into shapes.",
+    "sombre": "dark and gloomy.",
+    "facile": "too simple or easily achieved.",
+    "dowdy": "plain, old-fashioned, and unstylish.",
+    "supercilious": "behaving as if one is superior.",
+    "accentuating": "emphasizing or making more noticeable.",
+    "quail": "a small bird eaten as food.",
+    "wardrobe": "a collection of clothes.",
+    "plaintively": "in a sad, complaining way.",
+    "paradoxes": "statements that seem to contradict themselves.",
+    "verities": "true facts or principles.",
+    "morbid": "interested in unpleasant or gloomy things.",
+    "wreath": "an arrangement of leaves in a circle.",
+    "bacchante": "a wild female follower of the god of wine.",
+    "silenus": "a drunken mythological old man.",
+    "vat": "a large tank used for making wine.",
+    "demoralizing": "corrupting good morals or behaviour.",
+    "primers": "simple introductory schoolbooks.",
+    "athenaeum": "a literary club or reading room."
+  }
 }

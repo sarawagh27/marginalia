@@ -53,6 +53,7 @@ PARAPHRASE_SYSTEM = (
     "paraphrase in plain, modern English. Keep the same meaning, tone and order. Do not add information "
     "that is not in the paragraph, do not mention later events, and do not explain symbolism. "
     "If a line is ironic or sarcastic, say so briefly in parentheses. Keep dialogue as dialogue. "
+    "Use short sentences and common words, keep every sentence's meaning, and use British spelling. "
     'Reply with ONLY a JSON array like [{"id": "p1", "modern": "..."}].'
 )
 
@@ -63,12 +64,22 @@ CHAPTER_SYSTEM = (
     "first-time reader needs. Do NOT reveal anything that happens later in the book.\n"
     '  "characters": array of {"name", "note"} for every character who has appeared up to and including '
     "this chapter. One short sentence each, no future spoilers.\n"
-    '  "glossary": object mapping lowercase hard or archaic words that appear in the chapter to a short, '
-    "plain-English meaning as used in this chapter (aim for 10-25 words). Include every word a modern "
-    "teenager reading for the first time might not know, including archaic spellings, period objects, "
-    "titles and idioms.\n"
     '  "difficulty": one of "easy", "medium" or "hard": how hard this chapter is for a first-time reader '
     "of classic literature (long sentences, archaic words and heavy descriptions make it harder)."
+)
+
+GLOSSARY_SYSTEM = (
+    "You write the glossary for one chapter of a classic book. The reader is 14, or is still learning "
+    "English. Reply with ONLY a JSON object that maps each hard word or phrase to its meaning.\n"
+    "- Copy each word exactly as it is spelled in the chapter, in lowercase. Prefer single words.\n"
+    "- List 40-70 entries, spread from the first paragraph to the last. List fewer only if the chapter is "
+    "shorter than 1,500 words.\n"
+    "- Choose old-fashioned words, period objects, titles, places, foreign phrases, idioms, and common words "
+    "used in an unusual sense. Skip words a 14-year-old already knows.\n"
+    "- Give only the meaning used in this chapter, in 2 to 10 very simple words. Never define a word with a "
+    "harder word. Use British spelling. Do not mention the plot.\n"
+    'Style: {"divan": "a long, low sofa.", "languidly": "in a slow, lazy way.", "crush": "here, a very '
+    'crowded party.", "lionize": "treat as a celebrity.", "vices": "bad habits or immoral behaviour."}'
 )
 
 
@@ -157,16 +168,13 @@ def chapter_extras(chapter: dict, previous_characters: list, dry_run: bool) -> b
     if (
         chapter.get("recap")
         and chapter.get("characters")
-        and chapter.get("glossary")
         and chapter.get("difficulty")
     ):
         return False
-    print("  generating recap, characters, glossary", flush=True)
+    print("  generating recap, characters", flush=True)
     if dry_run:
         return False
     text = "\n\n".join(p["text"] for p in chapter["paragraphs"])
-    # Keep the request small enough for free-tier context limits.
-    text = text[:24000]
     known = json.dumps(previous_characters, ensure_ascii=False)
     raw = chat(
         [
@@ -178,13 +186,32 @@ def chapter_extras(chapter: dict, previous_characters: list, dry_run: bool) -> b
         data = parse_json(raw)
         chapter["recap"] = data["recap"].strip()
         chapter["characters"] = data["characters"]
-        chapter["glossary"] = {k.lower(): v for k, v in data["glossary"].items()}
         difficulty = str(data.get("difficulty", "")).lower()
         if difficulty in ("easy", "medium", "hard"):
             chapter["difficulty"] = difficulty
     except (json.JSONDecodeError, KeyError, TypeError, AttributeError):
         print("  could not parse the chapter summary; will retry on the next run", file=sys.stderr)
         return False
+    time.sleep(SLEEP_SECONDS)
+    return True
+
+
+def chapter_glossary(chapter: dict, dry_run: bool) -> bool:
+    if chapter.get("glossary"):
+        return False
+    print("  generating glossary", flush=True)
+    if dry_run:
+        return False
+    text = "\n\n".join(p["text"] for p in chapter["paragraphs"])
+    raw = chat([{"role": "system", "content": GLOSSARY_SYSTEM}, {"role": "user", "content": text}])
+    try:
+        entries = {str(k).lower(): str(v).strip() for k, v in parse_json(raw).items()}
+    except (json.JSONDecodeError, AttributeError):
+        print("  could not parse the glossary; will retry on the next run", file=sys.stderr)
+        return False
+    # A word that isn't in the chapter could never be tapped
+    plain = text.lower().replace("’", "'")
+    chapter["glossary"] = {k: v for k, v in entries.items() if k.replace("’", "'") in plain}
     time.sleep(SLEEP_SECONDS)
     return True
 
@@ -214,6 +241,7 @@ def main() -> None:
             print(f"Chapter {n}: {chapter['title']}", flush=True)
             changed = paraphrase_chapter(chapter, args.dry_run)
             changed = chapter_extras(chapter, previous_characters, args.dry_run) or changed
+            changed = chapter_glossary(chapter, args.dry_run) or changed
             if changed:
                 path.write_text(json.dumps(chapter, ensure_ascii=False, indent=2), encoding="utf-8")
         previous_characters = chapter.get("characters") or previous_characters

@@ -79,7 +79,7 @@ The Reading studio shows each change as you make it: four paper colours, three t
 
 ## The books
 
-Twenty books, 602 chapters and about 1.98 million words, all unabridged. The dictionary, search and audio work in every chapter. Plain-English notes, glossaries and recaps cover all of *White Nights*, *The Metamorphosis*, *Macbeth*, *Romeo and Juliet*, *Hamlet*, *Alice's Adventures in Wonderland*, *Frankenstein* and *The Great Gatsby*, and the opening of every other book.
+Twenty books, 602 chapters and about 1.98 million words, all unabridged. The dictionary, search and audio work in every chapter. Plain-English notes, glossaries and recaps cover all of *White Nights*, *The Metamorphosis*, *Macbeth*, *Romeo and Juliet*, *Hamlet*, *Alice's Adventures in Wonderland*, *Frankenstein*, *The Great Gatsby* and *Notes from Underground*, and the opening of every other book.
 
 <img src="docs/screenshots/library.webp" alt="The library, with a button to resume White Nights, filters, reading paths and book cards" width="100%" />
 
@@ -93,10 +93,10 @@ Twenty books, 602 chapters and about 1.98 million words, all unabridged. The dic
 | [Pride and Prejudice](https://read-marginalia.vercel.app/read/pride-and-prejudice/1) | Jane Austen | 1813 | 61 chapters | 10h 08m | First 5 |
 | [White Nights](https://read-marginalia.vercel.app/read/white-nights/1) | Fyodor Dostoevsky<br><sub>trans. Constance Garnett</sub> | 1848 | 5 chapters | 1h 41m | Complete |
 | [Crime and Punishment](https://read-marginalia.vercel.app/read/crime-and-punishment/1) | Fyodor Dostoevsky<br><sub>trans. Constance Garnett</sub> | 1866 | 40 chapters | 16h 53m | First chapter |
-| [The Picture of Dorian Gray](https://read-marginalia.vercel.app/read/dorian-gray/1) | Oscar Wilde | 1890 | 21 chapters | 6h 34m | First 2 |
+| [The Picture of Dorian Gray](https://read-marginalia.vercel.app/read/dorian-gray/1) | Oscar Wilde | 1890 | 21 chapters | 6h 34m | First 9, and 4 more |
 | [Frankenstein](https://read-marginalia.vercel.app/read/frankenstein/1) | Mary Shelley | 1818 | 28 chapters | 6h 15m | Complete |
 | [Alice's Adventures in Wonderland](https://read-marginalia.vercel.app/read/alice-in-wonderland/1) | Lewis Carroll | 1865 | 12 chapters | 2h 12m | Complete |
-| [The Adventures of Sherlock Holmes](https://read-marginalia.vercel.app/read/sherlock-holmes/1) | Arthur Conan Doyle | 1892 | 12 stories | 8h 42m | First story |
+| [The Adventures of Sherlock Holmes](https://read-marginalia.vercel.app/read/sherlock-holmes/1) | Arthur Conan Doyle | 1892 | 12 stories | 8h 42m | First 5 |
 | [Romeo and Juliet](https://read-marginalia.vercel.app/read/romeo-and-juliet/1) | William Shakespeare | 1597 | 25 scenes | 2h 02m | Complete |
 | [The Great Gatsby](https://read-marginalia.vercel.app/read/the-great-gatsby/1) | F. Scott Fitzgerald | 1925 | 9 chapters | 4h 01m | Complete |
 | [The Awakening](https://read-marginalia.vercel.app/read/the-awakening/1) | Kate Chopin | 1899 | 39 chapters | 4h 08m | First chapter |
@@ -105,7 +105,7 @@ Twenty books, 602 chapters and about 1.98 million words, all unabridged. The dic
 | [Macbeth](https://read-marginalia.vercel.app/read/macbeth/1) | William Shakespeare | 1623 | 28 scenes | 1h 25m | Complete |
 | [Dracula](https://read-marginalia.vercel.app/read/dracula/1) | Bram Stoker | 1897 | 27 chapters | 13h 22m | First chapter |
 | [Wuthering Heights](https://read-marginalia.vercel.app/read/wuthering-heights/1) | Emily Brontë | 1847 | 34 chapters | 9h 40m | First chapter |
-| [Notes from Underground](https://read-marginalia.vercel.app/read/notes-from-underground/1) | Fyodor Dostoevsky<br><sub>trans. Constance Garnett</sub> | 1864 | 21 sections | 3h 40m | First section |
+| [Notes from Underground](https://read-marginalia.vercel.app/read/notes-from-underground/1) | Fyodor Dostoevsky<br><sub>trans. Constance Garnett</sub> | 1864 | 21 sections | 3h 40m | Complete |
 | [The Brothers Karamazov](https://read-marginalia.vercel.app/read/the-brothers-karamazov/1) | Fyodor Dostoevsky<br><sub>trans. Constance Garnett</sub> | 1880 | 96 chapters | 29h 08m | First chapter |
 | [The Odyssey](https://read-marginalia.vercel.app/read/the-odyssey/1) | Homer<br><sub>trans. Samuel Butler</sub> | c. 800 BCE | 24 books | 9h 45m | First book |
 | [Great Expectations](https://read-marginalia.vercel.app/read/great-expectations/1) | Charles Dickens | 1861 | 59 chapters | 15h 21m | First chapter |
@@ -238,7 +238,7 @@ Copy [`config/env.example`](config/env.example) to `.env` in the project root.
 
 </details>
 
-The colours, type and logo are described in the [brand guide](docs/BRAND.md). To report a security problem, see the [security policy](.github/SECURITY.md).
+The [case study](docs/CASE_STUDY.md) covers the main design decisions, and the [test plan](docs/USER_TESTING.md) is for trying the app with new readers. The colours, type and logo are described in the [brand guide](docs/BRAND.md). To report a security problem, see the [security policy](.github/SECURITY.md).
 
 ## Licence and credits
 

@@ -3,199 +3,408 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "When his servant entered, he looked at him steadfastly and wondered if he had thought of peering behind the screen. The man was quite impassive and waited for his orders. Dorian lit a cigarette and walked over to the glass and glanced into it. He could see the reflection of Victor’s face perfectly. It was like a placid mask of servility. There was nothing to be afraid of, there. Yet he thought it best to be on his guard."
+      "text": "When his servant entered, he looked at him steadfastly and wondered if he had thought of peering behind the screen. The man was quite impassive and waited for his orders. Dorian lit a cigarette and walked over to the glass and glanced into it. He could see the reflection of Victor’s face perfectly. It was like a placid mask of servility. There was nothing to be afraid of, there. Yet he thought it best to be on his guard.",
+      "modern": "When his servant walked in, he stared at him closely. He wondered if the man had thought about looking behind the screen. The man showed no emotion at all and waited for his orders. Dorian lit a cigarette, walked over to the mirror, and looked into it. He could see Victor's face clearly in the reflection. It looked like a calm mask of a servant. There was nothing to fear there. Still, he thought it was best to be careful."
     },
     {
       "id": "p2",
-      "text": "Speaking very slowly, he told him to tell the house-keeper that he wanted to see her, and then to go to the frame-maker and ask him to send two of his men round at once. It seemed to him that as the man left the room his eyes wandered in the direction of the screen. Or was that merely his own fancy?"
+      "text": "Speaking very slowly, he told him to tell the house-keeper that he wanted to see her, and then to go to the frame-maker and ask him to send two of his men round at once. It seemed to him that as the man left the room his eyes wandered in the direction of the screen. Or was that merely his own fancy?",
+      "modern": "Speaking very slowly, he told the servant to ask the housekeeper to come and see him. Then he told him to go to the frame-maker and ask him to send two of his workers over immediately. As the man left the room, it seemed to Dorian that his eyes drifted toward the screen. Or was he just imagining it?"
     },
     {
       "id": "p3",
-      "text": "After a few moments, in her black silk dress, with old-fashioned thread mittens on her wrinkled hands, Mrs. Leaf bustled into the library. He asked her for the key of the schoolroom."
+      "text": "After a few moments, in her black silk dress, with old-fashioned thread mittens on her wrinkled hands, Mrs. Leaf bustled into the library. He asked her for the key of the schoolroom.",
+      "modern": "After a short while, Mrs Leaf hurried into the library. She wore a black silk dress and had old-fashioned thread mittens on her wrinkled hands. He asked her for the key to the schoolroom."
     },
     {
       "id": "p4",
-      "text": "“The old schoolroom, Mr. Dorian?” she exclaimed. “Why, it is full of dust. I must get it arranged and put straight before you go into it. It is not fit for you to see, sir. It is not, indeed.”"
+      "text": "“The old schoolroom, Mr. Dorian?” she exclaimed. “Why, it is full of dust. I must get it arranged and put straight before you go into it. It is not fit for you to see, sir. It is not, indeed.”",
+      "modern": "“The old schoolroom, Mr Dorian?” she cried out. “Why, it is full of dust. I must clean it and tidy it up before you go in there. It is not fit for you to see, sir. It really is not.”"
     },
     {
       "id": "p5",
-      "text": "“I don’t want it put straight, Leaf. I only want the key.”"
+      "text": "“I don’t want it put straight, Leaf. I only want the key.”",
+      "modern": "“I do not want it tidied up, Leaf. I only want the key.”"
     },
     {
       "id": "p6",
-      "text": "“Well, sir, you’ll be covered with cobwebs if you go into it. Why, it hasn’t been opened for nearly five years—not since his lordship died.”"
+      "text": "“Well, sir, you’ll be covered with cobwebs if you go into it. Why, it hasn’t been opened for nearly five years—not since his lordship died.”",
+      "modern": "“Well, sir, you will be covered in cobwebs if you go in there. Why, it has not been opened for almost five years—not since his lordship died.”"
     },
     {
       "id": "p7",
-      "text": "He winced at the mention of his grandfather. He had hateful memories of him. “That does not matter,” he answered. “I simply want to see the place—that is all. Give me the key.”"
+      "text": "He winced at the mention of his grandfather. He had hateful memories of him. “That does not matter,” he answered. “I simply want to see the place—that is all. Give me the key.”",
+      "modern": "He flinched when she mentioned his grandfather. He had unpleasant memories of him. “That does not matter,” he replied. “I simply want to see the place—that is all. Give me the key.”"
     },
     {
       "id": "p8",
-      "text": "“And here is the key, sir,” said the old lady, going over the contents of her bunch with tremulously uncertain hands. “Here is the key. I’ll have it off the bunch in a moment. But you don’t think of living up there, sir, and you so comfortable here?”"
+      "text": "“And here is the key, sir,” said the old lady, going over the contents of her bunch with tremulously uncertain hands. “Here is the key. I’ll have it off the bunch in a moment. But you don’t think of living up there, sir, and you so comfortable here?”",
+      "modern": "“And here is the key, sir,” said the old lady. Her shaking hands searched through the keys on her ring. “Here is the key. I will take it off the ring in a moment. But you are not thinking of living up there, sir, when you are so comfortable down here?”"
     },
     {
       "id": "p9",
-      "text": "“No, no,” he cried petulantly. “Thank you, Leaf. That will do.”"
+      "text": "“No, no,” he cried petulantly. “Thank you, Leaf. That will do.”",
+      "modern": "“No, no,” he cried in a cross way. “Thank you, Leaf. That is enough.”"
     },
     {
       "id": "p10",
-      "text": "She lingered for a few moments, and was garrulous over some detail of the household. He sighed and told her to manage things as she thought best. She left the room, wreathed in smiles."
+      "text": "She lingered for a few moments, and was garrulous over some detail of the household. He sighed and told her to manage things as she thought best. She left the room, wreathed in smiles.",
+      "modern": "She stayed for a short time and talked a lot about a small household matter. He let out a breath and told her to run things how she thought best. She smiled happily and left the room."
     },
     {
       "id": "p11",
-      "text": "As the door closed, Dorian put the key in his pocket and looked round the room. His eye fell on a large, purple satin coverlet heavily embroidered with gold, a splendid piece of late seventeenth-century Venetian work that his grandfather had found in a convent near Bologna. Yes, that would serve to wrap the dreadful thing in. It had perhaps served often as a pall for the dead. Now it was to hide something that had a corruption of its own, worse than the corruption of death itself—something that would breed horrors and yet would never die. What the worm was to the corpse, his sins would be to the painted image on the canvas. They would mar its beauty and eat away its grace. They would defile it and make it shameful. And yet the thing would still live on. It would be always alive."
+      "text": "As the door closed, Dorian put the key in his pocket and looked round the room. His eye fell on a large, purple satin coverlet heavily embroidered with gold, a splendid piece of late seventeenth-century Venetian work that his grandfather had found in a convent near Bologna. Yes, that would serve to wrap the dreadful thing in. It had perhaps served often as a pall for the dead. Now it was to hide something that had a corruption of its own, worse than the corruption of death itself—something that would breed horrors and yet would never die. What the worm was to the corpse, his sins would be to the painted image on the canvas. They would mar its beauty and eat away its grace. They would defile it and make it shameful. And yet the thing would still live on. It would be always alive.",
+      "modern": "When the door shut, Dorian put the key in his pocket and looked around the room. He saw a big, purple satin cover with heavy gold embroidery. It was a fine piece of late seventeenth-century Venetian work that his grandfather had found in a convent near Bologna. Yes, that would work well to wrap the awful thing in. It had maybe often been used as a cloth over a dead body. Now it was going to hide something that was rotting in its own way, worse than actual death. It was something that would grow horrors and yet never die. Like a worm is to a dead body, his sins would be to the painted picture on the canvas. They would ruin its beauty and destroy its grace. They would make it dirty and full of shame. And yet the thing would still go on living. It would always be alive."
     },
     {
       "id": "p12",
-      "text": "He shuddered, and for a moment he regretted that he had not told Basil the true reason why he had wished to hide the picture away. Basil would have helped him to resist Lord Henry’s influence, and the still more poisonous influences that came from his own temperament. The love that he bore him—for it was really love—had nothing in it that was not noble and intellectual. It was not that mere physical admiration of beauty that is born of the senses and that dies when the senses tire. It was such love as Michelangelo had known, and Montaigne, and Winckelmann, and Shakespeare himself. Yes, Basil could have saved him. But it was too late now. The past could always be annihilated. Regret, denial, or forgetfulness could do that. But the future was inevitable. There were passions in him that would find their terrible outlet, dreams that would make the shadow of their evil real."
+      "text": "He shuddered, and for a moment he regretted that he had not told Basil the true reason why he had wished to hide the picture away. Basil would have helped him to resist Lord Henry’s influence, and the still more poisonous influences that came from his own temperament. The love that he bore him—for it was really love—had nothing in it that was not noble and intellectual. It was not that mere physical admiration of beauty that is born of the senses and that dies when the senses tire. It was such love as Michelangelo had known, and Montaigne, and Winckelmann, and Shakespeare himself. Yes, Basil could have saved him. But it was too late now. The past could always be annihilated. Regret, denial, or forgetfulness could do that. But the future was inevitable. There were passions in him that would find their terrible outlet, dreams that would make the shadow of their evil real.",
+      "modern": "He shook with fear, and for a second he was sorry he had not told Basil the real reason why he wanted to hide the picture. Basil would have helped him fight against Lord Henry's bad influence, and the even worse influences that came from his own nature. The love he had for him—because it truly was love—had only noble and intellectual parts. It was not just the simple physical love of beauty that comes from the senses and ends when the senses get tired. It was the kind of love that Michelangelo, Montaigne, Winckelmann, and even Shakespeare had known. Yes, Basil could have saved him. But it was too late now. People can always wipe out the past. Feeling sorry, saying no, or forgetting things can do that. But the future is certain to happen. He had strong feelings inside him that would find a terrible way out, and dreams that would turn their evil shadows into real life."
     },
     {
       "id": "p13",
-      "text": "He took up from the couch the great purple-and-gold texture that covered it, and, holding it in his hands, passed behind the screen. Was the face on the canvas viler than before? It seemed to him that it was unchanged, and yet his loathing of it was intensified. Gold hair, blue eyes, and rose-red lips—they all were there. It was simply the expression that had altered. That was horrible in its cruelty. Compared to what he saw in it of censure or rebuke, how shallow Basil’s reproaches about Sibyl Vane had been!—how shallow, and of what little account! His own soul was looking out at him from the canvas and calling him to judgement. A look of pain came across him, and he flung the rich pall over the picture. As he did so, a knock came to the door. He passed out as his servant entered."
+      "text": "He took up from the couch the great purple-and-gold texture that covered it, and, holding it in his hands, passed behind the screen. Was the face on the canvas viler than before? It seemed to him that it was unchanged, and yet his loathing of it was intensified. Gold hair, blue eyes, and rose-red lips—they all were there. It was simply the expression that had altered. That was horrible in its cruelty. Compared to what he saw in it of censure or rebuke, how shallow Basil’s reproaches about Sibyl Vane had been!—how shallow, and of what little account! His own soul was looking out at him from the canvas and calling him to judgement. A look of pain came across him, and he flung the rich pall over the picture. As he did so, a knock came to the door. He passed out as his servant entered.",
+      "modern": "He picked up the big purple and gold cloth from the sofa, held it in his hands, and walked behind the screen. Was the face on the canvas more evil than before? It looked to him like it had not changed, but his hatred for it grew stronger. Gold hair, blue eyes, and rose-red lips were all still there. Only the look on the face had changed. That look was full of a cruel horror. Compared to the blame and scolding he saw in the picture, how weak Basil's complaints about Sibyl Vane had been! They were so weak and did not matter at all. His own soul was looking out at him from the painting and telling him he was guilty. A look of pain crossed his face, and he threw the rich cloth over the picture. As he did this, someone knocked on the door. He walked out as his servant came in."
     },
     {
       "id": "p14",
-      "text": "“The persons are here, Monsieur.”"
+      "text": "“The persons are here, Monsieur.”",
+      "modern": "“The people are here, sir.”"
     },
     {
       "id": "p15",
-      "text": "He felt that the man must be got rid of at once. He must not be allowed to know where the picture was being taken to. There was something sly about him, and he had thoughtful, treacherous eyes. Sitting down at the writing-table he scribbled a note to Lord Henry, asking him to send him round something to read and reminding him that they were to meet at eight-fifteen that evening."
+      "text": "He felt that the man must be got rid of at once. He must not be allowed to know where the picture was being taken to. There was something sly about him, and he had thoughtful, treacherous eyes. Sitting down at the writing-table he scribbled a note to Lord Henry, asking him to send him round something to read and reminding him that they were to meet at eight-fifteen that evening.",
+      "modern": "He felt that he had to get rid of the man right away. The man must not find out where the picture was being moved to. There was something sneaky about him, and he had quiet, untrustworthy eyes. He sat down at the writing desk and quickly wrote a note to Lord Henry. He asked him to send him something to read and reminded him that they were meeting at a quarter past eight that evening."
     },
     {
       "id": "p16",
-      "text": "“Wait for an answer,” he said, handing it to him, “and show the men in here.”"
+      "text": "“Wait for an answer,” he said, handing it to him, “and show the men in here.”",
+      "modern": "“Wait for an answer,” he said, giving the note to him, “and bring the men in here.”"
     },
     {
       "id": "p17",
-      "text": "In two or three minutes there was another knock, and Mr. Hubbard himself, the celebrated frame-maker of South Audley Street, came in with a somewhat rough-looking young assistant. Mr. Hubbard was a florid, red-whiskered little man, whose admiration for art was considerably tempered by the inveterate impecuniosity of most of the artists who dealt with him. As a rule, he never left his shop. He waited for people to come to him. But he always made an exception in favour of Dorian Gray. There was something about Dorian that charmed everybody. It was a pleasure even to see him."
+      "text": "In two or three minutes there was another knock, and Mr. Hubbard himself, the celebrated frame-maker of South Audley Street, came in with a somewhat rough-looking young assistant. Mr. Hubbard was a florid, red-whiskered little man, whose admiration for art was considerably tempered by the inveterate impecuniosity of most of the artists who dealt with him. As a rule, he never left his shop. He waited for people to come to him. But he always made an exception in favour of Dorian Gray. There was something about Dorian that charmed everybody. It was a pleasure even to see him.",
+      "modern": "Two or three minutes later, there was another knock. Mr Hubbard came in. He is the famous frame-maker from South Audley Street, and he brought a rough-looking young helper with him. Mr Hubbard is a short, red-faced man with red whiskers. He loves art, but he is often annoyed by how poor most artists are when they buy things from him. Usually, he never leaves his shop. He waits for customers to visit him. But he always makes an exception for Dorian Gray. Dorian has a quality that charms everyone. It is a joy just to look at him."
     },
     {
       "id": "p18",
-      "text": "“What can I do for you, Mr. Gray?” he said, rubbing his fat freckled hands. “I thought I would do myself the honour of coming round in person. I have just got a beauty of a frame, sir. Picked it up at a sale. Old Florentine. Came from Fonthill, I believe. Admirably suited for a religious subject, Mr. Gray.”"
+      "text": "“What can I do for you, Mr. Gray?” he said, rubbing his fat freckled hands. “I thought I would do myself the honour of coming round in person. I have just got a beauty of a frame, sir. Picked it up at a sale. Old Florentine. Came from Fonthill, I believe. Admirably suited for a religious subject, Mr. Gray.”",
+      "modern": "\"What can I do for you, Mr Gray?\" he asked, while rubbing his fat, freckled hands. \"I thought I would do myself the honour of coming here in person. I have just found a very fine frame, sir. I bought it at an auction. It is old Florentine style. I believe it came from Fonthill. It is perfect for a religious painting, Mr Gray.\""
     },
     {
       "id": "p19",
-      "text": "“I am so sorry you have given yourself the trouble of coming round, Mr. Hubbard. I shall certainly drop in and look at the frame—though I don’t go in much at present for religious art—but to-day I only want a picture carried to the top of the house for me. It is rather heavy, so I thought I would ask you to lend me a couple of your men.”"
+      "text": "“I am so sorry you have given yourself the trouble of coming round, Mr. Hubbard. I shall certainly drop in and look at the frame—though I don’t go in much at present for religious art—but to-day I only want a picture carried to the top of the house for me. It is rather heavy, so I thought I would ask you to lend me a couple of your men.”",
+      "modern": "\"I am so sorry you went to the trouble of coming here, Mr Hubbard. I will certainly drop by to see the frame, even though I am not very interested in religious art right now. But today I only need a picture carried up to the top of my house. It is quite heavy, so I thought I would ask you to lend me two of your men.\""
     },
     {
       "id": "p20",
-      "text": "“No trouble at all, Mr. Gray. I am delighted to be of any service to you. Which is the work of art, sir?”"
+      "text": "“No trouble at all, Mr. Gray. I am delighted to be of any service to you. Which is the work of art, sir?”",
+      "modern": "\"It is no trouble at all, Mr Gray. I am very happy to be of any help to you. Which piece of art is it, sir?\""
     },
     {
       "id": "p21",
-      "text": "“This,” replied Dorian, moving the screen back. “Can you move it, covering and all, just as it is? I don’t want it to get scratched going upstairs.”"
+      "text": "“This,” replied Dorian, moving the screen back. “Can you move it, covering and all, just as it is? I don’t want it to get scratched going upstairs.”",
+      "modern": "\"This one,\" Dorian answered, as he moved the screen away. \"Can you carry it with the cover on, just as it is? I do not want it to get scratched on the way upstairs.\""
     },
     {
       "id": "p22",
-      "text": "“There will be no difficulty, sir,” said the genial frame-maker, beginning, with the aid of his assistant, to unhook the picture from the long brass chains by which it was suspended. “And, now, where shall we carry it to, Mr. Gray?”"
+      "text": "“There will be no difficulty, sir,” said the genial frame-maker, beginning, with the aid of his assistant, to unhook the picture from the long brass chains by which it was suspended. “And, now, where shall we carry it to, Mr. Gray?”",
+      "modern": "\"That will be no problem, sir,\" said the friendly frame-maker. With his helper's aid, he began to unhook the picture from the long brass chains that held it up. \"And now, Mr Gray, where should we carry it to?\""
     },
     {
       "id": "p23",
-      "text": "“I will show you the way, Mr. Hubbard, if you will kindly follow me. Or perhaps you had better go in front. I am afraid it is right at the top of the house. We will go up by the front staircase, as it is wider.”"
+      "text": "“I will show you the way, Mr. Hubbard, if you will kindly follow me. Or perhaps you had better go in front. I am afraid it is right at the top of the house. We will go up by the front staircase, as it is wider.”",
+      "modern": "\"I will show you the way, Mr Hubbard, if you will please follow me. Or perhaps you should walk in front. I am afraid it is right at the top of the house. We will use the front stairs because they are wider.\""
     },
     {
       "id": "p24",
-      "text": "He held the door open for them, and they passed out into the hall and began the ascent. The elaborate character of the frame had made the picture extremely bulky, and now and then, in spite of the obsequious protests of Mr. Hubbard, who had the true tradesman’s spirited dislike of seeing a gentleman doing anything useful, Dorian put his hand to it so as to help them."
+      "text": "He held the door open for them, and they passed out into the hall and began the ascent. The elaborate character of the frame had made the picture extremely bulky, and now and then, in spite of the obsequious protests of Mr. Hubbard, who had the true tradesman’s spirited dislike of seeing a gentleman doing anything useful, Dorian put his hand to it so as to help them.",
+      "modern": "He held the door open for them. They walked out into the hall and started going up. The heavy frame made the picture very large and awkward. Every now and then, Dorian helped them carry it. He did this even though Mr Hubbard politely protested, showing a good shopkeeper's dislike of seeing a gentleman do any hard work."
     },
     {
       "id": "p25",
-      "text": "“Something of a load to carry, sir,” gasped the little man when they reached the top landing. And he wiped his shiny forehead."
+      "text": "“Something of a load to carry, sir,” gasped the little man when they reached the top landing. And he wiped his shiny forehead.",
+      "modern": "“That is quite a heavy thing to carry, sir,” the little man breathed hard as they got to the top floor. He wiped his shiny forehead."
     },
     {
       "id": "p26",
-      "text": "“I am afraid it is rather heavy,” murmured Dorian as he unlocked the door that opened into the room that was to keep for him the curious secret of his life and hide his soul from the eyes of men."
+      "text": "“I am afraid it is rather heavy,” murmured Dorian as he unlocked the door that opened into the room that was to keep for him the curious secret of his life and hide his soul from the eyes of men.",
+      "modern": "“I am afraid it is rather heavy,” Dorian muttered as he unlocked the door. This room would keep the strange secret of his life and hide his soul from other people."
     },
     {
       "id": "p27",
-      "text": "He had not entered the place for more than four years—not, indeed, since he had used it first as a play-room when he was a child, and then as a study when he grew somewhat older. It was a large, well-proportioned room, which had been specially built by the last Lord Kelso for the use of the little grandson whom, for his strange likeness to his mother, and also for other reasons, he had always hated and desired to keep at a distance. It appeared to Dorian to have but little changed. There was the huge Italian cassone, with its fantastically painted panels and its tarnished gilt mouldings, in which he had so often hidden himself as a boy. There the satinwood book-case filled with his dog-eared schoolbooks. On the wall behind it was hanging the same ragged Flemish tapestry where a faded king and queen were playing chess in a garden, while a company of hawkers rode by, carrying hooded birds on their gauntleted wrists. How well he remembered it all! Every moment of his lonely childhood came back to him as he looked round. He recalled the stainless purity of his boyish life, and it seemed horrible to him that it was here the fatal portrait was to be hidden away. How little he had thought, in those dead days, of all that was in store for him!"
+      "text": "He had not entered the place for more than four years—not, indeed, since he had used it first as a play-room when he was a child, and then as a study when he grew somewhat older. It was a large, well-proportioned room, which had been specially built by the last Lord Kelso for the use of the little grandson whom, for his strange likeness to his mother, and also for other reasons, he had always hated and desired to keep at a distance. It appeared to Dorian to have but little changed. There was the huge Italian cassone, with its fantastically painted panels and its tarnished gilt mouldings, in which he had so often hidden himself as a boy. There the satinwood book-case filled with his dog-eared schoolbooks. On the wall behind it was hanging the same ragged Flemish tapestry where a faded king and queen were playing chess in a garden, while a company of hawkers rode by, carrying hooded birds on their gauntleted wrists. How well he remembered it all! Every moment of his lonely childhood came back to him as he looked round. He recalled the stainless purity of his boyish life, and it seemed horrible to him that it was here the fatal portrait was to be hidden away. How little he had thought, in those dead days, of all that was in store for him!",
+      "modern": "He had not been in this room for more than four years. In fact, he had not been here since he used it as a playroom when he was a child, and then as a study when he grew a bit older. It was a large, well-shaped room. The last Lord Kelso had built it especially for his little grandson. Kelso had always hated this grandson because he looked so much like his mother, and for other reasons too, and had wanted to keep him far away. The room looked almost the same to Dorian. There was the large Italian storage chest with its strangely painted panels and old gold trim, where he had often hidden as a boy. There was the yellow-wood bookcase full of his worn schoolbooks. On the wall behind it hung the same old Flemish tapestry. In it, a faded king and queen were playing chess in a garden, while a group of falconers rode past with hooded birds on their armored gloves. He remembered it all so well! Every moment of his lonely childhood came back to him as he looked around. He remembered the pure and clean days of his youth. It felt horrible to him that the deadly portrait was going to be hidden right here. He had thought so little in those past days about all that would happen to him!"
     },
     {
       "id": "p28",
-      "text": "But there was no other place in the house so secure from prying eyes as this. He had the key, and no one else could enter it. Beneath its purple pall, the face painted on the canvas could grow bestial, sodden, and unclean. What did it matter? No one could see it. He himself would not see it. Why should he watch the hideous corruption of his soul? He kept his youth—that was enough. And, besides, might not his nature grow finer, after all? There was no reason that the future should be so full of shame. Some love might come across his life, and purify him, and shield him from those sins that seemed to be already stirring in spirit and in flesh—those curious unpictured sins whose very mystery lent them their subtlety and their charm. Perhaps, some day, the cruel look would have passed away from the scarlet sensitive mouth, and he might show to the world Basil Hallward’s masterpiece."
+      "text": "But there was no other place in the house so secure from prying eyes as this. He had the key, and no one else could enter it. Beneath its purple pall, the face painted on the canvas could grow bestial, sodden, and unclean. What did it matter? No one could see it. He himself would not see it. Why should he watch the hideous corruption of his soul? He kept his youth—that was enough. And, besides, might not his nature grow finer, after all? There was no reason that the future should be so full of shame. Some love might come across his life, and purify him, and shield him from those sins that seemed to be already stirring in spirit and in flesh—those curious unpictured sins whose very mystery lent them their subtlety and their charm. Perhaps, some day, the cruel look would have passed away from the scarlet sensitive mouth, and he might show to the world Basil Hallward’s masterpiece.",
+      "modern": "But there was no other place in the house as safe from spying eyes as this. He had the key, and no one else could go in. Under its dark cloth cover, the face painted on the canvas could become beastly, wet with drink, and dirty. What did it matter? No one could see it. He would not see it himself either. Why should he look at the awful rotting of his soul? He kept his youth, and that was enough. Also, might his character become better after all? There was no reason why the future had to be so full of shame. Some love might enter his life and make him pure. It might protect him from those sins that seemed to be waking up in his mind and body—those strange, secret sins whose very mystery made them clever and attractive. Perhaps, one day, the cruel look would leave the red, sensitive lips, and he could show Basil Hallward’s great artwork to the world."
     },
     {
       "id": "p29",
-      "text": "No; that was impossible. Hour by hour, and week by week, the thing upon the canvas was growing old. It might escape the hideousness of sin, but the hideousness of age was in store for it. The cheeks would become hollow or flaccid. Yellow crow’s feet would creep round the fading eyes and make them horrible. The hair would lose its brightness, the mouth would gape or droop, would be foolish or gross, as the mouths of old men are. There would be the wrinkled throat, the cold, blue-veined hands, the twisted body, that he remembered in the grandfather who had been so stern to him in his boyhood. The picture had to be concealed. There was no help for it."
+      "text": "No; that was impossible. Hour by hour, and week by week, the thing upon the canvas was growing old. It might escape the hideousness of sin, but the hideousness of age was in store for it. The cheeks would become hollow or flaccid. Yellow crow’s feet would creep round the fading eyes and make them horrible. The hair would lose its brightness, the mouth would gape or droop, would be foolish or gross, as the mouths of old men are. There would be the wrinkled throat, the cold, blue-veined hands, the twisted body, that he remembered in the grandfather who had been so stern to him in his boyhood. The picture had to be concealed. There was no help for it.",
+      "modern": "No, that was impossible. Hour by hour, and week by week, the thing on the canvas was getting old. It might escape the ugliness of sin, but the ugliness of old age was waiting for it. The cheeks would become hollow or loose. Yellow wrinkles would crawl around the fading eyes and make them horrible. The hair would lose its shine. The mouth would open wide or sag, and look foolish or vulgar, like the mouths of old men. There would be the wrinkled throat, the cold hands with blue veins, and the twisted body. He remembered all these things in the grandfather who had been so strict with him when he was a boy. The picture had to be hidden. There was no other way."
     },
     {
       "id": "p30",
-      "text": "“Bring it in, Mr. Hubbard, please,” he said, wearily, turning round. “I am sorry I kept you so long. I was thinking of something else.”"
+      "text": "“Bring it in, Mr. Hubbard, please,” he said, wearily, turning round. “I am sorry I kept you so long. I was thinking of something else.”",
+      "modern": "“Please bring it in, Mr. Hubbard,” he said tiredly, turning around. “I am sorry I kept you waiting so long. I was thinking about something else.”"
     },
     {
       "id": "p31",
-      "text": "“Always glad to have a rest, Mr. Gray,” answered the frame-maker, who was still gasping for breath. “Where shall we put it, sir?”"
+      "text": "“Always glad to have a rest, Mr. Gray,” answered the frame-maker, who was still gasping for breath. “Where shall we put it, sir?”",
+      "modern": "“I am always glad to have a rest, Mr. Gray,” the frame-maker replied, still breathing hard. “Where shall we put it, sir?”"
     },
     {
       "id": "p32",
-      "text": "“Oh, anywhere. Here: this will do. I don’t want to have it hung up. Just lean it against the wall. Thanks.”"
+      "text": "“Oh, anywhere. Here: this will do. I don’t want to have it hung up. Just lean it against the wall. Thanks.”",
+      "modern": "“Oh, anywhere. Here, this will do. I do not want to hang it up. Just lean it against the wall. Thanks.”"
     },
     {
       "id": "p33",
-      "text": "“Might one look at the work of art, sir?”"
+      "text": "“Might one look at the work of art, sir?”",
+      "modern": "“May I look at the work of art, sir?”"
     },
     {
       "id": "p34",
-      "text": "Dorian started. “It would not interest you, Mr. Hubbard,” he said, keeping his eye on the man. He felt ready to leap upon him and fling him to the ground if he dared to lift the gorgeous hanging that concealed the secret of his life. “I shan’t trouble you any more now. I am much obliged for your kindness in coming round.”"
+      "text": "Dorian started. “It would not interest you, Mr. Hubbard,” he said, keeping his eye on the man. He felt ready to leap upon him and fling him to the ground if he dared to lift the gorgeous hanging that concealed the secret of his life. “I shan’t trouble you any more now. I am much obliged for your kindness in coming round.”",
+      "modern": "Dorian jumped. He kept his eyes fixed on the man and said, \"Mr Hubbard, it would not interest you.\" He felt ready to jump on the man and throw him to the floor if he dared to lift the heavy curtain that hid his life's secret. \"I will not trouble you any more now. Thank you very much for being so kind as to come here.\""
     },
     {
       "id": "p35",
-      "text": "“Not at all, not at all, Mr. Gray. Ever ready to do anything for you, sir.” And Mr. Hubbard tramped downstairs, followed by the assistant, who glanced back at Dorian with a look of shy wonder in his rough uncomely face. He had never seen any one so marvellous."
+      "text": "“Not at all, not at all, Mr. Gray. Ever ready to do anything for you, sir.” And Mr. Hubbard tramped downstairs, followed by the assistant, who glanced back at Dorian with a look of shy wonder in his rough uncomely face. He had never seen any one so marvellous.",
+      "modern": "\"Not at all, not at all, Mr Gray. I am always ready to do anything for you, sir.\" Mr Hubbard then walked heavily down the stairs. His helper followed him and looked back at Dorian with shy wonder on his rough, plain face. He had never seen anyone so wonderful."
     },
     {
       "id": "p36",
-      "text": "When the sound of their footsteps had died away, Dorian locked the door and put the key in his pocket. He felt safe now. No one would ever look upon the horrible thing. No eye but his would ever see his shame."
+      "text": "When the sound of their footsteps had died away, Dorian locked the door and put the key in his pocket. He felt safe now. No one would ever look upon the horrible thing. No eye but his would ever see his shame.",
+      "modern": "When their footsteps faded away, Dorian locked the door and put the key in his pocket. He felt safe now. No one would ever look at the terrible thing. No eye other than his own would ever see his shame."
     },
     {
       "id": "p37",
-      "text": "On reaching the library, he found that it was just after five o’clock and that the tea had been already brought up. On a little table of dark perfumed wood thickly incrusted with nacre, a present from Lady Radley, his guardian’s wife, a pretty professional invalid, who had spent the preceding winter in Cairo, was lying a note from Lord Henry, and beside it was a book bound in yellow paper, the cover slightly torn and the edges soiled. A copy of the third edition of The St. James’s Gazette had been placed on the tea-tray. It was evident that Victor had returned. He wondered if he had met the men in the hall as they were leaving the house and had wormed out of them what they had been doing. He would be sure to miss the picture—had no doubt missed it already, while he had been laying the tea-things. The screen had not been set back, and a blank space was visible on the wall. Perhaps some night he might find him creeping upstairs and trying to force the door of the room. It was a horrible thing to have a spy in one’s house. He had heard of rich men who had been blackmailed all their lives by some servant who had read a letter, or overheard a conversation, or picked up a card with an address, or found beneath a pillow a withered flower or a shred of crumpled lace."
+      "text": "On reaching the library, he found that it was just after five o’clock and that the tea had been already brought up. On a little table of dark perfumed wood thickly incrusted with nacre, a present from Lady Radley, his guardian’s wife, a pretty professional invalid, who had spent the preceding winter in Cairo, was lying a note from Lord Henry, and beside it was a book bound in yellow paper, the cover slightly torn and the edges soiled. A copy of the third edition of The St. James’s Gazette had been placed on the tea-tray. It was evident that Victor had returned. He wondered if he had met the men in the hall as they were leaving the house and had wormed out of them what they had been doing. He would be sure to miss the picture—had no doubt missed it already, while he had been laying the tea-things. The screen had not been set back, and a blank space was visible on the wall. Perhaps some night he might find him creeping upstairs and trying to force the door of the room. It was a horrible thing to have a spy in one’s house. He had heard of rich men who had been blackmailed all their lives by some servant who had read a letter, or overheard a conversation, or picked up a card with an address, or found beneath a pillow a withered flower or a shred of crumpled lace.",
+      "modern": "When he reached the library, he saw that it was just past five o'clock and that tea had already been brought up. There was a note from Lord Henry on a small table made of dark, scented wood covered with mother-of-pearl. The table was a gift from Lady Radley, his guardian's wife, who liked to act like an invalid and had spent the last winter in Cairo. Next to the note was a book bound in yellow paper with a slightly torn cover and dirty edges. A copy of the third edition of The St. James's Gazette was on the tea tray. It was clear that Victor had come back. Dorian wondered if Victor had met the workmen in the hall as they left and had tricked them into telling him what they were doing. Victor would surely notice that the picture was missing, and had probably noticed it already while setting out the tea. The screen had not been put back, and an empty space could be seen on the wall. Perhaps one night he might find Victor sneaking upstairs and trying to break into the room. It was a terrible thing to have a spy in one's house. He had heard of rich men who were blackmailed all their lives by a servant who had read a letter, heard a conversation, found a card with an address, or discovered a dead flower or a piece of crumpled lace under a pillow."
     },
     {
       "id": "p38",
-      "text": "He sighed, and having poured himself out some tea, opened Lord Henry’s note. It was simply to say that he sent him round the evening paper, and a book that might interest him, and that he would be at the club at eight-fifteen. He opened The St. James’s languidly, and looked through it. A red pencil-mark on the fifth page caught his eye. It drew attention to the following paragraph:"
+      "text": "He sighed, and having poured himself out some tea, opened Lord Henry’s note. It was simply to say that he sent him round the evening paper, and a book that might interest him, and that he would be at the club at eight-fifteen. He opened The St. James’s languidly, and looked through it. A red pencil-mark on the fifth page caught his eye. It drew attention to the following paragraph:",
+      "modern": "He sighed, poured himself some tea, and opened Lord Henry's note. It only said that Lord Henry was sending him the evening paper and a book he might like, and that he would be at the club at quarter past eight. He lazily opened The St. James's and looked through it. A red pencil mark on the fifth page caught his eye. It pointed to this short news report:"
     },
     {
       "id": "p39",
-      "text": "INQUEST ON AN ACTRESS.—An inquest was held this morning at the Bell Tavern, Hoxton Road, by Mr. Danby, the District Coroner, on the body of Sibyl Vane, a young actress recently engaged at the Royal Theatre, Holborn. A verdict of death by misadventure was returned. Considerable sympathy was expressed for the mother of the deceased, who was greatly affected during the giving of her own evidence, and that of Dr. Birrell, who had made the post-mortem examination of the deceased."
+      "text": "INQUEST ON AN ACTRESS.—An inquest was held this morning at the Bell Tavern, Hoxton Road, by Mr. Danby, the District Coroner, on the body of Sibyl Vane, a young actress recently engaged at the Royal Theatre, Holborn. A verdict of death by misadventure was returned. Considerable sympathy was expressed for the mother of the deceased, who was greatly affected during the giving of her own evidence, and that of Dr. Birrell, who had made the post-mortem examination of the deceased.",
+      "modern": "INQUEST ON AN ACTRESS.—An inquest was held this morning at the Bell Tavern on Hoxton Road by Mr Danby, the District Coroner, concerning the body of Sibyl Vane, a young actress lately working at the Royal Theatre in Holborn. The jury decided it was a death by accident. People felt a lot of pity for the dead girl's mother, who cried a lot while giving her own evidence and while Dr Birrell spoke about his medical examination of the body."
     },
     {
       "id": "p40",
-      "text": "He frowned, and tearing the paper in two, went across the room and flung the pieces away. How ugly it all was! And how horribly real ugliness made things! He felt a little annoyed with Lord Henry for having sent him the report. And it was certainly stupid of him to have marked it with red pencil. Victor might have read it. The man knew more than enough English for that."
+      "text": "He frowned, and tearing the paper in two, went across the room and flung the pieces away. How ugly it all was! And how horribly real ugliness made things! He felt a little annoyed with Lord Henry for having sent him the report. And it was certainly stupid of him to have marked it with red pencil. Victor might have read it. The man knew more than enough English for that.",
+      "modern": "He frowned, tore the paper in half, walked across the room, and threw the pieces away. How ugly it all was! And how terribly ugly things made reality seem! He felt a little cross with Lord Henry for sending him the news report. And it was certainly silly of him to mark it with a red pencil. Victor might have read it. The man knew enough English for that."
     },
     {
       "id": "p41",
-      "text": "Perhaps he had read it and had begun to suspect something. And, yet, what did it matter? What had Dorian Gray to do with Sibyl Vane’s death? There was nothing to fear. Dorian Gray had not killed her."
+      "text": "Perhaps he had read it and had begun to suspect something. And, yet, what did it matter? What had Dorian Gray to do with Sibyl Vane’s death? There was nothing to fear. Dorian Gray had not killed her.",
+      "modern": "Maybe he had read it and had started to guess something. And yet, why did it matter? What did Dorian Gray have to do with the death of Sibyl Vane? There was nothing to be afraid of. Dorian Gray had not killed her."
     },
     {
       "id": "p42",
-      "text": "His eye fell on the yellow book that Lord Henry had sent him. What was it, he wondered. He went towards the little, pearl-coloured octagonal stand that had always looked to him like the work of some strange Egyptian bees that wrought in silver, and taking up the volume, flung himself into an arm-chair and began to turn over the leaves. After a few minutes he became absorbed. It was the strangest book that he had ever read. It seemed to him that in exquisite raiment, and to the delicate sound of flutes, the sins of the world were passing in dumb show before him. Things that he had dimly dreamed of were suddenly made real to him. Things of which he had never dreamed were gradually revealed."
+      "text": "His eye fell on the yellow book that Lord Henry had sent him. What was it, he wondered. He went towards the little, pearl-coloured octagonal stand that had always looked to him like the work of some strange Egyptian bees that wrought in silver, and taking up the volume, flung himself into an arm-chair and began to turn over the leaves. After a few minutes he became absorbed. It was the strangest book that he had ever read. It seemed to him that in exquisite raiment, and to the delicate sound of flutes, the sins of the world were passing in dumb show before him. Things that he had dimly dreamed of were suddenly made real to him. Things of which he had never dreamed were gradually revealed.",
+      "modern": "His eyes landed on the yellow book that Lord Henry had sent him. What was it, he wondered. He walked over to the small, pearl-coloured, eight-sided stand that always looked to him like the work of strange Egyptian bees making things in silver. He picked up the book, threw himself into an arm-chair, and started to turn the pages. After a few minutes, he was completely drawn in. It was the strangest book he had ever read. It felt to him as though the sins of the world were marching past him in silence, dressed in lovely clothes and accompanied by the soft music of flutes. Things he had only vaguely dreamed about suddenly felt real to him. Things he had never even dreamed about were slowly shown to him."
     },
     {
       "id": "p43",
-      "text": "It was a novel without a plot and with only one character, being, indeed, simply a psychological study of a certain young Parisian who spent his life trying to realize in the nineteenth century all the passions and modes of thought that belonged to every century except his own, and to sum up, as it were, in himself the various moods through which the world-spirit had ever passed, loving for their mere artificiality those renunciations that men have unwisely called virtue, as much as those natural rebellions that wise men still call sin. The style in which it was written was that curious jewelled style, vivid and obscure at once, full of argot and of archaisms, of technical expressions and of elaborate paraphrases, that characterizes the work of some of the finest artists of the French school of Symbolistes. There were in it metaphors as monstrous as orchids and as subtle in colour. The life of the senses was described in the terms of mystical philosophy. One hardly knew at times whether one was reading the spiritual ecstasies of some mediæval saint or the morbid confessions of a modern sinner. It was a poisonous book. The heavy odour of incense seemed to cling about its pages and to trouble the brain. The mere cadence of the sentences, the subtle monotony of their music, so full as it was of complex refrains and movements elaborately repeated, produced in the mind of the lad, as he passed from chapter to chapter, a form of reverie, a malady of dreaming, that made him unconscious of the falling day and creeping shadows."
+      "text": "It was a novel without a plot and with only one character, being, indeed, simply a psychological study of a certain young Parisian who spent his life trying to realize in the nineteenth century all the passions and modes of thought that belonged to every century except his own, and to sum up, as it were, in himself the various moods through which the world-spirit had ever passed, loving for their mere artificiality those renunciations that men have unwisely called virtue, as much as those natural rebellions that wise men still call sin. The style in which it was written was that curious jewelled style, vivid and obscure at once, full of argot and of archaisms, of technical expressions and of elaborate paraphrases, that characterizes the work of some of the finest artists of the French school of Symbolistes. There were in it metaphors as monstrous as orchids and as subtle in colour. The life of the senses was described in the terms of mystical philosophy. One hardly knew at times whether one was reading the spiritual ecstasies of some mediæval saint or the morbid confessions of a modern sinner. It was a poisonous book. The heavy odour of incense seemed to cling about its pages and to trouble the brain. The mere cadence of the sentences, the subtle monotony of their music, so full as it was of complex refrains and movements elaborately repeated, produced in the mind of the lad, as he passed from chapter to chapter, a form of reverie, a malady of dreaming, that made him unconscious of the falling day and creeping shadows.",
+      "modern": "It was a novel with no plot and only one character. Really, it was just a study of the mind of a certain young man from Paris. He spent his life trying to live out all the feelings and ways of thinking from every century except his own, right there in the nineteenth century. It was as if he wanted to capture in himself all the different moods the human spirit had ever felt. He loved, just for how fake they were, the things men foolishly called good when they gave them up, as well as the natural rebellions that wise men still called sins. The writing style was strange and jewel-like, bright and hard to understand at the same time. It was full of slang and very old words, technical terms, and fancy ways of saying things, which is typical of some of the best artists in the French Symbolist school. The book had metaphors that were as unnatural as orchids and as complex in their colours. Life through the senses was described using the language of mystical philosophy. At times, a reader could hardly tell if they were reading about the spiritual joy of some medieval saint or the sick confessions of a modern sinner. It was a harmful book. A heavy smell of incense seemed to stick to its pages and confuse the mind. Just the rhythm of the sentences, and the subtle, repetitive music of them, full of complex echoes and careful patterns, put the young man into a daydream as he moved from chapter to chapter. It was a dreamy sickness that made him forget the day was ending and the shadows were growing."
     },
     {
       "id": "p44",
-      "text": "Cloudless, and pierced by one solitary star, a copper-green sky gleamed through the windows. He read on by its wan light till he could read no more. Then, after his valet had reminded him several times of the lateness of the hour, he got up, and going into the next room, placed the book on the little Florentine table that always stood at his bedside and began to dress for dinner."
+      "text": "Cloudless, and pierced by one solitary star, a copper-green sky gleamed through the windows. He read on by its wan light till he could read no more. Then, after his valet had reminded him several times of the lateness of the hour, he got up, and going into the next room, placed the book on the little Florentine table that always stood at his bedside and began to dress for dinner.",
+      "modern": "A copper-green sky, without any clouds and with a single star in it, shone through the windows. He kept reading by its pale light until he could not see any more. Then, after his servant reminded him several times how late it was, he stood up. He went into the next room, put the book on the little Florentine table that always stayed by his bed, and began to get dressed for dinner."
     },
     {
       "id": "p45",
-      "text": "It was almost nine o’clock before he reached the club, where he found Lord Henry sitting alone, in the morning-room, looking very much bored."
+      "text": "It was almost nine o’clock before he reached the club, where he found Lord Henry sitting alone, in the morning-room, looking very much bored.",
+      "modern": "It was almost nine o'clock when he got to the club. He found Lord Henry sitting alone in the morning-room, looking very bored."
     },
     {
       "id": "p46",
-      "text": "“I am so sorry, Harry,” he cried, “but really it is entirely your fault. That book you sent me so fascinated me that I forgot how the time was going.”"
+      "text": "“I am so sorry, Harry,” he cried, “but really it is entirely your fault. That book you sent me so fascinated me that I forgot how the time was going.”",
+      "modern": "\"I am so sorry, Harry,\" he shouted, \"but really it is entirely your fault. That book you sent me grabbed my attention so much that I forgot what time it was.\""
     },
     {
       "id": "p47",
-      "text": "“Yes, I thought you would like it,” replied his host, rising from his chair."
+      "text": "“Yes, I thought you would like it,” replied his host, rising from his chair.",
+      "modern": "\"Yes, I thought you would like it,\" answered his host, standing up from his chair."
     },
     {
       "id": "p48",
-      "text": "“I didn’t say I liked it, Harry. I said it fascinated me. There is a great difference.”"
+      "text": "“I didn’t say I liked it, Harry. I said it fascinated me. There is a great difference.”",
+      "modern": "\"I didn't say I liked it, Harry. I said it fascinated me. There is a big difference.\""
     },
     {
       "id": "p49",
-      "text": "“Ah, you have discovered that?” murmured Lord Henry. And they passed into the dining-room."
+      "text": "“Ah, you have discovered that?” murmured Lord Henry. And they passed into the dining-room.",
+      "modern": "“Ah, have you found that out?” Lord Henry whispered. Then they walked into the dining-room."
     }
-  ]
+  ],
+  "recap": "Dorian decides to hide his cursed portrait away in a disused, locked schoolroom at the top of his house so no one else can ever see it. With the help of a frame-maker named Mr. Hubbard, he successfully moves the covered painting upstairs. Later, Lord Henry sends him a newspaper reporting the inquest into Sibyl Vane's death along with a strange, hypnotic French novel that completely captivates Dorian.",
+  "characters": [
+    {
+      "name": "Basil Hallward",
+      "note": "A serious painter devoted to his art and deeply fascinated by Dorian Gray."
+    },
+    {
+      "name": "Lord Henry Wotton (Harry)",
+      "note": "A witty, cynical nobleman who loves shocking people and exerts a powerful influence over Dorian."
+    },
+    {
+      "name": "Dorian Gray",
+      "note": "A remarkably handsome, impressionable young man whose portrait ages and records his sins while he stays young."
+    },
+    {
+      "name": "Lady Brandon",
+      "note": "A loud society hostess where Basil first met Dorian."
+    },
+    {
+      "name": "Lady Agatha",
+      "note": "Lord Henry's aunt who is involved in charity work and likes Dorian."
+    },
+    {
+      "name": "Parker",
+      "note": "Basil's butler."
+    },
+    {
+      "name": "Lord Fermor",
+      "note": "Lord Henry's rough-mannered, cynical uncle who knows London high society secrets."
+    },
+    {
+      "name": "Margaret Devereux",
+      "note": "Dorian's remarkably beautiful mother who eloped and died young."
+    },
+    {
+      "name": "Lord Kelso",
+      "note": "Dorian's cold, wealthy grandfather who mistreated his daughter and built the schoolroom."
+    },
+    {
+      "name": "Duchess of Harley",
+      "note": "A good-natured, stout guest at Lady Agatha's lunch."
+    },
+    {
+      "name": "Sir Thomas Burdon",
+      "note": "A serious-minded, hypocritical Radical member of Parliament."
+    },
+    {
+      "name": "Mr. Erskine of Treadley",
+      "note": "An intelligent, cultured older gentleman who gave up talking much early in life."
+    },
+    {
+      "name": "Mrs. Vandeleur",
+      "note": "An old, unfashionable, but very kind friend of Lady Agatha."
+    },
+    {
+      "name": "Lord Faudel",
+      "note": "An intelligent, completely bald middle-aged man at the lunch."
+    },
+    {
+      "name": "Victoria, Lady Henry",
+      "note": "Lord Henry's eccentric, untidy wife who has a mania for going to church."
+    },
+    {
+      "name": "Sibyl Vane",
+      "note": "A young actress who tragically died by misadventure after Dorian cruelly rejected her."
+    },
+    {
+      "name": "Mrs. Vane",
+      "note": "Sibyl and James's faded, theatrical mother who is deeply affected at the inquest."
+    },
+    {
+      "name": "Mr. Isaacs",
+      "note": "A theatrical manager who has advanced money to the Vane family."
+    },
+    {
+      "name": "James Vane (Jim)",
+      "note": "Sibyl's rough, protective younger brother who prepared to move to Australia."
+    },
+    {
+      "name": "Lord Radley",
+      "note": "One of Dorian Gray's legal guardians."
+    },
+    {
+      "name": "Victor",
+      "note": "Dorian's observant valet."
+    },
+    {
+      "name": "Lady Gwendolen",
+      "note": "Lord Henry's charming sister whom Dorian meets at the opera."
+    },
+    {
+      "name": "Mrs. Leaf",
+      "note": "Dorian's elderly, talkative housekeeper who gives him the key to the old schoolroom."
+    },
+    {
+      "name": "Mr. Hubbard",
+      "note": "A celebrated, florid frame-maker from South Audley Street who helps move the picture."
+    }
+  ],
+  "difficulty": "medium",
+  "glossary": {
+    "steadfastly": "firmly and without moving.",
+    "impassive": "showing no emotion.",
+    "placid": "calm and peaceful.",
+    "servility": "too eager to obey.",
+    "guard": "being careful and ready.",
+    "bustled": "moved around in a busy way.",
+    "winced": "made a face from pain or fear.",
+    "tremulously": "shaking slightly.",
+    "petulantly": "behaving like an annoyed child.",
+    "garrulous": "talking a lot about unimportant things.",
+    "coverlet": "a bed quilt or spread.",
+    "pall": "a cloth spread over a coffin.",
+    "mar": "to spoil the beauty of something.",
+    "defile": "to make dirty or ruin.",
+    "annihilated": "destroyed completely.",
+    "inevitable": "certain to happen.",
+    "couch": "a long comfortable seat.",
+    "loathing": "a strong feeling of hatred.",
+    "censure": "strong disapproval.",
+    "rebuke": "sharp criticism.",
+    "flung": "thrown forcefully.",
+    "treacherous": "not able to be trusted.",
+    "florid": "having a red face.",
+    "impecuniosity": "having very little money.",
+    "genial": "friendly and cheerful.",
+    "suspended": "hanging from above.",
+    "ascent": "the act of going up.",
+    "obsequious": "too eager to please someone important.",
+    "cassone": "a large decorated chest or box.",
+    "gilt": "covered with a thin layer of gold.",
+    "dog-eared": "having worn, folded page corners.",
+    "tapestry": "a heavy cloth with pictures woven into it.",
+    "gauntleted": "wearing a protective metal glove.",
+    "bestial": "like an animal or cruel.",
+    "sodden": "extremely wet or soaked.",
+    "subtlety": "being clever and hard to notice.",
+    "flaccid": "soft and limp.",
+    "nacre": "mother-of-pearl.",
+    "preceding": "happening just before.",
+    "inquest": "an official investigation into a death.",
+    "misadventure": "an accident leading to death.",
+    "deceased": "a person who has died.",
+    "post-mortem": "an examination of a dead body.",
+    "octagonal": "having eight sides.",
+    "wrought": "formed or shaped carefully.",
+    "exquisite": "extremely beautiful and delicate.",
+    "raiment": "clothing or garments.",
+    "argot": "slang used by a specific group.",
+    "archaisms": "very old-fashioned words.",
+    "paraphrases": "reworded expressions.",
+    "metaphors": "comparisons not using like or as.",
+    "ecstasies": "feelings of intense happiness.",
+    "morbid": "interested in unpleasant subjects like death.",
+    "cadence": "the rhythm of sounds or words.",
+    "refrains": "repeated phrases or lines.",
+    "reverie": "a state of daydreaming.",
+    "wan": "pale and weak.",
+    "valet": "a man's personal male servant."
+  }
 }

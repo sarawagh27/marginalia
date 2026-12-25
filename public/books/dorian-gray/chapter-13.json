@@ -3,155 +3,326 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "It was on the ninth of November, the eve of his own thirty-eighth birthday, as he often remembered afterwards."
+      "text": "It was on the ninth of November, the eve of his own thirty-eighth birthday, as he often remembered afterwards.",
+      "modern": "It happened on the ninth of November. It was the night before his own thirty-eighth birthday. He remembered this often afterwards."
     },
     {
       "id": "p2",
-      "text": "He was walking home about eleven o’clock from Lord Henry’s, where he had been dining, and was wrapped in heavy furs, as the night was cold and foggy. At the corner of Grosvenor Square and South Audley Street, a man passed him in the mist, walking very fast and with the collar of his grey ulster turned up. He had a bag in his hand. Dorian recognized him. It was Basil Hallward. A strange sense of fear, for which he could not account, came over him. He made no sign of recognition and went on quickly in the direction of his own house."
+      "text": "He was walking home about eleven o’clock from Lord Henry’s, where he had been dining, and was wrapped in heavy furs, as the night was cold and foggy. At the corner of Grosvenor Square and South Audley Street, a man passed him in the mist, walking very fast and with the collar of his grey ulster turned up. He had a bag in his hand. Dorian recognized him. It was Basil Hallward. A strange sense of fear, for which he could not account, came over him. He made no sign of recognition and went on quickly in the direction of his own house.",
+      "modern": "He was walking home at about eleven o'clock from Lord Henry's house, where he had eaten dinner. The night was cold and foggy, so he wore heavy furs. At the corner of Grosvenor Square and South Audley Street, a man hurried past him through the mist. The man wore a grey overcoat with the collar turned up and carried a bag. Dorian knew who he was. It was Basil Hallward. A strange, unexplainable fear came over Dorian. He did not show that he knew the man and walked quickly on toward his own house."
     },
     {
       "id": "p3",
-      "text": "But Hallward had seen him. Dorian heard him first stopping on the pavement and then hurrying after him. In a few moments, his hand was on his arm."
+      "text": "But Hallward had seen him. Dorian heard him first stopping on the pavement and then hurrying after him. In a few moments, his hand was on his arm.",
+      "modern": "However, Hallward had seen him. Dorian heard him stop on the pavement and then run to catch up. A moment later, Hallward grabbed his arm."
     },
     {
       "id": "p4",
-      "text": "“Dorian! What an extraordinary piece of luck! I have been waiting for you in your library ever since nine o’clock. Finally I took pity on your tired servant and told him to go to bed, as he let me out. I am off to Paris by the midnight train, and I particularly wanted to see you before I left. I thought it was you, or rather your fur coat, as you passed me. But I wasn’t quite sure. Didn’t you recognize me?”"
+      "text": "“Dorian! What an extraordinary piece of luck! I have been waiting for you in your library ever since nine o’clock. Finally I took pity on your tired servant and told him to go to bed, as he let me out. I am off to Paris by the midnight train, and I particularly wanted to see you before I left. I thought it was you, or rather your fur coat, as you passed me. But I wasn’t quite sure. Didn’t you recognize me?”",
+      "modern": "\"Dorian! What great luck! I have been waiting for you in your library since nine o'clock. At last, I felt sorry for your tired servant and told him to go to bed when he let me out. I am leaving for Paris on the midnight train, and I really wanted to see you before I went. I thought it was you, or rather your fur coat, when you walked past me. But I was not quite sure. Did you not recognise me?\""
     },
     {
       "id": "p5",
-      "text": "“In this fog, my dear Basil? Why, I can’t even recognize Grosvenor Square. I believe my house is somewhere about here, but I don’t feel at all certain about it. I am sorry you are going away, as I have not seen you for ages. But I suppose you will be back soon?”"
+      "text": "“In this fog, my dear Basil? Why, I can’t even recognize Grosvenor Square. I believe my house is somewhere about here, but I don’t feel at all certain about it. I am sorry you are going away, as I have not seen you for ages. But I suppose you will be back soon?”",
+      "modern": "\"In this fog, my dear Basil? I cannot even recognise Grosvenor Square. I think my house is somewhere near here, but I am not at all sure. I am sorry you are going away, because I have not seen you for a very long time. But I suppose you will be back soon?\""
     },
     {
       "id": "p6",
-      "text": "“No: I am going to be out of England for six months. I intend to take a studio in Paris and shut myself up till I have finished a great picture I have in my head. However, it wasn’t about myself I wanted to talk. Here we are at your door. Let me come in for a moment. I have something to say to you.”"
+      "text": "“No: I am going to be out of England for six months. I intend to take a studio in Paris and shut myself up till I have finished a great picture I have in my head. However, it wasn’t about myself I wanted to talk. Here we are at your door. Let me come in for a moment. I have something to say to you.”",
+      "modern": "\"No, I am going to stay out of England for six months. I plan to rent an artist's studio in Paris and stay inside until I finish a great painting that I am thinking about. Still, I did not want to talk about myself. Here we are at your front door. Let me come in for a minute. I have something to say to you.\""
     },
     {
       "id": "p7",
-      "text": "“I shall be charmed. But won’t you miss your train?” said Dorian Gray languidly as he passed up the steps and opened the door with his latch-key."
+      "text": "“I shall be charmed. But won’t you miss your train?” said Dorian Gray languidly as he passed up the steps and opened the door with his latch-key.",
+      "modern": "\"I will be delighted. But will you not miss your train?\" said Dorian Gray without much energy as he walked up the steps and opened the door with his key."
     },
     {
       "id": "p8",
-      "text": "The lamplight struggled out through the fog, and Hallward looked at his watch. “I have heaps of time,” he answered. “The train doesn’t go till twelve-fifteen, and it is only just eleven. In fact, I was on my way to the club to look for you, when I met you. You see, I shan’t have any delay about luggage, as I have sent on my heavy things. All I have with me is in this bag, and I can easily get to Victoria in twenty minutes.”"
+      "text": "The lamplight struggled out through the fog, and Hallward looked at his watch. “I have heaps of time,” he answered. “The train doesn’t go till twelve-fifteen, and it is only just eleven. In fact, I was on my way to the club to look for you, when I met you. You see, I shan’t have any delay about luggage, as I have sent on my heavy things. All I have with me is in this bag, and I can easily get to Victoria in twenty minutes.”",
+      "modern": "The light from the streetlamp shone through the fog, and Hallward looked at his watch. \"I have plenty of time,\" he replied. \"The train does not leave until twelve fifteen, and it is only just eleven. In fact, I was walking to the club to look for you when I met you. You see, I will not have to wait for luggage, because I sent my heavy bags on ahead. Everything I have with me is in this bag, and I can easily get to Victoria station in twenty minutes.\""
     },
     {
       "id": "p9",
-      "text": "Dorian looked at him and smiled. “What a way for a fashionable painter to travel! A Gladstone bag and an ulster! Come in, or the fog will get into the house. And mind you don’t talk about anything serious. Nothing is serious nowadays. At least nothing should be.”"
+      "text": "Dorian looked at him and smiled. “What a way for a fashionable painter to travel! A Gladstone bag and an ulster! Come in, or the fog will get into the house. And mind you don’t talk about anything serious. Nothing is serious nowadays. At least nothing should be.”",
+      "modern": "Dorian looked at him and smiled. \"That is a strange way for a famous painter to travel! A suitcase and a long heavy coat! Come inside, before the fog comes into the house. And make sure you do not talk about serious things. Nothing is serious today. Or at least, nothing should be.\""
     },
     {
       "id": "p10",
-      "text": "Hallward shook his head, as he entered, and followed Dorian into the library. There was a bright wood fire blazing in the large open hearth. The lamps were lit, and an open Dutch silver spirit-case stood, with some siphons of soda-water and large cut-glass tumblers, on a little marqueterie table."
+      "text": "Hallward shook his head, as he entered, and followed Dorian into the library. There was a bright wood fire blazing in the large open hearth. The lamps were lit, and an open Dutch silver spirit-case stood, with some siphons of soda-water and large cut-glass tumblers, on a little marqueterie table.",
+      "modern": "Hallward shook his head as he stepped inside, and followed Dorian into the library. A bright wood fire was burning in the large open fireplace. The lamps were turned on, and an open silver drinks box, along with soda water siphons and large cut-glass tumblers, sat on a small inlaid wooden table."
     },
     {
       "id": "p11",
-      "text": "“You see your servant made me quite at home, Dorian. He gave me everything I wanted, including your best gold-tipped cigarettes. He is a most hospitable creature. I like him much better than the Frenchman you used to have. What has become of the Frenchman, by the bye?”"
+      "text": "“You see your servant made me quite at home, Dorian. He gave me everything I wanted, including your best gold-tipped cigarettes. He is a most hospitable creature. I like him much better than the Frenchman you used to have. What has become of the Frenchman, by the bye?”",
+      "modern": "\"You see, your servant made me feel very welcome, Dorian. He gave me everything I asked for, including your best gold-tipped cigarettes. He is a very kind host. I like him much more than the French servant you used to have. What happened to the Frenchman, by the way?\""
     },
     {
       "id": "p12",
-      "text": "Dorian shrugged his shoulders. “I believe he married Lady Radley’s maid, and has established her in Paris as an English dressmaker. Anglomanie is very fashionable over there now, I hear. It seems silly of the French, doesn’t it? But—do you know?—he was not at all a bad servant. I never liked him, but I had nothing to complain about. One often imagines things that are quite absurd. He was really very devoted to me and seemed quite sorry when he went away. Have another brandy-and-soda? Or would you like hock-and-seltzer? I always take hock-and-seltzer myself. There is sure to be some in the next room.”"
+      "text": "Dorian shrugged his shoulders. “I believe he married Lady Radley’s maid, and has established her in Paris as an English dressmaker. Anglomanie is very fashionable over there now, I hear. It seems silly of the French, doesn’t it? But—do you know?—he was not at all a bad servant. I never liked him, but I had nothing to complain about. One often imagines things that are quite absurd. He was really very devoted to me and seemed quite sorry when he went away. Have another brandy-and-soda? Or would you like hock-and-seltzer? I always take hock-and-seltzer myself. There is sure to be some in the next room.”",
+      "modern": "Dorian raised his shoulders. \"I think he married Lady Radley's maid, and set her up in Paris as an English dressmaker. I hear that loving all things English is very popular over there now. It seems silly of the French, does it not? But—do you know?—he was not a bad servant at all. I never liked him, but I had no complaints. People often imagine things that make no sense. He was truly very loyal to me and looked quite sad when he left. Would you like another brandy and soda? Or would you prefer hock and seltzer? I always drink hock and seltzer myself. There is sure to be some in the next room.\""
     },
     {
       "id": "p13",
-      "text": "“Thanks, I won’t have anything more,” said the painter, taking his cap and coat off and throwing them on the bag that he had placed in the corner. “And now, my dear fellow, I want to speak to you seriously. Don’t frown like that. You make it so much more difficult for me.”"
+      "text": "“Thanks, I won’t have anything more,” said the painter, taking his cap and coat off and throwing them on the bag that he had placed in the corner. “And now, my dear fellow, I want to speak to you seriously. Don’t frown like that. You make it so much more difficult for me.”",
+      "modern": "\"Thanks, I will not have anything else,\" said the painter, taking off his cap and coat and throwing them onto his bag in the corner. \"And now, my dear friend, I want to talk to you about a serious matter. Do not frown like that. You make it much harder for me.\""
     },
     {
       "id": "p14",
-      "text": "“What is it all about?” cried Dorian in his petulant way, flinging himself down on the sofa. “I hope it is not about myself. I am tired of myself to-night. I should like to be somebody else.”"
+      "text": "“What is it all about?” cried Dorian in his petulant way, flinging himself down on the sofa. “I hope it is not about myself. I am tired of myself to-night. I should like to be somebody else.”",
+      "modern": "\"What is this all about?\" cried Dorian in an impatient way, throwing himself down on the sofa. \"I hope it is not about me. I am tired of myself tonight. I would like to be someone else.\""
     },
     {
       "id": "p15",
-      "text": "“It is about yourself,” answered Hallward in his grave deep voice, “and I must say it to you. I shall only keep you half an hour.”"
+      "text": "“It is about yourself,” answered Hallward in his grave deep voice, “and I must say it to you. I shall only keep you half an hour.”",
+      "modern": "\"It is about you,\" answered Hallward in his serious, deep voice, \"and I have to tell you. I will only take up half an hour of your time.\""
     },
     {
       "id": "p16",
-      "text": "Dorian sighed and lit a cigarette. “Half an hour!” he murmured."
+      "text": "Dorian sighed and lit a cigarette. “Half an hour!” he murmured.",
+      "modern": "Dorian sighed and lit a cigarette. \"Half an hour!\" he whispered."
     },
     {
       "id": "p17",
-      "text": "“It is not much to ask of you, Dorian, and it is entirely for your own sake that I am speaking. I think it right that you should know that the most dreadful things are being said against you in London.”"
+      "text": "“It is not much to ask of you, Dorian, and it is entirely for your own sake that I am speaking. I think it right that you should know that the most dreadful things are being said against you in London.”",
+      "modern": "Basil said, \"Dorian, this is not a big favour to ask, and I am only speaking to help you. I think you ought to know that people in London are saying the most terrible things about you.\""
     },
     {
       "id": "p18",
-      "text": "“I don’t wish to know anything about them. I love scandals about other people, but scandals about myself don’t interest me. They have not got the charm of novelty.”"
+      "text": "“I don’t wish to know anything about them. I love scandals about other people, but scandals about myself don’t interest me. They have not got the charm of novelty.”",
+      "modern": "Dorian replied, \"I do not want to hear them. I love gossip about other people, but gossip about myself bores me. It is not new or exciting.\""
     },
     {
       "id": "p19",
-      "text": "“They must interest you, Dorian. Every gentleman is interested in his good name. You don’t want people to talk of you as something vile and degraded. Of course, you have your position, and your wealth, and all that kind of thing. But position and wealth are not everything. Mind you, I don’t believe these rumours at all. At least, I can’t believe them when I see you. Sin is a thing that writes itself across a man’s face. It cannot be concealed. People talk sometimes of secret vices. There are no such things. If a wretched man has a vice, it shows itself in the lines of his mouth, the droop of his eyelids, the moulding of his hands even. Somebody—I won’t mention his name, but you know him—came to me last year to have his portrait done. I had never seen him before, and had never heard anything about him at the time, though I have heard a good deal since. He offered an extravagant price. I refused him. There was something in the shape of his fingers that I hated. I know now that I was quite right in what I fancied about him. His life is dreadful. But you, Dorian, with your pure, bright, innocent face, and your marvellous untroubled youth—I can’t believe anything against you. And yet I see you very seldom, and you never come down to the studio now, and when I am away from you, and I hear all these hideous things that people are whispering about you, I don’t know what to say. Why is it, Dorian, that a man like the Duke of Berwick leaves the room of a club when you enter it? Why is it that so many gentlemen in London will neither go to your house or invite you to theirs? You used to be a friend of Lord Staveley. I met him at dinner last week. Your name happened to come up in conversation, in connection with the miniatures you have lent to the exhibition at the Dudley. Staveley curled his lip and said that you might have the most artistic tastes, but that you were a man whom no pure-minded girl should be allowed to know, and whom no chaste woman should sit in the same room with. I reminded him that I was a friend of yours, and asked him what he meant. He told me. He told me right out before everybody. It was horrible! Why is your friendship so fatal to young men? There was that wretched boy in the Guards who committed suicide. You were his great friend. There was Sir Henry Ashton, who had to leave England with a tarnished name. You and he were inseparable. What about Adrian Singleton and his dreadful end? What about Lord Kent’s only son and his career? I met his father yesterday in St. James’s Street. He seemed broken with shame and sorrow. What about the young Duke of Perth? What sort of life has he got now? What gentleman would associate with him?”"
+      "text": "“They must interest you, Dorian. Every gentleman is interested in his good name. You don’t want people to talk of you as something vile and degraded. Of course, you have your position, and your wealth, and all that kind of thing. But position and wealth are not everything. Mind you, I don’t believe these rumours at all. At least, I can’t believe them when I see you. Sin is a thing that writes itself across a man’s face. It cannot be concealed. People talk sometimes of secret vices. There are no such things. If a wretched man has a vice, it shows itself in the lines of his mouth, the droop of his eyelids, the moulding of his hands even. Somebody—I won’t mention his name, but you know him—came to me last year to have his portrait done. I had never seen him before, and had never heard anything about him at the time, though I have heard a good deal since. He offered an extravagant price. I refused him. There was something in the shape of his fingers that I hated. I know now that I was quite right in what I fancied about him. His life is dreadful. But you, Dorian, with your pure, bright, innocent face, and your marvellous untroubled youth—I can’t believe anything against you. And yet I see you very seldom, and you never come down to the studio now, and when I am away from you, and I hear all these hideous things that people are whispering about you, I don’t know what to say. Why is it, Dorian, that a man like the Duke of Berwick leaves the room of a club when you enter it? Why is it that so many gentlemen in London will neither go to your house or invite you to theirs? You used to be a friend of Lord Staveley. I met him at dinner last week. Your name happened to come up in conversation, in connection with the miniatures you have lent to the exhibition at the Dudley. Staveley curled his lip and said that you might have the most artistic tastes, but that you were a man whom no pure-minded girl should be allowed to know, and whom no chaste woman should sit in the same room with. I reminded him that I was a friend of yours, and asked him what he meant. He told me. He told me right out before everybody. It was horrible! Why is your friendship so fatal to young men? There was that wretched boy in the Guards who committed suicide. You were his great friend. There was Sir Henry Ashton, who had to leave England with a tarnished name. You and he were inseparable. What about Adrian Singleton and his dreadful end? What about Lord Kent’s only son and his career? I met his father yesterday in St. James’s Street. He seemed broken with shame and sorrow. What about the young Duke of Perth? What sort of life has he got now? What gentleman would associate with him?”",
+      "modern": "Basil said, \"You must care, Dorian. Every gentleman cares about his good reputation. You do not want people to call you vile and low. Of course, you have your social position, your money, and all those things. But money and position are not everything. Please understand, I do not believe these rumours at all. At least, I cannot believe them when I look at you. Sin leaves its mark on a man's face. It cannot be hidden. People sometimes talk about secret bad habits. There is no such thing. If a miserable man does wrong, it shows in the lines of his mouth, the droop of his eyelids, and even the shape of his hands. Someone came to me last year to have his portrait painted—I will not name him, but you know him. I had never seen him before and knew nothing about him then, though I have heard a lot since. He offered to pay a huge price. I turned him down. There was something about the shape of his fingers that I hated. I now know my instincts about him were right. His life is terrible. But you, Dorian, with your pure, bright, innocent face, and your wonderful, calm youth—I cannot believe anything bad about you. Yet I see you very rarely, you never come to my studio now, and when I am away from you and hear these horrible things people whisper, I do not know what to say. Why is it, Dorian, that a man like the Duke of Berwick leaves a club room when you walk in? Why do so many gentlemen in London refuse to visit your house or invite you to theirs? You used to be a friend of Lord Staveley. I met him for dinner last week. Your name came up because of the miniature paintings you lent to the Dudley art exhibition. Staveley curled his lip (showing contempt) and said that while you might have good taste in art, no pure-minded girl or decent woman should be allowed to know you or sit in the same room as you. I reminded him that I am your friend and asked what he meant. He told me. He told me right to my face in front of everyone. It was awful! Why does your friendship always bring ruin to young men? There was that poor boy in the Guards who killed himself. You were his close friend. There was Sir Henry Ashton, who had to flee England with a ruined reputation. You and he were inseparable. What about Adrian Singleton and his terrible end? What about Lord Kent's only son and his ruined life? I met his father yesterday on St. James’s Street. He looked broken by shame and sorrow. What about the young Duke of Perth? What kind of life does he have now? What decent gentleman would spend time with him?\""
     },
     {
       "id": "p20",
-      "text": "“Stop, Basil. You are talking about things of which you know nothing,” said Dorian Gray, biting his lip, and with a note of infinite contempt in his voice. “You ask me why Berwick leaves a room when I enter it. It is because I know everything about his life, not because he knows anything about mine. With such blood as he has in his veins, how could his record be clean? You ask me about Henry Ashton and young Perth. Did I teach the one his vices, and the other his debauchery? If Kent’s silly son takes his wife from the streets, what is that to me? If Adrian Singleton writes his friend’s name across a bill, am I his keeper? I know how people chatter in England. The middle classes air their moral prejudices over their gross dinner-tables, and whisper about what they call the profligacies of their betters in order to try and pretend that they are in smart society and on intimate terms with the people they slander. In this country, it is enough for a man to have distinction and brains for every common tongue to wag against him. And what sort of lives do these people, who pose as being moral, lead themselves? My dear fellow, you forget that we are in the native land of the hypocrite.”"
+      "text": "“Stop, Basil. You are talking about things of which you know nothing,” said Dorian Gray, biting his lip, and with a note of infinite contempt in his voice. “You ask me why Berwick leaves a room when I enter it. It is because I know everything about his life, not because he knows anything about mine. With such blood as he has in his veins, how could his record be clean? You ask me about Henry Ashton and young Perth. Did I teach the one his vices, and the other his debauchery? If Kent’s silly son takes his wife from the streets, what is that to me? If Adrian Singleton writes his friend’s name across a bill, am I his keeper? I know how people chatter in England. The middle classes air their moral prejudices over their gross dinner-tables, and whisper about what they call the profligacies of their betters in order to try and pretend that they are in smart society and on intimate terms with the people they slander. In this country, it is enough for a man to have distinction and brains for every common tongue to wag against him. And what sort of lives do these people, who pose as being moral, lead themselves? My dear fellow, you forget that we are in the native land of the hypocrite.”",
+      "modern": "Dorian Gray bit his lip and spoke with deep contempt. He said, \"Stop, Basil. You are talking about things you know nothing about. You ask why Berwick leaves a room when I walk in. It is because I know all about his life, not because he knows anything about mine. With his family background, how could his past be clean? You ask me about Henry Ashton and young Perth. Did I teach the one his bad habits and the other his wild partying? If Kent's foolish son marries a prostitute, what has that to do with me? If Adrian Singleton forges a friend's signature on a cheque, am I responsible for him? I know how people gossip in England. The middle classes show off their moral pride over heavy dinner tables and whisper about the sins of their social superiors just to pretend they belong to high society and are close to the people they insult. In this country, a man only needs to be smart and successful for every ordinary person to start talking against him. And what kind of lives do these people who pretend to be moral actually live? My friend, you forget that we are in the home country of hypocrites.\""
     },
     {
       "id": "p21",
-      "text": "“Dorian,” cried Hallward, “that is not the question. England is bad enough I know, and English society is all wrong. That is the reason why I want you to be fine. You have not been fine. One has a right to judge of a man by the effect he has over his friends. Yours seem to lose all sense of honour, of goodness, of purity. You have filled them with a madness for pleasure. They have gone down into the depths. You led them there. Yes: you led them there, and yet you can smile, as you are smiling now. And there is worse behind. I know you and Harry are inseparable. Surely for that reason, if for none other, you should not have made his sister’s name a by-word.”"
+      "text": "“Dorian,” cried Hallward, “that is not the question. England is bad enough I know, and English society is all wrong. That is the reason why I want you to be fine. You have not been fine. One has a right to judge of a man by the effect he has over his friends. Yours seem to lose all sense of honour, of goodness, of purity. You have filled them with a madness for pleasure. They have gone down into the depths. You led them there. Yes: you led them there, and yet you can smile, as you are smiling now. And there is worse behind. I know you and Harry are inseparable. Surely for that reason, if for none other, you should not have made his sister’s name a by-word.”",
+      "modern": "Hallward cried, \"Dorian, that is not the point. I know England is bad and English society is messed up. That is why I want you to be a good person. You have not been a good person. You can judge a man by how he affects his friends. Your friends seem to lose all sense of honour, goodness, and purity. You have made them obsessed with wild pleasure. They have fallen into moral ruin. You led them there. Yes, you led them there, and yet you can smile just like you are smiling right now. And there is worse behind all this. I know you and Harry are inseparable. For that reason alone, you should not have made his sister's name a subject of shameful gossip.\""
     },
     {
       "id": "p22",
-      "text": "“Take care, Basil. You go too far.”"
+      "text": "“Take care, Basil. You go too far.”",
+      "modern": "Dorian said, \"Be careful, Basil. You are going too far.\""
     },
     {
       "id": "p23",
-      "text": "“I must speak, and you must listen. You shall listen. When you met Lady Gwendolen, not a breath of scandal had ever touched her. Is there a single decent woman in London now who would drive with her in the park? Why, even her children are not allowed to live with her. Then there are other stories—stories that you have been seen creeping at dawn out of dreadful houses and slinking in disguise into the foulest dens in London. Are they true? Can they be true? When I first heard them, I laughed. I hear them now, and they make me shudder. What about your country-house and the life that is led there? Dorian, you don’t know what is said about you. I won’t tell you that I don’t want to preach to you. I remember Harry saying once that every man who turned himself into an amateur curate for the moment always began by saying that, and then proceeded to break his word. I do want to preach to you. I want you to lead such a life as will make the world respect you. I want you to have a clean name and a fair record. I want you to get rid of the dreadful people you associate with. Don’t shrug your shoulders like that. Don’t be so indifferent. You have a wonderful influence. Let it be for good, not for evil. They say that you corrupt every one with whom you become intimate, and that it is quite sufficient for you to enter a house for shame of some kind to follow after. I don’t know whether it is so or not. How should I know? But it is said of you. I am told things that it seems impossible to doubt. Lord Gloucester was one of my greatest friends at Oxford. He showed me a letter that his wife had written to him when she was dying alone in her villa at Mentone. Your name was implicated in the most terrible confession I ever read. I told him that it was absurd—that I knew you thoroughly, and that you were incapable of anything of the kind. Know you? I wonder do I know you? Before I could answer that, I should have to see your soul.”"
+      "text": "“I must speak, and you must listen. You shall listen. When you met Lady Gwendolen, not a breath of scandal had ever touched her. Is there a single decent woman in London now who would drive with her in the park? Why, even her children are not allowed to live with her. Then there are other stories—stories that you have been seen creeping at dawn out of dreadful houses and slinking in disguise into the foulest dens in London. Are they true? Can they be true? When I first heard them, I laughed. I hear them now, and they make me shudder. What about your country-house and the life that is led there? Dorian, you don’t know what is said about you. I won’t tell you that I don’t want to preach to you. I remember Harry saying once that every man who turned himself into an amateur curate for the moment always began by saying that, and then proceeded to break his word. I do want to preach to you. I want you to lead such a life as will make the world respect you. I want you to have a clean name and a fair record. I want you to get rid of the dreadful people you associate with. Don’t shrug your shoulders like that. Don’t be so indifferent. You have a wonderful influence. Let it be for good, not for evil. They say that you corrupt every one with whom you become intimate, and that it is quite sufficient for you to enter a house for shame of some kind to follow after. I don’t know whether it is so or not. How should I know? But it is said of you. I am told things that it seems impossible to doubt. Lord Gloucester was one of my greatest friends at Oxford. He showed me a letter that his wife had written to him when she was dying alone in her villa at Mentone. Your name was implicated in the most terrible confession I ever read. I told him that it was absurd—that I knew you thoroughly, and that you were incapable of anything of the kind. Know you? I wonder do I know you? Before I could answer that, I should have to see your soul.”",
+      "modern": "Basil said, \"I must speak, and you must listen. You are going to listen. When you met Lady Gwendolen, no gossip had ever touched her. Is there a single decent woman in London now who would ride in a carriage with her? Even her own children are not allowed to live with her. Then there are other stories—stories that you have been seen sneaking out of terrible houses at dawn and hiding your identity to creep into the filthiest dens in London. Are these stories true? Can they be true? When I first heard them, I laughed. Now that I hear them, they make me shudder. What about your country house and the way people live there? Dorian, you have no idea what people say about you. I will not pretend that I do not want to preach to you. I remember Harry once saying that any man who acts like a temporary preacher always starts by saying he will not preach, and then breaks his promise. Well, I do want to preach to you. I want you to live a life that makes the world respect you. I want you to have a clean name and a good reputation. I want you to get rid of the awful people you hang around with. Do not shrug your shoulders like that. Do not act so uncaring. You have a powerful influence. Let it be used for good, not evil. People say you corrupt everyone you become close to, and that whenever you enter a house, shame follows close behind. I do not know if it is true or not. How could I know? But people say it about you. I am told things that feel impossible to doubt. Lord Gloucester was one of my best friends at Oxford. He showed me a letter his wife wrote to him while she was dying alone in her villa in Mentone. Your name was involved in the most terrible confession I have ever read. I told him it was nonsense—that I knew you completely and you were incapable of such a thing. Do I really know you? I wonder if I know you at all. Before I could answer that, I would have to see your soul.\""
     },
     {
       "id": "p24",
-      "text": "“To see my soul!” muttered Dorian Gray, starting up from the sofa and turning almost white from fear."
+      "text": "“To see my soul!” muttered Dorian Gray, starting up from the sofa and turning almost white from fear.",
+      "modern": "Dorian Gray muttered, \"To see my soul!\" He jumped up from the sofa, turning almost white with terror."
     },
     {
       "id": "p25",
-      "text": "“Yes,” answered Hallward gravely, and with deep-toned sorrow in his voice, “to see your soul. But only God can do that.”"
+      "text": "“Yes,” answered Hallward gravely, and with deep-toned sorrow in his voice, “to see your soul. But only God can do that.”",
+      "modern": "“Yes,” answered Hallward seriously, with a very sad voice, “to see your soul. But only God can do that.”"
     },
     {
       "id": "p26",
-      "text": "A bitter laugh of mockery broke from the lips of the younger man. “You shall see it yourself, to-night!” he cried, seizing a lamp from the table. “Come: it is your own handiwork. Why shouldn’t you look at it? You can tell the world all about it afterwards, if you choose. Nobody would believe you. If they did believe you, they would like me all the better for it. I know the age better than you do, though you will prate about it so tediously. Come, I tell you. You have chattered enough about corruption. Now you shall look on it face to face.”"
+      "text": "A bitter laugh of mockery broke from the lips of the younger man. “You shall see it yourself, to-night!” he cried, seizing a lamp from the table. “Come: it is your own handiwork. Why shouldn’t you look at it? You can tell the world all about it afterwards, if you choose. Nobody would believe you. If they did believe you, they would like me all the better for it. I know the age better than you do, though you will prate about it so tediously. Come, I tell you. You have chattered enough about corruption. Now you shall look on it face to face.”",
+      "modern": "The younger man gave a bitter and mocking laugh. “You will see it yourself tonight!” he shouted, grabbing a lamp from the table. “Come on: you made it yourself. Why should you not look at it? You can tell the world all about it later, if you want to. No one would believe you. Even if they did believe you, they would like me more for it. I understand this era better than you do, even though you talk about it so much and so boringly. Come, I tell you. You have talked enough about corruption. Now you will look at it right in front of you.”"
     },
     {
       "id": "p27",
-      "text": "There was the madness of pride in every word he uttered. He stamped his foot upon the ground in his boyish insolent manner. He felt a terrible joy at the thought that some one else was to share his secret, and that the man who had painted the portrait that was the origin of all his shame was to be burdened for the rest of his life with the hideous memory of what he had done."
+      "text": "There was the madness of pride in every word he uttered. He stamped his foot upon the ground in his boyish insolent manner. He felt a terrible joy at the thought that some one else was to share his secret, and that the man who had painted the portrait that was the origin of all his shame was to be burdened for the rest of his life with the hideous memory of what he had done.",
+      "modern": "Every word he spoke showed crazy pride. He stamped his foot on the floor in his rude, boyish way. He felt a terrible joy at the thought that someone else would share his secret. He was also glad that the man who painted the portrait—the cause of all his shame—would carry the ugly memory of what he had done for the rest of his life."
     },
     {
       "id": "p28",
-      "text": "“Yes,” he continued, coming closer to him and looking steadfastly into his stern eyes, “I shall show you my soul. You shall see the thing that you fancy only God can see.”"
+      "text": "“Yes,” he continued, coming closer to him and looking steadfastly into his stern eyes, “I shall show you my soul. You shall see the thing that you fancy only God can see.”",
+      "modern": "“Yes,” he went on, stepping closer to him and staring hard into his strict eyes, “I will show you my soul. You will see the thing that you think only God can see.”"
     },
     {
       "id": "p29",
-      "text": "Hallward started back. “This is blasphemy, Dorian!” he cried. “You must not say things like that. They are horrible, and they don’t mean anything.”"
+      "text": "Hallward started back. “This is blasphemy, Dorian!” he cried. “You must not say things like that. They are horrible, and they don’t mean anything.”",
+      "modern": "Hallward jumped back. “This is a sin against God, Dorian!” he cried. “You must not say things like that. They are awful, and they do not make any sense.”"
     },
     {
       "id": "p30",
-      "text": "“You think so?” He laughed again."
+      "text": "“You think so?” He laughed again.",
+      "modern": "“You think so?” He laughed again."
     },
     {
       "id": "p31",
-      "text": "“I know so. As for what I said to you to-night, I said it for your good. You know I have been always a stanch friend to you.”"
+      "text": "“I know so. As for what I said to you to-night, I said it for your good. You know I have been always a stanch friend to you.”",
+      "modern": "“I know so. As for what I said to you tonight, I said it to help you. You know I have always been a loyal friend to you.”"
     },
     {
       "id": "p32",
-      "text": "“Don’t touch me. Finish what you have to say.”"
+      "text": "“Don’t touch me. Finish what you have to say.”",
+      "modern": "“Do not touch me. Finish what you have to say.”"
     },
     {
       "id": "p33",
-      "text": "A twisted flash of pain shot across the painter’s face. He paused for a moment, and a wild feeling of pity came over him. After all, what right had he to pry into the life of Dorian Gray? If he had done a tithe of what was rumoured about him, how much he must have suffered! Then he straightened himself up, and walked over to the fire-place, and stood there, looking at the burning logs with their frostlike ashes and their throbbing cores of flame."
+      "text": "A twisted flash of pain shot across the painter’s face. He paused for a moment, and a wild feeling of pity came over him. After all, what right had he to pry into the life of Dorian Gray? If he had done a tithe of what was rumoured about him, how much he must have suffered! Then he straightened himself up, and walked over to the fire-place, and stood there, looking at the burning logs with their frostlike ashes and their throbbing cores of flame.",
+      "modern": "A sharp flash of pain crossed the painter's face. He paused for a moment, and felt a strong sense of pity. After all, what right did he have to look into the private life of Dorian Gray? If Dorian had done even a tenth of the bad things people said he did, he must have suffered a lot! Then he stood up straight, walked over to the fireplace, and stood there, looking at the burning logs with their ash like frost and their glowing centers of flame."
     },
     {
       "id": "p34",
-      "text": "“I am waiting, Basil,” said the young man in a hard clear voice."
+      "text": "“I am waiting, Basil,” said the young man in a hard clear voice.",
+      "modern": "“I am waiting, Basil,” said the young man in a hard, clear voice."
     },
     {
       "id": "p35",
-      "text": "He turned round. “What I have to say is this,” he cried. “You must give me some answer to these horrible charges that are made against you. If you tell me that they are absolutely untrue from beginning to end, I shall believe you. Deny them, Dorian, deny them! Can’t you see what I am going through? My God! don’t tell me that you are bad, and corrupt, and shameful.”"
+      "text": "He turned round. “What I have to say is this,” he cried. “You must give me some answer to these horrible charges that are made against you. If you tell me that they are absolutely untrue from beginning to end, I shall believe you. Deny them, Dorian, deny them! Can’t you see what I am going through? My God! don’t tell me that you are bad, and corrupt, and shameful.”",
+      "modern": "Basil turned around. “What I have to say is this,” he cried. “You must give me some answer to these horrible claims made against you. If you tell me they are completely false from start to finish, I will believe you. Deny them, Dorian, deny them! Can’t you see what I am going through? My God! Do not tell me that you are bad, and rotten, and shameful.”"
     },
     {
       "id": "p36",
-      "text": "Dorian Gray smiled. There was a curl of contempt in his lips. “Come upstairs, Basil,” he said quietly. “I keep a diary of my life from day to day, and it never leaves the room in which it is written. I shall show it to you if you come with me.”"
+      "text": "Dorian Gray smiled. There was a curl of contempt in his lips. “Come upstairs, Basil,” he said quietly. “I keep a diary of my life from day to day, and it never leaves the room in which it is written. I shall show it to you if you come with me.”",
+      "modern": "Dorian Gray smiled. His lips curled with scorn. “Come upstairs, Basil,” he said quietly. “I keep a diary of my life every day, and it never leaves the room where I write it. I will show it to you if you come with me.”"
     },
     {
       "id": "p37",
-      "text": "“I shall come with you, Dorian, if you wish it. I see I have missed my train. That makes no matter. I can go to-morrow. But don’t ask me to read anything to-night. All I want is a plain answer to my question.”"
+      "text": "“I shall come with you, Dorian, if you wish it. I see I have missed my train. That makes no matter. I can go to-morrow. But don’t ask me to read anything to-night. All I want is a plain answer to my question.”",
+      "modern": "“I will come with you, Dorian, if you want me to. I see I have missed my train. That does not matter. I can go tomorrow. But do not ask me to read anything tonight. All I want is a clear answer to my question.”"
     },
     {
       "id": "p38",
-      "text": "“That shall be given to you upstairs. I could not give it here. You will not have to read long.”"
+      "text": "“That shall be given to you upstairs. I could not give it here. You will not have to read long.”",
+      "modern": "“You will get that upstairs. I could not give it here. You will not have to read for long.”"
     }
-  ]
+  ],
+  "recap": "On a foggy November night just before his birthday, Dorian Gray runs into Basil Hallward on the street. Basil explains he is on his way to Paris for six months, but confronts Dorian about the terrible, scandalous rumors ruining his reputation in London society. Driven to anger and fear by Basil's accusations and his demand to know the truth, Dorian decides to show Basil the locked room upstairs where his hidden portrait reveals his true soul.",
+  "characters": [
+    {
+      "name": "Basil Hallward",
+      "note": "A serious painter devoted to his art who confronts Dorian about terrible London scandals before missing his Paris train."
+    },
+    {
+      "name": "Lord Henry Wotton (Harry)",
+      "note": "A witty, cynical nobleman who loves shocking people and exerts a powerful influence over Dorian."
+    },
+    {
+      "name": "Dorian Gray",
+      "note": "A remarkably handsome, impressionable young man whose portrait ages and records his sins while he stays young."
+    },
+    {
+      "name": "Lady Brandon",
+      "note": "A loud society hostess where Basil first met Dorian."
+    },
+    {
+      "name": "Lady Agatha",
+      "note": "Lord Henry's aunt who is involved in charity work and likes Dorian."
+    },
+    {
+      "name": "Parker",
+      "note": "Basil's butler."
+    },
+    {
+      "name": "Lord Fermor",
+      "note": "Lord Henry's rough-mannered, cynical uncle who knows London high society secrets."
+    },
+    {
+      "name": "Margaret Devereux",
+      "note": "Dorian's remarkably beautiful mother who eloped and died young."
+    },
+    {
+      "name": "Lord Kelso",
+      "note": "Dorian's cold, wealthy grandfather who mistreated his daughter and built the schoolroom."
+    },
+    {
+      "name": "Duchess of Harley",
+      "note": "A good-natured, stout guest at Lady Agatha's lunch."
+    },
+    {
+      "name": "Sir Thomas Burdon",
+      "note": "A serious-minded, hypocritical Radical member of Parliament."
+    },
+    {
+      "name": "Mr. Erskine of Treadley",
+      "note": "An intelligent, cultured older gentleman who gave up talking much early in life."
+    },
+    {
+      "name": "Mrs. Vandeleur",
+      "note": "An old, unfashionable, but very kind friend of Lady Agatha."
+    },
+    {
+      "name": "Lord Faudel",
+      "note": "An intelligent, completely bald middle-aged man at the lunch."
+    },
+    {
+      "name": "Victoria, Lady Henry",
+      "note": "Lord Henry's eccentric, untidy wife who has a mania for going to church."
+    },
+    {
+      "name": "Sibyl Vane",
+      "note": "A young actress who tragically died by misadventure after Dorian cruelly rejected her."
+    },
+    {
+      "name": "Mrs. Vane",
+      "note": "Sibyl and James's faded, theatrical mother who is deeply affected at the inquest."
+    },
+    {
+      "name": "Mr. Isaacs",
+      "note": "A theatrical manager who has advanced money to the Vane family."
+    },
+    {
+      "name": "James Vane (Jim)",
+      "note": "Sibyl's rough, protective younger brother who prepared to move to Australia."
+    },
+    {
+      "name": "Lord Radley",
+      "note": "One of Dorian Gray's legal guardians."
+    },
+    {
+      "name": "Victor",
+      "note": "Dorian's observant valet who leaves service during the chapter."
+    },
+    {
+      "name": "Lady Gwendolen",
+      "note": "Lord Henry's charming sister whose reputation has been damaged by her association with Dorian."
+    },
+    {
+      "name": "Mrs. Leaf",
+      "note": "Dorian's elderly, talkative housekeeper who gives him the key to the old schoolroom."
+    },
+    {
+      "name": "Mr. Hubbard",
+      "note": "A celebrated, florid frame-maker from South Audley Street who helps move the picture."
+    }
+  ],
+  "difficulty": "medium",
+  "glossary": {
+    "ulster": "a long, loose heavy overcoat.",
+    "languidly": "in a slow, lazy way.",
+    "latch-key": "a key for an outer door.",
+    "marqueterie": "woodwork with decorative patterns.",
+    "anglomanie": "a great love of English customs.",
+    "hock-and-seltzer": "white wine mixed with soda water.",
+    "petulant": "sulky and easily annoyed.",
+    "vile": "extremely wicked or bad.",
+    "degraded": "corrupt and of low moral character.",
+    "vices": "bad or immoral habits.",
+    "miniatures": "very small painted portraits.",
+    "chaste": "pure and morally good.",
+    "fatal": "causing death, ruin, or disaster.",
+    "tarnished": "made dirty or damaged.",
+    "associate": "spend time with someone.",
+    "contempt": "a feeling that someone is worthless.",
+    "debauchery": "excessive indulgence in bad pleasures.",
+    "profligacies": "wild and wasteful immoral behaviour.",
+    "betters": "people of higher social class.",
+    "slander": "to say false and damaging things.",
+    "hypocrite": "someone who pretends to be good.",
+    "amateur": "doing something for pleasure, not money.",
+    "curate": "a member of the clergy.",
+    "corrupt": "to make someone wicked or dishonest.",
+    "implicated": "shown to be involved in a crime.",
+    "prate": "to talk too much about boring things.",
+    "insolent": "rude and showing no respect.",
+    "blasphemy": "showing disrespect to God or holy things.",
+    "stanch": "very loyal and firm.",
+    "tithe": "a small part or tenth part.",
+    "charges": "formal accusations of wrongdoing."
+  }
 }

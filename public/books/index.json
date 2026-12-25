@@ -504,7 +504,7 @@
       "cover": "forest",
       "format": "prose",
       "wordCount": 78886,
-      "guidedChapters": 2,
+      "guidedChapters": 9,
       "difficulty": "medium",
       "editionNote": "Unabridged 1891 20-chapter edition",
       "themes": [
@@ -557,15 +557,18 @@
         },
         {
           "title": "Chapter X",
-          "file": "chapter-11.json"
+          "file": "chapter-11.json",
+          "guided": true
         },
         {
           "title": "Chapter XI",
-          "file": "chapter-12.json"
+          "file": "chapter-12.json",
+          "guided": true
         },
         {
           "title": "Chapter XII",
-          "file": "chapter-13.json"
+          "file": "chapter-13.json",
+          "guided": true
         },
         {
           "title": "Chapter XIII",
@@ -573,7 +576,8 @@
         },
         {
           "title": "Chapter XIV",
-          "file": "chapter-15.json"
+          "file": "chapter-15.json",
+          "guided": true
         },
         {
           "title": "Chapter XV",
@@ -611,7 +615,7 @@
       "cover": "slate",
       "format": "prose",
       "wordCount": 74919,
-      "guidedChapters": 4,
+      "guidedChapters": 28,
       "difficulty": "medium",
       "editionNote": "Unabridged 1831 text with Arctic letters",
       "themes": [
@@ -746,7 +750,7 @@
       "cover": "forest",
       "format": "prose",
       "wordCount": 26357,
-      "guidedChapters": 1,
+      "guidedChapters": 12,
       "blurb": "A young girl falls down a rabbit hole into a surreal world of riddles, tea parties, and royal trials.",
       "chapters": [
         {
@@ -817,7 +821,7 @@
       "cover": "navy",
       "format": "prose",
       "wordCount": 104350,
-      "guidedChapters": 1,
+      "guidedChapters": 5,
       "blurb": "Twelve classic mysteries solved by London's sharpest consulting detective and Dr. Watson.",
       "chapters": [
         {
@@ -1011,7 +1015,7 @@
       "cover": "forest",
       "format": "prose",
       "wordCount": 48143,
-      "guidedChapters": 1,
+      "guidedChapters": 9,
       "blurb": "Nick Carraway watches the glittering parties and quiet heartbreak of millionaire Jay Gatsby across the bay of West Egg.",
       "chapters": [
         {
@@ -1886,7 +1890,7 @@
       "cover": "slate",
       "format": "prose",
       "wordCount": 43969,
-      "guidedChapters": 1,
+      "guidedChapters": 21,
       "edition": 16,
       "difficulty": "medium",
       "translator": "Constance Garnett",
@@ -2781,7 +2785,7 @@
       "cover": "slate",
       "format": "play",
       "wordCount": 30370,
-      "guidedChapters": 1,
+      "guidedChapters": 20,
       "edition": 20,
       "difficulty": "hard",
       "editionNote": "Unabridged five-act Elsinore tragedy",

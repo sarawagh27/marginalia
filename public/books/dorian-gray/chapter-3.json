@@ -3,547 +3,778 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "As they entered they saw Dorian Gray. He was seated at the piano, with his back to them, turning over the pages of a volume of Schumann’s “Forest Scenes.” “You must lend me these, Basil,” he cried. “I want to learn them. They are perfectly charming.”"
+      "text": "As they entered they saw Dorian Gray. He was seated at the piano, with his back to them, turning over the pages of a volume of Schumann’s “Forest Scenes.” “You must lend me these, Basil,” he cried. “I want to learn them. They are perfectly charming.”",
+      "modern": "As they walked in, they saw Dorian Gray. He sat at the piano, facing away from them, turning the pages of a book of Schumann's music called \"Forest Scenes\". He shouted, \"Basil, you must lend these to me. I want to learn them. They are truly lovely.\""
     },
     {
       "id": "p2",
-      "text": "“That entirely depends on how you sit to-day, Dorian.”"
+      "text": "“That entirely depends on how you sit to-day, Dorian.”",
+      "modern": "\"That all depends on how you pose for me today, Dorian.\""
     },
     {
       "id": "p3",
-      "text": "“Oh, I am tired of sitting, and I don’t want a life-sized portrait of myself,” answered the lad, swinging round on the music-stool in a wilful, petulant manner. When he caught sight of Lord Henry, a faint blush coloured his cheeks for a moment, and he started up. “I beg your pardon, Basil, but I didn’t know you had any one with you.”"
+      "text": "“Oh, I am tired of sitting, and I don’t want a life-sized portrait of myself,” answered the lad, swinging round on the music-stool in a wilful, petulant manner. When he caught sight of Lord Henry, a faint blush coloured his cheeks for a moment, and he started up. “I beg your pardon, Basil, but I didn’t know you had any one with you.”",
+      "modern": "The boy spun around on the piano stool in a stubborn, sulky way and replied, \"Oh, I am tired of posing, and I do not want a life-sized painting of myself.\" When he saw Lord Henry, his cheeks turned slightly pink for a second, and he jumped up. \"I am sorry, Basil, but I did not know you had someone with you.\""
     },
     {
       "id": "p4",
-      "text": "“This is Lord Henry Wotton, Dorian, an old Oxford friend of mine. I have just been telling him what a capital sitter you were, and now you have spoiled everything.”"
+      "text": "“This is Lord Henry Wotton, Dorian, an old Oxford friend of mine. I have just been telling him what a capital sitter you were, and now you have spoiled everything.”",
+      "modern": "\"Dorian, this is Lord Henry Wotton, an old friend of mine from Oxford. I was just telling him what a wonderful model you were, and now you have ruined everything.\""
     },
     {
       "id": "p5",
-      "text": "“You have not spoiled my pleasure in meeting you, Mr. Gray,” said Lord Henry, stepping forward and extending his hand. “My aunt has often spoken to me about you. You are one of her favourites, and, I am afraid, one of her victims also.”"
+      "text": "“You have not spoiled my pleasure in meeting you, Mr. Gray,” said Lord Henry, stepping forward and extending his hand. “My aunt has often spoken to me about you. You are one of her favourites, and, I am afraid, one of her victims also.”",
+      "modern": "Lord Henry stepped forward, held out his hand, and said, \"Mr. Gray, you have not ruined my pleasure in meeting you. My aunt has often talked to me about you. You are one of her favourites, and, I fear, one of her victims as well.\""
     },
     {
       "id": "p6",
-      "text": "“I am in Lady Agatha’s black books at present,” answered Dorian with a funny look of penitence. “I promised to go to a club in Whitechapel with her last Tuesday, and I really forgot all about it. We were to have played a duet together—three duets, I believe. I don’t know what she will say to me. I am far too frightened to call.”"
+      "text": "“I am in Lady Agatha’s black books at present,” answered Dorian with a funny look of penitence. “I promised to go to a club in Whitechapel with her last Tuesday, and I really forgot all about it. We were to have played a duet together—three duets, I believe. I don’t know what she will say to me. I am far too frightened to call.”",
+      "modern": "Dorian gave a funny, sorry look and answered, \"Right now, I am in Lady Agatha's bad books. I promised to go with her to a club in Whitechapel last Tuesday, and I completely forgot about it. We were supposed to play a duet together—three duets, I think. I do not know what she will say to me. I am far too scared to visit her.\""
     },
     {
       "id": "p7",
-      "text": "“Oh, I will make your peace with my aunt. She is quite devoted to you. And I don’t think it really matters about your not being there. The audience probably thought it was a duet. When Aunt Agatha sits down to the piano, she makes quite enough noise for two people.”"
+      "text": "“Oh, I will make your peace with my aunt. She is quite devoted to you. And I don’t think it really matters about your not being there. The audience probably thought it was a duet. When Aunt Agatha sits down to the piano, she makes quite enough noise for two people.”",
+      "modern": "\"Oh, I will make peace with my aunt for you. She is very fond of you. And I do not think it really matters that you were not there. The audience probably thought it was a duet. When Aunt Agatha plays the piano, she makes quite enough noise for two people.\""
     },
     {
       "id": "p8",
-      "text": "“That is very horrid to her, and not very nice to me,” answered Dorian, laughing."
+      "text": "“That is very horrid to her, and not very nice to me,” answered Dorian, laughing.",
+      "modern": "Dorian laughed and replied, \"That is very unkind to her, and not very nice to me.\""
     },
     {
       "id": "p9",
-      "text": "Lord Henry looked at him. Yes, he was certainly wonderfully handsome, with his finely curved scarlet lips, his frank blue eyes, his crisp gold hair. There was something in his face that made one trust him at once. All the candour of youth was there, as well as all youth’s passionate purity. One felt that he had kept himself unspotted from the world. No wonder Basil Hallward worshipped him."
+      "text": "Lord Henry looked at him. Yes, he was certainly wonderfully handsome, with his finely curved scarlet lips, his frank blue eyes, his crisp gold hair. There was something in his face that made one trust him at once. All the candour of youth was there, as well as all youth’s passionate purity. One felt that he had kept himself unspotted from the world. No wonder Basil Hallward worshipped him.",
+      "modern": "Lord Henry looked at him. Yes, he was truly very handsome. He had lovely red lips, honest blue eyes, and neat gold hair. His face made people trust him right away. He had all the honesty and deep purity of youth. You could feel that he had not been spoiled by the world. It was no surprise that Basil Hallward adored him."
     },
     {
       "id": "p10",
-      "text": "“You are too charming to go in for philanthropy, Mr. Gray—far too charming.” And Lord Henry flung himself down on the divan and opened his cigarette-case."
+      "text": "“You are too charming to go in for philanthropy, Mr. Gray—far too charming.” And Lord Henry flung himself down on the divan and opened his cigarette-case.",
+      "modern": "“Mr. Gray, you are much too charming to do charity work—far too charming.” And Lord Henry threw himself onto the sofa and opened his cigarette case."
     },
     {
       "id": "p11",
-      "text": "The painter had been busy mixing his colours and getting his brushes ready. He was looking worried, and when he heard Lord Henry’s last remark, he glanced at him, hesitated for a moment, and then said, “Harry, I want to finish this picture to-day. Would you think it awfully rude of me if I asked you to go away?”"
+      "text": "The painter had been busy mixing his colours and getting his brushes ready. He was looking worried, and when he heard Lord Henry’s last remark, he glanced at him, hesitated for a moment, and then said, “Harry, I want to finish this picture to-day. Would you think it awfully rude of me if I asked you to go away?”",
+      "modern": "The artist had been busy mixing his paints and getting his brushes ready. He looked worried. When he heard Lord Henry's last comment, he looked at him, paused for a second, and said, “Harry, I want to finish this painting today. Would you think I was very rude if I asked you to leave?”"
     },
     {
       "id": "p12",
-      "text": "Lord Henry smiled and looked at Dorian Gray. “Am I to go, Mr. Gray?” he asked."
+      "text": "Lord Henry smiled and looked at Dorian Gray. “Am I to go, Mr. Gray?” he asked.",
+      "modern": "Lord Henry smiled and looked at Dorian Gray. “Must I go, Mr. Gray?” he asked."
     },
     {
       "id": "p13",
-      "text": "“Oh, please don’t, Lord Henry. I see that Basil is in one of his sulky moods, and I can’t bear him when he sulks. Besides, I want you to tell me why I should not go in for philanthropy.”"
+      "text": "“Oh, please don’t, Lord Henry. I see that Basil is in one of his sulky moods, and I can’t bear him when he sulks. Besides, I want you to tell me why I should not go in for philanthropy.”",
+      "modern": "“Oh, please do not go, Lord Henry. I can see that Basil is in one of his moody states, and I cannot stand him when he acts like that. Also, I want you to tell me why I should not do charity work.”"
     },
     {
       "id": "p14",
-      "text": "“I don’t know that I shall tell you that, Mr. Gray. It is so tedious a subject that one would have to talk seriously about it. But I certainly shall not run away, now that you have asked me to stop. You don’t really mind, Basil, do you? You have often told me that you liked your sitters to have some one to chat to.”"
+      "text": "“I don’t know that I shall tell you that, Mr. Gray. It is so tedious a subject that one would have to talk seriously about it. But I certainly shall not run away, now that you have asked me to stop. You don’t really mind, Basil, do you? You have often told me that you liked your sitters to have some one to chat to.”",
+      "modern": "“I am not sure if I will tell you that, Mr. Gray. It is such a boring topic that one would have to talk about it seriously. But I certainly will not run away now that you have asked me to stay. Basil, you do not really mind, do you? You have often told me that you like the people who pose for you to have someone to talk to.”"
     },
     {
       "id": "p15",
-      "text": "Hallward bit his lip. “If Dorian wishes it, of course you must stay. Dorian’s whims are laws to everybody, except himself.”"
+      "text": "Hallward bit his lip. “If Dorian wishes it, of course you must stay. Dorian’s whims are laws to everybody, except himself.”",
+      "modern": "Hallward bit his lip. “If Dorian wants it, of course you must stay. Everyone obeys Dorian's wishes except Dorian himself.”"
     },
     {
       "id": "p16",
-      "text": "Lord Henry took up his hat and gloves. “You are very pressing, Basil, but I am afraid I must go. I have promised to meet a man at the Orleans. Good-bye, Mr. Gray. Come and see me some afternoon in Curzon Street. I am nearly always at home at five o’clock. Write to me when you are coming. I should be sorry to miss you.”"
+      "text": "Lord Henry took up his hat and gloves. “You are very pressing, Basil, but I am afraid I must go. I have promised to meet a man at the Orleans. Good-bye, Mr. Gray. Come and see me some afternoon in Curzon Street. I am nearly always at home at five o’clock. Write to me when you are coming. I should be sorry to miss you.”",
+      "modern": "Lord Henry picked up his hat and gloves. “You are begging me to stay, Basil, but I am afraid I must go. I have promised to meet a man at the Orleans club. Good-bye, Mr. Gray. Come and visit me one afternoon in Curzon Street. I am nearly always at home at five o'clock. Write to me when you are coming. I would be sorry to miss you.”"
     },
     {
       "id": "p17",
-      "text": "“Basil,” cried Dorian Gray, “if Lord Henry Wotton goes, I shall go, too. You never open your lips while you are painting, and it is horribly dull standing on a platform and trying to look pleasant. Ask him to stay. I insist upon it.”"
+      "text": "“Basil,” cried Dorian Gray, “if Lord Henry Wotton goes, I shall go, too. You never open your lips while you are painting, and it is horribly dull standing on a platform and trying to look pleasant. Ask him to stay. I insist upon it.”",
+      "modern": "“Basil,” shouted Dorian Gray, “if Lord Henry Wotton leaves, I will leave too. You never say a word while you are painting, and it is terribly boring to stand on a raised platform and try to look nice. Ask him to stay. I demand it.”"
     },
     {
       "id": "p18",
-      "text": "“Stay, Harry, to oblige Dorian, and to oblige me,” said Hallward, gazing intently at his picture. “It is quite true, I never talk when I am working, and never listen either, and it must be dreadfully tedious for my unfortunate sitters. I beg you to stay.”"
+      "text": "“Stay, Harry, to oblige Dorian, and to oblige me,” said Hallward, gazing intently at his picture. “It is quite true, I never talk when I am working, and never listen either, and it must be dreadfully tedious for my unfortunate sitters. I beg you to stay.”",
+      "modern": "“Stay, Harry, to please Dorian, and to please me,” said Hallward, staring hard at his painting. “It is quite true, I never talk when I am working, and I never listen either, and it must be terribly boring for the poor people who sit for me. I ask you to stay.”"
     },
     {
       "id": "p19",
-      "text": "“But what about my man at the Orleans?”"
+      "text": "“But what about my man at the Orleans?”",
+      "modern": "“But what about my servant at the Orleans hotel?”"
     },
     {
       "id": "p20",
-      "text": "The painter laughed. “I don’t think there will be any difficulty about that. Sit down again, Harry. And now, Dorian, get up on the platform, and don’t move about too much, or pay any attention to what Lord Henry says. He has a very bad influence over all his friends, with the single exception of myself.”"
+      "text": "The painter laughed. “I don’t think there will be any difficulty about that. Sit down again, Harry. And now, Dorian, get up on the platform, and don’t move about too much, or pay any attention to what Lord Henry says. He has a very bad influence over all his friends, with the single exception of myself.”",
+      "modern": "The painter laughed. “I do not think there will be any trouble about that. Sit down again, Harry. And now, Dorian, get up on the platform, and do not move around too much, or pay attention to what Lord Henry says. He is a very bad influence on all his friends, except for me.”"
     },
     {
       "id": "p21",
-      "text": "Dorian Gray stepped up on the dais with the air of a young Greek martyr, and made a little moue of discontent to Lord Henry, to whom he had rather taken a fancy. He was so unlike Basil. They made a delightful contrast. And he had such a beautiful voice. After a few moments he said to him, “Have you really a very bad influence, Lord Henry? As bad as Basil says?”"
+      "text": "Dorian Gray stepped up on the dais with the air of a young Greek martyr, and made a little moue of discontent to Lord Henry, to whom he had rather taken a fancy. He was so unlike Basil. They made a delightful contrast. And he had such a beautiful voice. After a few moments he said to him, “Have you really a very bad influence, Lord Henry? As bad as Basil says?”",
+      "modern": "Dorian Gray stepped up onto the raised platform like a young Greek martyr, and made a little unhappy face at Lord Henry, whom he had started to like. He was so different from Basil. They made a wonderful contrast. And he had such a lovely voice. After a short time, he said to him, “Do you really have a very bad influence, Lord Henry? As bad as Basil says?”"
     },
     {
       "id": "p22",
-      "text": "“There is no such thing as a good influence, Mr. Gray. All influence is immoral—immoral from the scientific point of view.”"
+      "text": "“There is no such thing as a good influence, Mr. Gray. All influence is immoral—immoral from the scientific point of view.”",
+      "modern": "“There is no such thing as a good influence, Mr. Gray. All influence is bad—bad from a scientific point of view.”"
     },
     {
       "id": "p23",
-      "text": "“Why?”"
+      "text": "“Why?”",
+      "modern": "“Why?”"
     },
     {
       "id": "p24",
-      "text": "“Because to influence a person is to give him one’s own soul. He does not think his natural thoughts, or burn with his natural passions. His virtues are not real to him. His sins, if there are such things as sins, are borrowed. He becomes an echo of some one else’s music, an actor of a part that has not been written for him. The aim of life is self-development. To realize one’s nature perfectly—that is what each of us is here for. People are afraid of themselves, nowadays. They have forgotten the highest of all duties, the duty that one owes to one’s self. Of course, they are charitable. They feed the hungry and clothe the beggar. But their own souls starve, and are naked. Courage has gone out of our race. Perhaps we never really had it. The terror of society, which is the basis of morals, the terror of God, which is the secret of religion—these are the two things that govern us. And yet—”"
+      "text": "“Because to influence a person is to give him one’s own soul. He does not think his natural thoughts, or burn with his natural passions. His virtues are not real to him. His sins, if there are such things as sins, are borrowed. He becomes an echo of some one else’s music, an actor of a part that has not been written for him. The aim of life is self-development. To realize one’s nature perfectly—that is what each of us is here for. People are afraid of themselves, nowadays. They have forgotten the highest of all duties, the duty that one owes to one’s self. Of course, they are charitable. They feed the hungry and clothe the beggar. But their own souls starve, and are naked. Courage has gone out of our race. Perhaps we never really had it. The terror of society, which is the basis of morals, the terror of God, which is the secret of religion—these are the two things that govern us. And yet—”",
+      "modern": "“Because to influence someone is to give him your own soul. He does not think his own natural thoughts, or feel his own natural passions. His good points are not real to him. His sins, if there are such things as sins, are borrowed. He becomes an echo of someone else's music, an actor playing a part that was not written for him. The goal of life is to develop oneself. To understand one's nature completely—that is what each of us is here for. People are afraid of themselves nowadays. They have forgotten the highest duty of all, the duty a person owes to himself. Of course, they are kind to others. They feed the hungry and give clothes to the beggar. But their own souls starve and are naked. Bravery has left our race. Perhaps we never really had it. The fear of society, which is the foundation of morals, and the fear of God, which is the secret of religion—these are the two things that rule us. And yet—”"
     },
     {
       "id": "p25",
-      "text": "“Just turn your head a little more to the right, Dorian, like a good boy,” said the painter, deep in his work and conscious only that a look had come into the lad’s face that he had never seen there before."
+      "text": "“Just turn your head a little more to the right, Dorian, like a good boy,” said the painter, deep in his work and conscious only that a look had come into the lad’s face that he had never seen there before.",
+      "modern": "Basil said, \"Just turn your head a little more to the right, Dorian, like a good boy.\" He was very busy with his work and noticed only that a new look had appeared on the boy's face, one he had never seen before."
     },
     {
       "id": "p26",
-      "text": "“And yet,” continued Lord Henry, in his low, musical voice, and with that graceful wave of the hand that was always so characteristic of him, and that he had even in his Eton days, “I believe that if one man were to live out his life fully and completely, were to give form to every feeling, expression to every thought, reality to every dream—I believe that the world would gain such a fresh impulse of joy that we would forget all the maladies of mediævalism, and return to the Hellenic ideal—to something finer, richer than the Hellenic ideal, it may be. But the bravest man amongst us is afraid of himself. The mutilation of the savage has its tragic survival in the self-denial that mars our lives. We are punished for our refusals. Every impulse that we strive to strangle broods in the mind and poisons us. The body sins once, and has done with its sin, for action is a mode of purification. Nothing remains then but the recollection of a pleasure, or the luxury of a regret. The only way to get rid of a temptation is to yield to it. Resist it, and your soul grows sick with longing for the things it has forbidden to itself, with desire for what its monstrous laws have made monstrous and unlawful. It has been said that the great events of the world take place in the brain. It is in the brain, and the brain only, that the great sins of the world take place also. You, Mr. Gray, you yourself, with your rose-red youth and your rose-white boyhood, you have had passions that have made you afraid, thoughts that have filled you with terror, day-dreams and sleeping dreams whose mere memory might stain your cheek with shame—”"
+      "text": "“And yet,” continued Lord Henry, in his low, musical voice, and with that graceful wave of the hand that was always so characteristic of him, and that he had even in his Eton days, “I believe that if one man were to live out his life fully and completely, were to give form to every feeling, expression to every thought, reality to every dream—I believe that the world would gain such a fresh impulse of joy that we would forget all the maladies of mediævalism, and return to the Hellenic ideal—to something finer, richer than the Hellenic ideal, it may be. But the bravest man amongst us is afraid of himself. The mutilation of the savage has its tragic survival in the self-denial that mars our lives. We are punished for our refusals. Every impulse that we strive to strangle broods in the mind and poisons us. The body sins once, and has done with its sin, for action is a mode of purification. Nothing remains then but the recollection of a pleasure, or the luxury of a regret. The only way to get rid of a temptation is to yield to it. Resist it, and your soul grows sick with longing for the things it has forbidden to itself, with desire for what its monstrous laws have made monstrous and unlawful. It has been said that the great events of the world take place in the brain. It is in the brain, and the brain only, that the great sins of the world take place also. You, Mr. Gray, you yourself, with your rose-red youth and your rose-white boyhood, you have had passions that have made you afraid, thoughts that have filled you with terror, day-dreams and sleeping dreams whose mere memory might stain your cheek with shame—”",
+      "modern": "Lord Henry kept speaking in his soft, musical voice, making the same graceful hand gesture he had always used, even when he was a schoolboy at Eton. He said, \"I believe that if a man lived his life to the absolute full, giving shape to every feeling, voice to every thought, and reality to every dream, the world would feel such a new burst of joy that we would forget old medieval diseases. We would go back to the old Greek ideal, or perhaps to something even better and richer. But the bravest man among us is still afraid of himself. People in the past cut up savages, and today we do something just as tragic by denying ourselves things, which ruins our lives. We are punished when we refuse ourselves. Every desire we try to kill stays in our minds and poisons us. The body sins once and is done with it, because taking action helps clean the soul. After that, only the memory of a pleasure or the luxury of regret is left. The only way to get rid of a temptation is to give in to it. If you fight it, your soul gets sick with longing for what it has forbidden itself. It craves what strict laws have made unlawful. People say the great events of the world happen in the brain. The great sins of the world happen there too, and nowhere else. You, Mr. Gray, with your youth as red as a rose and your boyhood as white as a rose, you have felt desires that scared you, thoughts that terrified you, and daydreams or night dreams whose mere memory could make your cheeks turn red with shame.\""
     },
     {
       "id": "p27",
-      "text": "“Stop!” faltered Dorian Gray, “stop! you bewilder me. I don’t know what to say. There is some answer to you, but I cannot find it. Don’t speak. Let me think. Or, rather, let me try not to think.”"
+      "text": "“Stop!” faltered Dorian Gray, “stop! you bewilder me. I don’t know what to say. There is some answer to you, but I cannot find it. Don’t speak. Let me think. Or, rather, let me try not to think.”",
+      "modern": "Dorian Gray stammered, \"Stop! Stop! You confuse me. I do not know what to say. There must be an answer to what you said, but I cannot find it. Do not speak. Let me think. Or rather, let me try not to think.\""
     },
     {
       "id": "p28",
-      "text": "For nearly ten minutes he stood there, motionless, with parted lips and eyes strangely bright. He was dimly conscious that entirely fresh influences were at work within him. Yet they seemed to him to have come really from himself. The few words that Basil’s friend had said to him—words spoken by chance, no doubt, and with wilful paradox in them—had touched some secret chord that had never been touched before, but that he felt was now vibrating and throbbing to curious pulses."
+      "text": "For nearly ten minutes he stood there, motionless, with parted lips and eyes strangely bright. He was dimly conscious that entirely fresh influences were at work within him. Yet they seemed to him to have come really from himself. The few words that Basil’s friend had said to him—words spoken by chance, no doubt, and with wilful paradox in them—had touched some secret chord that had never been touched before, but that he felt was now vibrating and throbbing to curious pulses.",
+      "modern": "He stood there without moving for almost ten minutes. His lips were parted, and his eyes were strangely bright. He dimly felt that entirely new forces were working inside him. Yet they seemed to have come from deep within himself. The few words that Basil's friend had spoken—spoken casually, no doubt, and meant to sound like clever contradictions—had touched a secret part of him that had never been touched before. He could feel it vibrating and throbbing with strange new beats."
     },
     {
       "id": "p29",
-      "text": "Music had stirred him like that. Music had troubled him many times. But music was not articulate. It was not a new world, but rather another chaos, that it created in us. Words! Mere words! How terrible they were! How clear, and vivid, and cruel! One could not escape from them. And yet what a subtle magic there was in them! They seemed to be able to give a plastic form to formless things, and to have a music of their own as sweet as that of viol or of lute. Mere words! Was there anything so real as words?"
+      "text": "Music had stirred him like that. Music had troubled him many times. But music was not articulate. It was not a new world, but rather another chaos, that it created in us. Words! Mere words! How terrible they were! How clear, and vivid, and cruel! One could not escape from them. And yet what a subtle magic there was in them! They seemed to be able to give a plastic form to formless things, and to have a music of their own as sweet as that of viol or of lute. Mere words! Was there anything so real as words?",
+      "modern": "Music had moved him like that before. Music had troubled him many times. But music does not use clear words. It does not create a new world inside us so much as a new confusion. But words! Just mere words! How terrible they were! How clear, sharp, and cruel! A person could not get away from them. And yet, what a clever magic they had! They seemed able to give shape to things that had no shape, and they had their own music, as sweet as a violin or a lute. Mere words! Was anything in the world as real as words?"
     },
     {
       "id": "p30",
-      "text": "Yes; there had been things in his boyhood that he had not understood. He understood them now. Life suddenly became fiery-coloured to him. It seemed to him that he had been walking in fire. Why had he not known it?"
+      "text": "Yes; there had been things in his boyhood that he had not understood. He understood them now. Life suddenly became fiery-coloured to him. It seemed to him that he had been walking in fire. Why had he not known it?",
+      "modern": "Yes, there were things from his boyhood that he had not understood back then. Now he understood them. Life suddenly looked fiery and bright to him. It felt as though he had been walking through fire. Why had he not known it before?"
     },
     {
       "id": "p31",
-      "text": "With his subtle smile, Lord Henry watched him. He knew the precise psychological moment when to say nothing. He felt intensely interested. He was amazed at the sudden impression that his words had produced, and, remembering a book that he had read when he was sixteen, a book which had revealed to him much that he had not known before, he wondered whether Dorian Gray was passing through a similar experience. He had merely shot an arrow into the air. Had it hit the mark? How fascinating the lad was!"
+      "text": "With his subtle smile, Lord Henry watched him. He knew the precise psychological moment when to say nothing. He felt intensely interested. He was amazed at the sudden impression that his words had produced, and, remembering a book that he had read when he was sixteen, a book which had revealed to him much that he had not known before, he wondered whether Dorian Gray was passing through a similar experience. He had merely shot an arrow into the air. Had it hit the mark? How fascinating the lad was!",
+      "modern": "Lord Henry watched him with a clever, subtle smile. He knew the exact moment to stay quiet. He felt deeply interested. He was amazed at how strongly his words had affected the boy. Remembering a book he had read at sixteen—a book that had taught him many things he did not know before—he wondered if Dorian Gray was going through the same thing. He had simply fired an arrow into the air. Had it hit its target? The boy was so fascinating!"
     },
     {
       "id": "p32",
-      "text": "Hallward painted away with that marvellous bold touch of his, that had the true refinement and perfect delicacy that in art, at any rate comes only from strength. He was unconscious of the silence."
+      "text": "Hallward painted away with that marvellous bold touch of his, that had the true refinement and perfect delicacy that in art, at any rate comes only from strength. He was unconscious of the silence.",
+      "modern": "Hallward kept painting with his wonderfully bold brushstrokes, which showed the true refinement and perfect care that, in art at least, only come from real strength. He did not even notice the silence in the room."
     },
     {
       "id": "p33",
-      "text": "“Basil, I am tired of standing,” cried Dorian Gray suddenly. “I must go out and sit in the garden. The air is stifling here.”"
+      "text": "“Basil, I am tired of standing,” cried Dorian Gray suddenly. “I must go out and sit in the garden. The air is stifling here.”",
+      "modern": "\"Basil, I am tired of standing,\" cried Dorian Gray suddenly. \"I must go out and sit in the garden. The air is too stuffy in here.\""
     },
     {
       "id": "p34",
-      "text": "“My dear fellow, I am so sorry. When I am painting, I can’t think of anything else. But you never sat better. You were perfectly still. And I have caught the effect I wanted—the half-parted lips and the bright look in the eyes. I don’t know what Harry has been saying to you, but he has certainly made you have the most wonderful expression. I suppose he has been paying you compliments. You mustn’t believe a word that he says.”"
+      "text": "“My dear fellow, I am so sorry. When I am painting, I can’t think of anything else. But you never sat better. You were perfectly still. And I have caught the effect I wanted—the half-parted lips and the bright look in the eyes. I don’t know what Harry has been saying to you, but he has certainly made you have the most wonderful expression. I suppose he has been paying you compliments. You mustn’t believe a word that he says.”",
+      "modern": "\"My dear fellow, I am so sorry. When I am painting, I cannot think of anything else. But you never sat better. You were completely still. And I have captured the effect I wanted—the slightly open lips and the bright look in the eyes. I do not know what Harry has been saying to you, but he has certainly given you the most wonderful expression. I suppose he has been flattering you. You must not believe a word that he says.\""
     },
     {
       "id": "p35",
-      "text": "“He has certainly not been paying me compliments. Perhaps that is the reason that I don’t believe anything he has told me.”"
+      "text": "“He has certainly not been paying me compliments. Perhaps that is the reason that I don’t believe anything he has told me.”",
+      "modern": "\"He has certainly not been flattering me. Perhaps that is the reason why I do not believe anything he has told me.\""
     },
     {
       "id": "p36",
-      "text": "“You know you believe it all,” said Lord Henry, looking at him with his dreamy languorous eyes. “I will go out to the garden with you. It is horribly hot in the studio. Basil, let us have something iced to drink, something with strawberries in it.”"
+      "text": "“You know you believe it all,” said Lord Henry, looking at him with his dreamy languorous eyes. “I will go out to the garden with you. It is horribly hot in the studio. Basil, let us have something iced to drink, something with strawberries in it.”",
+      "modern": "\"You know you believe all of it,\" said Lord Henry, looking at him with his dreamy, lazy eyes. \"I will go out to the garden with you. It is terribly hot in the studio. Basil, let us have an iced drink, something with strawberries in it.\""
     },
     {
       "id": "p37",
-      "text": "“Certainly, Harry. Just touch the bell, and when Parker comes I will tell him what you want. I have got to work up this background, so I will join you later on. Don’t keep Dorian too long. I have never been in better form for painting than I am to-day. This is going to be my masterpiece. It is my masterpiece as it stands.”"
+      "text": "“Certainly, Harry. Just touch the bell, and when Parker comes I will tell him what you want. I have got to work up this background, so I will join you later on. Don’t keep Dorian too long. I have never been in better form for painting than I am to-day. This is going to be my masterpiece. It is my masterpiece as it stands.”",
+      "modern": "\"Certainly, Harry. Just ring the bell, and when Parker comes I will tell him what you want. I have to work on this background, so I will join you later. Do not keep Dorian too long. I have never been in a better mood for painting than I am to-day. This is going to be my masterpiece. It is already my masterpiece as it is.\""
     },
     {
       "id": "p38",
-      "text": "Lord Henry went out to the garden and found Dorian Gray burying his face in the great cool lilac-blossoms, feverishly drinking in their perfume as if it had been wine. He came close to him and put his hand upon his shoulder. “You are quite right to do that,” he murmured. “Nothing can cure the soul but the senses, just as nothing can cure the senses but the soul.”"
+      "text": "Lord Henry went out to the garden and found Dorian Gray burying his face in the great cool lilac-blossoms, feverishly drinking in their perfume as if it had been wine. He came close to him and put his hand upon his shoulder. “You are quite right to do that,” he murmured. “Nothing can cure the soul but the senses, just as nothing can cure the senses but the soul.”",
+      "modern": "Lord Henry went out to the garden and found Dorian Gray burying his face in the large, cool lilac flowers, eagerly breathing in their scent as if it were wine. He came close to him and put his hand on his shoulder. \"You are quite right to do that,\" he whispered. \"Nothing can cure the soul except the senses, just as nothing can cure the senses except the soul.\""
     },
     {
       "id": "p39",
-      "text": "The lad started and drew back. He was bareheaded, and the leaves had tossed his rebellious curls and tangled all their gilded threads. There was a look of fear in his eyes, such as people have when they are suddenly awakened. His finely chiselled nostrils quivered, and some hidden nerve shook the scarlet of his lips and left them trembling."
+      "text": "The lad started and drew back. He was bareheaded, and the leaves had tossed his rebellious curls and tangled all their gilded threads. There was a look of fear in his eyes, such as people have when they are suddenly awakened. His finely chiselled nostrils quivered, and some hidden nerve shook the scarlet of his lips and left them trembling.",
+      "modern": "The boy jumped and pulled back. He was not wearing a hat, and the leaves had messed up his wild curls and tangled all their golden threads. There was a look of fear in his eyes, like the look people have when they are suddenly woken up. His neatly shaped nose twitched, and some hidden feeling made his bright red lips shake and tremble."
     },
     {
       "id": "p40",
-      "text": "“Yes,” continued Lord Henry, “that is one of the great secrets of life—to cure the soul by means of the senses, and the senses by means of the soul. You are a wonderful creation. You know more than you think you know, just as you know less than you want to know.”"
+      "text": "“Yes,” continued Lord Henry, “that is one of the great secrets of life—to cure the soul by means of the senses, and the senses by means of the soul. You are a wonderful creation. You know more than you think you know, just as you know less than you want to know.”",
+      "modern": "\"Yes,\" continued Lord Henry, \"that is one of the great secrets of life—to cure the soul by using the senses, and to cure the senses by using the soul. You are a wonderful creation. You know more than you think you know, just as you know less than you want to know.\""
     },
     {
       "id": "p41",
-      "text": "Dorian Gray frowned and turned his head away. He could not help liking the tall, graceful young man who was standing by him. His romantic, olive-coloured face and worn expression interested him. There was something in his low languid voice that was absolutely fascinating. His cool, white, flowerlike hands, even, had a curious charm. They moved, as he spoke, like music, and seemed to have a language of their own. But he felt afraid of him, and ashamed of being afraid. Why had it been left for a stranger to reveal him to himself? He had known Basil Hallward for months, but the friendship between them had never altered him. Suddenly there had come some one across his life who seemed to have disclosed to him life’s mystery. And, yet, what was there to be afraid of? He was not a schoolboy or a girl. It was absurd to be frightened."
+      "text": "Dorian Gray frowned and turned his head away. He could not help liking the tall, graceful young man who was standing by him. His romantic, olive-coloured face and worn expression interested him. There was something in his low languid voice that was absolutely fascinating. His cool, white, flowerlike hands, even, had a curious charm. They moved, as he spoke, like music, and seemed to have a language of their own. But he felt afraid of him, and ashamed of being afraid. Why had it been left for a stranger to reveal him to himself? He had known Basil Hallward for months, but the friendship between them had never altered him. Suddenly there had come some one across his life who seemed to have disclosed to him life’s mystery. And, yet, what was there to be afraid of? He was not a schoolboy or a girl. It was absurd to be frightened.",
+      "modern": "Dorian Gray frowned and looked away. He could not stop himself from liking the tall and graceful young man standing near him. He was interested in his romantic face with its olive skin and tired look. There was something completely charming about his quiet, slow voice. Even his calm, white hands, which looked like flowers, had a strange charm. They moved like music as he spoke and seemed to have their own language. Yet he felt scared of him, and he felt ashamed for being scared. Why had a stranger been the one to show him who he really was? He had known Basil Hallward for months, but their friendship had never changed him. Suddenly, someone had entered his life and seemed to reveal the secret of life to him. And yet, what was there to be scared of? He was not a schoolboy or a girl. It was silly to be frightened."
     },
     {
       "id": "p42",
-      "text": "“Let us go and sit in the shade,” said Lord Henry. “Parker has brought out the drinks, and if you stay any longer in this glare, you will be quite spoiled, and Basil will never paint you again. You really must not allow yourself to become sunburnt. It would be unbecoming.”"
+      "text": "“Let us go and sit in the shade,” said Lord Henry. “Parker has brought out the drinks, and if you stay any longer in this glare, you will be quite spoiled, and Basil will never paint you again. You really must not allow yourself to become sunburnt. It would be unbecoming.”",
+      "modern": "“Let us go and sit in the shade,” said Lord Henry. “Parker has brought out the drinks. If you stay in this bright sun any longer, you will be completely ruined, and Basil will never paint you again. You really must not let yourself get a sun tan. It would not look good on you.”"
     },
     {
       "id": "p43",
-      "text": "“What can it matter?” cried Dorian Gray, laughing, as he sat down on the seat at the end of the garden."
+      "text": "“What can it matter?” cried Dorian Gray, laughing, as he sat down on the seat at the end of the garden.",
+      "modern": "“What can it matter?” cried Dorian Gray with a laugh, as he sat down on the bench at the end of the garden."
     },
     {
       "id": "p44",
-      "text": "“It should matter everything to you, Mr. Gray.”"
+      "text": "“It should matter everything to you, Mr. Gray.”",
+      "modern": "“It should matter more than anything to you, Mr. Gray.”"
     },
     {
       "id": "p45",
-      "text": "“Why?”"
+      "text": "“Why?”",
+      "modern": "“Why?”"
     },
     {
       "id": "p46",
-      "text": "“Because you have the most marvellous youth, and youth is the one thing worth having.”"
+      "text": "“Because you have the most marvellous youth, and youth is the one thing worth having.”",
+      "modern": "“Because you have the most amazing youth, and youth is the only thing worth having.”"
     },
     {
       "id": "p47",
-      "text": "“I don’t feel that, Lord Henry.”"
+      "text": "“I don’t feel that, Lord Henry.”",
+      "modern": "“I do not feel that way, Lord Henry.”"
     },
     {
       "id": "p48",
-      "text": "“No, you don’t feel it now. Some day, when you are old and wrinkled and ugly, when thought has seared your forehead with its lines, and passion branded your lips with its hideous fires, you will feel it, you will feel it terribly. Now, wherever you go, you charm the world. Will it always be so? ... You have a wonderfully beautiful face, Mr. Gray. Don’t frown. You have. And beauty is a form of genius—is higher, indeed, than genius, as it needs no explanation. It is of the great facts of the world, like sunlight, or spring-time, or the reflection in dark waters of that silver shell we call the moon. It cannot be questioned. It has its divine right of sovereignty. It makes princes of those who have it. You smile? Ah! when you have lost it you won’t smile.... People say sometimes that beauty is only superficial. That may be so, but at least it is not so superficial as thought is. To me, beauty is the wonder of wonders. It is only shallow people who do not judge by appearances. The true mystery of the world is the visible, not the invisible.... Yes, Mr. Gray, the gods have been good to you. But what the gods give they quickly take away. You have only a few years in which to live really, perfectly, and fully. When your youth goes, your beauty will go with it, and then you will suddenly discover that there are no triumphs left for you, or have to content yourself with those mean triumphs that the memory of your past will make more bitter than defeats. Every month as it wanes brings you nearer to something dreadful. Time is jealous of you, and wars against your lilies and your roses. You will become sallow, and hollow-cheeked, and dull-eyed. You will suffer horribly.... Ah! realize your youth while you have it. Don’t squander the gold of your days, listening to the tedious, trying to improve the hopeless failure, or giving away your life to the ignorant, the common, and the vulgar. These are the sickly aims, the false ideals, of our age. Live! Live the wonderful life that is in you! Let nothing be lost upon you. Be always searching for new sensations. Be afraid of nothing.... A new Hedonism—that is what our century wants. You might be its visible symbol. With your personality there is nothing you could not do. The world belongs to you for a season.... The moment I met you I saw that you were quite unconscious of what you really are, of what you really might be. There was so much in you that charmed me that I felt I must tell you something about yourself. I thought how tragic it would be if you were wasted. For there is such a little time that your youth will last—such a little time. The common hill-flowers wither, but they blossom again. The laburnum will be as yellow next June as it is now. In a month there will be purple stars on the clematis, and year after year the green night of its leaves will hold its purple stars. But we never get back our youth. The pulse of joy that beats in us at twenty becomes sluggish. Our limbs fail, our senses rot. We degenerate into hideous puppets, haunted by the memory of the passions of which we were too much afraid, and the exquisite temptations that we had not the courage to yield to. Youth! Youth! There is absolutely nothing in the world but youth!”"
+      "text": "“No, you don’t feel it now. Some day, when you are old and wrinkled and ugly, when thought has seared your forehead with its lines, and passion branded your lips with its hideous fires, you will feel it, you will feel it terribly. Now, wherever you go, you charm the world. Will it always be so? ... You have a wonderfully beautiful face, Mr. Gray. Don’t frown. You have. And beauty is a form of genius—is higher, indeed, than genius, as it needs no explanation. It is of the great facts of the world, like sunlight, or spring-time, or the reflection in dark waters of that silver shell we call the moon. It cannot be questioned. It has its divine right of sovereignty. It makes princes of those who have it. You smile? Ah! when you have lost it you won’t smile.... People say sometimes that beauty is only superficial. That may be so, but at least it is not so superficial as thought is. To me, beauty is the wonder of wonders. It is only shallow people who do not judge by appearances. The true mystery of the world is the visible, not the invisible.... Yes, Mr. Gray, the gods have been good to you. But what the gods give they quickly take away. You have only a few years in which to live really, perfectly, and fully. When your youth goes, your beauty will go with it, and then you will suddenly discover that there are no triumphs left for you, or have to content yourself with those mean triumphs that the memory of your past will make more bitter than defeats. Every month as it wanes brings you nearer to something dreadful. Time is jealous of you, and wars against your lilies and your roses. You will become sallow, and hollow-cheeked, and dull-eyed. You will suffer horribly.... Ah! realize your youth while you have it. Don’t squander the gold of your days, listening to the tedious, trying to improve the hopeless failure, or giving away your life to the ignorant, the common, and the vulgar. These are the sickly aims, the false ideals, of our age. Live! Live the wonderful life that is in you! Let nothing be lost upon you. Be always searching for new sensations. Be afraid of nothing.... A new Hedonism—that is what our century wants. You might be its visible symbol. With your personality there is nothing you could not do. The world belongs to you for a season.... The moment I met you I saw that you were quite unconscious of what you really are, of what you really might be. There was so much in you that charmed me that I felt I must tell you something about yourself. I thought how tragic it would be if you were wasted. For there is such a little time that your youth will last—such a little time. The common hill-flowers wither, but they blossom again. The laburnum will be as yellow next June as it is now. In a month there will be purple stars on the clematis, and year after year the green night of its leaves will hold its purple stars. But we never get back our youth. The pulse of joy that beats in us at twenty becomes sluggish. Our limbs fail, our senses rot. We degenerate into hideous puppets, haunted by the memory of the passions of which we were too much afraid, and the exquisite temptations that we had not the courage to yield to. Youth! Youth! There is absolutely nothing in the world but youth!”",
+      "modern": "“No, you do not feel it now. One day, when you are old, wrinkled, and ugly—when deep thought has marked your forehead with lines and strong desire has scarred your lips with its awful fires—you will feel it. You will feel it terribly. Right now, everywhere you go, you charm the world. Will it always be like that? You have a wonderfully handsome face, Mr. Gray. Do not frown. You really do. And beauty is a form of genius. In fact, it is higher than genius because it does not need to be explained. It is one of the great facts of the world, like sunlight, spring, or the reflection of the moon in dark water. It cannot be questioned. It rules by a divine right. It makes princes out of those who have it. You are smiling? Ah, when you have lost it, you will not smile. People sometimes say that beauty is only skin deep. That may be true, but at least it is not as skin-deep as thought is. To me, beauty is the greatest wonder of all. Only shallow people do not judge by what they see. The true mystery of the world is what we can see, not what we cannot see. Yes, Mr. Gray, the gods have been kind to you. But what the gods give, they quickly take back. You only have a few years to live a real, perfect, and full life. When your youth goes, your beauty will go with it. Then you will suddenly find that you have no more triumphs left, or you will have to be happy with small triumphs that the memory of your past will make even more bitter than defeats. Every passing month brings you closer to something awful. Time is jealous of you and fights against your youth and freshness. You will turn yellow, your cheeks will sink in, and your eyes will lose their shine. You will suffer terribly. Ah, enjoy your youth while you still have it. Do not waste the golden days of your life listening to boring people, trying to help hopeless failures, or giving your life away to ignorant, common, and vulgar people. These are the sick goals and false ideals of our time. Live! Live the wonderful life that is inside you! Do not let a single moment go to waste. Always look for new sensations. Be afraid of nothing. A new way of seeking pleasure—that is what our century needs. You could be its living symbol. With your personality, there is nothing you could not do. The world belongs to you for a short time. The moment I met you, I saw that you had no idea what you really are or what you could really become. There was so much about you that charmed me that I felt I had to tell you something about yourself. I thought how tragic it would be if you were wasted. For your youth will last such a short time—such a very short time. Common wildflowers die, but they bloom again. The laburnum tree will be just as yellow next June as it is now. In a month, there will be purple stars on the clematis plant, and year after year its green leaves will hold those purple stars. But we never get our youth back. The joy that beats in our hearts at twenty grows slow and weak. Our limbs fail us, and our senses decay. We turn into ugly puppets, haunted by the memory of the passions we were too scared to follow, and the wonderful temptations we lacked the courage to give in to. Youth! Youth! There is absolutely nothing in the world except youth!”"
     },
     {
       "id": "p49",
-      "text": "Dorian Gray listened, open-eyed and wondering. The spray of lilac fell from his hand upon the gravel. A furry bee came and buzzed round it for a moment. Then it began to scramble all over the oval stellated globe of the tiny blossoms. He watched it with that strange interest in trivial things that we try to develop when things of high import make us afraid, or when we are stirred by some new emotion for which we cannot find expression, or when some thought that terrifies us lays sudden siege to the brain and calls on us to yield. After a time the bee flew away. He saw it creeping into the stained trumpet of a Tyrian convolvulus. The flower seemed to quiver, and then swayed gently to and fro."
+      "text": "Dorian Gray listened, open-eyed and wondering. The spray of lilac fell from his hand upon the gravel. A furry bee came and buzzed round it for a moment. Then it began to scramble all over the oval stellated globe of the tiny blossoms. He watched it with that strange interest in trivial things that we try to develop when things of high import make us afraid, or when we are stirred by some new emotion for which we cannot find expression, or when some thought that terrifies us lays sudden siege to the brain and calls on us to yield. After a time the bee flew away. He saw it creeping into the stained trumpet of a Tyrian convolvulus. The flower seemed to quiver, and then swayed gently to and fro.",
+      "modern": "Dorian Gray listened with wide eyes and wonder. The bunch of lilac dropped from his hand onto the gravel path. A furry bee flew over and buzzed around it for a bit. Then it began to crawl all over the small, star-shaped globe of tiny flowers. He watched it with that strange interest in small details that people try to feel when big events scare them, or when a new feeling takes them over that they cannot name, or when a scary thought suddenly takes over the mind and demands surrender. After a while, the bee flew away. He watched it crawl into the deep-coloured, trumpet-shaped morning glory flower. The flower seemed to shake, and then it swayed softly back and forth."
     },
     {
       "id": "p50",
-      "text": "Suddenly the painter appeared at the door of the studio and made staccato signs for them to come in. They turned to each other and smiled."
+      "text": "Suddenly the painter appeared at the door of the studio and made staccato signs for them to come in. They turned to each other and smiled.",
+      "modern": "Suddenly, the artist appeared at the studio door and made sharp hand gestures for them to come inside. They looked at each other and smiled."
     },
     {
       "id": "p51",
-      "text": "“I am waiting,” he cried. “Do come in. The light is quite perfect, and you can bring your drinks.”"
+      "text": "“I am waiting,” he cried. “Do come in. The light is quite perfect, and you can bring your drinks.”",
+      "modern": "\"I am waiting,\" he shouted. \"Do come in. The light is just right, and you can bring your drinks with you.\""
     },
     {
       "id": "p52",
-      "text": "They rose up and sauntered down the walk together. Two green-and-white butterflies fluttered past them, and in the pear-tree at the corner of the garden a thrush began to sing."
+      "text": "They rose up and sauntered down the walk together. Two green-and-white butterflies fluttered past them, and in the pear-tree at the corner of the garden a thrush began to sing.",
+      "modern": "They stood up and walked slowly down the garden path together. Two green-and-white butterflies fluttered past them, and a thrush started to sing in the pear tree at the corner of the garden."
     },
     {
       "id": "p53",
-      "text": "“You are glad you have met me, Mr. Gray,” said Lord Henry, looking at him."
+      "text": "“You are glad you have met me, Mr. Gray,” said Lord Henry, looking at him.",
+      "modern": "\"You are glad you met me, Mr Gray,\" Lord Henry said, looking at him."
     },
     {
       "id": "p54",
-      "text": "“Yes, I am glad now. I wonder shall I always be glad?”"
+      "text": "“Yes, I am glad now. I wonder shall I always be glad?”",
+      "modern": "\"Yes, I am glad now. I wonder if I will always be glad?\""
     },
     {
       "id": "p55",
-      "text": "“Always! That is a dreadful word. It makes me shudder when I hear it. Women are so fond of using it. They spoil every romance by trying to make it last for ever. It is a meaningless word, too. The only difference between a caprice and a lifelong passion is that the caprice lasts a little longer.”"
+      "text": "“Always! That is a dreadful word. It makes me shudder when I hear it. Women are so fond of using it. They spoil every romance by trying to make it last for ever. It is a meaningless word, too. The only difference between a caprice and a lifelong passion is that the caprice lasts a little longer.”",
+      "modern": "\"Always! That is a terrible word. It makes me shudder when I hear it. Women love to use it. They ruin every romance by trying to make it last forever. It is a meaningless word, too. The only difference between a whim and a lifelong passion is that the whim lasts a little longer.\""
     },
     {
       "id": "p56",
-      "text": "As they entered the studio, Dorian Gray put his hand upon Lord Henry’s arm. “In that case, let our friendship be a caprice,” he murmured, flushing at his own boldness, then stepped up on the platform and resumed his pose."
+      "text": "As they entered the studio, Dorian Gray put his hand upon Lord Henry’s arm. “In that case, let our friendship be a caprice,” he murmured, flushing at his own boldness, then stepped up on the platform and resumed his pose.",
+      "modern": "As they walked into the studio, Dorian Gray put his hand on Lord Henry's arm. \"In that case, let our friendship be a whim,\" he whispered, blushing at his own boldness, and then he stepped up onto the raised platform and went back to his pose."
     },
     {
       "id": "p57",
-      "text": "Lord Henry flung himself into a large wicker arm-chair and watched him. The sweep and dash of the brush on the canvas made the only sound that broke the stillness, except when, now and then, Hallward stepped back to look at his work from a distance. In the slanting beams that streamed through the open doorway the dust danced and was golden. The heavy scent of the roses seemed to brood over everything."
+      "text": "Lord Henry flung himself into a large wicker arm-chair and watched him. The sweep and dash of the brush on the canvas made the only sound that broke the stillness, except when, now and then, Hallward stepped back to look at his work from a distance. In the slanting beams that streamed through the open doorway the dust danced and was golden. The heavy scent of the roses seemed to brood over everything.",
+      "modern": "Lord Henry threw himself down into a big wicker chair and watched him. The sound of the brush moving quickly across the canvas was the only noise in the quiet room, apart from Hallward stepping back now and then to look at his work from afar. Dust spun and shone like gold in the slanted light coming through the open door. The strong smell of the roses seemed to hang over everything."
     },
     {
       "id": "p58",
-      "text": "After about a quarter of an hour Hallward stopped painting, looked for a long time at Dorian Gray, and then for a long time at the picture, biting the end of one of his huge brushes and frowning. “It is quite finished,” he cried at last, and stooping down he wrote his name in long vermilion letters on the left-hand corner of the canvas."
+      "text": "After about a quarter of an hour Hallward stopped painting, looked for a long time at Dorian Gray, and then for a long time at the picture, biting the end of one of his huge brushes and frowning. “It is quite finished,” he cried at last, and stooping down he wrote his name in long vermilion letters on the left-hand corner of the canvas.",
+      "modern": "After about fifteen minutes, Hallward stopped painting. He stared for a long time at Dorian Gray, and then for a long time at the painting, while he bit the end of one of his large brushes and frowned. \"It is completely finished,\" he shouted at last. He bent down and signed his name in long red-orange letters in the bottom left corner of the canvas."
     },
     {
       "id": "p59",
-      "text": "Lord Henry came over and examined the picture. It was certainly a wonderful work of art, and a wonderful likeness as well."
+      "text": "Lord Henry came over and examined the picture. It was certainly a wonderful work of art, and a wonderful likeness as well.",
+      "modern": "Lord Henry walked over and looked closely at the picture. It was truly a great piece of art, and it looked just like the sitter too."
     },
     {
       "id": "p60",
-      "text": "“My dear fellow, I congratulate you most warmly,” he said. “It is the finest portrait of modern times. Mr. Gray, come over and look at yourself.”"
+      "text": "“My dear fellow, I congratulate you most warmly,” he said. “It is the finest portrait of modern times. Mr. Gray, come over and look at yourself.”",
+      "modern": "\"My dear friend, I offer you my warmest congratulations,\" he said. \"It is the best portrait of our time. Mr. Gray, come over here and look at yourself.\""
     },
     {
       "id": "p61",
-      "text": "The lad started, as if awakened from some dream."
+      "text": "The lad started, as if awakened from some dream.",
+      "modern": "The young man jumped, as if he had just woken up from a dream."
     },
     {
       "id": "p62",
-      "text": "“Is it really finished?” he murmured, stepping down from the platform."
+      "text": "“Is it really finished?” he murmured, stepping down from the platform.",
+      "modern": "\"Is it really finished?\" he whispered, stepping down from the raised platform."
     },
     {
       "id": "p63",
-      "text": "“Quite finished,” said the painter. “And you have sat splendidly to-day. I am awfully obliged to you.”"
+      "text": "“Quite finished,” said the painter. “And you have sat splendidly to-day. I am awfully obliged to you.”",
+      "modern": "\"Completely finished,\" the painter said. \"And you sat very still for me today. I am very grateful to you.\""
     },
     {
       "id": "p64",
-      "text": "“That is entirely due to me,” broke in Lord Henry. “Isn’t it, Mr. Gray?”"
+      "text": "“That is entirely due to me,” broke in Lord Henry. “Isn’t it, Mr. Gray?”",
+      "modern": "\"You can thank me for that,\" Lord Henry interrupted. \"Can't they, Mr. Gray?\""
     },
     {
       "id": "p65",
-      "text": "Dorian made no answer, but passed listlessly in front of his picture and turned towards it. When he saw it he drew back, and his cheeks flushed for a moment with pleasure. A look of joy came into his eyes, as if he had recognized himself for the first time. He stood there motionless and in wonder, dimly conscious that Hallward was speaking to him, but not catching the meaning of his words. The sense of his own beauty came on him like a revelation. He had never felt it before. Basil Hallward’s compliments had seemed to him to be merely the charming exaggeration of friendship. He had listened to them, laughed at them, forgotten them. They had not influenced his nature. Then had come Lord Henry Wotton with his strange panegyric on youth, his terrible warning of its brevity. That had stirred him at the time, and now, as he stood gazing at the shadow of his own loveliness, the full reality of the description flashed across him. Yes, there would be a day when his face would be wrinkled and wizen, his eyes dim and colourless, the grace of his figure broken and deformed. The scarlet would pass away from his lips and the gold steal from his hair. The life that was to make his soul would mar his body. He would become dreadful, hideous, and uncouth."
+      "text": "Dorian made no answer, but passed listlessly in front of his picture and turned towards it. When he saw it he drew back, and his cheeks flushed for a moment with pleasure. A look of joy came into his eyes, as if he had recognized himself for the first time. He stood there motionless and in wonder, dimly conscious that Hallward was speaking to him, but not catching the meaning of his words. The sense of his own beauty came on him like a revelation. He had never felt it before. Basil Hallward’s compliments had seemed to him to be merely the charming exaggeration of friendship. He had listened to them, laughed at them, forgotten them. They had not influenced his nature. Then had come Lord Henry Wotton with his strange panegyric on youth, his terrible warning of its brevity. That had stirred him at the time, and now, as he stood gazing at the shadow of his own loveliness, the full reality of the description flashed across him. Yes, there would be a day when his face would be wrinkled and wizen, his eyes dim and colourless, the grace of his figure broken and deformed. The scarlet would pass away from his lips and the gold steal from his hair. The life that was to make his soul would mar his body. He would become dreadful, hideous, and uncouth.",
+      "modern": "Dorian did not reply. He walked slowly past his painting and turned to look at it. When he saw it, he stepped back, and his cheeks turned pink with pleasure for a moment. A happy look came into his eyes, as if he were seeing himself for the first time. He stood there still and amazed. He knew dimly that Hallward was talking to him, but he did not understand the words. The realisation of his own beauty hit him like a sudden discovery. He had never felt it before. Basil Hallward’s nice remarks had seemed like friendly and charming exaggerations. He had listened to them, laughed at them, and forgotten them. They had not changed who he was. Then Lord Henry Wotton had arrived with his strange praise of youth and his scary warning about how short it is. That had upset him at the time. Now, as he stared at the image of his own beauty, the full truth of Lord Henry's words hit him all at once. Yes, a day would come when his face would be wrinkled and old, his eyes dim and dull, and his graceful body broken and twisted. The red colour would leave his lips, and the gold would fade from his hair. The life he lived to shape his soul would ruin his body. He would become scary, ugly, and awkward."
     },
     {
       "id": "p66",
-      "text": "As he thought of it, a sharp pang of pain struck through him like a knife and made each delicate fibre of his nature quiver. His eyes deepened into amethyst, and across them came a mist of tears. He felt as if a hand of ice had been laid upon his heart."
+      "text": "As he thought of it, a sharp pang of pain struck through him like a knife and made each delicate fibre of his nature quiver. His eyes deepened into amethyst, and across them came a mist of tears. He felt as if a hand of ice had been laid upon his heart.",
+      "modern": "As he thought about this, a sharp pain shot through him like a knife and made every sensitive part of his body shake. His eyes turned a deeper purple, and tears blurred his vision. He felt as though an icy hand had touched his heart."
     },
     {
       "id": "p67",
-      "text": "“Don’t you like it?” cried Hallward at last, stung a little by the lad’s silence, not understanding what it meant."
+      "text": "“Don’t you like it?” cried Hallward at last, stung a little by the lad’s silence, not understanding what it meant.",
+      "modern": "“Don’t you like it?” Hallward finally asked. He felt a bit hurt by the boy's silence because he did not understand what it meant."
     },
     {
       "id": "p68",
-      "text": "“Of course he likes it,” said Lord Henry. “Who wouldn’t like it? It is one of the greatest things in modern art. I will give you anything you like to ask for it. I must have it.”"
+      "text": "“Of course he likes it,” said Lord Henry. “Who wouldn’t like it? It is one of the greatest things in modern art. I will give you anything you like to ask for it. I must have it.”",
+      "modern": "“Of course he likes it,” said Lord Henry. “Who wouldn’t like it? It is one of the greatest works of modern art. I will give you anything you ask to get it. I must have it.”"
     },
     {
       "id": "p69",
-      "text": "“It is not my property, Harry.”"
+      "text": "“It is not my property, Harry.”",
+      "modern": "“It does not belong to me, Harry.”"
     },
     {
       "id": "p70",
-      "text": "“Whose property is it?”"
+      "text": "“Whose property is it?”",
+      "modern": "“Whose does it belong to?”"
     },
     {
       "id": "p71",
-      "text": "“Dorian’s, of course,” answered the painter."
+      "text": "“Dorian’s, of course,” answered the painter.",
+      "modern": "“Dorian’s, of course,” the painter replied."
     },
     {
       "id": "p72",
-      "text": "“He is a very lucky fellow.”"
+      "text": "“He is a very lucky fellow.”",
+      "modern": "“He is a very lucky chap.”"
     },
     {
       "id": "p73",
-      "text": "“How sad it is!” murmured Dorian Gray with his eyes still fixed upon his own portrait. “How sad it is! I shall grow old, and horrible, and dreadful. But this picture will remain always young. It will never be older than this particular day of June.... If it were only the other way! If it were I who was to be always young, and the picture that was to grow old! For that—for that—I would give everything! Yes, there is nothing in the whole world I would not give! I would give my soul for that!”"
+      "text": "“How sad it is!” murmured Dorian Gray with his eyes still fixed upon his own portrait. “How sad it is! I shall grow old, and horrible, and dreadful. But this picture will remain always young. It will never be older than this particular day of June.... If it were only the other way! If it were I who was to be always young, and the picture that was to grow old! For that—for that—I would give everything! Yes, there is nothing in the whole world I would not give! I would give my soul for that!”",
+      "modern": "“How sad it is!” whispered Dorian Gray, still staring at his own portrait. “How sad it is! I will grow old, ugly, and scary. But this picture will always stay young. It will never be older than this specific day in June.... If only it were the other way around! If I were the one to stay always young, and the picture was the one to grow old! For that—for that—I would give everything! Yes, there is nothing in the whole world I would not give! I would give my soul for that!”"
     },
     {
       "id": "p74",
-      "text": "“You would hardly care for such an arrangement, Basil,” cried Lord Henry, laughing. “It would be rather hard lines on your work.”"
+      "text": "“You would hardly care for such an arrangement, Basil,” cried Lord Henry, laughing. “It would be rather hard lines on your work.”",
+      "modern": "“You would hardly like such a deal, Basil,” shouted Lord Henry, laughing. “It would be rather tough on your work.”"
     },
     {
       "id": "p75",
-      "text": "“I should object very strongly, Harry,” said Hallward."
+      "text": "“I should object very strongly, Harry,” said Hallward.",
+      "modern": "“I would hate it very much, Harry,” said Hallward."
     },
     {
       "id": "p76",
-      "text": "Dorian Gray turned and looked at him. “I believe you would, Basil. You like your art better than your friends. I am no more to you than a green bronze figure. Hardly as much, I dare say.”"
+      "text": "Dorian Gray turned and looked at him. “I believe you would, Basil. You like your art better than your friends. I am no more to you than a green bronze figure. Hardly as much, I dare say.”",
+      "modern": "Dorian Gray turned and looked at him. “I think you would, Basil. You like your art more than your friends. I am no more to you than a green bronze statue. Hardly as much, I bet.”"
     },
     {
       "id": "p77",
-      "text": "The painter stared in amazement. It was so unlike Dorian to speak like that. What had happened? He seemed quite angry. His face was flushed and his cheeks burning."
+      "text": "The painter stared in amazement. It was so unlike Dorian to speak like that. What had happened? He seemed quite angry. His face was flushed and his cheeks burning.",
+      "modern": "The painter stared in shock. It was so unlike Dorian to talk like that. What had happened? He seemed quite angry. His face was red and his cheeks were hot."
     },
     {
       "id": "p78",
-      "text": "“Yes,” he continued, “I am less to you than your ivory Hermes or your silver Faun. You will like them always. How long will you like me? Till I have my first wrinkle, I suppose. I know, now, that when one loses one’s good looks, whatever they may be, one loses everything. Your picture has taught me that. Lord Henry Wotton is perfectly right. Youth is the only thing worth having. When I find that I am growing old, I shall kill myself.”"
+      "text": "“Yes,” he continued, “I am less to you than your ivory Hermes or your silver Faun. You will like them always. How long will you like me? Till I have my first wrinkle, I suppose. I know, now, that when one loses one’s good looks, whatever they may be, one loses everything. Your picture has taught me that. Lord Henry Wotton is perfectly right. Youth is the only thing worth having. When I find that I am growing old, I shall kill myself.”",
+      "modern": "“Yes,” he went on, “I am less to you than your ivory Hermes or your silver Faun. You will always like them. How long will you like me? Until I get my first wrinkle, I guess. I know now that when a person loses their good looks, whatever they are, they lose everything. Your picture has taught me that. Lord Henry Wotton is completely right. Youth is the only thing worth having. When I find out that I am getting old, I will kill myself.”"
     },
     {
       "id": "p79",
-      "text": "Hallward turned pale and caught his hand. “Dorian! Dorian!” he cried, “don’t talk like that. I have never had such a friend as you, and I shall never have such another. You are not jealous of material things, are you?—you who are finer than any of them!”"
+      "text": "Hallward turned pale and caught his hand. “Dorian! Dorian!” he cried, “don’t talk like that. I have never had such a friend as you, and I shall never have such another. You are not jealous of material things, are you?—you who are finer than any of them!”",
+      "modern": "Hallward went pale and grabbed his hand. “Dorian! Dorian!” he cried, “don’t talk like that. I have never had a friend like you, and I will never have another. You are not jealous of lifeless objects, are you?—you who are better than any of them!”"
     },
     {
       "id": "p80",
-      "text": "“I am jealous of everything whose beauty does not die. I am jealous of the portrait you have painted of me. Why should it keep what I must lose? Every moment that passes takes something from me and gives something to it. Oh, if it were only the other way! If the picture could change, and I could be always what I am now! Why did you paint it? It will mock me some day—mock me horribly!” The hot tears welled into his eyes; he tore his hand away and, flinging himself on the divan, he buried his face in the cushions, as though he was praying."
+      "text": "“I am jealous of everything whose beauty does not die. I am jealous of the portrait you have painted of me. Why should it keep what I must lose? Every moment that passes takes something from me and gives something to it. Oh, if it were only the other way! If the picture could change, and I could be always what I am now! Why did you paint it? It will mock me some day—mock me horribly!” The hot tears welled into his eyes; he tore his hand away and, flinging himself on the divan, he buried his face in the cushions, as though he was praying.",
+      "modern": "“I am jealous of everything whose beauty does not fade. I am jealous of the portrait you have painted of me. Why should it keep what I must lose? Every passing moment takes something from me and gives it to the picture. Oh, if only it were the other way around! If the picture could change, and I could always stay just as I am now! Why did you paint it? It will make fun of me one day—make fun of me in a horrible way!” Hot tears filled his eyes; he pulled his hand away and threw himself onto the sofa, hiding his face in the cushions as if he were praying."
     },
     {
       "id": "p81",
-      "text": "“This is your doing, Harry,” said the painter bitterly."
+      "text": "“This is your doing, Harry,” said the painter bitterly.",
+      "modern": "\"You caused this, Harry,\" said the painter with bitterness."
     },
     {
       "id": "p82",
-      "text": "Lord Henry shrugged his shoulders. “It is the real Dorian Gray—that is all.”"
+      "text": "Lord Henry shrugged his shoulders. “It is the real Dorian Gray—that is all.”",
+      "modern": "Lord Henry lifted his shoulders. \"It is the real Dorian Gray—that is all.\""
     },
     {
       "id": "p83",
-      "text": "“It is not.”"
+      "text": "“It is not.”",
+      "modern": "\"It is not.\""
     },
     {
       "id": "p84",
-      "text": "“If it is not, what have I to do with it?”"
+      "text": "“If it is not, what have I to do with it?”",
+      "modern": "\"If it is not, what do I have to do with it?\""
     },
     {
       "id": "p85",
-      "text": "“You should have gone away when I asked you,” he muttered."
+      "text": "“You should have gone away when I asked you,” he muttered.",
+      "modern": "\"You should have left when I asked you,\" he said under his breath."
     },
     {
       "id": "p86",
-      "text": "“I stayed when you asked me,” was Lord Henry’s answer."
+      "text": "“I stayed when you asked me,” was Lord Henry’s answer.",
+      "modern": "\"I stayed when you asked me,\" Lord Henry replied."
     },
     {
       "id": "p87",
-      "text": "“Harry, I can’t quarrel with my two best friends at once, but between you both you have made me hate the finest piece of work I have ever done, and I will destroy it. What is it but canvas and colour? I will not let it come across our three lives and mar them.”"
+      "text": "“Harry, I can’t quarrel with my two best friends at once, but between you both you have made me hate the finest piece of work I have ever done, and I will destroy it. What is it but canvas and colour? I will not let it come across our three lives and mar them.”",
+      "modern": "\"Harry, I cannot fight with my two best friends at the same time, but together you two have made me hate the best piece of work I have ever made, and I will destroy it. What is it except paint and canvas? I will not let it ruin our three lives.\""
     },
     {
       "id": "p88",
-      "text": "Dorian Gray lifted his golden head from the pillow, and with pallid face and tear-stained eyes, looked at him as he walked over to the deal painting-table that was set beneath the high curtained window. What was he doing there? His fingers were straying about among the litter of tin tubes and dry brushes, seeking for something. Yes, it was for the long palette-knife, with its thin blade of lithe steel. He had found it at last. He was going to rip up the canvas."
+      "text": "Dorian Gray lifted his golden head from the pillow, and with pallid face and tear-stained eyes, looked at him as he walked over to the deal painting-table that was set beneath the high curtained window. What was he doing there? His fingers were straying about among the litter of tin tubes and dry brushes, seeking for something. Yes, it was for the long palette-knife, with its thin blade of lithe steel. He had found it at last. He was going to rip up the canvas.",
+      "modern": "Dorian Gray raised his blonde head from the pillow, and with a pale face and eyes full of tears, watched him as he walked to the plain wooden painting-table placed under the tall curtained window. What was he doing there? His fingers were moving through the mess of metal paint tubes and dried brushes, looking for something. Yes, it was the long palette-knife, with its thin blade of flexible steel. He had found it at last. He was going to cut the canvas to pieces."
     },
     {
       "id": "p89",
-      "text": "With a stifled sob the lad leaped from the couch, and, rushing over to Hallward, tore the knife out of his hand, and flung it to the end of the studio. “Don’t, Basil, don’t!” he cried. “It would be murder!”"
+      "text": "With a stifled sob the lad leaped from the couch, and, rushing over to Hallward, tore the knife out of his hand, and flung it to the end of the studio. “Don’t, Basil, don’t!” he cried. “It would be murder!”",
+      "modern": "The boy let out a choked cry and jumped off the sofa. He ran over to Hallward, snatched the knife from his hand, and threw it across the room. He shouted, \"Don't, Basil, don't! That would be murder!\""
     },
     {
       "id": "p90",
-      "text": "“I am glad you appreciate my work at last, Dorian,” said the painter coldly when he had recovered from his surprise. “I never thought you would.”"
+      "text": "“I am glad you appreciate my work at last, Dorian,” said the painter coldly when he had recovered from his surprise. “I never thought you would.”",
+      "modern": "The painter got over his shock and said coldly, \"I am glad you like my work at last, Dorian. I never thought you would.\""
     },
     {
       "id": "p91",
-      "text": "“Appreciate it? I am in love with it, Basil. It is part of myself. I feel that.”"
+      "text": "“Appreciate it? I am in love with it, Basil. It is part of myself. I feel that.”",
+      "modern": "\"Like it? I love it, Basil. It is a part of who I am. I can feel that.\""
     },
     {
       "id": "p92",
-      "text": "“Well, as soon as you are dry, you shall be varnished, and framed, and sent home. Then you can do what you like with yourself.” And he walked across the room and rang the bell for tea. “You will have tea, of course, Dorian? And so will you, Harry? Or do you object to such simple pleasures?”"
+      "text": "“Well, as soon as you are dry, you shall be varnished, and framed, and sent home. Then you can do what you like with yourself.” And he walked across the room and rang the bell for tea. “You will have tea, of course, Dorian? And so will you, Harry? Or do you object to such simple pleasures?”",
+      "modern": "\"Well, as soon as the paint is dry, it will be varnished, framed, and sent to your home. Then you can do whatever you like with yourself.\" He walked across the room and rang the bell to ask for tea. \"You will have tea, of course, Dorian? And you too, Harry? Or do you dislike such simple pleasures?\""
     },
     {
       "id": "p93",
-      "text": "“I adore simple pleasures,” said Lord Henry. “They are the last refuge of the complex. But I don’t like scenes, except on the stage. What absurd fellows you are, both of you! I wonder who it was defined man as a rational animal. It was the most premature definition ever given. Man is many things, but he is not rational. I am glad he is not, after all—though I wish you chaps would not squabble over the picture. You had much better let me have it, Basil. This silly boy doesn’t really want it, and I really do.”"
+      "text": "“I adore simple pleasures,” said Lord Henry. “They are the last refuge of the complex. But I don’t like scenes, except on the stage. What absurd fellows you are, both of you! I wonder who it was defined man as a rational animal. It was the most premature definition ever given. Man is many things, but he is not rational. I am glad he is not, after all—though I wish you chaps would not squabble over the picture. You had much better let me have it, Basil. This silly boy doesn’t really want it, and I really do.”",
+      "modern": "\"I love simple pleasures,\" said Lord Henry. \"They are the last safe place for complex people. But I do not like dramatic arguments, except in a theatre. What silly men the two of you are! I wonder who said that man is a logical animal. That was much too soon to decide. Man is many things, but he is not logical. I am glad he is not, after all—though I wish you two would not fight over the painting. You would be much better off letting me have it, Basil. This foolish boy does not really want it, and I truly do.\""
     },
     {
       "id": "p94",
-      "text": "“If you let any one have it but me, Basil, I shall never forgive you!” cried Dorian Gray; “and I don’t allow people to call me a silly boy.”"
+      "text": "“If you let any one have it but me, Basil, I shall never forgive you!” cried Dorian Gray; “and I don’t allow people to call me a silly boy.”",
+      "modern": "Dorian Gray cried out, \"Basil, if you let anyone else have it, I will never forgive you! And I do not let people call me a foolish boy.\""
     },
     {
       "id": "p95",
-      "text": "“You know the picture is yours, Dorian. I gave it to you before it existed.”"
+      "text": "“You know the picture is yours, Dorian. I gave it to you before it existed.”",
+      "modern": "\"You know the picture is yours, Dorian. I gave it to you before it was even painted.\""
     },
     {
       "id": "p96",
-      "text": "“And you know you have been a little silly, Mr. Gray, and that you don’t really object to being reminded that you are extremely young.”"
+      "text": "“And you know you have been a little silly, Mr. Gray, and that you don’t really object to being reminded that you are extremely young.”",
+      "modern": "\"And you know that you have been a little foolish, Mr. Gray, and that you do not really mind being reminded that you are very young.\""
     },
     {
       "id": "p97",
-      "text": "“I should have objected very strongly this morning, Lord Henry.”"
+      "text": "“I should have objected very strongly this morning, Lord Henry.”",
+      "modern": "“I would have strongly disagreed this morning, Lord Henry.”"
     },
     {
       "id": "p98",
-      "text": "“Ah! this morning! You have lived since then.”"
+      "text": "“Ah! this morning! You have lived since then.”",
+      "modern": "“Ah, this morning! You have lived a lot since then.”"
     },
     {
       "id": "p99",
-      "text": "There came a knock at the door, and the butler entered with a laden tea-tray and set it down upon a small Japanese table. There was a rattle of cups and saucers and the hissing of a fluted Georgian urn. Two globe-shaped china dishes were brought in by a page. Dorian Gray went over and poured out the tea. The two men sauntered languidly to the table and examined what was under the covers."
+      "text": "There came a knock at the door, and the butler entered with a laden tea-tray and set it down upon a small Japanese table. There was a rattle of cups and saucers and the hissing of a fluted Georgian urn. Two globe-shaped china dishes were brought in by a page. Dorian Gray went over and poured out the tea. The two men sauntered languidly to the table and examined what was under the covers.",
+      "modern": "Someone knocked on the door. The butler came in with a heavy tea tray and put it on a small Japanese table. Cups and saucers rattled, and a patterned silver water urn hissed. A young servant brought in two round china dishes. Dorian Gray walked over and poured the tea. The two men walked slowly and lazily to the table to look at the food under the covers."
     },
     {
       "id": "p100",
-      "text": "“Let us go to the theatre to-night,” said Lord Henry. “There is sure to be something on, somewhere. I have promised to dine at White’s, but it is only with an old friend, so I can send him a wire to say that I am ill, or that I am prevented from coming in consequence of a subsequent engagement. I think that would be a rather nice excuse: it would have all the surprise of candour.”"
+      "text": "“Let us go to the theatre to-night,” said Lord Henry. “There is sure to be something on, somewhere. I have promised to dine at White’s, but it is only with an old friend, so I can send him a wire to say that I am ill, or that I am prevented from coming in consequence of a subsequent engagement. I think that would be a rather nice excuse: it would have all the surprise of candour.”",
+      "modern": "“Let us go to the theatre tonight,” said Lord Henry. “There is bound to be a show somewhere. I promised to have dinner at White’s, but it is only with an old friend. So I can send him a telegram to say I am ill, or that I cannot come because of a later plan. I think that would be a rather nice excuse. It would have all the surprise of honesty.”"
     },
     {
       "id": "p101",
-      "text": "“It is such a bore putting on one’s dress-clothes,” muttered Hallward. “And, when one has them on, they are so horrid.”"
+      "text": "“It is such a bore putting on one’s dress-clothes,” muttered Hallward. “And, when one has them on, they are so horrid.”",
+      "modern": "“It is such a drag to put on formal evening clothes,” Hallward mumbled. “And when you have them on, they feel awful.”"
     },
     {
       "id": "p102",
-      "text": "“Yes,” answered Lord Henry dreamily, “the costume of the nineteenth century is detestable. It is so sombre, so depressing. Sin is the only real colour-element left in modern life.”"
+      "text": "“Yes,” answered Lord Henry dreamily, “the costume of the nineteenth century is detestable. It is so sombre, so depressing. Sin is the only real colour-element left in modern life.”",
+      "modern": "“Yes,” Lord Henry replied in a dreamy way, “nineteenth-century fashion is horrible. It is so dark and depressing. Sin is the only real colourful thing left in modern life.”"
     },
     {
       "id": "p103",
-      "text": "“You really must not say things like that before Dorian, Harry.”"
+      "text": "“You really must not say things like that before Dorian, Harry.”",
+      "modern": "“You really must not say things like that in front of Dorian, Harry.”"
     },
     {
       "id": "p104",
-      "text": "“Before which Dorian? The one who is pouring out tea for us, or the one in the picture?”"
+      "text": "“Before which Dorian? The one who is pouring out tea for us, or the one in the picture?”",
+      "modern": "“Which Dorian? The one pouring tea for us, or the one in the painting?”"
     },
     {
       "id": "p105",
-      "text": "“Before either.”"
+      "text": "“Before either.”",
+      "modern": "“Before either of them.”"
     },
     {
       "id": "p106",
-      "text": "“I should like to come to the theatre with you, Lord Henry,” said the lad."
+      "text": "“I should like to come to the theatre with you, Lord Henry,” said the lad.",
+      "modern": "“I would like to go to the theatre with you, Lord Henry,” said the boy."
     },
     {
       "id": "p107",
-      "text": "“Then you shall come; and you will come, too, Basil, won’t you?”"
+      "text": "“Then you shall come; and you will come, too, Basil, won’t you?”",
+      "modern": "“Then you shall come; and you will come too, Basil, won't you?”"
     },
     {
       "id": "p108",
-      "text": "“I can’t, really. I would sooner not. I have a lot of work to do.”"
+      "text": "“I can’t, really. I would sooner not. I have a lot of work to do.”",
+      "modern": "“I really can't. I would rather not. I have a lot of work to do.”"
     },
     {
       "id": "p109",
-      "text": "“Well, then, you and I will go alone, Mr. Gray.”"
+      "text": "“Well, then, you and I will go alone, Mr. Gray.”",
+      "modern": "“Well, then, you and I will go alone, Mr Gray.”"
     },
     {
       "id": "p110",
-      "text": "“I should like that awfully.”"
+      "text": "“I should like that awfully.”",
+      "modern": "“I would like that very much.”"
     },
     {
       "id": "p111",
-      "text": "The painter bit his lip and walked over, cup in hand, to the picture. “I shall stay with the real Dorian,” he said, sadly."
+      "text": "The painter bit his lip and walked over, cup in hand, to the picture. “I shall stay with the real Dorian,” he said, sadly.",
+      "modern": "The painter bit his lip and walked over to the picture, holding his cup. “I shall stay with the real Dorian,” he said sadly."
     },
     {
       "id": "p112",
-      "text": "“Is it the real Dorian?” cried the original of the portrait, strolling across to him. “Am I really like that?”"
+      "text": "“Is it the real Dorian?” cried the original of the portrait, strolling across to him. “Am I really like that?”",
+      "modern": "“Is that the real Dorian?” cried the person in the portrait, walking slowly over to him. “Am I really like that?”"
     },
     {
       "id": "p113",
-      "text": "“Yes; you are just like that.”"
+      "text": "“Yes; you are just like that.”",
+      "modern": "“Yes, you are just like that.”"
     },
     {
       "id": "p114",
-      "text": "“How wonderful, Basil!”"
+      "text": "“How wonderful, Basil!”",
+      "modern": "“How wonderful, Basil!”"
     },
     {
       "id": "p115",
-      "text": "“At least you are like it in appearance. But it will never alter,” sighed Hallward. “That is something.”"
+      "text": "“At least you are like it in appearance. But it will never alter,” sighed Hallward. “That is something.”",
+      "modern": "“At least you look like it. But that will never change,” Hallward sighed. “That is something.”"
     },
     {
       "id": "p116",
-      "text": "“What a fuss people make about fidelity!” exclaimed Lord Henry. “Why, even in love it is purely a question for physiology. It has nothing to do with our own will. Young men want to be faithful, and are not; old men want to be faithless, and cannot: that is all one can say.”"
+      "text": "“What a fuss people make about fidelity!” exclaimed Lord Henry. “Why, even in love it is purely a question for physiology. It has nothing to do with our own will. Young men want to be faithful, and are not; old men want to be faithless, and cannot: that is all one can say.”",
+      "modern": "“What a fuss people make about staying faithful!” cried Lord Henry. “Why, even in love it is purely a matter of the body. It has nothing to do with our own choice. Young men want to be faithful, and fail; old men want to be unfaithful, and cannot: that is all one can say.”"
     },
     {
       "id": "p117",
-      "text": "“Don’t go to the theatre to-night, Dorian,” said Hallward. “Stop and dine with me.”"
+      "text": "“Don’t go to the theatre to-night, Dorian,” said Hallward. “Stop and dine with me.”",
+      "modern": "“Do not go to the theatre tonight, Dorian,” said Hallward. “Stay and have dinner with me.”"
     },
     {
       "id": "p118",
-      "text": "“I can’t, Basil.”"
+      "text": "“I can’t, Basil.”",
+      "modern": "“I cannot, Basil.”"
     },
     {
       "id": "p119",
-      "text": "“Why?”"
+      "text": "“Why?”",
+      "modern": "“Why not?”"
     },
     {
       "id": "p120",
-      "text": "“Because I have promised Lord Henry Wotton to go with him.”"
+      "text": "“Because I have promised Lord Henry Wotton to go with him.”",
+      "modern": "“Because I have promised Lord Henry Wotton to go with him.”"
     },
     {
       "id": "p121",
-      "text": "“He won’t like you the better for keeping your promises. He always breaks his own. I beg you not to go.”"
+      "text": "“He won’t like you the better for keeping your promises. He always breaks his own. I beg you not to go.”",
+      "modern": "“He will not like you more for keeping your promises. He always breaks his own. I beg you not to go.”"
     },
     {
       "id": "p122",
-      "text": "Dorian Gray laughed and shook his head."
+      "text": "Dorian Gray laughed and shook his head.",
+      "modern": "Dorian Gray laughed and shook his head."
     },
     {
       "id": "p123",
-      "text": "“I entreat you.”"
+      "text": "“I entreat you.”",
+      "modern": "“I beg you.”"
     },
     {
       "id": "p124",
-      "text": "The lad hesitated, and looked over at Lord Henry, who was watching them from the tea-table with an amused smile."
+      "text": "The lad hesitated, and looked over at Lord Henry, who was watching them from the tea-table with an amused smile.",
+      "modern": "The young man paused and looked over at Lord Henry. Lord Henry was watching them from the tea-table with a smile of amusement."
     },
     {
       "id": "p125",
-      "text": "“I must go, Basil,” he answered."
+      "text": "“I must go, Basil,” he answered.",
+      "modern": "“I must go, Basil,” he answered."
     },
     {
       "id": "p126",
-      "text": "“Very well,” said Hallward, and he went over and laid down his cup on the tray. “It is rather late, and, as you have to dress, you had better lose no time. Good-bye, Harry. Good-bye, Dorian. Come and see me soon. Come to-morrow.”"
+      "text": "“Very well,” said Hallward, and he went over and laid down his cup on the tray. “It is rather late, and, as you have to dress, you had better lose no time. Good-bye, Harry. Good-bye, Dorian. Come and see me soon. Come to-morrow.”",
+      "modern": "“Very well,” said Hallward. He walked over and put his cup down on the tray. “It is rather late, and since you have to change your clothes, you had better hurry. Goodbye, Harry. Goodbye, Dorian. Come and see me soon. Come tomorrow.”"
     },
     {
       "id": "p127",
-      "text": "“Certainly.”"
+      "text": "“Certainly.”",
+      "modern": "“Certainly.”"
     },
     {
       "id": "p128",
-      "text": "“You won’t forget?”"
+      "text": "“You won’t forget?”",
+      "modern": "“You will not forget?”"
     },
     {
       "id": "p129",
-      "text": "“No, of course not,” cried Dorian."
+      "text": "“No, of course not,” cried Dorian.",
+      "modern": "“No, of course not,” shouted Dorian."
     },
     {
       "id": "p130",
-      "text": "“And ... Harry!”"
+      "text": "“And ... Harry!”",
+      "modern": "“And ... Harry!”"
     },
     {
       "id": "p131",
-      "text": "“Yes, Basil?”"
+      "text": "“Yes, Basil?”",
+      "modern": "“Yes, Basil?”"
     },
     {
       "id": "p132",
-      "text": "“Remember what I asked you, when we were in the garden this morning.”"
+      "text": "“Remember what I asked you, when we were in the garden this morning.”",
+      "modern": "“Remember what I asked you when we were in the garden this morning.”"
     },
     {
       "id": "p133",
-      "text": "“I have forgotten it.”"
+      "text": "“I have forgotten it.”",
+      "modern": "“I have forgotten it.”"
     },
     {
       "id": "p134",
-      "text": "“I trust you.”"
+      "text": "“I trust you.”",
+      "modern": "“I trust you.”"
     },
     {
       "id": "p135",
-      "text": "“I wish I could trust myself,” said Lord Henry, laughing. “Come, Mr. Gray, my hansom is outside, and I can drop you at your own place. Good-bye, Basil. It has been a most interesting afternoon.”"
+      "text": "“I wish I could trust myself,” said Lord Henry, laughing. “Come, Mr. Gray, my hansom is outside, and I can drop you at your own place. Good-bye, Basil. It has been a most interesting afternoon.”",
+      "modern": "“I wish I could trust myself,” said Lord Henry, laughing. “Come, Mr. Gray, my hansom cab is outside, and I can drop you off at your house. Goodbye, Basil. It has been a very interesting afternoon.”"
     },
     {
       "id": "p136",
-      "text": "As the door closed behind them, the painter flung himself down on a sofa, and a look of pain came into his face."
+      "text": "As the door closed behind them, the painter flung himself down on a sofa, and a look of pain came into his face.",
+      "modern": "As the door closed behind them, the painter threw himself onto a sofa, and a look of pain appeared on his face."
     }
-  ]
+  ],
+  "recap": "Basil Hallward finishes his stunning portrait of Dorian Gray, while Lord Henry Wotton charms the young man with radical ideas about the importance of youth and beauty. Struck by the realisation that he will eventually age while the portrait stays young, Dorian makes a desperate wish to trade places with the painting. Troubled by his own creation and Lord Henry's influence, Basil tries to destroy the canvas, but Dorian stops him and resolves to go to the theatre with Lord Henry.",
+  "characters": [
+    {
+      "name": "Basil Hallward",
+      "note": "A serious painter who is deeply devoted to his art and to Dorian Gray."
+    },
+    {
+      "name": "Lord Henry Wotton (Harry)",
+      "note": "Basil's witty, cynical friend who loves shocking people with unconventional ideas about life and youth."
+    },
+    {
+      "name": "Dorian Gray",
+      "note": "A remarkably handsome, innocent young man who becomes the subject of Basil's greatest portrait."
+    },
+    {
+      "name": "Lady Brandon",
+      "note": "A loud society hostess where Basil first met Dorian."
+    },
+    {
+      "name": "Lady Agatha",
+      "note": "Lord Henry's aunt who is involved in charity work and likes Dorian."
+    },
+    {
+      "name": "Parker",
+      "note": "Basil's butler."
+    }
+  ],
+  "difficulty": "medium",
+  "glossary": {
+    "wilful": "deliberately doing what one wants.",
+    "petulant": "sulky and easily annoyed.",
+    "capital": "here, excellent or very good.",
+    "penitence": "feeling sorry for wrong actions.",
+    "philanthropy": "helping poor people with money or work.",
+    "divan": "a long, low sofa without a back.",
+    "sulky": "silent and bad-tempered.",
+    "tedious": "boring and lasting too long.",
+    "whims": "sudden strange wishes or desires.",
+    "orleans": "a club or place in London.",
+    "curzon": "a street name in London.",
+    "dais": "a low raised platform in a room.",
+    "moue": "a little pout or frown of annoyance.",
+    "immoral": "against accepted rules of right and wrong.",
+    "mediævalism": "ideas or customs from the middle ages.",
+    "hellenic": "relating to ancient Greece.",
+    "mutilation": "damaging or cutting the body.",
+    "mars": "spoils or damages something.",
+    "broods": "thinks unhappily about something for a long time.",
+    "purification": "cleaning or clearing from guilt.",
+    "bewilder": "confuse someone very much.",
+    "paradox": "a statement that seems opposite but may be true.",
+    "articulate": "able to express ideas clearly in words.",
+    "chaos": "complete disorder and confusion.",
+    "subtle": "clever and hard to notice.",
+    "languorous": "lazy and peaceful.",
+    "feverishly": "in a very excited or hurried way.",
+    "chiselled": "well-shaped and clear, like a sculpture.",
+    "seared": "burned or marked the skin.",
+    "branded": "marked permanently with a hot iron.",
+    "sovereignty": "supreme power or authority.",
+    "superficial": "only on the surface, not deep.",
+    "wanes": "gets smaller or weaker over time.",
+    "sallow": "having a yellowish, sickly skin colour.",
+    "squander": "waste time, money, or resources.",
+    "hedonism": "living only to seek pleasure.",
+    "laburnum": "a small tree with yellow flowers.",
+    "clematis": "a climbing plant with flowers.",
+    "sluggish": "slow and lazy.",
+    "puppets": "toys moved by strings, without free will.",
+    "stellated": "star-shaped.",
+    "tyrian": "a rich purple colour from ancient times.",
+    "convolvulus": "a type of trumpet-shaped flower.",
+    "staccato": "made of short, sharp sounds or movements.",
+    "sauntered": "walked in a slow, relaxed way.",
+    "caprice": "a sudden change of mind or wish.",
+    "vermilion": "a bright red colour.",
+    "panegyric": "a speech or text praising someone highly.",
+    "wizen": "shrivelled, wrinkled, or dried up.",
+    "uncouth": "rough, awkward, and unrefined.",
+    "amethyst": "a purple quartz gemstone.",
+    "fibre": "a thin thread-like part of tissue.",
+    "deal": "made of cheap fir or pine wood.",
+    "litter": "a messy collection of scattered items.",
+    "palette-knife": "a thin knife used for mixing paint.",
+    "lithe": "bending easily and gracefully.",
+    "rational": "able to think clearly and sensibly.",
+    "squabble": "argue noisily about something small.",
+    "fluted": "having parallel vertical grooves.",
+    "georgian": "in the architectural style of British kings named George.",
+    "detestable": "hateful and very unpleasant.",
+    "sombre": "dark and dull in colour or mood.",
+    "physiology": "the scientific study of how living bodies work.",
+    "entreat": "ask someone anxiously for something.",
+    "hansom": "a two-wheeled horse-drawn carriage."
+  }
 }

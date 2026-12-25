@@ -34,6 +34,18 @@ describe('bundled books', () => {
     if (book.wordCount) expect(Math.abs(words - book.wordCount) / book.wordCount).toBeLessThan(0.15)
   })
 
+  // The library shows this number, so it must match the chapters that really have a guide
+  it.each(books.map((b) => [b.id, b] as const))('%s says which chapters are guided', (id, book) => {
+    const guided = book.chapters.map(({ file }) => {
+      const chapter = read<Chapter>(`${id}/${file}`)
+      return Boolean(chapter.recap) && chapter.paragraphs.every((p) => p.kind === 'stage' || p.modern)
+    })
+    const run = guided.includes(false) ? guided.indexOf(false) : guided.length
+    expect(book.guidedChapters).toBe(run)
+    // Guided chapters after a gap carry their own mark, so the contents list can show them
+    expect(book.chapters.map((c, i) => i < run || c.guided === true)).toEqual(guided)
+  })
+
   it('has a small copy of every shelf cover (tools/scripts/build_card_covers.py)', () => {
     expect(readdirSync('public/covers/small')).toEqual(readdirSync('public/covers/shelf'))
   })

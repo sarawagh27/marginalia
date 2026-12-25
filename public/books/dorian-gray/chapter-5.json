@@ -3,431 +3,733 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "One afternoon, a month later, Dorian Gray was reclining in a luxurious arm-chair, in the little library of Lord Henry’s house in Mayfair. It was, in its way, a very charming room, with its high panelled wainscoting of olive-stained oak, its cream-coloured frieze and ceiling of raised plasterwork, and its brickdust felt carpet strewn with silk, long-fringed Persian rugs. On a tiny satinwood table stood a statuette by Clodion, and beside it lay a copy of Les Cent Nouvelles, bound for Margaret of Valois by Clovis Eve and powdered with the gilt daisies that Queen had selected for her device. Some large blue china jars and parrot-tulips were ranged on the mantelshelf, and through the small leaded panes of the window streamed the apricot-coloured light of a summer day in London."
+      "text": "One afternoon, a month later, Dorian Gray was reclining in a luxurious arm-chair, in the little library of Lord Henry’s house in Mayfair. It was, in its way, a very charming room, with its high panelled wainscoting of olive-stained oak, its cream-coloured frieze and ceiling of raised plasterwork, and its brickdust felt carpet strewn with silk, long-fringed Persian rugs. On a tiny satinwood table stood a statuette by Clodion, and beside it lay a copy of Les Cent Nouvelles, bound for Margaret of Valois by Clovis Eve and powdered with the gilt daisies that Queen had selected for her device. Some large blue china jars and parrot-tulips were ranged on the mantelshelf, and through the small leaded panes of the window streamed the apricot-coloured light of a summer day in London.",
+      "modern": "One afternoon, a month later, Dorian Gray was resting in a rich armchair in the small library of Lord Henry's house in Mayfair. It was a very lovely room in its own way. It had high wood wall panels stained in olive-green, a cream-coloured upper wall, and a raised plaster ceiling. On the brick-red felt carpet lay long-fringed silk Persian rugs. A small satinwood table held a small statue by Clodion. Next to it was a book called Les Cent Nouvelles. It had a special binding made for Margaret of Valois by Clovis Eve, decorated with the gold daisies that the Queen had chosen as her symbol. Some large blue china jars and parrot-tulips stood on the fireplace shelf. Through the small lead window panes poured the soft, orange-yellow light of a summer day in London."
     },
     {
       "id": "p2",
-      "text": "Lord Henry had not yet come in. He was always late on principle, his principle being that punctuality is the thief of time. So the lad was looking rather sulky, as with listless fingers he turned over the pages of an elaborately illustrated edition of Manon Lescaut that he had found in one of the book-cases. The formal monotonous ticking of the Louis Quatorze clock annoyed him. Once or twice he thought of going away."
+      "text": "Lord Henry had not yet come in. He was always late on principle, his principle being that punctuality is the thief of time. So the lad was looking rather sulky, as with listless fingers he turned over the pages of an elaborately illustrated edition of Manon Lescaut that he had found in one of the book-cases. The formal monotonous ticking of the Louis Quatorze clock annoyed him. Once or twice he thought of going away.",
+      "modern": "Lord Henry had not arrived yet. He was always late on purpose, because his belief was that being on time is a waste of time. So the young man looked a bit grumpy. With bored fingers, he flipped through the pages of a fancy, illustrated book called Manon Lescaut that he had found in a bookcase. The steady, boring ticking of the French clock annoyed him. Once or twice, he thought about leaving."
     },
     {
       "id": "p3",
-      "text": "At last he heard a step outside, and the door opened. “How late you are, Harry!” he murmured."
+      "text": "At last he heard a step outside, and the door opened. “How late you are, Harry!” he murmured.",
+      "modern": "At last, he heard footsteps outside and the door opened. \"You are so late, Harry!\" he whispered."
     },
     {
       "id": "p4",
-      "text": "“I am afraid it is not Harry, Mr. Gray,” answered a shrill voice."
+      "text": "“I am afraid it is not Harry, Mr. Gray,” answered a shrill voice.",
+      "modern": "\"I am afraid it is not Harry, Mr Gray,\" replied a high-pitched voice."
     },
     {
       "id": "p5",
-      "text": "He glanced quickly round and rose to his feet. “I beg your pardon. I thought—”"
+      "text": "He glanced quickly round and rose to his feet. “I beg your pardon. I thought—”",
+      "modern": "He quickly looked around and stood up. \"I am sorry. I thought—\""
     },
     {
       "id": "p6",
-      "text": "“You thought it was my husband. It is only his wife. You must let me introduce myself. I know you quite well by your photographs. I think my husband has got seventeen of them.”"
+      "text": "“You thought it was my husband. It is only his wife. You must let me introduce myself. I know you quite well by your photographs. I think my husband has got seventeen of them.”",
+      "modern": "\"You thought it was my husband. It is only his wife. I must introduce myself. I know you very well from your photographs. I think my husband has seventeen of them.\""
     },
     {
       "id": "p7",
-      "text": "“Not seventeen, Lady Henry?”"
+      "text": "“Not seventeen, Lady Henry?”",
+      "modern": "\"Surely not seventeen, Lady Henry?\""
     },
     {
       "id": "p8",
-      "text": "“Well, eighteen, then. And I saw you with him the other night at the opera.” She laughed nervously as she spoke, and watched him with her vague forget-me-not eyes. She was a curious woman, whose dresses always looked as if they had been designed in a rage and put on in a tempest. She was usually in love with somebody, and, as her passion was never returned, she had kept all her illusions. She tried to look picturesque, but only succeeded in being untidy. Her name was Victoria, and she had a perfect mania for going to church."
+      "text": "“Well, eighteen, then. And I saw you with him the other night at the opera.” She laughed nervously as she spoke, and watched him with her vague forget-me-not eyes. She was a curious woman, whose dresses always looked as if they had been designed in a rage and put on in a tempest. She was usually in love with somebody, and, as her passion was never returned, she had kept all her illusions. She tried to look picturesque, but only succeeded in being untidy. Her name was Victoria, and she had a perfect mania for going to church.",
+      "modern": "\"Well, eighteen, then. And I saw you with him at the opera the other night.\" She gave a nervous laugh as she spoke and watched him with her hazy, blue eyes. She was a strange woman whose dresses always looked as if they had been designed in anger and put on during a storm. She was usually in love with someone, and since her love was never returned, she kept all her romantic dreams. She tried to look artistic, but only managed to look messy. Her name was Victoria, and she had an absolute obsession with going to church."
     },
     {
       "id": "p9",
-      "text": "“That was at Lohengrin, Lady Henry, I think?”"
+      "text": "“That was at Lohengrin, Lady Henry, I think?”",
+      "modern": "“That was at the opera Lohengrin, Lady Henry, I believe?”"
     },
     {
       "id": "p10",
-      "text": "“Yes; it was at dear Lohengrin. I like Wagner’s music better than anybody’s. It is so loud that one can talk the whole time without other people hearing what one says. That is a great advantage, don’t you think so, Mr. Gray?”"
+      "text": "“Yes; it was at dear Lohengrin. I like Wagner’s music better than anybody’s. It is so loud that one can talk the whole time without other people hearing what one says. That is a great advantage, don’t you think so, Mr. Gray?”",
+      "modern": "“Yes; it was at dear Lohengrin. I like Wagner's music more than anyone else's. It is so loud that people can talk the whole time without others hearing them. That is a great benefit, don't you agree, Mr. Gray?”"
     },
     {
       "id": "p11",
-      "text": "The same nervous staccato laugh broke from her thin lips, and her fingers began to play with a long tortoise-shell paper-knife."
+      "text": "The same nervous staccato laugh broke from her thin lips, and her fingers began to play with a long tortoise-shell paper-knife.",
+      "modern": "She let out her usual nervous, jerky laugh from her thin lips, and her fingers began to fiddle with a long tortoise-shell paper-knife."
     },
     {
       "id": "p12",
-      "text": "Dorian smiled and shook his head: “I am afraid I don’t think so, Lady Henry. I never talk during music—at least, during good music. If one hears bad music, it is one’s duty to drown it in conversation.”"
+      "text": "Dorian smiled and shook his head: “I am afraid I don’t think so, Lady Henry. I never talk during music—at least, during good music. If one hears bad music, it is one’s duty to drown it in conversation.”",
+      "modern": "Dorian smiled and shook his head: “I am afraid I do not agree, Lady Henry. I never talk during music—at least, during good music. If a person hears bad music, it is their duty to talk over it.”"
     },
     {
       "id": "p13",
-      "text": "“Ah! that is one of Harry’s views, isn’t it, Mr. Gray? I always hear Harry’s views from his friends. It is the only way I get to know of them. But you must not think I don’t like good music. I adore it, but I am afraid of it. It makes me too romantic. I have simply worshipped pianists—two at a time, sometimes, Harry tells me. I don’t know what it is about them. Perhaps it is that they are foreigners. They all are, ain’t they? Even those that are born in England become foreigners after a time, don’t they? It is so clever of them, and such a compliment to art. Makes it quite cosmopolitan, doesn’t it? You have never been to any of my parties, have you, Mr. Gray? You must come. I can’t afford orchids, but I spare no expense in foreigners. They make one’s rooms look so picturesque. But here is Harry! Harry, I came in to look for you, to ask you something—I forget what it was—and I found Mr. Gray here. We have had such a pleasant chat about music. We have quite the same ideas. No; I think our ideas are quite different. But he has been most pleasant. I am so glad I’ve seen him.”"
+      "text": "“Ah! that is one of Harry’s views, isn’t it, Mr. Gray? I always hear Harry’s views from his friends. It is the only way I get to know of them. But you must not think I don’t like good music. I adore it, but I am afraid of it. It makes me too romantic. I have simply worshipped pianists—two at a time, sometimes, Harry tells me. I don’t know what it is about them. Perhaps it is that they are foreigners. They all are, ain’t they? Even those that are born in England become foreigners after a time, don’t they? It is so clever of them, and such a compliment to art. Makes it quite cosmopolitan, doesn’t it? You have never been to any of my parties, have you, Mr. Gray? You must come. I can’t afford orchids, but I spare no expense in foreigners. They make one’s rooms look so picturesque. But here is Harry! Harry, I came in to look for you, to ask you something—I forget what it was—and I found Mr. Gray here. We have had such a pleasant chat about music. We have quite the same ideas. No; I think our ideas are quite different. But he has been most pleasant. I am so glad I’ve seen him.”",
+      "modern": "“Ah! That is one of Harry's opinions, isn't it, Mr. Gray? I always hear Harry's opinions from his friends. It is the only way I find out about them. But you must not think I dislike good music. I love it, but I am afraid of it. It makes me too emotional. I have simply adored pianists—two at a time, sometimes, Harry tells me. I do not know what it is about them. Perhaps it is that they are foreigners. They all are, aren't they? Even the ones born in England become foreigners after a while, don't they? It is so clever of them, and such a compliment to art. It makes art quite international, doesn't it? You have never been to any of my parties, have you, Mr. Gray? You must come. I cannot afford orchids, but I spend plenty of money on foreigners. They make a room look so interesting. But here is Harry! Harry, I came in to look for you to ask you something—I forget what it was—and I found Mr. Gray here. We have had such a nice chat about music. We have the exact same ideas. No; I think our ideas are quite different. But he has been very nice. I am so glad I saw him.”"
     },
     {
       "id": "p14",
-      "text": "“I am charmed, my love, quite charmed,” said Lord Henry, elevating his dark, crescent-shaped eyebrows and looking at them both with an amused smile. “So sorry I am late, Dorian. I went to look after a piece of old brocade in Wardour Street and had to bargain for hours for it. Nowadays people know the price of everything and the value of nothing.”"
+      "text": "“I am charmed, my love, quite charmed,” said Lord Henry, elevating his dark, crescent-shaped eyebrows and looking at them both with an amused smile. “So sorry I am late, Dorian. I went to look after a piece of old brocade in Wardour Street and had to bargain for hours for it. Nowadays people know the price of everything and the value of nothing.”",
+      "modern": "“I am delighted, my love, quite delighted,” said Lord Henry, raising his dark, curved eyebrows and looking at them both with an amused smile. “I am so sorry I am late, Dorian. I went to look for an old piece of woven fabric in Wardour Street and had to bargain for hours for it. These days, people know the price of everything and the value of nothing.”"
     },
     {
       "id": "p15",
-      "text": "“I am afraid I must be going,” exclaimed Lady Henry, breaking an awkward silence with her silly sudden laugh. “I have promised to drive with the duchess. Good-bye, Mr. Gray. Good-bye, Harry. You are dining out, I suppose? So am I. Perhaps I shall see you at Lady Thornbury’s.”"
+      "text": "“I am afraid I must be going,” exclaimed Lady Henry, breaking an awkward silence with her silly sudden laugh. “I have promised to drive with the duchess. Good-bye, Mr. Gray. Good-bye, Harry. You are dining out, I suppose? So am I. Perhaps I shall see you at Lady Thornbury’s.”",
+      "modern": "“I am afraid I must be going,” said Lady Henry, breaking a quiet moment with her silly, sudden laugh. “I have promised to go for a drive with the duchess. Good-bye, Mr. Gray. Good-bye, Harry. You are dining out, I suppose? So am I. Maybe I will see you at Lady Thornbury's.”"
     },
     {
       "id": "p16",
-      "text": "“I dare say, my dear,” said Lord Henry, shutting the door behind her as, looking like a bird of paradise that had been out all night in the rain, she flitted out of the room, leaving a faint odour of frangipanni. Then he lit a cigarette and flung himself down on the sofa."
+      "text": "“I dare say, my dear,” said Lord Henry, shutting the door behind her as, looking like a bird of paradise that had been out all night in the rain, she flitted out of the room, leaving a faint odour of frangipanni. Then he lit a cigarette and flung himself down on the sofa.",
+      "modern": "“I expect so, my dear,” said Lord Henry, closing the door behind her as she fluttered out of the room, looking like a bird of paradise that had stayed out in the rain all night and leaving a light smell of frangipanni perfume. Then he lit a cigarette and threw himself down on the sofa."
     },
     {
       "id": "p17",
-      "text": "“Never marry a woman with straw-coloured hair, Dorian,” he said after a few puffs."
+      "text": "“Never marry a woman with straw-coloured hair, Dorian,” he said after a few puffs.",
+      "modern": "After taking a few puffs from his cigarette, he said, \"Dorian, never marry a woman with yellow hair.\""
     },
     {
       "id": "p18",
-      "text": "“Why, Harry?”"
+      "text": "“Why, Harry?”",
+      "modern": "\"Why is that, Harry?\""
     },
     {
       "id": "p19",
-      "text": "“Because they are so sentimental.”"
+      "text": "“Because they are so sentimental.”",
+      "modern": "\"Because they are much too emotional.\""
     },
     {
       "id": "p20",
-      "text": "“But I like sentimental people.”"
+      "text": "“But I like sentimental people.”",
+      "modern": "\"But I like emotional people.\""
     },
     {
       "id": "p21",
-      "text": "“Never marry at all, Dorian. Men marry because they are tired; women, because they are curious: both are disappointed.”"
+      "text": "“Never marry at all, Dorian. Men marry because they are tired; women, because they are curious: both are disappointed.”",
+      "modern": "\"Dorian, you should never marry at all. Men marry because they are tired, and women marry because they are curious. Both groups end up disappointed.\""
     },
     {
       "id": "p22",
-      "text": "“I don’t think I am likely to marry, Harry. I am too much in love. That is one of your aphorisms. I am putting it into practice, as I do everything that you say.”"
+      "text": "“I don’t think I am likely to marry, Harry. I am too much in love. That is one of your aphorisms. I am putting it into practice, as I do everything that you say.”",
+      "modern": "\"Harry, I do not think I will get married. I am too deeply in love. That is one of your clever sayings. I am living by it, just like everything else you tell me.\""
     },
     {
       "id": "p23",
-      "text": "“Who are you in love with?” asked Lord Henry after a pause."
+      "text": "“Who are you in love with?” asked Lord Henry after a pause.",
+      "modern": "After a short pause, Lord Henry asked, \"Who is the object of your love?\""
     },
     {
       "id": "p24",
-      "text": "“With an actress,” said Dorian Gray, blushing."
+      "text": "“With an actress,” said Dorian Gray, blushing.",
+      "modern": "Dorian Gray blushed and replied, \"An actress.\""
     },
     {
       "id": "p25",
-      "text": "Lord Henry shrugged his shoulders. “That is a rather commonplace début.”"
+      "text": "Lord Henry shrugged his shoulders. “That is a rather commonplace début.”",
+      "modern": "Lord Henry shrugged his shoulders. “That is a rather ordinary start.”"
     },
     {
       "id": "p26",
-      "text": "“You would not say so if you saw her, Harry.”"
+      "text": "“You would not say so if you saw her, Harry.”",
+      "modern": "“You would not say that if you saw her, Harry.”"
     },
     {
       "id": "p27",
-      "text": "“Who is she?”"
+      "text": "“Who is she?”",
+      "modern": "“Who is she?”"
     },
     {
       "id": "p28",
-      "text": "“Her name is Sibyl Vane.”"
+      "text": "“Her name is Sibyl Vane.”",
+      "modern": "“Her name is Sibyl Vane.”"
     },
     {
       "id": "p29",
-      "text": "“Never heard of her.”"
+      "text": "“Never heard of her.”",
+      "modern": "“I have never heard of her.”"
     },
     {
       "id": "p30",
-      "text": "“No one has. People will some day, however. She is a genius.”"
+      "text": "“No one has. People will some day, however. She is a genius.”",
+      "modern": "“No one has. But people will some day. She is a genius.”"
     },
     {
       "id": "p31",
-      "text": "“My dear boy, no woman is a genius. Women are a decorative sex. They never have anything to say, but they say it charmingly. Women represent the triumph of matter over mind, just as men represent the triumph of mind over morals.”"
+      "text": "“My dear boy, no woman is a genius. Women are a decorative sex. They never have anything to say, but they say it charmingly. Women represent the triumph of matter over mind, just as men represent the triumph of mind over morals.”",
+      "modern": "“My dear boy, no woman is a genius. Women are a decorative sex. They never have anything to say, but they say it charmingly. Women show the victory of the body over the mind, just as men show the victory of the mind over morals.”"
     },
     {
       "id": "p32",
-      "text": "“Harry, how can you?”"
+      "text": "“Harry, how can you?”",
+      "modern": "“Harry, how can you say that?”"
     },
     {
       "id": "p33",
-      "text": "“My dear Dorian, it is quite true. I am analysing women at present, so I ought to know. The subject is not so abstruse as I thought it was. I find that, ultimately, there are only two kinds of women, the plain and the coloured. The plain women are very useful. If you want to gain a reputation for respectability, you have merely to take them down to supper. The other women are very charming. They commit one mistake, however. They paint in order to try and look young. Our grandmothers painted in order to try and talk brilliantly. Rouge and esprit used to go together. That is all over now. As long as a woman can look ten years younger than her own daughter, she is perfectly satisfied. As for conversation, there are only five women in London worth talking to, and two of these can’t be admitted into decent society. However, tell me about your genius. How long have you known her?”"
+      "text": "“My dear Dorian, it is quite true. I am analysing women at present, so I ought to know. The subject is not so abstruse as I thought it was. I find that, ultimately, there are only two kinds of women, the plain and the coloured. The plain women are very useful. If you want to gain a reputation for respectability, you have merely to take them down to supper. The other women are very charming. They commit one mistake, however. They paint in order to try and look young. Our grandmothers painted in order to try and talk brilliantly. Rouge and esprit used to go together. That is all over now. As long as a woman can look ten years younger than her own daughter, she is perfectly satisfied. As for conversation, there are only five women in London worth talking to, and two of these can’t be admitted into decent society. However, tell me about your genius. How long have you known her?”",
+      "modern": "“My dear Dorian, that is completely true. I am studying women right now, so I should know. The subject is not as hard as I thought. I find that there are only two types of women in the end: the plain and the painted. The plain women are very useful. If you want people to think you are respectable, you just need to take them to supper. The other women are very charming. But they make one mistake. They use makeup to try and look young. Our grandmothers used makeup to try and speak in a clever way. Makeup and clever talk used to go together. That is all finished now. As long as a woman can look ten years younger than her own daughter, she is quite happy. As for good talk, there are only five women in London worth speaking to, and two of those are not allowed into polite society. Anyway, tell me about your special girl. How long have you known her?”"
     },
     {
       "id": "p34",
-      "text": "“Ah! Harry, your views terrify me.”"
+      "text": "“Ah! Harry, your views terrify me.”",
+      "modern": "“Ah! Harry, your ideas scare me.”"
     },
     {
       "id": "p35",
-      "text": "“Never mind that. How long have you known her?”"
+      "text": "“Never mind that. How long have you known her?”",
+      "modern": "“Never mind that. How long have you known her?”"
     },
     {
       "id": "p36",
-      "text": "“About three weeks.”"
+      "text": "“About three weeks.”",
+      "modern": "“About three weeks.”"
     },
     {
       "id": "p37",
-      "text": "“And where did you come across her?”"
+      "text": "“And where did you come across her?”",
+      "modern": "“And where did you meet her?”"
     },
     {
       "id": "p38",
-      "text": "“I will tell you, Harry, but you mustn’t be unsympathetic about it. After all, it never would have happened if I had not met you. You filled me with a wild desire to know everything about life. For days after I met you, something seemed to throb in my veins. As I lounged in the park, or strolled down Piccadilly, I used to look at every one who passed me and wonder, with a mad curiosity, what sort of lives they led. Some of them fascinated me. Others filled me with terror. There was an exquisite poison in the air. I had a passion for sensations.... Well, one evening about seven o’clock, I determined to go out in search of some adventure. I felt that this grey monstrous London of ours, with its myriads of people, its sordid sinners, and its splendid sins, as you once phrased it, must have something in store for me. I fancied a thousand things. The mere danger gave me a sense of delight. I remembered what you had said to me on that wonderful evening when we first dined together, about the search for beauty being the real secret of life. I don’t know what I expected, but I went out and wandered eastward, soon losing my way in a labyrinth of grimy streets and black grassless squares. About half-past eight I passed by an absurd little theatre, with great flaring gas-jets and gaudy play-bills. A hideous Jew, in the most amazing waistcoat I ever beheld in my life, was standing at the entrance, smoking a vile cigar. He had greasy ringlets, and an enormous diamond blazed in the centre of a soiled shirt. ‘Have a box, my Lord?’ he said, when he saw me, and he took off his hat with an air of gorgeous servility. There was something about him, Harry, that amused me. He was such a monster. You will laugh at me, I know, but I really went in and paid a whole guinea for the stage-box. To the present day I can’t make out why I did so; and yet if I hadn’t—my dear Harry, if I hadn’t—I should have missed the greatest romance of my life. I see you are laughing. It is horrid of you!”"
+      "text": "“I will tell you, Harry, but you mustn’t be unsympathetic about it. After all, it never would have happened if I had not met you. You filled me with a wild desire to know everything about life. For days after I met you, something seemed to throb in my veins. As I lounged in the park, or strolled down Piccadilly, I used to look at every one who passed me and wonder, with a mad curiosity, what sort of lives they led. Some of them fascinated me. Others filled me with terror. There was an exquisite poison in the air. I had a passion for sensations.... Well, one evening about seven o’clock, I determined to go out in search of some adventure. I felt that this grey monstrous London of ours, with its myriads of people, its sordid sinners, and its splendid sins, as you once phrased it, must have something in store for me. I fancied a thousand things. The mere danger gave me a sense of delight. I remembered what you had said to me on that wonderful evening when we first dined together, about the search for beauty being the real secret of life. I don’t know what I expected, but I went out and wandered eastward, soon losing my way in a labyrinth of grimy streets and black grassless squares. About half-past eight I passed by an absurd little theatre, with great flaring gas-jets and gaudy play-bills. A hideous Jew, in the most amazing waistcoat I ever beheld in my life, was standing at the entrance, smoking a vile cigar. He had greasy ringlets, and an enormous diamond blazed in the centre of a soiled shirt. ‘Have a box, my Lord?’ he said, when he saw me, and he took off his hat with an air of gorgeous servility. There was something about him, Harry, that amused me. He was such a monster. You will laugh at me, I know, but I really went in and paid a whole guinea for the stage-box. To the present day I can’t make out why I did so; and yet if I hadn’t—my dear Harry, if I hadn’t—I should have missed the greatest romance of my life. I see you are laughing. It is horrid of you!”",
+      "modern": "“I will tell you, Harry, but you must not be cold about it. After all, it would never have happened if I had not met you. You made me deeply want to know everything about life. For days after I met you, something felt like it was beating in my blood. As I sat in the park or walked down Piccadilly, I looked at everyone who passed and wondered with a wild curiosity what kind of lives they lived. Some of them charmed me. Others scared me. The air felt full of a sweet poison. I loved strong feelings.... Well, one evening at about seven o'clock, I decided to go out to find some adventure. I felt that this grey, huge London of ours, with its millions of people, its dirty sinners, and its grand sins, as you once called it, must have something waiting for me. I imagined a thousand things. Just the danger made me feel happy. I remembered what you told me on that great evening when we first dined together, that looking for beauty is the true secret of life. I do not know what I expected, but I went out and walked east. I soon got lost in a maze of dirty streets and dark squares with no grass. At about half-past eight, I walked past a silly little theatre with bright gas lights and loud posters. An ugly Jew in the most amazing waistcoat I ever saw was standing at the doors, smoking a bad cigar. He had greasy ringlets, and a huge diamond shone on his dirty shirt. 'Would you like a box, my Lord?' he said when he saw me, and he took off his hat with grand, fake politeness. There was something about him that amused me, Harry. He was such a strange sight. I know you will laugh at me, but I actually went inside and paid a full guinea for the private box. To this day I do not know why I did it. And yet, if I had not done it—my dear Harry, if I had not—I would have missed the greatest romance of my life. I can see you are laughing. It is mean of you!”"
     },
     {
       "id": "p39",
-      "text": "“I am not laughing, Dorian; at least I am not laughing at you. But you should not say the greatest romance of your life. You should say the first romance of your life. You will always be loved, and you will always be in love with love. A grande passion is the privilege of people who have nothing to do. That is the one use of the idle classes of a country. Don’t be afraid. There are exquisite things in store for you. This is merely the beginning.”"
+      "text": "“I am not laughing, Dorian; at least I am not laughing at you. But you should not say the greatest romance of your life. You should say the first romance of your life. You will always be loved, and you will always be in love with love. A grande passion is the privilege of people who have nothing to do. That is the one use of the idle classes of a country. Don’t be afraid. There are exquisite things in store for you. This is merely the beginning.”",
+      "modern": "“I am not laughing, Dorian; at least, I am not laughing at you. But you should not call it the greatest romance of your life. You should call it the first romance of your life. You will always be loved, and you will always be in love with love. A grand passion is only for people who have nothing to do. That is the only use for the people in a country who do not work. Do not worry. There are wonderful things waiting for you. This is only the start.”"
     },
     {
       "id": "p40",
-      "text": "“Do you think my nature so shallow?” cried Dorian Gray angrily."
+      "text": "“Do you think my nature so shallow?” cried Dorian Gray angrily.",
+      "modern": "“Do you think my heart is so shallow?” cried Dorian Gray in anger."
     },
     {
       "id": "p41",
-      "text": "“No; I think your nature so deep.”"
+      "text": "“No; I think your nature so deep.”",
+      "modern": "“No, I think your character is very deep.”"
     },
     {
       "id": "p42",
-      "text": "“How do you mean?”"
+      "text": "“How do you mean?”",
+      "modern": "“What do you mean?”"
     },
     {
       "id": "p43",
-      "text": "“My dear boy, the people who love only once in their lives are really the shallow people. What they call their loyalty, and their fidelity, I call either the lethargy of custom or their lack of imagination. Faithfulness is to the emotional life what consistency is to the life of the intellect—simply a confession of failure. Faithfulness! I must analyse it some day. The passion for property is in it. There are many things that we would throw away if we were not afraid that others might pick them up. But I don’t want to interrupt you. Go on with your story.”"
+      "text": "“My dear boy, the people who love only once in their lives are really the shallow people. What they call their loyalty, and their fidelity, I call either the lethargy of custom or their lack of imagination. Faithfulness is to the emotional life what consistency is to the life of the intellect—simply a confession of failure. Faithfulness! I must analyse it some day. The passion for property is in it. There are many things that we would throw away if we were not afraid that others might pick them up. But I don’t want to interrupt you. Go on with your story.”",
+      "modern": "“My dear boy, people who only love once in their lives are actually shallow. What they call loyalty and faithfulness, I call either the laziness of habit or a lack of imagination. Being faithful in the emotional life is like always thinking the same way in the intellectual life—it is just an admission of failure. Faithfulness! I must study it properly one day. It is mixed up with the love of property. There are many things we would throw away if we were not scared that other people might pick them up. But I do not want to stop you. Go on with your story.”"
     },
     {
       "id": "p44",
-      "text": "“Well, I found myself seated in a horrid little private box, with a vulgar drop-scene staring me in the face. I looked out from behind the curtain and surveyed the house. It was a tawdry affair, all Cupids and cornucopias, like a third-rate wedding-cake. The gallery and pit were fairly full, but the two rows of dingy stalls were quite empty, and there was hardly a person in what I suppose they called the dress-circle. Women went about with oranges and ginger-beer, and there was a terrible consumption of nuts going on.”"
+      "text": "“Well, I found myself seated in a horrid little private box, with a vulgar drop-scene staring me in the face. I looked out from behind the curtain and surveyed the house. It was a tawdry affair, all Cupids and cornucopias, like a third-rate wedding-cake. The gallery and pit were fairly full, but the two rows of dingy stalls were quite empty, and there was hardly a person in what I suppose they called the dress-circle. Women went about with oranges and ginger-beer, and there was a terrible consumption of nuts going on.”",
+      "modern": "“Well, I found myself sitting in a horrible little private box, with an ugly painted screen facing me. I looked out from behind the curtain and checked the audience. It was a cheap and tacky room, covered in Cupids and horns of plenty, like a cheap wedding-cake. The cheap seats at the back and bottom were fairly full, but the two rows of dirty stalls were completely empty, and there was hardly anyone in what they probably called the dress-circle. Women walked about selling oranges and ginger-beer, and people were eating a lot of nuts.”"
     },
     {
       "id": "p45",
-      "text": "“It must have been just like the palmy days of the British drama.”"
+      "text": "“It must have been just like the palmy days of the British drama.”",
+      "modern": "“It must have been just like the best days of British theatre. (This is sarcastic.)”"
     },
     {
       "id": "p46",
-      "text": "“Just like, I should fancy, and very depressing. I began to wonder what on earth I should do when I caught sight of the play-bill. What do you think the play was, Harry?”"
+      "text": "“Just like, I should fancy, and very depressing. I began to wonder what on earth I should do when I caught sight of the play-bill. What do you think the play was, Harry?”",
+      "modern": "“Just like it, I would think, and very depressing. I started to wonder what on earth I should do when I saw the playbill. What do you think the play was, Harry?”"
     },
     {
       "id": "p47",
-      "text": "“I should think ‘The Idiot Boy’, or ‘Dumb but Innocent’. Our fathers used to like that sort of piece, I believe. The longer I live, Dorian, the more keenly I feel that whatever was good enough for our fathers is not good enough for us. In art, as in politics, les grandpères ont toujours tort.”"
+      "text": "“I should think ‘The Idiot Boy’, or ‘Dumb but Innocent’. Our fathers used to like that sort of piece, I believe. The longer I live, Dorian, the more keenly I feel that whatever was good enough for our fathers is not good enough for us. In art, as in politics, les grandpères ont toujours tort.”",
+      "modern": "“I would guess 'The Idiot Boy' or 'Dumb but Innocent'. I believe our fathers used to like that kind of play. The longer I live, Dorian, the more strongly I feel that whatever was good enough for our fathers is not good enough for us. In art, as in politics, grandfathers are always wrong.”"
     },
     {
       "id": "p48",
-      "text": "“This play was good enough for us, Harry. It was Romeo and Juliet. I must admit that I was rather annoyed at the idea of seeing Shakespeare done in such a wretched hole of a place. Still, I felt interested, in a sort of way. At any rate, I determined to wait for the first act. There was a dreadful orchestra, presided over by a young Hebrew who sat at a cracked piano, that nearly drove me away, but at last the drop-scene was drawn up and the play began. Romeo was a stout elderly gentleman, with corked eyebrows, a husky tragedy voice, and a figure like a beer-barrel. Mercutio was almost as bad. He was played by the low-comedian, who had introduced gags of his own and was on most friendly terms with the pit. They were both as grotesque as the scenery, and that looked as if it had come out of a country-booth. But Juliet! Harry, imagine a girl, hardly seventeen years of age, with a little, flowerlike face, a small Greek head with plaited coils of dark-brown hair, eyes that were violet wells of passion, lips that were like the petals of a rose. She was the loveliest thing I had ever seen in my life. You said to me once that pathos left you unmoved, but that beauty, mere beauty, could fill your eyes with tears. I tell you, Harry, I could hardly see this girl for the mist of tears that came across me. And her voice—I never heard such a voice. It was very low at first, with deep mellow notes that seemed to fall singly upon one’s ear. Then it became a little louder, and sounded like a flute or a distant hautboy. In the garden-scene it had all the tremulous ecstasy that one hears just before dawn when nightingales are singing. There were moments, later on, when it had the wild passion of violins. You know how a voice can stir one. Your voice and the voice of Sibyl Vane are two things that I shall never forget. When I close my eyes, I hear them, and each of them says something different. I don’t know which to follow. Why should I not love her? Harry, I do love her. She is everything to me in life. Night after night I go to see her play. One evening she is Rosalind, and the next evening she is Imogen. I have seen her die in the gloom of an Italian tomb, sucking the poison from her lover’s lips. I have watched her wandering through the forest of Arden, disguised as a pretty boy in hose and doublet and dainty cap. She has been mad, and has come into the presence of a guilty king, and given him rue to wear and bitter herbs to taste of. She has been innocent, and the black hands of jealousy have crushed her reedlike throat. I have seen her in every age and in every costume. Ordinary women never appeal to one’s imagination. They are limited to their century. No glamour ever transfigures them. One knows their minds as easily as one knows their bonnets. One can always find them. There is no mystery in any of them. They ride in the park in the morning and chatter at tea-parties in the afternoon. They have their stereotyped smile and their fashionable manner. They are quite obvious. But an actress! How different an actress is! Harry! why didn’t you tell me that the only thing worth loving is an actress?”"
+      "text": "“This play was good enough for us, Harry. It was Romeo and Juliet. I must admit that I was rather annoyed at the idea of seeing Shakespeare done in such a wretched hole of a place. Still, I felt interested, in a sort of way. At any rate, I determined to wait for the first act. There was a dreadful orchestra, presided over by a young Hebrew who sat at a cracked piano, that nearly drove me away, but at last the drop-scene was drawn up and the play began. Romeo was a stout elderly gentleman, with corked eyebrows, a husky tragedy voice, and a figure like a beer-barrel. Mercutio was almost as bad. He was played by the low-comedian, who had introduced gags of his own and was on most friendly terms with the pit. They were both as grotesque as the scenery, and that looked as if it had come out of a country-booth. But Juliet! Harry, imagine a girl, hardly seventeen years of age, with a little, flowerlike face, a small Greek head with plaited coils of dark-brown hair, eyes that were violet wells of passion, lips that were like the petals of a rose. She was the loveliest thing I had ever seen in my life. You said to me once that pathos left you unmoved, but that beauty, mere beauty, could fill your eyes with tears. I tell you, Harry, I could hardly see this girl for the mist of tears that came across me. And her voice—I never heard such a voice. It was very low at first, with deep mellow notes that seemed to fall singly upon one’s ear. Then it became a little louder, and sounded like a flute or a distant hautboy. In the garden-scene it had all the tremulous ecstasy that one hears just before dawn when nightingales are singing. There were moments, later on, when it had the wild passion of violins. You know how a voice can stir one. Your voice and the voice of Sibyl Vane are two things that I shall never forget. When I close my eyes, I hear them, and each of them says something different. I don’t know which to follow. Why should I not love her? Harry, I do love her. She is everything to me in life. Night after night I go to see her play. One evening she is Rosalind, and the next evening she is Imogen. I have seen her die in the gloom of an Italian tomb, sucking the poison from her lover’s lips. I have watched her wandering through the forest of Arden, disguised as a pretty boy in hose and doublet and dainty cap. She has been mad, and has come into the presence of a guilty king, and given him rue to wear and bitter herbs to taste of. She has been innocent, and the black hands of jealousy have crushed her reedlike throat. I have seen her in every age and in every costume. Ordinary women never appeal to one’s imagination. They are limited to their century. No glamour ever transfigures them. One knows their minds as easily as one knows their bonnets. One can always find them. There is no mystery in any of them. They ride in the park in the morning and chatter at tea-parties in the afternoon. They have their stereotyped smile and their fashionable manner. They are quite obvious. But an actress! How different an actress is! Harry! why didn’t you tell me that the only thing worth loving is an actress?”",
+      "modern": "“This play was good enough for us, Harry. It was Romeo and Juliet. I must admit I was rather annoyed at the thought of seeing Shakespeare performed in such a miserable little hole. Still, I felt interested in a way. At any rate, I decided to wait for the first act. There was a terrible band, led by a young Jewish man who sat at a broken piano, that nearly made me leave. But finally the screen was lifted and the play started. Romeo was a heavy, elderly man, with painted eyebrows, a rough acting voice, and a body like a beer-barrel. Mercutio was almost as bad. He was played by the comic actor, who added his own jokes and was very friendly with the people in the cheap seats. They were both as strange and ugly as the scenery, which looked like it came from a village fair. But Juliet! Harry, imagine a girl, barely seventeen years old, with a small, flower-like face, a small Greek head with braided coils of dark-brown hair, eyes that were deep violet pools of passion, and lips like rose petals. She was the most lovely thing I had ever seen in my life. You told me once that sadness does not move you, but that beauty, just simple beauty, can fill your eyes with tears. I tell you, Harry, I could hardly see this girl through the mist of tears in my eyes. And her voice—I have never heard a voice like it. It was very soft at first, with deep, rich notes that seemed to fall one by one on your ear. Then it got a little louder and sounded like a flute or a distant oboe. In the garden scene, it had all the trembling joy that you hear just before dawn when nightingales sing. There were times later on when it had the wild passion of violins. You know how a voice can stir a person. Your voice and the voice of Sibyl Vane are two things I will never forget. When I close my eyes, I hear them, and each of them says something different. I do not know which one to follow. Why should I not love her? Harry, I do love her. She is everything to me in life. Night after night I go to see her act. One evening she is Rosalind, and the next evening she is Imogen. I have watched her die in the dark of an Italian tomb, sucking the poison from her lover's lips. I have watched her walk through the forest of Arden, dressed as a pretty boy in tight trousers and a smart cap. She has been mad, and has walked before a guilty king, and given him wild herbs to wear and taste. She has been innocent, and the dark hands of jealousy have crushed her weak throat. I have seen her in every age and in every costume. Ordinary women never touch a person's imagination. They are limited to their own century. No magic ever transforms them. You know their minds as easily as you know their hats. You can always find them. There is no mystery in any of them. They ride in the park in the morning and chat at tea-parties in the afternoon. They have the same old smile and fashionable manners. They are completely obvious. But an actress! How different an actress is! Harry, why did you not tell me that the only thing worth loving is an actress?”"
     },
     {
       "id": "p49",
-      "text": "“Because I have loved so many of them, Dorian.”"
+      "text": "“Because I have loved so many of them, Dorian.”",
+      "modern": "“Because I have loved so many of them, Dorian.”"
     },
     {
       "id": "p50",
-      "text": "“Oh, yes, horrid people with dyed hair and painted faces.”"
+      "text": "“Oh, yes, horrid people with dyed hair and painted faces.”",
+      "modern": "“Oh, yes, horrible people with dyed hair and painted faces.”"
     },
     {
       "id": "p51",
-      "text": "“Don’t run down dyed hair and painted faces. There is an extraordinary charm in them, sometimes,” said Lord Henry."
+      "text": "“Don’t run down dyed hair and painted faces. There is an extraordinary charm in them, sometimes,” said Lord Henry.",
+      "modern": "“Do not speak badly of dyed hair and painted faces. There is a very strange charm in them sometimes,” said Lord Henry."
     },
     {
       "id": "p52",
-      "text": "“I wish now I had not told you about Sibyl Vane.”"
+      "text": "“I wish now I had not told you about Sibyl Vane.”",
+      "modern": "“I wish now that I had not told you about Sibyl Vane.”"
     },
     {
       "id": "p53",
-      "text": "“You could not have helped telling me, Dorian. All through your life you will tell me everything you do.”"
+      "text": "“You could not have helped telling me, Dorian. All through your life you will tell me everything you do.”",
+      "modern": "“You could not have stopped yourself from telling me, Dorian. You will tell me everything you do all through your life.”"
     },
     {
       "id": "p54",
-      "text": "“Yes, Harry, I believe that is true. I cannot help telling you things. You have a curious influence over me. If I ever did a crime, I would come and confess it to you. You would understand me.”"
+      "text": "“Yes, Harry, I believe that is true. I cannot help telling you things. You have a curious influence over me. If I ever did a crime, I would come and confess it to you. You would understand me.”",
+      "modern": "“Yes, Harry, I believe that is true. I cannot stop myself from telling you things. You have a strange power over me. If I ever committed a crime, I would come and confess it to you. You would understand me.”"
     },
     {
       "id": "p55",
-      "text": "“People like you—the wilful sunbeams of life—don’t commit crimes, Dorian. But I am much obliged for the compliment, all the same. And now tell me—reach me the matches, like a good boy—thanks—what are your actual relations with Sibyl Vane?”"
+      "text": "“People like you—the wilful sunbeams of life—don’t commit crimes, Dorian. But I am much obliged for the compliment, all the same. And now tell me—reach me the matches, like a good boy—thanks—what are your actual relations with Sibyl Vane?”",
+      "modern": "“People like you—the bright, cheerful lights of life—do not commit crimes, Dorian. But thank you very much for the compliment anyway. And now tell me—pass me the matches, like a good boy—thanks—what is your actual relationship with Sibyl Vane?”"
     },
     {
       "id": "p56",
-      "text": "Dorian Gray leaped to his feet, with flushed cheeks and burning eyes. “Harry! Sibyl Vane is sacred!”"
+      "text": "Dorian Gray leaped to his feet, with flushed cheeks and burning eyes. “Harry! Sibyl Vane is sacred!”",
+      "modern": "Dorian Gray jumped to his feet, with red cheeks and angry eyes. “Harry! Sibyl Vane is holy!”"
     },
     {
       "id": "p57",
-      "text": "“It is only the sacred things that are worth touching, Dorian,” said Lord Henry, with a strange touch of pathos in his voice. “But why should you be annoyed? I suppose she will belong to you some day. When one is in love, one always begins by deceiving one’s self, and one always ends by deceiving others. That is what the world calls a romance. You know her, at any rate, I suppose?”"
+      "text": "“It is only the sacred things that are worth touching, Dorian,” said Lord Henry, with a strange touch of pathos in his voice. “But why should you be annoyed? I suppose she will belong to you some day. When one is in love, one always begins by deceiving one’s self, and one always ends by deceiving others. That is what the world calls a romance. You know her, at any rate, I suppose?”",
+      "modern": "\"Only holy things are worth touching, Dorian,\" said Lord Henry, with a strange sad note in his voice. \"But why are you annoyed? I expect she will be yours one day. When people fall in love, they always start by lying to themselves, and they always finish by lying to other people. The world calls that a romance. You know her anyway, I suppose?\""
     },
     {
       "id": "p58",
-      "text": "“Of course I know her. On the first night I was at the theatre, the horrid old Jew came round to the box after the performance was over and offered to take me behind the scenes and introduce me to her. I was furious with him, and told him that Juliet had been dead for hundreds of years and that her body was lying in a marble tomb in Verona. I think, from his blank look of amazement, that he was under the impression that I had taken too much champagne, or something.”"
+      "text": "“Of course I know her. On the first night I was at the theatre, the horrid old Jew came round to the box after the performance was over and offered to take me behind the scenes and introduce me to her. I was furious with him, and told him that Juliet had been dead for hundreds of years and that her body was lying in a marble tomb in Verona. I think, from his blank look of amazement, that he was under the impression that I had taken too much champagne, or something.”",
+      "modern": "\"Of course I know her. On my first night at the theatre, the awful old Jew came to my private box after the show. He offered to take me behind the stage and introduce me to her. I was very angry with him. I told him that Juliet died hundreds of years ago and that her body is in a marble tomb in Verona. By the blank, shocked look on his face, I think he believed I had drunk too much champagne or something.\""
     },
     {
       "id": "p59",
-      "text": "“I am not surprised.”"
+      "text": "“I am not surprised.”",
+      "modern": "\"I am not surprised.\""
     },
     {
       "id": "p60",
-      "text": "“Then he asked me if I wrote for any of the newspapers. I told him I never even read them. He seemed terribly disappointed at that, and confided to me that all the dramatic critics were in a conspiracy against him, and that they were every one of them to be bought.”"
+      "text": "“Then he asked me if I wrote for any of the newspapers. I told him I never even read them. He seemed terribly disappointed at that, and confided to me that all the dramatic critics were in a conspiracy against him, and that they were every one of them to be bought.”",
+      "modern": "\"Then he asked me if I wrote for any newspapers. I told him I never even read them. He looked terribly disappointed at that. He whispered to me that all the theatre critics had a plot against him, and that every single one of them could be bribed.\""
     },
     {
       "id": "p61",
-      "text": "“I should not wonder if he was quite right there. But, on the other hand, judging from their appearance, most of them cannot be at all expensive.”"
+      "text": "“I should not wonder if he was quite right there. But, on the other hand, judging from their appearance, most of them cannot be at all expensive.”",
+      "modern": "\"I would not be surprised if he were quite right about that. But then again, judging by how they look, most of them cannot cost very much to buy. (That is sarcastic.)\""
     },
     {
       "id": "p62",
-      "text": "“Well, he seemed to think they were beyond his means,” laughed Dorian. “By this time, however, the lights were being put out in the theatre, and I had to go. He wanted me to try some cigars that he strongly recommended. I declined. The next night, of course, I arrived at the place again. When he saw me, he made me a low bow and assured me that I was a munificent patron of art. He was a most offensive brute, though he had an extraordinary passion for Shakespeare. He told me once, with an air of pride, that his five bankruptcies were entirely due to ‘The Bard,’ as he insisted on calling him. He seemed to think it a distinction.”"
+      "text": "“Well, he seemed to think they were beyond his means,” laughed Dorian. “By this time, however, the lights were being put out in the theatre, and I had to go. He wanted me to try some cigars that he strongly recommended. I declined. The next night, of course, I arrived at the place again. When he saw me, he made me a low bow and assured me that I was a munificent patron of art. He was a most offensive brute, though he had an extraordinary passion for Shakespeare. He told me once, with an air of pride, that his five bankruptcies were entirely due to ‘The Bard,’ as he insisted on calling him. He seemed to think it a distinction.”",
+      "modern": "\"Well, he seemed to think they cost too much for him,\" laughed Dorian. \"By that time, the theatre lights were being turned out, and I had to leave. He wanted me to try some cigars that he really liked. I said no. On the next night, of course, I went back to the theatre again. When he saw me, he bowed low and told me I was a very generous supporter of art. He was a most unpleasant brute, even though he loved Shakespeare very much. He told me once, looking very proud, that his five business failures were entirely caused by 'The Bard,' as he kept calling him. He seemed to think it was something to be proud of.\""
     },
     {
       "id": "p63",
-      "text": "“It was a distinction, my dear Dorian—a great distinction. Most people become bankrupt through having invested too heavily in the prose of life. To have ruined one’s self over poetry is an honour. But when did you first speak to Miss Sibyl Vane?”"
+      "text": "“It was a distinction, my dear Dorian—a great distinction. Most people become bankrupt through having invested too heavily in the prose of life. To have ruined one’s self over poetry is an honour. But when did you first speak to Miss Sibyl Vane?”",
+      "modern": "\"It was something to be proud of, my dear Dorian—a great honour. Most people lose all their money by caring too much about the boring parts of life. To lose everything over poetry is a noble thing. But when did you first speak to Miss Sibyl Vane?\""
     },
     {
       "id": "p64",
-      "text": "“The third night. She had been playing Rosalind. I could not help going round. I had thrown her some flowers, and she had looked at me—at least I fancied that she had. The old Jew was persistent. He seemed determined to take me behind, so I consented. It was curious my not wanting to know her, wasn’t it?”"
+      "text": "“The third night. She had been playing Rosalind. I could not help going round. I had thrown her some flowers, and she had looked at me—at least I fancied that she had. The old Jew was persistent. He seemed determined to take me behind, so I consented. It was curious my not wanting to know her, wasn’t it?”",
+      "modern": "\"On the third night. She had been playing Rosalind. I had to go behind the stage. I had thrown some flowers to her, and she had looked at me—or at least I imagined she did. The old Jew kept pushing. He seemed set on taking me backstage, so I agreed. It was strange that I did not want to meet her at first, wasn't it?\""
     },
     {
       "id": "p65",
-      "text": "“No; I don’t think so.”"
+      "text": "“No; I don’t think so.”",
+      "modern": "“No; I don't think so.”"
     },
     {
       "id": "p66",
-      "text": "“My dear Harry, why?”"
+      "text": "“My dear Harry, why?”",
+      "modern": "“My dear Harry, why?”"
     },
     {
       "id": "p67",
-      "text": "“I will tell you some other time. Now I want to know about the girl.”"
+      "text": "“I will tell you some other time. Now I want to know about the girl.”",
+      "modern": "“I will tell you later. Now I want to know about the girl.”"
     },
     {
       "id": "p68",
-      "text": "“Sibyl? Oh, she was so shy and so gentle. There is something of a child about her. Her eyes opened wide in exquisite wonder when I told her what I thought of her performance, and she seemed quite unconscious of her power. I think we were both rather nervous. The old Jew stood grinning at the doorway of the dusty greenroom, making elaborate speeches about us both, while we stood looking at each other like children. He would insist on calling me ‘My Lord,’ so I had to assure Sibyl that I was not anything of the kind. She said quite simply to me, ‘You look more like a prince. I must call you Prince Charming.’”"
+      "text": "“Sibyl? Oh, she was so shy and so gentle. There is something of a child about her. Her eyes opened wide in exquisite wonder when I told her what I thought of her performance, and she seemed quite unconscious of her power. I think we were both rather nervous. The old Jew stood grinning at the doorway of the dusty greenroom, making elaborate speeches about us both, while we stood looking at each other like children. He would insist on calling me ‘My Lord,’ so I had to assure Sibyl that I was not anything of the kind. She said quite simply to me, ‘You look more like a prince. I must call you Prince Charming.’”",
+      "modern": "“Sibyl? Oh, she was very shy and gentle. She is a bit like a child. Her eyes opened wide with lovely wonder when I told her what I thought of her acting, and she did not seem to know how talented she is. I think we were both quite nervous. The old Jewish man stood smiling at the door of the dusty dressing room, making fancy speeches about us both, while we looked at each other like children. He kept calling me 'My Lord,' so I had to tell Sibyl that I was nothing of the kind. She said to me quite simply, 'You look more like a prince. I must call you Prince Charming.'”"
     },
     {
       "id": "p69",
-      "text": "“Upon my word, Dorian, Miss Sibyl knows how to pay compliments.”"
+      "text": "“Upon my word, Dorian, Miss Sibyl knows how to pay compliments.”",
+      "modern": "“Really, Dorian, Miss Sibyl certainly knows how to give compliments.”"
     },
     {
       "id": "p70",
-      "text": "“You don’t understand her, Harry. She regarded me merely as a person in a play. She knows nothing of life. She lives with her mother, a faded tired woman who played Lady Capulet in a sort of magenta dressing-wrapper on the first night, and looks as if she had seen better days.”"
+      "text": "“You don’t understand her, Harry. She regarded me merely as a person in a play. She knows nothing of life. She lives with her mother, a faded tired woman who played Lady Capulet in a sort of magenta dressing-wrapper on the first night, and looks as if she had seen better days.”",
+      "modern": "“You don't understand her, Harry. She just saw me as a character in a play. She knows nothing about the real world. She lives with her mother, a tired, worn-out woman who played Lady Capulet on the opening night wearing a sort of purple dressing gown, and who looks as though she used to be richer.”"
     },
     {
       "id": "p71",
-      "text": "“I know that look. It depresses me,” murmured Lord Henry, examining his rings."
+      "text": "“I know that look. It depresses me,” murmured Lord Henry, examining his rings.",
+      "modern": "“I know that look. It makes me sad,” muttered Lord Henry, while looking at his rings."
     },
     {
       "id": "p72",
-      "text": "“The Jew wanted to tell me her history, but I said it did not interest me.”"
+      "text": "“The Jew wanted to tell me her history, but I said it did not interest me.”",
+      "modern": "“The old man wanted to tell me her life story, but I told him I was not interested.”"
     },
     {
       "id": "p73",
-      "text": "“You were quite right. There is always something infinitely mean about other people’s tragedies.”"
+      "text": "“You were quite right. There is always something infinitely mean about other people’s tragedies.”",
+      "modern": "“You were entirely right. Other people’s tragedies always feel completely petty.”"
     },
     {
       "id": "p74",
-      "text": "“Sibyl is the only thing I care about. What is it to me where she came from? From her little head to her little feet, she is absolutely and entirely divine. Every night of my life I go to see her act, and every night she is more marvellous.”"
+      "text": "“Sibyl is the only thing I care about. What is it to me where she came from? From her little head to her little feet, she is absolutely and entirely divine. Every night of my life I go to see her act, and every night she is more marvellous.”",
+      "modern": "“Sibyl is the only thing I care about. Why should I care where she came from? From her head to her feet, she is completely and totally heavenly. Every single night of my life I go to watch her act, and every night she is even more amazing.”"
     },
     {
       "id": "p75",
-      "text": "“That is the reason, I suppose, that you never dine with me now. I thought you must have some curious romance on hand. You have; but it is not quite what I expected.”"
+      "text": "“That is the reason, I suppose, that you never dine with me now. I thought you must have some curious romance on hand. You have; but it is not quite what I expected.”",
+      "modern": "“I suppose that is why you never have dinner with me nowadays. I thought you must be involved in some strange romance. You are; but it is not quite what I guessed.”"
     },
     {
       "id": "p76",
-      "text": "“My dear Harry, we either lunch or sup together every day, and I have been to the opera with you several times,” said Dorian, opening his blue eyes in wonder."
+      "text": "“My dear Harry, we either lunch or sup together every day, and I have been to the opera with you several times,” said Dorian, opening his blue eyes in wonder.",
+      "modern": "“My dear Harry, we have lunch or supper together every day, and I have been to the opera with you several times,” said Dorian, opening his blue eyes in surprise."
     },
     {
       "id": "p77",
-      "text": "“You always come dreadfully late.”"
+      "text": "“You always come dreadfully late.”",
+      "modern": "“You always arrive terribly late.”"
     },
     {
       "id": "p78",
-      "text": "“Well, I can’t help going to see Sibyl play,” he cried, “even if it is only for a single act. I get hungry for her presence; and when I think of the wonderful soul that is hidden away in that little ivory body, I am filled with awe.”"
+      "text": "“Well, I can’t help going to see Sibyl play,” he cried, “even if it is only for a single act. I get hungry for her presence; and when I think of the wonderful soul that is hidden away in that little ivory body, I am filled with awe.”",
+      "modern": "“Well, I cannot help going to see Sibyl act,” he cried, “even if it is only for one single act. I crave being near her; and when I think of the wonderful soul hidden inside that little pale body, I am filled with awe.”"
     },
     {
       "id": "p79",
-      "text": "“You can dine with me to-night, Dorian, can’t you?”"
+      "text": "“You can dine with me to-night, Dorian, can’t you?”",
+      "modern": "“You can have dinner with me tonight, can you not, Dorian?”"
     },
     {
       "id": "p80",
-      "text": "He shook his head. “To-night she is Imogen,” he answered, “and to-morrow night she will be Juliet.”"
+      "text": "He shook his head. “To-night she is Imogen,” he answered, “and to-morrow night she will be Juliet.”",
+      "modern": "He shook his head. “Tonight she is Imogen,” he replied, “and tomorrow night she will be Juliet.”"
     },
     {
       "id": "p81",
-      "text": "“When is she Sibyl Vane?”"
+      "text": "“When is she Sibyl Vane?”",
+      "modern": "“When is she Sibyl Vane?”"
     },
     {
       "id": "p82",
-      "text": "“Never.”"
+      "text": "“Never.”",
+      "modern": "“Never.”"
     },
     {
       "id": "p83",
-      "text": "“I congratulate you.”"
+      "text": "“I congratulate you.”",
+      "modern": "“I congratulate you.”"
     },
     {
       "id": "p84",
-      "text": "“How horrid you are! She is all the great heroines of the world in one. She is more than an individual. You laugh, but I tell you she has genius. I love her, and I must make her love me. You, who know all the secrets of life, tell me how to charm Sibyl Vane to love me! I want to make Romeo jealous. I want the dead lovers of the world to hear our laughter and grow sad. I want a breath of our passion to stir their dust into consciousness, to wake their ashes into pain. My God, Harry, how I worship her!” He was walking up and down the room as he spoke. Hectic spots of red burned on his cheeks. He was terribly excited."
+      "text": "“How horrid you are! She is all the great heroines of the world in one. She is more than an individual. You laugh, but I tell you she has genius. I love her, and I must make her love me. You, who know all the secrets of life, tell me how to charm Sibyl Vane to love me! I want to make Romeo jealous. I want the dead lovers of the world to hear our laughter and grow sad. I want a breath of our passion to stir their dust into consciousness, to wake their ashes into pain. My God, Harry, how I worship her!” He was walking up and down the room as he spoke. Hectic spots of red burned on his cheeks. He was terribly excited.",
+      "modern": "“How horrid you are! She is all the great heroines of the world in one. She is more than just one person. You laugh, but I tell you she has genius. I love her, and I must make her love me. You know all the secrets of life, so tell me how to make Sibyl Vane love me! I want to make Romeo jealous. I want the dead lovers of the world to hear our laughter and grow sad. I want a breath of our passion to wake up their dust, to make their ashes feel pain. My God, Harry, how I worship her!” He walked up and down the room as he spoke. Red spots burned on his cheeks. He was very excited."
     },
     {
       "id": "p85",
-      "text": "Lord Henry watched him with a subtle sense of pleasure. How different he was now from the shy frightened boy he had met in Basil Hallward’s studio! His nature had developed like a flower, had borne blossoms of scarlet flame. Out of its secret hiding-place had crept his soul, and desire had come to meet it on the way."
+      "text": "Lord Henry watched him with a subtle sense of pleasure. How different he was now from the shy frightened boy he had met in Basil Hallward’s studio! His nature had developed like a flower, had borne blossoms of scarlet flame. Out of its secret hiding-place had crept his soul, and desire had come to meet it on the way.",
+      "modern": "Lord Henry watched him with a clever feeling of pleasure. How different he was now from the shy, frightened boy he had met in Basil Hallward’s studio! His nature had grown like a flower, and it had grown blossoms of bright red flame. His soul had come out of its hidden place, and desire had met it on the way."
     },
     {
       "id": "p86",
-      "text": "“And what do you propose to do?” said Lord Henry at last."
+      "text": "“And what do you propose to do?” said Lord Henry at last.",
+      "modern": "“And what do you plan to do?” Lord Henry asked at last."
     },
     {
       "id": "p87",
-      "text": "“I want you and Basil to come with me some night and see her act. I have not the slightest fear of the result. You are certain to acknowledge her genius. Then we must get her out of the Jew’s hands. She is bound to him for three years—at least for two years and eight months—from the present time. I shall have to pay him something, of course. When all that is settled, I shall take a West End theatre and bring her out properly. She will make the world as mad as she has made me.”"
+      "text": "“I want you and Basil to come with me some night and see her act. I have not the slightest fear of the result. You are certain to acknowledge her genius. Then we must get her out of the Jew’s hands. She is bound to him for three years—at least for two years and eight months—from the present time. I shall have to pay him something, of course. When all that is settled, I shall take a West End theatre and bring her out properly. She will make the world as mad as she has made me.”",
+      "modern": "“I want you and Basil to come with me some night and see her act. I am not at all afraid of what will happen. You are sure to admit her genius. Then we must get her out of the Jew’s hands. She is tied to him for three years—at least for two years and eight months—from now. I will have to pay him some money, of course. When all that is sorted out, I will take a West End theatre and launch her properly. She will make the world as mad as she has made me.”"
     },
     {
       "id": "p88",
-      "text": "“That would be impossible, my dear boy.”"
+      "text": "“That would be impossible, my dear boy.”",
+      "modern": "“That would be impossible, my dear boy.”"
     },
     {
       "id": "p89",
-      "text": "“Yes, she will. She has not merely art, consummate art-instinct, in her, but she has personality also; and you have often told me that it is personalities, not principles, that move the age.”"
+      "text": "“Yes, she will. She has not merely art, consummate art-instinct, in her, but she has personality also; and you have often told me that it is personalities, not principles, that move the age.”",
+      "modern": "“Yes, she will. She does not just have great artistic skill. She has a strong personality too. You have often told me that it is strong personalities, rather than rules, that change our times.”"
     },
     {
       "id": "p90",
-      "text": "“Well, what night shall we go?”"
+      "text": "“Well, what night shall we go?”",
+      "modern": "“Well, what night shall we go?”"
     },
     {
       "id": "p91",
-      "text": "“Let me see. To-day is Tuesday. Let us fix to-morrow. She plays Juliet to-morrow.”"
+      "text": "“Let me see. To-day is Tuesday. Let us fix to-morrow. She plays Juliet to-morrow.”",
+      "modern": "“Let me see. Today is Tuesday. Let us choose tomorrow. She plays Juliet tomorrow.”"
     },
     {
       "id": "p92",
-      "text": "“All right. The Bristol at eight o’clock; and I will get Basil.”"
+      "text": "“All right. The Bristol at eight o’clock; and I will get Basil.”",
+      "modern": "“Alright. The Bristol hotel at eight o’clock. And I will get Basil.”"
     },
     {
       "id": "p93",
-      "text": "“Not eight, Harry, please. Half-past six. We must be there before the curtain rises. You must see her in the first act, where she meets Romeo.”"
+      "text": "“Not eight, Harry, please. Half-past six. We must be there before the curtain rises. You must see her in the first act, where she meets Romeo.”",
+      "modern": "“Not eight, Harry, please. Half-past six. We must be there before the show starts. You must see her in the first act, when she meets Romeo.”"
     },
     {
       "id": "p94",
-      "text": "“Half-past six! What an hour! It will be like having a meat-tea, or reading an English novel. It must be seven. No gentleman dines before seven. Shall you see Basil between this and then? Or shall I write to him?”"
+      "text": "“Half-past six! What an hour! It will be like having a meat-tea, or reading an English novel. It must be seven. No gentleman dines before seven. Shall you see Basil between this and then? Or shall I write to him?”",
+      "modern": "“Half-past six! What a strange time! It will be like having an early evening tea, or reading an English novel. It must be seven. No gentleman eats dinner before seven. Will you see Basil between now and then? Or shall I write to him?”"
     },
     {
       "id": "p95",
-      "text": "“Dear Basil! I have not laid eyes on him for a week. It is rather horrid of me, as he has sent me my portrait in the most wonderful frame, specially designed by himself, and, though I am a little jealous of the picture for being a whole month younger than I am, I must admit that I delight in it. Perhaps you had better write to him. I don’t want to see him alone. He says things that annoy me. He gives me good advice.”"
+      "text": "“Dear Basil! I have not laid eyes on him for a week. It is rather horrid of me, as he has sent me my portrait in the most wonderful frame, specially designed by himself, and, though I am a little jealous of the picture for being a whole month younger than I am, I must admit that I delight in it. Perhaps you had better write to him. I don’t want to see him alone. He says things that annoy me. He gives me good advice.”",
+      "modern": "“Dear Basil! I have not seen him for a week. That is rather bad of me, because he sent me my portrait in a wonderful frame that he designed himself. Even though I am a little jealous that the picture is a whole month younger than I am, I must admit that I love it. You had better write to him. I do not want to see him alone. He says things that annoy me. He gives me good advice.”"
     },
     {
       "id": "p96",
-      "text": "Lord Henry smiled. “People are very fond of giving away what they need most themselves. It is what I call the depth of generosity.”"
+      "text": "Lord Henry smiled. “People are very fond of giving away what they need most themselves. It is what I call the depth of generosity.”",
+      "modern": "Lord Henry smiled. “People love to give away the things they need the most themselves. It is what I call the ultimate form of generosity.” (This is sarcastic.)"
     },
     {
       "id": "p97",
-      "text": "“Oh, Basil is the best of fellows, but he seems to me to be just a bit of a Philistine. Since I have known you, Harry, I have discovered that.”"
+      "text": "“Oh, Basil is the best of fellows, but he seems to me to be just a bit of a Philistine. Since I have known you, Harry, I have discovered that.”",
+      "modern": "\"Oh, Basil is a very good man, but he seems a bit narrow-minded to me. I have found that out since I got to know you, Harry.\""
     },
     {
       "id": "p98",
-      "text": "“Basil, my dear boy, puts everything that is charming in him into his work. The consequence is that he has nothing left for life but his prejudices, his principles, and his common sense. The only artists I have ever known who are personally delightful are bad artists. Good artists exist simply in what they make, and consequently are perfectly uninteresting in what they are. A great poet, a really great poet, is the most unpoetical of all creatures. But inferior poets are absolutely fascinating. The worse their rhymes are, the more picturesque they look. The mere fact of having published a book of second-rate sonnets makes a man quite irresistible. He lives the poetry that he cannot write. The others write the poetry that they dare not realize.”"
+      "text": "“Basil, my dear boy, puts everything that is charming in him into his work. The consequence is that he has nothing left for life but his prejudices, his principles, and his common sense. The only artists I have ever known who are personally delightful are bad artists. Good artists exist simply in what they make, and consequently are perfectly uninteresting in what they are. A great poet, a really great poet, is the most unpoetical of all creatures. But inferior poets are absolutely fascinating. The worse their rhymes are, the more picturesque they look. The mere fact of having published a book of second-rate sonnets makes a man quite irresistible. He lives the poetry that he cannot write. The others write the poetry that they dare not realize.”",
+      "modern": "\"Basil, my dear boy, puts all his charming qualities into his art. As a result, he has nothing left for real life except his prejudices, his principles, and his common sense. The only artists I have ever known who are fun to know personally are bad artists. Good artists exist only in what they make, and so they are completely boring as people. A great poet, a truly great poet, is the least poetic of all living beings. But bad poets are completely fascinating. The worse their rhymes are, the more interesting they look. Just publishing a book of poor sonnets makes a man quite irresistible. He lives the poetry he cannot write. The others write the poetry they do not dare to live.\""
     },
     {
       "id": "p99",
-      "text": "“I wonder is that really so, Harry?” said Dorian Gray, putting some perfume on his handkerchief out of a large, gold-topped bottle that stood on the table. “It must be, if you say it. And now I am off. Imogen is waiting for me. Don’t forget about to-morrow. Good-bye.”"
+      "text": "“I wonder is that really so, Harry?” said Dorian Gray, putting some perfume on his handkerchief out of a large, gold-topped bottle that stood on the table. “It must be, if you say it. And now I am off. Imogen is waiting for me. Don’t forget about to-morrow. Good-bye.”",
+      "modern": "\"I wonder if that is really true, Harry?\" said Dorian Gray, putting some perfume on his handkerchief from a large bottle with a gold top that stood on the table. \"It must be, if you say so. And now I must go. Imogen is waiting for me. Do not forget about tomorrow. Good-bye.\""
     },
     {
       "id": "p100",
-      "text": "As he left the room, Lord Henry’s heavy eyelids drooped, and he began to think. Certainly few people had ever interested him so much as Dorian Gray, and yet the lad’s mad adoration of some one else caused him not the slightest pang of annoyance or jealousy. He was pleased by it. It made him a more interesting study. He had been always enthralled by the methods of natural science, but the ordinary subject-matter of that science had seemed to him trivial and of no import. And so he had begun by vivisecting himself, as he had ended by vivisecting others. Human life—that appeared to him the one thing worth investigating. Compared to it there was nothing else of any value. It was true that as one watched life in its curious crucible of pain and pleasure, one could not wear over one’s face a mask of glass, nor keep the sulphurous fumes from troubling the brain and making the imagination turbid with monstrous fancies and misshapen dreams. There were poisons so subtle that to know their properties one had to sicken of them. There were maladies so strange that one had to pass through them if one sought to understand their nature. And, yet, what a great reward one received! How wonderful the whole world became to one! To note the curious hard logic of passion, and the emotional coloured life of the intellect—to observe where they met, and where they separated, at what point they were in unison, and at what point they were at discord—there was a delight in that! What matter what the cost was? One could never pay too high a price for any sensation."
+      "text": "As he left the room, Lord Henry’s heavy eyelids drooped, and he began to think. Certainly few people had ever interested him so much as Dorian Gray, and yet the lad’s mad adoration of some one else caused him not the slightest pang of annoyance or jealousy. He was pleased by it. It made him a more interesting study. He had been always enthralled by the methods of natural science, but the ordinary subject-matter of that science had seemed to him trivial and of no import. And so he had begun by vivisecting himself, as he had ended by vivisecting others. Human life—that appeared to him the one thing worth investigating. Compared to it there was nothing else of any value. It was true that as one watched life in its curious crucible of pain and pleasure, one could not wear over one’s face a mask of glass, nor keep the sulphurous fumes from troubling the brain and making the imagination turbid with monstrous fancies and misshapen dreams. There were poisons so subtle that to know their properties one had to sicken of them. There were maladies so strange that one had to pass through them if one sought to understand their nature. And, yet, what a great reward one received! How wonderful the whole world became to one! To note the curious hard logic of passion, and the emotional coloured life of the intellect—to observe where they met, and where they separated, at what point they were in unison, and at what point they were at discord—there was a delight in that! What matter what the cost was? One could never pay too high a price for any sensation.",
+      "modern": "As he left the room, Lord Henry lowered his heavy eyelids and began to think. Certainly few people had ever interested him as much as Dorian Gray, yet the boy's mad worship of someone else did not cause him the slightest pain or jealousy. He liked it. It made Dorian a more interesting study. He had always loved the methods of natural science, but its usual subjects had seemed boring and unimportant to him. So he had started by studying himself, just as he ended by studying others. Human life seemed to him the only thing worth looking into. Compared to it, nothing else had any value. It was true that as one watched life in its strange test tube of pain and pleasure, one could not wear a glass mask over one's face, nor stop the harsh fumes from troubling the mind and filling the imagination with wild fancies and strange dreams. There were poisons so subtle that to know how they worked, one had to get sick from them. There were strange illnesses that one had to go through to understand them. And yet, what a great reward one received! How wonderful the whole world became! To watch the strange, hard logic of passion, and the colourful emotional life of the mind—to see where they met and where they split, at what point they agreed and at what point they argued—there was great joy in that! What did the cost matter? One could never pay too high a price for any feeling."
     },
     {
       "id": "p101",
-      "text": "He was conscious—and the thought brought a gleam of pleasure into his brown agate eyes—that it was through certain words of his, musical words said with musical utterance, that Dorian Gray’s soul had turned to this white girl and bowed in worship before her. To a large extent the lad was his own creation. He had made him premature. That was something. Ordinary people waited till life disclosed to them its secrets, but to the few, to the elect, the mysteries of life were revealed before the veil was drawn away. Sometimes this was the effect of art, and chiefly of the art of literature, which dealt immediately with the passions and the intellect. But now and then a complex personality took the place and assumed the office of art, was indeed, in its way, a real work of art, life having its elaborate masterpieces, just as poetry has, or sculpture, or painting."
+      "text": "He was conscious—and the thought brought a gleam of pleasure into his brown agate eyes—that it was through certain words of his, musical words said with musical utterance, that Dorian Gray’s soul had turned to this white girl and bowed in worship before her. To a large extent the lad was his own creation. He had made him premature. That was something. Ordinary people waited till life disclosed to them its secrets, but to the few, to the elect, the mysteries of life were revealed before the veil was drawn away. Sometimes this was the effect of art, and chiefly of the art of literature, which dealt immediately with the passions and the intellect. But now and then a complex personality took the place and assumed the office of art, was indeed, in its way, a real work of art, life having its elaborate masterpieces, just as poetry has, or sculpture, or painting.",
+      "modern": "He knew—and the thought brought a flash of pleasure to his brown eyes—that it was because of his own words, musical words spoken in a musical voice, that Dorian Gray’s soul had turned to this pale girl and bowed down to worship her. To a large extent, the boy was his own creation. He had made him mature too soon. That was something. Ordinary people waited until life showed them its secrets, but to the few, the chosen ones, the mysteries of life were revealed before the curtain was lifted. Sometimes this was the work of art, especially literature, which dealt directly with the passions and the mind. But now and then a complex person took the place of art and did its work, and was indeed a real work of art in their own way, since life has its detailed masterpieces just like poetry, sculpture, or painting."
     },
     {
       "id": "p102",
-      "text": "Yes, the lad was premature. He was gathering his harvest while it was yet spring. The pulse and passion of youth were in him, but he was becoming self-conscious. It was delightful to watch him. With his beautiful face, and his beautiful soul, he was a thing to wonder at. It was no matter how it all ended, or was destined to end. He was like one of those gracious figures in a pageant or a play, whose joys seem to be remote from one, but whose sorrows stir one’s sense of beauty, and whose wounds are like red roses."
+      "text": "Yes, the lad was premature. He was gathering his harvest while it was yet spring. The pulse and passion of youth were in him, but he was becoming self-conscious. It was delightful to watch him. With his beautiful face, and his beautiful soul, he was a thing to wonder at. It was no matter how it all ended, or was destined to end. He was like one of those gracious figures in a pageant or a play, whose joys seem to be remote from one, but whose sorrows stir one’s sense of beauty, and whose wounds are like red roses.",
+      "modern": "Yes, the boy had matured too soon. He was gathering his harvest while it was still spring. The energy and passion of youth were inside him, but he was becoming aware of himself. It was delightful to watch him. With his handsome face and his beautiful soul, he was a wonder to behold. It did not matter how it all ended, or how it was meant to end. He was like one of those graceful figures in a parade or a play, whose joys seem far away from us, but whose sorrows touch our sense of beauty, and whose wounds are like red roses."
     },
     {
       "id": "p103",
-      "text": "Soul and body, body and soul—how mysterious they were! There was animalism in the soul, and the body had its moments of spirituality. The senses could refine, and the intellect could degrade. Who could say where the fleshly impulse ceased, or the psychical impulse began? How shallow were the arbitrary definitions of ordinary psychologists! And yet how difficult to decide between the claims of the various schools! Was the soul a shadow seated in the house of sin? Or was the body really in the soul, as Giordano Bruno thought? The separation of spirit from matter was a mystery, and the union of spirit with matter was a mystery also."
+      "text": "Soul and body, body and soul—how mysterious they were! There was animalism in the soul, and the body had its moments of spirituality. The senses could refine, and the intellect could degrade. Who could say where the fleshly impulse ceased, or the psychical impulse began? How shallow were the arbitrary definitions of ordinary psychologists! And yet how difficult to decide between the claims of the various schools! Was the soul a shadow seated in the house of sin? Or was the body really in the soul, as Giordano Bruno thought? The separation of spirit from matter was a mystery, and the union of spirit with matter was a mystery also.",
+      "modern": "Soul and body, body and soul—how mysterious they were! There was animal nature in the soul, and the body had moments of high spiritual feeling. The senses could make a person more refined, and the mind could make them worse. Who could say where the physical urges stopped, or where the mental urges began? How shallow the simple rules of ordinary psychologists were! And yet how hard it was to choose between the ideas of the different groups! Was the soul a shadow sitting in a house of sin? Or was the body actually inside the soul, as Giordano Bruno thought? The separation of spirit from matter was a mystery, and the joining of spirit with matter was a mystery too."
     },
     {
       "id": "p104",
-      "text": "He began to wonder whether we could ever make psychology so absolute a science that each little spring of life would be revealed to us. As it was, we always misunderstood ourselves and rarely understood others. Experience was of no ethical value. It was merely the name men gave to their mistakes. Moralists had, as a rule, regarded it as a mode of warning, had claimed for it a certain ethical efficacy in the formation of character, had praised it as something that taught us what to follow and showed us what to avoid. But there was no motive power in experience. It was as little of an active cause as conscience itself. All that it really demonstrated was that our future would be the same as our past, and that the sin we had done once, and with loathing, we would do many times, and with joy."
+      "text": "He began to wonder whether we could ever make psychology so absolute a science that each little spring of life would be revealed to us. As it was, we always misunderstood ourselves and rarely understood others. Experience was of no ethical value. It was merely the name men gave to their mistakes. Moralists had, as a rule, regarded it as a mode of warning, had claimed for it a certain ethical efficacy in the formation of character, had praised it as something that taught us what to follow and showed us what to avoid. But there was no motive power in experience. It was as little of an active cause as conscience itself. All that it really demonstrated was that our future would be the same as our past, and that the sin we had done once, and with loathing, we would do many times, and with joy.",
+      "modern": "He began to wonder if we could ever make psychology such an exact science that every little cause of life would be made clear to us. As things were, we always misunderstood ourselves and rarely understood others. Experience had no moral value. It was simply the word people used for their mistakes. Moralists usually treated it as a warning, claimed it helped form a person's character, and praised it as something that taught us what to follow and what to avoid. But there was no driving force in experience. It was just as inactive as conscience itself. All it really proved was that our future would be the same as our past, and that the sin we did once with disgust, we would do many times with joy."
     },
     {
       "id": "p105",
-      "text": "It was clear to him that the experimental method was the only method by which one could arrive at any scientific analysis of the passions; and certainly Dorian Gray was a subject made to his hand, and seemed to promise rich and fruitful results. His sudden mad love for Sibyl Vane was a psychological phenomenon of no small interest. There was no doubt that curiosity had much to do with it, curiosity and the desire for new experiences, yet it was not a simple, but rather a very complex passion. What there was in it of the purely sensuous instinct of boyhood had been transformed by the workings of the imagination, changed into something that seemed to the lad himself to be remote from sense, and was for that very reason all the more dangerous. It was the passions about whose origin we deceived ourselves that tyrannized most strongly over us. Our weakest motives were those of whose nature we were conscious. It often happened that when we thought we were experimenting on others we were really experimenting on ourselves."
+      "text": "It was clear to him that the experimental method was the only method by which one could arrive at any scientific analysis of the passions; and certainly Dorian Gray was a subject made to his hand, and seemed to promise rich and fruitful results. His sudden mad love for Sibyl Vane was a psychological phenomenon of no small interest. There was no doubt that curiosity had much to do with it, curiosity and the desire for new experiences, yet it was not a simple, but rather a very complex passion. What there was in it of the purely sensuous instinct of boyhood had been transformed by the workings of the imagination, changed into something that seemed to the lad himself to be remote from sense, and was for that very reason all the more dangerous. It was the passions about whose origin we deceived ourselves that tyrannized most strongly over us. Our weakest motives were those of whose nature we were conscious. It often happened that when we thought we were experimenting on others we were really experimenting on ourselves.",
+      "modern": "He was sure that the experimental method was the only way to analyse human emotions scientifically. Dorian Gray was the exact right subject for this and seemed to offer rich and useful results. His sudden, crazy love for Sibyl Vane was a very interesting psychological event. Curiosity and the wish for new experiences had a lot to do with it, but it was a very complex feeling, not a simple one. The pure physical instinct of youth inside it had been changed by the imagination into something that the boy himself thought was far away from the physical senses. For that very reason, it was all the more dangerous. The feelings that we lie to ourselves about are the ones that control us the most. Our weakest motives are the ones we actually understand. It often happens that when we think we are testing other people, we are really testing ourselves."
     },
     {
       "id": "p106",
-      "text": "While Lord Henry sat dreaming on these things, a knock came to the door, and his valet entered and reminded him it was time to dress for dinner. He got up and looked out into the street. The sunset had smitten into scarlet gold the upper windows of the houses opposite. The panes glowed like plates of heated metal. The sky above was like a faded rose. He thought of his friend’s young fiery-coloured life and wondered how it was all going to end."
+      "text": "While Lord Henry sat dreaming on these things, a knock came to the door, and his valet entered and reminded him it was time to dress for dinner. He got up and looked out into the street. The sunset had smitten into scarlet gold the upper windows of the houses opposite. The panes glowed like plates of heated metal. The sky above was like a faded rose. He thought of his friend’s young fiery-coloured life and wondered how it was all going to end.",
+      "modern": "While Lord Henry sat thinking about these things, someone knocked on the door. His valet came in and reminded him that it was time to get dressed for dinner. He stood up and looked out into the street. The sunset had turned the upper windows of the houses across the street into bright scarlet and gold. The glass glowed like sheets of hot metal. The sky above looked like a faded rose. He thought about his friend's young and passionate life and wondered how it would all end."
     },
     {
       "id": "p107",
-      "text": "When he arrived home, about half-past twelve o’clock, he saw a telegram lying on the hall table. He opened it and found it was from Dorian Gray. It was to tell him that he was engaged to be married to Sibyl Vane."
+      "text": "When he arrived home, about half-past twelve o’clock, he saw a telegram lying on the hall table. He opened it and found it was from Dorian Gray. It was to tell him that he was engaged to be married to Sibyl Vane.",
+      "modern": "When he got home at about half-past twelve, he saw a telegram on the table in the hall. He opened it and saw it was from Dorian Gray. It was to tell him that he was engaged to marry Sibyl Vane."
     }
-  ]
+  ],
+  "recap": "A month later, Dorian Gray visits Lord Henry and reveals that he has fallen deeply in love with a young actress named Sibyl Vane, whom he watches perform Shakespeare every night. Lord Henry is fascinated by this new psychological development in Dorian, and the two men, along with Basil, plan to go see Sibyl act the following evening. Late that night, Lord Henry receives a telegram announcing that Dorian and Sibyl are engaged to be married.",
+  "characters": [
+    {
+      "name": "Basil Hallward",
+      "note": "A serious painter devoted to his art and deeply fascinated by Dorian Gray."
+    },
+    {
+      "name": "Lord Henry Wotton (Harry)",
+      "note": "A witty, cynical nobleman who loves shocking people and exerts a powerful influence over Dorian."
+    },
+    {
+      "name": "Dorian Gray",
+      "note": "A remarkably handsome, impressionable young man who is now deeply in love with an actress."
+    },
+    {
+      "name": "Lady Brandon",
+      "note": "A loud society hostess where Basil first met Dorian."
+    },
+    {
+      "name": "Lady Agatha",
+      "note": "Lord Henry's aunt who is involved in charity work and likes Dorian."
+    },
+    {
+      "name": "Parker",
+      "note": "Basil's butler."
+    },
+    {
+      "name": "Lord Fermor",
+      "note": "Lord Henry's rough-mannered, cynical uncle who knows London high society secrets."
+    },
+    {
+      "name": "Margaret Devereux",
+      "note": "Dorian's remarkably beautiful mother who eloped and died young."
+    },
+    {
+      "name": "Lord Kelso",
+      "note": "Dorian's cold, wealthy grandfather who mistreated his daughter."
+    },
+    {
+      "name": "Duchess of Harley",
+      "note": "A good-natured, stout guest at Lady Agatha's lunch."
+    },
+    {
+      "name": "Sir Thomas Burdon",
+      "note": "A serious-minded, hypocritical Radical member of Parliament."
+    },
+    {
+      "name": "Mr. Erskine of Treadley",
+      "note": "An intelligent, cultured older gentleman who gave up talking much early in life."
+    },
+    {
+      "name": "Mrs. Vandeleur",
+      "note": "An old, unfashionable, but very kind friend of Lady Agatha."
+    },
+    {
+      "name": "Lord Faudel",
+      "note": "An intelligent, completely bald middle-aged man at the lunch."
+    },
+    {
+      "name": "Victoria, Lady Henry",
+      "note": "Lord Henry's eccentric, untidy wife who has a mania for going to church."
+    },
+    {
+      "name": "Sibyl Vane",
+      "note": "A young, remarkably talented actress playing Shakespearean heroines whom Dorian loves."
+    }
+  ],
+  "difficulty": "hard",
+  "glossary": {
+    "reclining": "lying down in a relaxed way.",
+    "wainscoting": "wooden paneling on the lower part of a wall.",
+    "frieze": "a decorative band around the top of a wall.",
+    "plasterwork": "designs made of wet plaster on walls or ceilings.",
+    "statuette": "a very small statue.",
+    "device": "a design or emblem chosen as a symbol.",
+    "mantelshelf": "a shelf above a fireplace.",
+    "leaded": "held together by strips of lead.",
+    "principle": "a personal rule of conduct.",
+    "punctuality": "arriving on time.",
+    "sulky": "bad-tempered and silent.",
+    "listless": "lacking energy or enthusiasm.",
+    "monotonous": "repeating the same sound without change.",
+    "vague": "not clearly expressed or seen.",
+    "tempest": "a violent storm.",
+    "passions": "strong emotions.",
+    "illusions": "false ideas or beliefs.",
+    "picturesque": "visually attractive, like a picture.",
+    "staccato": "composed of short, sharp sounds.",
+    "tortoise-shell": "a hard, mottled brown shell used for small items.",
+    "adore": "love very deeply.",
+    "cosmopolitan": "familiar with and at ease in many countries.",
+    "brocade": "a rich fabric woven with a raised design.",
+    "flitted": "moved swiftly and lightly.",
+    "odour": "a smell.",
+    "frangipanni": "a sweet-smelling flower or perfume.",
+    "sentimental": "showing tender feelings, often foolishly.",
+    "aphorisms": "short statements of general truth.",
+    "début": "a first public appearance.",
+    "abstruse": "difficult to understand; obscure.",
+    "rouge": "red powder or cream used to colour cheeks.",
+    "esprit": "lively wit and intelligence.",
+    "unsympathetic": "not showing pity or understanding.",
+    "exquisite": "extremely beautiful and delicate.",
+    "sensations": "physical feelings or deep impressions.",
+    "myriads": "countless numbers.",
+    "sordid": "involving ignoble actions and motives; dirty.",
+    "labyrinth": "a complicated network of winding passages.",
+    "grimy": "dirty or soot-stained.",
+    "flaring": "burning with a sudden, unsteady flame.",
+    "gaudy": "extravagantly bright and showy.",
+    "servility": "an excessive willingness to serve others.",
+    "guinea": "an old British gold coin.",
+    "grande passion": "a great and overwhelming love affair.",
+    "lethargy": "a lack of energy and enthusiasm.",
+    "fidelity": "faithfulness to a person.",
+    "consistency": "acting in the same way over time.",
+    "intellect": "the faculty of reasoning and understanding.",
+    "drop-scene": "a painted curtain lowered at the front of a stage.",
+    "tawdry": "showy but cheap and of poor quality.",
+    "gallery": "the highest balcony in a theatre.",
+    "pit": "the lower floor of a theatre audience area.",
+    "stalls": "seats on the main floor of a theatre.",
+    "dress-circle": "a balcony with good seats in a theatre.",
+    "palmy": "associated with flourishing or prosperous times.",
+    "corked": "marked or darkened with burnt cork.",
+    "grotesque": "comically or repulsively ugly or distorted.",
+    "pathos": "a quality that evokes sadness or pity.",
+    "mellow": "soft and pleasant to hear.",
+    "hautboy": "an old name for the oboe.",
+    "tremulous": "shaking slightly.",
+    "ecstasy": "an overwhelming feeling of great happiness.",
+    "rosalind": "a famous female character in a play by Shakespeare.",
+    "imogen": "a female character in a play by Shakespeare.",
+    "hose": "tight-fitting clothing covering the legs.",
+    "doublet": "a man's short close-fitting jacket.",
+    "rue": "a bitter herb used to show regret.",
+    "glamour": "an attractive and exciting quality.",
+    "transfigures": "transforms into something more beautiful.",
+    "stereotyped": "having no originality; very typical.",
+    "wilful": "deliberate and stubborn.",
+    "munificent": "very generous.",
+    "bankruptcies": "states of being legally declared unable to pay debts.",
+    "greenroom": "a waiting room for actors off stage.",
+    "magenta": "a purplish-red colour.",
+    "heroines": "the chief female characters in a story or play.",
+    "individual": "a single human being.",
+    "hectic": "full of frantic activity.",
+    "subtle": "so delicate as to be difficult to analyze.",
+    "studio": "an artist's workroom.",
+    "consummate": "showing a high degree of skill and flair.",
+    "philistine": "a person who is hostile to culture and the arts.",
+    "prejudices": "preconceived opinions not based on reason.",
+    "consequence": "a result or effect of an action.",
+    "inferior": "lower in standard or quality.",
+    "sonnets": "fourteen-line poems.",
+    "irresistible": "too attractive and tempting to be resisted.",
+    "realize": "to make actual or specific.",
+    "adoration": "deep love and respect.",
+    "pang": "a sudden sharp pain or painful emotion.",
+    "enthralled": "captured the fascinated attention of.",
+    "vivisecting": "dissecting living animals for scientific research.",
+    "crucible": "a ceramic container used for melting metals, or a severe test.",
+    "turbid": "cloudy or opaque with stirred-up sediment.",
+    "maladies": "diseases or ailments.",
+    "unison": "simultaneous action or agreement.",
+    "discord": "disagreement or conflict.",
+    "agate": "a hard gemstone with striped colours.",
+    "utterance": "the act of expressing something in words.",
+    "premature": "occurring before the usual or proper time.",
+    "disclosed": "made known to the public.",
+    "elect": "chosen or specially selected.",
+    "complex": "consisting of many different and connected parts.",
+    "masterpieces": "works of outstanding artistry or skill.",
+    "pageant": "a public entertainment consisting of processions.",
+    "remote": "situated far apart; distant.",
+    "animalism": "the physical or animal nature of humans.",
+    "spirituality": "the quality of being concerned with the human spirit.",
+    "fleshly": "relating to the body or physical desires.",
+    "psychical": "relating to the mind or soul.",
+    "arbitrary": "based on random choice rather than reason.",
+    "psychologists": "experts in the study of the human mind.",
+    "schools": "groups of people with shared beliefs or methods.",
+    "absolute": "total and complete.",
+    "ethical": "relating to moral principles.",
+    "efficacy": "the ability to produce a desired result.",
+    "motive": "a reason for doing something.",
+    "demonstrated": "clearly showed the truth of something.",
+    "loathing": "a feeling of intense dislike or disgust.",
+    "experimental": "based on testing and trial.",
+    "phenomenon": "a fact or situation that is observed to happen.",
+    "sensuous": "affecting the senses rather than the intellect.",
+    "tyrannized": "ruled over with total power.",
+    "valet": "a man's personal male servant.",
+    "smitten": "struck deeply with feeling or force."
+  }
 }
