@@ -192,16 +192,17 @@ npm run build      # type-check and production build
 ```
 
 <details>
-<summary><strong>End-to-end test</strong></summary>
+<summary><strong>End-to-end and accessibility tests</strong></summary>
 
 <br/>
 
-CI runs this on every push. Build and serve the app, then run the script in a second terminal.
+CI runs this on every push. Build and serve the app, then run the scripts in a second terminal.
 
 ```bash
 pip install playwright && playwright install chromium
 npm run build && npx vite preview --port 4173 --strictPort
 python tools/e2e_smoke.py
+python tools/a11y.py
 ```
 
 </details>

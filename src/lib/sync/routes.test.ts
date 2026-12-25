@@ -26,6 +26,12 @@ describe('routes', () => {
     })
   })
 
+  it('reports addresses it does not know', () => {
+    for (const path of ['/nonsense', '/read', '/read/hamlet/one', '/library/extra', '/p/%E0%A4%A']) {
+      expect(parseRoute(path), path).toEqual({ kind: 'missing' })
+    }
+  })
+
   it('builds canonical paths cleanly', () => {
     expect(buildPath({ kind: 'about' })).toBe('/')
     expect(buildPath({ kind: 'library' })).toBe('/library')

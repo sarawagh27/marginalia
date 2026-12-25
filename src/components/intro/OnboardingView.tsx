@@ -171,7 +171,7 @@ export default function OnboardingView({
                         : 'text-muted hover:bg-raised/60 hover:text-ink'
                   }`}
                 >
-                  <span className="tabular-nums opacity-70">{idx + 1}.</span>
+                  <span className="tabular-nums">{idx + 1}.</span>
                   <span>{label}</span>
                 </button>
               )

@@ -1,9 +1,13 @@
 import {
   EmailAuthProvider,
   createUserWithEmailAndPassword,
+  deleteUser,
   linkWithCredential,
   linkWithPopup,
   linkWithRedirect,
+  reauthenticateWithCredential,
+  reauthenticateWithPopup,
+  sendEmailVerification,
   sendPasswordResetEmail,
   sendSignInLinkToEmail,
   signInAnonymously,
@@ -76,11 +80,18 @@ interface Props {
   onCompleteEmailLink?: () => void
   onResumeBook?: (bookId: string) => void
   onOpenSaved?: () => void
-  onBeforeSignOut: () => Promise<void>
+  /** Resolves to false when some changes could not be saved to the account */
+  onBeforeSignOut: () => Promise<boolean>
   onAfterSignOut: () => void
+  shareCount: number
+  /** Delete everything stored in the cloud for the signed-in account, and its shared links if asked */
+  onDeleteCloudData: (alsoLinks: boolean) => Promise<void>
   onRetrySync: () => void
   onClose: () => void
 }
+
+/** Firebase only deletes accounts that signed in within the last 5 minutes; leave time to finish. */
+const RECENT_SIGN_IN_MS = 4 * 60_000
 
 function friendlyAuthError(err: unknown): string {
   const code = (err as { code?: string } | null)?.code ?? ''
@@ -88,14 +99,22 @@ function friendlyAuthError(err: unknown): string {
   if (code === 'auth/unauthorized-domain') {
     return 'This domain is not yet authorized in Firebase Console (Authentication settings).'
   }
-  if (code === 'auth/invalid-credential' || code === 'auth/wrong-password') {
+  // One message for all three, so it doesn't reveal which emails have accounts
+  if (
+    code === 'auth/invalid-credential' ||
+    code === 'auth/wrong-password' ||
+    code === 'auth/user-not-found'
+  ) {
     return 'Incorrect email or password.'
-  }
-  if (code === 'auth/user-not-found') {
-    return 'No account found with that email.'
   }
   if (code === 'auth/email-already-in-use' || code === 'auth/credential-already-in-use') {
     return 'An account with this login already exists. Sign out of the guest pass and sign in with that account instead.'
+  }
+  if (code === 'auth/user-mismatch') {
+    return 'That is a different account. Choose the one you are signed in with.'
+  }
+  if (code === 'auth/requires-recent-login') {
+    return 'Please sign out, sign in again, and then try once more.'
   }
   if (code === 'auth/provider-already-linked') {
     return 'This login method is already connected to your account.'
@@ -191,6 +210,8 @@ export default function AuthModal({
   onOpenSaved,
   onBeforeSignOut,
   onAfterSignOut,
+  shareCount,
+  onDeleteCloudData,
   onRetrySync,
   onClose,
 }: Props) {
@@ -208,6 +229,9 @@ export default function AuthModal({
   const [busyProvider, setBusyProvider] = useState<'google' | 'guest' | 'email' | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
+  const [confirmSignOut, setConfirmSignOut] = useState(false)
+  const [deleteLinks, setDeleteLinks] = useState(true)
+  const [confirmDelete, setConfirmDelete] = useState(false)
   const [linkingEmail, setLinkingEmail] = useState(false)
   const [, setLinkRevision] = useState(0)
 
@@ -290,6 +314,7 @@ export default function AuthModal({
     try {
       const cred = EmailAuthProvider.credential(email.trim(), password)
       await linkWithCredential(user, cred)
+      void sendEmailVerification(user).catch(() => {})
       await user.reload()
       setPassword('')
       setLinkingEmail(false)
@@ -351,7 +376,14 @@ export default function AuthModal({
     setBusy(true)
     try {
       if (mode === 'signup') {
-        await createUserWithEmailAndPassword(auth, email.trim(), password)
+        const { user: created } = await createUserWithEmailAndPassword(auth, email.trim(), password)
+        setPassword('')
+        // Stay open: the account view shows this notice and a way to resend
+        await sendEmailVerification(created).then(
+          () => setNotice(`Account created. Open the link we sent to ${created.email} to confirm it.`),
+          () => setNotice('Account created. We could not send the confirmation email, so try Resend.'),
+        )
+        return
       } else {
         await signInWithEmailAndPassword(auth, email.trim(), password)
       }
@@ -373,8 +405,11 @@ export default function AuthModal({
     }
     setBusy(true)
     try {
-      await sendPasswordResetEmail(auth, email.trim())
-      setNotice(`Check ${email.trim()} for a password reset email.`)
+      await sendPasswordResetEmail(auth, email.trim()).catch((err: unknown) => {
+        // Same notice either way, so it doesn't reveal which emails have accounts
+        if ((err as { code?: string } | null)?.code !== 'auth/user-not-found') throw err
+      })
+      setNotice(`If ${email.trim()} has an account, a password reset email is on its way.`)
     } catch (err) {
       setError(friendlyAuthError(err))
     } finally {
@@ -382,18 +417,77 @@ export default function AuthModal({
     }
   }
 
-  const handleSignOut = async () => {
+  const handleSignOut = async (force = false) => {
     setError(null)
     setNotice(null)
     setBusy(true)
     try {
-      await onBeforeSignOut()
+      if (!force && !(await onBeforeSignOut())) {
+        setConfirmSignOut(true)
+        return
+      }
       await signOut(auth)
       onAfterSignOut()
       onClose()
     } catch (err) {
       setError(friendlyAuthError(err))
     } finally {
+      setBusy(false)
+    }
+  }
+
+  const handleVerifyEmail = async () => {
+    if (!user) return
+    setError(null)
+    setNotice(null)
+    setBusy(true)
+    try {
+      await user.reload() // It may have been confirmed in another tab or on another device
+      if (user.emailVerified) setNotice('Your email is confirmed.')
+      else {
+        await sendEmailVerification(user)
+        setNotice(`Sent a confirmation link to ${user.email}.`)
+      }
+    } catch (err) {
+      setError(friendlyAuthError(err))
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  const handleDeleteAccount = async (e: FormEvent) => {
+    e.preventDefault()
+    if (!user) return
+    setError(null)
+    setNotice(null)
+    setBusy(true)
+    try {
+      // Confirm identity before touching data, or a refusal would leave an emptied account behind
+      if (usesGoogle) await reauthenticateWithPopup(user, googleProvider)
+      else if (user.email && password) {
+        await reauthenticateWithCredential(user, EmailAuthProvider.credential(user.email, password))
+      } else if (user.email) {
+        const { authTime } = await user.getIdTokenResult()
+        if (Date.now() - Date.parse(authTime) > RECENT_SIGN_IN_MS) {
+          setError(
+            'Enter your password. If you use email links instead, sign out, sign in with a new link, and delete within a few minutes.',
+          )
+          return
+        }
+      }
+      await onDeleteCloudData(deleteLinks)
+      try {
+        await deleteUser(user)
+      } catch (err) {
+        // A guest pass can't confirm its identity. Its data is gone and the leftover login is anonymous.
+        if (!isGuestPass || (err as { code?: string }).code !== 'auth/requires-recent-login') throw err
+        await signOut(auth)
+      }
+      onAfterSignOut()
+    } catch (err) {
+      setError(friendlyAuthError(err))
+    } finally {
+      setPassword('')
       setBusy(false)
     }
   }
@@ -528,6 +622,16 @@ export default function AuthModal({
                         <span>Verified</span>
                       </span>
                     )}
+                    {user.email && !user.emailVerified && (
+                      <button
+                        type="button"
+                        disabled={busy}
+                        onClick={() => void handleVerifyEmail()}
+                        className="font-medium text-accent hover:underline disabled:opacity-50"
+                      >
+                        Confirm email
+                      </button>
+                    )}
                     {memberSince && <span>Since {memberSince}</span>}
                   </div>
                 </div>
@@ -580,15 +684,41 @@ export default function AuthModal({
               </div>
               {syncError && <p className="text-[11px] text-accent">{syncError}</p>}
 
-              <button
-                type="button"
-                disabled={busy}
-                onClick={handleSignOut}
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-muted transition-colors hover:text-ink disabled:opacity-50"
-              >
-                <LogOut size={13} strokeWidth={1.5} aria-hidden="true" />
-                <span>{busy ? 'Signing out…' : 'Sign out'}</span>
-              </button>
+              {confirmSignOut ? (
+                <div role="alert" className="space-y-2 text-xs">
+                  <p className="leading-relaxed text-ink">
+                    Some changes haven’t been saved to your account yet. Signing out now will lose
+                    them.
+                  </p>
+                  <div className="flex flex-wrap gap-x-4 gap-y-2 font-medium">
+                    <button
+                      type="button"
+                      onClick={() => setConfirmSignOut(false)}
+                      className="text-accent hover:underline"
+                    >
+                      Stay signed in
+                    </button>
+                    <button
+                      type="button"
+                      disabled={busy}
+                      onClick={() => void handleSignOut(true)}
+                      className="text-muted transition-colors hover:text-ink disabled:opacity-50"
+                    >
+                      Sign out anyway
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() => void handleSignOut()}
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-muted transition-colors hover:text-ink disabled:opacity-50"
+                >
+                  <LogOut size={13} strokeWidth={1.5} aria-hidden="true" />
+                  <span>{busy ? 'Signing out…' : 'Sign out'}</span>
+                </button>
+              )}
             </div>
           </aside>
 
@@ -770,6 +900,76 @@ export default function AuthModal({
               {notice && <p className="text-xs text-ink">{notice}</p>}
               {error && <p className="text-xs text-accent">{error}</p>}
             </div>
+
+            {confirmDelete ? (
+              <form onSubmit={handleDeleteAccount} className="space-y-2.5 border-t border-line pt-4 text-xs">
+                <p className="font-medium text-ink">Delete this account?</p>
+                <p className="leading-relaxed text-muted">
+                  This permanently deletes your synced words, notes, progress and imported books, here
+                  and in the cloud. To keep a copy, download a backup from Saved first.
+                </p>
+                {shareCount > 0 && (
+                  <label className="flex items-center gap-2 text-ink">
+                    <input
+                      type="checkbox"
+                      checked={deleteLinks}
+                      onChange={(e) => setDeleteLinks(e.target.checked)}
+                      className="accent-accent"
+                    />
+                    Also delete my {shareCount} shared {shareCount === 1 ? 'link' : 'links'}
+                  </label>
+                )}
+                <p className="leading-relaxed text-muted">
+                  Any other passage links you have shared stay public.
+                </p>
+                {!usesGoogle && user.email && (
+                  <input
+                    type="password"
+                    autoComplete="current-password"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    placeholder="Your password"
+                    aria-label="Your password"
+                    className="w-full rounded-lg border border-line bg-bg px-2.5 py-1.5 text-xs text-ink"
+                  />
+                )}
+                <div className="flex flex-wrap gap-4 font-medium">
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={() => {
+                      setPassword('')
+                      setConfirmDelete(false)
+                    }}
+                    className="text-accent hover:underline disabled:opacity-50"
+                  >
+                    Keep account
+                  </button>
+                  <button
+                    type="submit"
+                    disabled={busy}
+                    className="text-muted transition-colors hover:text-ink disabled:opacity-50"
+                  >
+                    {busy ? 'Deleting…' : 'Delete permanently'}
+                  </button>
+                </div>
+              </form>
+            ) : (
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => {
+                  setError(null)
+                  setNotice(null)
+                  setPassword('')
+                  setLinkingEmail(false)
+                  setConfirmDelete(true)
+                }}
+                className="self-start text-[11px] text-muted hover:text-ink hover:underline disabled:opacity-50"
+              >
+                Delete account
+              </button>
+            )}
 
             <p className="text-[11px] leading-relaxed text-muted">
               {isGuestPass

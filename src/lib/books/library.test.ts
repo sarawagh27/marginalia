@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { BookMeta, Chapter } from '../../types'
 
@@ -32,6 +32,10 @@ describe('bundled books', () => {
     }
     // Reading times come from wordCount, so it has to stay close to the real text
     if (book.wordCount) expect(Math.abs(words - book.wordCount) / book.wordCount).toBeLessThan(0.15)
+  })
+
+  it('has a small copy of every shelf cover (tools/scripts/build_card_covers.py)', () => {
+    expect(readdirSync('public/covers/small')).toEqual(readdirSync('public/covers/shelf'))
   })
 
   it('notices broken chapters', () => {

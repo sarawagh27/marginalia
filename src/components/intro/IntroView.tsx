@@ -1085,7 +1085,6 @@ export default function IntroView({
                             data-focus-anchor={!open ? true : undefined}
                             tabIndex={!open ? 0 : -1}
                             aria-pressed={open}
-                            aria-label={`${b.title} by ${b.author}`}
                             onClick={() => {
                               if (didDragRef.current) return
                               selectIndex(idx)

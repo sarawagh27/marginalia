@@ -92,7 +92,7 @@ export function decodeStatelessPassage(id: string): SharedPassageRecord | null {
 
 export async function createShareablePassage(
   input: SharedPassageInput,
-): Promise<{ id: string; path: string; storage: 'postgres' | 'stateless' }> {
+): Promise<{ id: string; path: string; storage: 'postgres' | 'stateless'; deleteKey?: string }> {
   try {
     const res = await fetch('/api/passages', {
       method: 'POST',
@@ -100,12 +100,13 @@ export async function createShareablePassage(
       body: JSON.stringify(input),
     })
     if (res.ok) {
-      const data = (await res.json()) as { id?: string; path?: string }
+      const data = (await res.json()) as { id?: string; path?: string; deleteKey?: string }
       if (data.id) {
         return {
           id: data.id,
           path: data.path ?? `/p/${data.id}`,
           storage: 'postgres',
+          deleteKey: data.deleteKey,
         }
       }
     }
@@ -115,6 +116,17 @@ export async function createShareablePassage(
 
   const id = encodeStatelessPassage(input)
   return { id, path: `/p/${id}`, storage: 'stateless' }
+}
+
+/** Take a shared link down for everyone. A link that is already gone counts as deleted. */
+export async function deleteSharedPassage(id: string, key: string): Promise<void> {
+  const res = await fetch(`/api/passages/${encodeURIComponent(id)}`, {
+    method: 'DELETE',
+    headers: { Authorization: `Bearer ${key}` },
+  }).catch(() => null)
+  if (!res?.ok && res?.status !== 404) {
+    throw new Error('Could not delete the shared link. Check your connection and try again.')
+  }
 }
 
 interface ApiPassageRow {

@@ -554,13 +554,14 @@ export default function Library({
             const diffText = difficultyLabel(b.difficulty, b.format)
             const provenance = b.translator ? `Translated by ${b.translator}` : b.editionNote
             const previewOpen = Boolean(openPreviews[b.id])
+            const openLabel = bookPct >= 100 ? 'Revisit' : progress ? 'Continue' : 'Start reading'
 
             return (
               <li
                 key={b.id}
-                className="flex h-full flex-col justify-between rounded-2xl border border-line bg-card p-5 transition-colors hover:border-accent/60 max-sm:p-4"
+                className="group relative isolate flex h-full flex-col justify-between rounded-2xl border border-line bg-card p-5 transition-colors hover:border-accent/60 max-sm:p-4"
               >
-                <button type="button" onClick={() => onOpen(b.id)} className="group flex w-full flex-1 flex-col text-left">
+                <div className="flex w-full flex-1 flex-col">
                   <div className="flex w-full gap-4">
                     <BookCover
                       bookId={b.id}
@@ -608,10 +609,10 @@ export default function Library({
                     </div>
                   </div>
 
-                  <p className="mt-3 text-sm leading-relaxed text-muted">{b.blurb}</p>
+                  <p className="mt-3 text-sm leading-relaxed text-muted max-sm:line-clamp-2">{b.blurb}</p>
 
                   {readingAidSummary(b) && (
-                    <p className="mt-2.5 flex items-center gap-1.5 text-[11px] font-medium text-accent">
+                    <p className="mt-2 flex items-center gap-1.5 text-[11px] text-muted">
                       <BookOpenText size={12} strokeWidth={1.6} aria-hidden="true" />
                       {readingAidSummary(b)}
                     </p>
@@ -633,20 +634,13 @@ export default function Library({
                     </div>
                   )}
 
-                  <p className="mt-auto flex w-full items-center gap-1 pt-3 text-sm font-medium text-accent">
-                    <span className="truncate">
-                      {progress
-                        ? `${bookPct >= 100 ? 'Revisit' : 'Continue'} · ${b.chapters[progress.chapter]?.title ?? `Chapter ${progress.chapter + 1}`}`
-                        : 'Start reading'}
-                    </span>
-                    <ArrowRight
-                      size={14}
-                      strokeWidth={1.5}
-                      className="shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
-                      aria-hidden="true"
-                    />
-                  </p>
-                </button>
+                  {progress && (
+                    <p className="mt-2 truncate text-[11px] text-muted">
+                      {bookPct >= 100 ? 'Last open at' : 'You’re at'}{' '}
+                      {b.chapters[progress.chapter]?.title ?? `Chapter ${progress.chapter + 1}`}
+                    </p>
+                  )}
+                </div>
 
                 <div className="mt-3 space-y-2.5 border-t border-line pt-3 text-xs">
                   {previewOpen && b.openingLine && (
@@ -655,8 +649,25 @@ export default function Library({
                     </blockquote>
                   )}
 
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div>
+                  <div className="flex flex-wrap items-center gap-x-2.5 gap-y-2 sm:gap-x-4">
+                    {/* Its ::after covers the card, so a click anywhere opens the book. No press transform:
+                        that would shrink the ::after to the button mid-click and lose the click. */}
+                    <button
+                      type="button"
+                      aria-label={`${openLabel} ${b.title}`}
+                      onClick={() => onOpen(b.id)}
+                      className="mr-auto inline-flex items-center gap-1 rounded-lg bg-accent px-3 py-1.5 font-medium text-bg transition-colors after:absolute after:inset-0 after:z-10 after:rounded-2xl hover:bg-accent/90 active:transform-none! pointer-coarse:min-h-10"
+                    >
+                      {openLabel}
+                      <ArrowRight
+                        size={13}
+                        strokeWidth={1.5}
+                        className="shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
+                    </button>
+
+                    <div className="relative z-20 flex items-center">
                       {b.openingLine && (
                         <button
                           type="button"
@@ -682,18 +693,18 @@ export default function Library({
                         type="button"
                         aria-label={`Remove imported book ${b.title}`}
                         onClick={() => setPendingRemoval(b)}
-                        className="inline-flex items-center gap-1 text-muted hover:text-ink"
+                        className="relative z-20 inline-flex items-center gap-1 text-muted hover:text-ink pointer-coarse:min-h-10"
                       >
                         <Trash2 size={13} strokeWidth={1.5} aria-hidden="true" />
                         <span>Remove</span>
                       </button>
                     ) : (
                       canCache && (
-                        <div className="flex items-center gap-2">
+                        <div className="relative z-20 flex items-center gap-2">
                           {state.status === 'idle' && (
                             <button
                               type="button"
-                              aria-label={`Save ${b.title} offline`}
+                              aria-label={`Save offline: ${b.title}`}
                               onClick={() => void handleDownload(b)}
                               className="inline-flex items-center gap-1 text-muted transition-colors hover:text-ink pointer-coarse:min-h-10"
                             >
@@ -837,15 +848,15 @@ export default function Library({
           </div>
 
           <div
-            className="relative grid grid-cols-14 items-end gap-1.5 pt-2"
+            className="relative grid grid-cols-7 items-end gap-x-1.5 gap-y-3 pt-2 sm:grid-cols-14"
             role="group"
             aria-label="14-day reading activity"
             onMouseLeave={() => setHoveredDayKey(null)}
           >
-            {/* Dashed benchmark line indicating daily reading goal */}
+            {/* Dashed line at the daily reading goal; on phones the days take two rows, so it is hidden */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-x-0 bottom-[22px] h-14"
+              className="pointer-events-none absolute inset-x-0 bottom-[22px] h-14 max-sm:hidden"
             >
               <div
                 className="absolute inset-x-0 border-t border-dashed border-accent/35"

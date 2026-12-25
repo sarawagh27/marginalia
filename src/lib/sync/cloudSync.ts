@@ -4,9 +4,11 @@ import {
   doc,
   getDoc,
   getDocs,
+  getDocsFromServer,
   onSnapshot,
   query,
   setDoc,
+  waitForPendingWrites,
   where,
   writeBatch,
   type Unsubscribe,
@@ -14,6 +16,7 @@ import {
 import type { BookMeta, Chapter } from '../../types'
 import type { Bookmark } from './bookmarks'
 import type { Highlight } from './highlights'
+import type { ShareLink } from './shares'
 import type { CompletedChapter, DayLog } from './stats'
 import type { Progress, Settings } from './storage'
 import type { VocabEntry } from '../reader/vocab'
@@ -29,6 +32,7 @@ export interface CloudUserSnapshot {
   bookmarks: Bookmark[]
   highlights: Highlight[]
   customBooks: BookMeta[]
+  shares: ShareLink[]
 }
 
 export interface RemoteUserSnapshot {
@@ -42,6 +46,8 @@ export interface RemoteUserSnapshot {
   bookmarks: Bookmark[]
   highlights: Highlight[]
   customBooks: BookMeta[]
+  /** null when the project's rules don't cover shares yet */
+  shares: ShareLink[] | null
 }
 
 export function stripUndefined<T>(value: T): T {
@@ -107,6 +113,7 @@ export function mergeSnapshots(
   bookmarksToUpload: Bookmark[]
   highlightsToUpload: Highlight[]
   booksToUpload: BookMeta[]
+  sharesToUpload: ShareLink[]
 } {
   const pushSettings =
     remote.settings === null || localSettingsUpdatedAt > remote.settingsUpdatedAt
@@ -188,6 +195,12 @@ export function mergeSnapshots(
   }
   const customBooks = Array.from(bookMap.values())
 
+  const { merged: shares, toUpload: sharesToUpload } = mergeById(
+    local.shares,
+    remote.shares ?? [],
+    (s) => s.id,
+  )
+
   return {
     merged: {
       settings,
@@ -199,6 +212,7 @@ export function mergeSnapshots(
       bookmarks,
       highlights,
       customBooks,
+      shares,
     },
     pushSettings,
     pushActivity,
@@ -207,7 +221,29 @@ export function mergeSnapshots(
     bookmarksToUpload,
     highlightsToUpload,
     booksToUpload,
+    sharesToUpload: remote.shares ? sharesToUpload : [],
   }
+}
+
+const isDenied = (err: unknown) => (err as { code?: string } | null)?.code === 'permission-denied'
+
+/**
+ * Shares were added after the other collections. If the published rules are older than the app,
+ * only the link list goes without sync, instead of everything.
+ */
+async function fetchShares(uid: string): Promise<ShareLink[] | null> {
+  try {
+    const snap = await getDocs(collection(db, 'users', uid, 'shares'))
+    return snap.docs.map((d) => toShare(d.data()))
+  } catch (err) {
+    if (isDenied(err)) return null
+    throw err
+  }
+}
+
+function toShare(data: unknown): ShareLink {
+  const { updatedAt: _ignored, ...share } = data as ShareLink & { updatedAt?: number }
+  return share
 }
 
 export async function fetchRemoteSnapshot(uid: string): Promise<RemoteUserSnapshot> {
@@ -219,6 +255,7 @@ export async function fetchRemoteSnapshot(uid: string): Promise<RemoteUserSnapsh
     bookmarksSnap,
     highlightsSnap,
     booksSnap,
+    shares,
   ] = await Promise.all([
     getDoc(doc(db, 'users', uid, 'state', 'settings')),
     getDoc(doc(db, 'users', uid, 'state', 'activity')),
@@ -227,6 +264,7 @@ export async function fetchRemoteSnapshot(uid: string): Promise<RemoteUserSnapsh
     getDocs(collection(db, 'users', uid, 'bookmarks')),
     getDocs(collection(db, 'users', uid, 'highlights')),
     getDocs(collection(db, 'users', uid, 'customBooks')),
+    fetchShares(uid),
   ])
 
   const settingsData = settingsSnap.exists()
@@ -285,7 +323,19 @@ export async function fetchRemoteSnapshot(uid: string): Promise<RemoteUserSnapsh
     bookmarks,
     highlights,
     customBooks,
+    shares,
   }
+}
+
+/** True once the server has every write made so far; false if that takes too long (e.g. offline). */
+export async function waitForWrites(timeoutMs = 5000): Promise<boolean> {
+  return Promise.race([
+    waitForPendingWrites(db).then(
+      () => true,
+      () => false,
+    ),
+    new Promise<boolean>((resolve) => setTimeout(() => resolve(false), timeoutMs)),
+  ])
 }
 
 export async function pushSettingsCloud(uid: string, settings: Settings): Promise<void> {
@@ -359,6 +409,14 @@ export async function removeHighlightCloud(uid: string, highlightId: string): Pr
   await deleteDoc(doc(db, 'users', uid, 'highlights', highlightId))
 }
 
+export async function pushShareCloud(uid: string, share: ShareLink): Promise<void> {
+  await setDoc(doc(db, 'users', uid, 'shares', share.id), { ...share, updatedAt: Date.now() })
+}
+
+export async function removeShareCloud(uid: string, id: string): Promise<void> {
+  await deleteDoc(doc(db, 'users', uid, 'shares', id))
+}
+
 export async function pushCustomBookCloud(
   uid: string,
   meta: BookMeta,
@@ -405,6 +463,41 @@ export async function removeCustomBookCloud(uid: string, bookId: string): Promis
   }
 }
 
+const USER_COLLECTIONS = [
+  'state',
+  'progress',
+  'vocab',
+  'bookmarks',
+  'highlights',
+  'customBooks',
+  'customBookChapters',
+  'shares',
+]
+
+/** Delete everything stored for an account. Reads from the server so nothing uncached is missed. */
+export async function deleteUserCloud(uid: string): Promise<void> {
+  const CHUNK = 400
+  for (const name of USER_COLLECTIONS) {
+    // The rules allow 'state' documents by name only, so that collection can't be listed
+    const refs =
+      name === 'state'
+        ? ['settings', 'activity'].map((id) => doc(db, 'users', uid, 'state', id))
+        : await getDocsFromServer(collection(db, 'users', uid, name)).then(
+            (snap) => snap.docs.map((d) => d.ref),
+            (err) => {
+              // Rules older than the app: nothing can have been stored there
+              if (name === 'shares' && isDenied(err)) return []
+              throw err
+            },
+          )
+    for (let i = 0; i < refs.length; i += CHUNK) {
+      const batch = writeBatch(db)
+      for (const ref of refs.slice(i, i + CHUNK)) batch.delete(ref)
+      await batch.commit()
+    }
+  }
+}
+
 export async function fetchCustomChapterCloud(
   uid: string,
   bookId: string,
@@ -446,6 +539,7 @@ export interface CloudListeners {
   onBookmarks: (bookmarks: Bookmark[]) => void
   onHighlights: (highlights: Highlight[]) => void
   onCustomBooks: (books: BookMeta[]) => void
+  onShares: (shares: ShareLink[]) => void
 }
 
 export async function uploadMergedDeltas(
@@ -482,6 +576,9 @@ export async function uploadMergedDeltas(
   for (const meta of result.booksToUpload) {
     const chapters = getLocalChapters(meta.id) ?? []
     tasks.push(pushCustomBookCloud(uid, meta, chapters))
+  }
+  for (const share of result.sharesToUpload) {
+    tasks.push(pushShareCloud(uid, share))
   }
   await Promise.all(tasks)
 }
@@ -570,6 +667,19 @@ export function subscribeUserCloud(uid: string, listeners: CloudListeners): Unsu
       })
       listeners.onCustomBooks(list)
     }),
+  )
+
+  unsubs.push(
+    onSnapshot(
+      collection(db, 'users', uid, 'shares'),
+      (snap) => {
+        if (snap.metadata.hasPendingWrites) return
+        const list = snap.docs.map((d) => toShare(d.data()))
+        list.sort((a, b) => b.savedAt - a.savedAt)
+        listeners.onShares(list)
+      },
+      () => {}, // Not in the published rules yet: keep this device's list
+    ),
   )
 
   return () => {

@@ -438,7 +438,7 @@ export default function SettingsPanel({
               <div className="flex items-center gap-2">
                 <button
                   type="button"
-                  aria-label="Smaller text"
+                  aria-label="Smaller text, A−"
                   disabled={settings.fontSize <= 14}
                   onClick={() => onChange({ ...settings, fontSize: settings.fontSize - 1 })}
                   className="min-h-9 min-w-10 cursor-pointer rounded-lg border border-line bg-bg text-[13px] font-medium hover:bg-raised disabled:opacity-40"
@@ -459,7 +459,7 @@ export default function SettingsPanel({
                 />
                 <button
                   type="button"
-                  aria-label="Larger text"
+                  aria-label="Larger text, A+"
                   disabled={settings.fontSize >= 36}
                   onClick={() => onChange({ ...settings, fontSize: settings.fontSize + 1 })}
                   className="min-h-9 min-w-10 cursor-pointer rounded-lg border border-line bg-bg text-[13px] font-medium hover:bg-raised disabled:opacity-40"

@@ -1,6 +1,8 @@
 import { Check, Copy, Download, Link2, X } from 'lucide-react'
 import { useId, useMemo, useState } from 'react'
 import { createShareablePassage } from '../../lib/sync/passagesApi'
+import { makeSnippet } from '../../lib/sync/bookmarks'
+import type { ShareLink } from '../../lib/sync/shares'
 import {
   copyQuoteCardImage,
   downloadQuoteCard,
@@ -13,6 +15,8 @@ import ModalDialog from './ModalDialog'
 interface Props {
   open: boolean
   input: QuoteCardInput | null
+  /** Called with each new link that can be deleted later */
+  onShared: (share: ShareLink) => void
   onClose: () => void
 }
 
@@ -24,12 +28,13 @@ const THEMES: { id: QuoteCardTheme; label: string; bg: string; dot: string }[] =
   { id: 'midnight', label: 'Midnight', bg: '#0c0e14', dot: '#95b5d8' },
 ]
 
-export default function QuoteCardModal({ open, input, onClose }: Props) {
+export default function QuoteCardModal({ open, input, onShared, onClose }: Props) {
   const titleId = useId()
   const [theme, setTheme] = useState<QuoteCardTheme>('edition')
   const [includeUrl, setIncludeUrl] = useState(true)
   const [copied, setCopied] = useState(false)
   const [linkCopied, setLinkCopied] = useState<'postgres' | 'stateless' | null>(null)
+  const [holdsPassage, setHoldsPassage] = useState(false)
   const [sharingLink, setSharingLink] = useState(false)
   const [copyError, setCopyError] = useState<string | null>(null)
 
@@ -77,6 +82,18 @@ export default function QuoteCardModal({ open, input, onClose }: Props) {
         cover: input.cover,
         theme,
       })
+      // Before copying: if the clipboard fails the link still exists and must stay deletable
+      if (res.deleteKey) {
+        onShared({
+          id: res.id,
+          key: res.deleteKey,
+          bookTitle: input.bookTitle,
+          chapterTitle: input.chapterTitle ?? 'Passage',
+          snippet: makeSnippet(input.quote),
+          savedAt: Date.now(),
+        })
+      }
+      setHoldsPassage(res.storage === 'stateless')
       const shareUrl = `${window.location.origin}${res.path}`
       await navigator.clipboard?.writeText(shareUrl)
       setLinkCopied(res.storage)
@@ -167,6 +184,18 @@ export default function QuoteCardModal({ open, input, onClose }: Props) {
         {copyError && (
           <p role="alert" className="text-xs text-accent">
             {copyError}
+          </p>
+        )}
+
+        {holdsPassage && (
+          <p role="status" className="text-xs text-muted">
+            The passage is stored in this link itself, so it can’t be deleted later.
+          </p>
+        )}
+
+        {input.note?.trim() && input.bookId && !input.bookId.startsWith('custom-') && (
+          <p className="text-xs text-muted">
+            A passage link includes your note. Anyone with the link can read it.
           </p>
         )}
 

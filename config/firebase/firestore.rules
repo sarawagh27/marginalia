@@ -17,7 +17,7 @@ rules_version = '2';
 // 2. Document: /users/{userId}/state/activity
 //    Fields (all required, no extras):
 //      - stats: map (size <= 2000) - daily reading seconds keyed by YYYY-MM-DD
-//      - freezes: list (size <= 500) - streak freeze date keys
+//      - freezes: list (size <= 500) - streak freeze date keys, each YYYY-MM-DD
 //      - completed: list (size <= 5000) - completed chapter entries
 //      - updatedAt: number (0..10000000000000) - sync timestamp in ms
 //
@@ -87,6 +87,17 @@ rules_version = '2';
 //      - chapterIndex: int (0..10000, immutable)
 //      - title: string (1..500)
 //      - paragraphs: list (size <= 5000, validated Paragraph entries)
+//      - updatedAt: number (0..10000000000000)
+//
+// 9. Collection: /users/{userId}/shares/{shareId}
+//    Document ID: shareId (matches data.id) - passage links the reader created, so they can delete them
+//    Fields (all required, no extras):
+//      - id: string (1..16, == shareId)
+//      - key: string (16..128) - secret that deletes the public passage
+//      - bookTitle: string (1..300)
+//      - chapterTitle: string (1..500)
+//      - snippet: string (0..500)
+//      - savedAt: number (0..10000000000000)
 //      - updatedAt: number (0..10000000000000)
 //
 // ============================================================================
@@ -257,7 +268,9 @@ service cloud.firestore {
              (!('openingLine' in m) || isValidString(m.openingLine, 0, 500)) &&
              (!('custom' in m) || m.custom is bool) &&
              isValidList(m.chapters, 5000) &&
-             (m.chapters.size() == 0 || isValidChapterRef(m.chapters[0]));
+             (m.chapters.size() == 0 ||
+              (isValidChapterRef(m.chapters[0]) &&
+               isValidChapterRef(m.chapters[m.chapters.size() - 1])));
     }
 
     function isValidParagraph(p) {
@@ -265,7 +278,8 @@ service cloud.firestore {
              hasOnlyAllowedFields(p, ['id', 'text', 'modern', 'speaker', 'kind']) &&
              hasRequiredFields(p, ['id', 'text']) &&
              isValidString(p.id, 1, 120) &&
-             isValidString(p.text, 1, 50000) &&
+             // Some imports are one huge paragraph; Firestore's 1 MiB document limit is the real cap
+             isValidString(p.text, 1, 1000000) &&
              (!('modern' in p) || isValidString(p.modern, 0, 50000)) &&
              (!('speaker' in p) || isValidString(p.speaker, 0, 200)) &&
              (!('kind' in p) || p.kind in ['speech', 'stage']);
@@ -273,6 +287,7 @@ service cloud.firestore {
 
     // ========================================================================
     // Domain Validators (Applied on BOTH create and update)
+    // Rules can't loop, so long lists of maps are checked at the first and last item only.
     // ========================================================================
 
     function isValidSettingsDoc(data) {
@@ -285,9 +300,13 @@ service cloud.firestore {
       return hasExactFields(data, ['stats', 'freezes', 'completed', 'updatedAt']) &&
              isValidMap(data.stats, 2000) &&
              isValidList(data.freezes, 500) &&
-             (data.freezes.size() == 0 || isValidString(data.freezes[0], 1, 20)) &&
+             // Rules have no loops, but joining the list lets one pattern check every date
+             (data.freezes.size() == 0 ||
+              data.freezes.join(',').matches('[0-9]{4}-[0-9]{2}-[0-9]{2}(,[0-9]{4}-[0-9]{2}-[0-9]{2})*')) &&
              isValidList(data.completed, 5000) &&
-             (data.completed.size() == 0 || isValidCompletedEntry(data.completed[0])) &&
+             (data.completed.size() == 0 ||
+              (isValidCompletedEntry(data.completed[0]) &&
+               isValidCompletedEntry(data.completed[data.completed.size() - 1]))) &&
              isValidEpochMs(data.updatedAt);
     }
 
@@ -388,7 +407,23 @@ service cloud.firestore {
              chapterDocId == data.bookId + '__ch_' + string(data.chapterIndex) &&
              isValidString(data.title, 1, 500) &&
              isValidList(data.paragraphs, 5000) &&
-             (data.paragraphs.size() == 0 || isValidParagraph(data.paragraphs[0])) &&
+             (data.paragraphs.size() == 0 ||
+              (isValidParagraph(data.paragraphs[0]) &&
+               isValidParagraph(data.paragraphs[data.paragraphs.size() - 1]))) &&
+             isValidEpochMs(data.updatedAt);
+    }
+
+    function isValidShareDoc(data, shareId) {
+      return hasExactFields(data, [
+               'id', 'key', 'bookTitle', 'chapterTitle', 'snippet', 'savedAt', 'updatedAt'
+             ]) &&
+             isValidString(data.id, 1, 16) &&
+             data.id == shareId &&
+             isValidString(data.key, 16, 128) &&
+             isValidString(data.bookTitle, 1, 300) &&
+             isValidString(data.chapterTitle, 1, 500) &&
+             isValidString(data.snippet, 0, 500) &&
+             isValidEpochMs(data.savedAt) &&
              isValidEpochMs(data.updatedAt);
     }
 
@@ -471,6 +506,13 @@ service cloud.firestore {
                          isValidCustomBookChapterDoc(request.resource.data, chapterDocId) &&
                          (!('bookId' in resource.data) || areImmutableFieldsUnchanged(['bookId'])) &&
                          (!('chapterIndex' in resource.data) || areImmutableFieldsUnchanged(['chapterIndex']));
+        allow delete: if isOwner(userId);
+      }
+
+      // 9. Shared passage links and their delete keys
+      match /shares/{shareId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId) && isValidShareDoc(request.resource.data, shareId);
         allow delete: if isOwner(userId);
       }
     }

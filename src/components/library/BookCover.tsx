@@ -266,7 +266,7 @@ export default function BookCover({
           }}
         >
           <img
-            src={`${base}covers/shelf/${encodeURIComponent(bookId)}.webp`}
+            src={`${base}covers/${isLg ? 'shelf' : 'small'}/${encodeURIComponent(bookId)}.webp`}
             alt=""
             loading={isSm ? 'eager' : 'lazy'}
             decoding="async"
@@ -300,19 +300,17 @@ export default function BookCover({
             }}
           />
 
-          {/* Flush top-right foil colophon tab matching showcase */}
-          {!isSm && (
+          {/* Flush top-right foil colophon tab matching showcase; illegible below the large size */}
+          {isLg && (
             <span
               aria-hidden="true"
               style={{
                 background: collectorSpec.tabBg,
                 color: collectorSpec.tabInk,
               }}
-              className={`pointer-events-none absolute right-0 top-0 z-10 flex items-center justify-center shadow-sm ${
-                isLg ? 'h-4 w-4' : 'h-3 w-3'
-              }`}
+              className="pointer-events-none absolute right-0 top-0 z-10 flex h-4 w-4 items-center justify-center shadow-sm"
             >
-              <SpineColophon className={isLg ? 'h-2.5 w-2.5' : 'h-2 w-2'} />
+              <SpineColophon className="h-2.5 w-2.5" />
             </span>
           )}
 

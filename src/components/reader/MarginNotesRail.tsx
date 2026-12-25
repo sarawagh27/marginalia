@@ -172,13 +172,13 @@ export default function MarginNotesRail({
       )}
 
       {visibleGlosses.length > 0 && (
-        <div className="space-y-1.5 border-l border-line pl-3">
+        <div className="space-y-0.5 border-l border-line pl-3">
           {visibleGlosses.map((g) => (
             <button
               key={g.term}
               type="button"
               onClick={() => onSelectGloss(`${paragraphId}:gloss:${g.term}`, g.term, paragraphText)}
-              className="block w-full text-left text-[11px] leading-snug text-muted transition-colors hover:text-ink"
+              className="block min-h-6 w-full text-left text-[11px] leading-snug text-muted transition-colors hover:text-ink"
             >
               <span className="font-medium text-ink">{g.term}</span>: {g.meaning}
             </button>

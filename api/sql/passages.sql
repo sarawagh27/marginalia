@@ -3,10 +3,10 @@
 -- name: CreateSharedPassage
 INSERT INTO shared_passages (
   id, book_id, book_title, author, chapter_index, chapter_title,
-  paragraph_id, quote, note, cover, theme
+  paragraph_id, quote, note, cover, theme, delete_hash
 ) VALUES (
   $1, $2, $3, $4, $5, $6,
-  $7, $8, $9, $10, $11
+  $7, $8, $9, $10, $11, $12
 )
 RETURNING id, book_id, book_title, author, chapter_index, chapter_title,
           paragraph_id, quote, note, cover, theme, views, created_at;
@@ -18,13 +18,14 @@ WHERE id = $1
 RETURNING id, book_id, book_title, author, chapter_index, chapter_title,
           paragraph_id, quote, note, cover, theme, views, created_at;
 
--- name: ListRecentPassagesByBook
-SELECT id, book_id, book_title, author, chapter_index, chapter_title,
-       paragraph_id, quote, note, cover, theme, views, created_at
-FROM shared_passages
-WHERE book_id = $1
-ORDER BY created_at DESC
-LIMIT $2;
+-- name: DeleteSharedPassage
+DELETE FROM shared_passages
+WHERE id = $1 AND delete_hash = $2
+RETURNING id;
+
+-- name: DeleteOldRateLimits
+DELETE FROM passage_rate_limits
+WHERE window_start < NOW() - INTERVAL '1 day';
 
 -- name: CheckAndIncrementRateLimit
 INSERT INTO passage_rate_limits (bucket_key, hits, window_start)
