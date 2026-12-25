@@ -159,3 +159,69 @@ export function clearAllReaderData(): void {
     // ignore
   }
 }
+
+/**
+ * Set by a deliberate sign-out and handled on the next page load:
+ * 'data' = wipe this browser's reader data, then 'cache' = Firestore's offline copy is still to clear.
+ * Not a `cr:` key, so backups and clearAllReaderData leave it alone.
+ */
+export const SIGN_OUT_KEY = 'marginalia.signOutCleanup'
+
+/** Account this browser's reader data belongs to. Not a `cr:` key, so it stays out of backups. */
+const OWNER_KEY = 'marginalia.dataOwner'
+
+export function saveDataOwner(uid: string): void {
+  try {
+    localStorage.setItem(OWNER_KEY, uid)
+  } catch {
+    // ignore
+  }
+}
+
+/** True when the data here came from a different account, e.g. one whose session expired. */
+export function belongsToAnotherAccount(uid: string): boolean {
+  try {
+    const owner = localStorage.getItem(OWNER_KEY)
+    return owner !== null && owner !== uid
+  } catch {
+    return false
+  }
+}
+
+function clearSignedOutData(): void {
+  clearAllReaderData()
+  localStorage.removeItem(SETTINGS_KEY)
+  localStorage.removeItem(OWNER_KEY)
+}
+
+/** Wipe reader data now, and tell the next load and any other open tab to do the same. */
+export function beginSignOutCleanup(): void {
+  try {
+    localStorage.setItem(SIGN_OUT_KEY, 'data')
+    clearSignedOutData()
+  } catch {
+    // storage unavailable: there is nothing saved to wipe
+  }
+}
+
+/**
+ * Run before the app reads storage: catches anything written between sign-out and reload.
+ * Happens once, so a cache that is slow to clear never costs the next reader their data.
+ */
+export function finishSignOutCleanup(): void {
+  try {
+    if (localStorage.getItem(SIGN_OUT_KEY) !== 'data') return
+    clearSignedOutData()
+    localStorage.setItem(SIGN_OUT_KEY, 'cache')
+  } catch {
+    // ignore
+  }
+}
+
+export function signOutCleanupPending(): boolean {
+  try {
+    return localStorage.getItem(SIGN_OUT_KEY) !== null
+  } catch {
+    return false
+  }
+}

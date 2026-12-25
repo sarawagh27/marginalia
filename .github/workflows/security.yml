@@ -29,7 +29,7 @@ jobs:
       - name: Audit production dependencies
         run: |
           npm audit --omit=dev || true
-          npm audit --omit=dev --audit-level=critical
+          npm audit --omit=dev --audit-level=high
 
       - name: Check for tracked secret files
         run: |

@@ -1,4 +1,11 @@
-import { allowPassageWrite, ensurePassageSchema, generatePassageId, getSql } from '../_db.js'
+import {
+  allowPassageWrite,
+  ensurePassageSchema,
+  generateDeleteKey,
+  generatePassageId,
+  getSql,
+  hashDeleteKey,
+} from '../_db.js'
 
 interface CreatePassagePayload {
   bookId?: unknown
@@ -16,39 +23,6 @@ interface CreatePassagePayload {
 function cleanStr(value: unknown, maxLen: number): string {
   if (typeof value !== 'string') return ''
   return value.trim().slice(0, maxLen)
-}
-
-export async function GET(request: Request): Promise<Response> {
-  const sql = getSql()
-  if (!sql) {
-    return Response.json({ configured: false, passages: [] })
-  }
-
-  try {
-    await ensurePassageSchema(sql)
-    const url = new URL(request.url)
-    const bookId = cleanStr(url.searchParams.get('bookId'), 64)
-    const rows = bookId
-      ? await sql`
-          SELECT id, book_id, book_title, author, chapter_index, chapter_title,
-                 paragraph_id, quote, note, cover, theme, views, created_at
-          FROM shared_passages
-          WHERE book_id = ${bookId}
-          ORDER BY created_at DESC
-          LIMIT 20
-        `
-      : await sql`
-          SELECT id, book_id, book_title, author, chapter_index, chapter_title,
-                 paragraph_id, quote, note, cover, theme, views, created_at
-          FROM shared_passages
-          ORDER BY created_at DESC
-          LIMIT 20
-        `
-    return Response.json({ configured: true, passages: rows })
-  } catch (err) {
-    console.error('GET /api/passages failed:', err)
-    return Response.json({ error: 'Database query failed' }, { status: 500 })
-  }
 }
 
 export async function POST(request: Request): Promise<Response> {
@@ -99,19 +73,21 @@ export async function POST(request: Request): Promise<Response> {
     }
 
     const id = generatePassageId(8)
+    const deleteKey = generateDeleteKey()
     const rows = await sql`
       INSERT INTO shared_passages (
         id, book_id, book_title, author, chapter_index, chapter_title,
-        paragraph_id, quote, note, cover, theme
+        paragraph_id, quote, note, cover, theme, delete_hash
       ) VALUES (
         ${id}, ${bookId}, ${bookTitle}, ${author}, ${chapterIndex}, ${chapterTitle},
-        ${paragraphId}, ${quote}, ${note}, ${cover}, ${theme}
+        ${paragraphId}, ${quote}, ${note}, ${cover}, ${theme},
+        ${hashDeleteKey(deleteKey)}
       )
       RETURNING id, book_id, book_title, author, chapter_index, chapter_title,
                 paragraph_id, quote, note, cover, theme, views, created_at
     `
     return Response.json(
-      { id, path: `/p/${id}`, storage: 'postgres', passage: rows[0] },
+      { id, path: `/p/${id}`, storage: 'postgres', deleteKey, passage: rows[0] },
       { status: 201 },
     )
   } catch (err) {

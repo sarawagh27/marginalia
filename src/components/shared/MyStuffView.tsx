@@ -21,11 +21,13 @@ import {
   masteryLabel,
   type VocabEntry,
 } from '../../lib/reader/vocab'
+import { assertImportSize } from '../../lib/books/importLimits'
 import type { Bookmark } from '../../lib/sync/bookmarks'
 import { HIGHLIGHT_COLORS, type Highlight, type HighlightColor } from '../../lib/sync/highlights'
 import { downloadText, exportBackup, exportNotesMarkdown, exportVocabCsv, importBackup } from '../../lib/sync/backup'
 import { type QuoteCardInput } from '../../lib/sync/quoteCard'
 import { bookProgressPct, type CompletedChapter } from '../../lib/sync/stats'
+import type { ShareLink } from '../../lib/sync/shares'
 import type { BookMeta } from '../../types'
 import { isSpeechSupported, speakSingleWord } from '../../lib/reader/speech'
 import BookCover from '../library/BookCover'
@@ -36,6 +38,9 @@ interface Props {
   vocab: VocabEntry[]
   bookmarks: Bookmark[]
   highlights: Highlight[]
+  shares: ShareLink[]
+  onShared: (share: ShareLink) => void
+  onDeleteShare: (share: ShareLink) => Promise<void>
   books?: BookMeta[]
   completed?: CompletedChapter[]
   totalMinutes?: number
@@ -48,7 +53,7 @@ interface Props {
   onClose: () => void
 }
 
-type Tab = 'words' | 'bookmarks' | 'highlights' | 'ledger' | 'backup'
+type Tab = 'words' | 'bookmarks' | 'highlights' | 'links' | 'ledger' | 'backup'
 type StudyMode = 'flashcard' | 'quiz'
 type WordFilter = 'all' | 'due' | 'learning' | 'mastered'
 
@@ -244,6 +249,7 @@ function Backup({
   const onImport = async (file: File | undefined) => {
     if (!file) return
     try {
+      assertImportSize(file, 'backup')
       const count = importBackup(await file.text())
       setMessage(`Restored ${count} items. Reloading…`)
       window.setTimeout(() => window.location.reload(), 800)
@@ -333,10 +339,86 @@ function Backup({
   )
 }
 
+function SharedLinks({
+  shares,
+  onDelete,
+}: {
+  shares: ShareLink[]
+  onDelete: (share: ShareLink) => Promise<void>
+}) {
+  const [busyId, setBusyId] = useState<string | null>(null)
+  const [message, setMessage] = useState<string | null>(null)
+
+  const copy = async (share: ShareLink) => {
+    try {
+      await navigator.clipboard.writeText(`${window.location.origin}/p/${share.id}`)
+      setMessage('Link copied.')
+    } catch {
+      setMessage('Could not copy the link.')
+    }
+  }
+
+  const remove = async (share: ShareLink) => {
+    if (!window.confirm('Delete this link? It will stop working for everyone who has it.')) return
+    setBusyId(share.id)
+    setMessage(null)
+    try {
+      await onDelete(share)
+      setMessage('Link deleted.')
+    } catch (e) {
+      setMessage(e instanceof Error ? e.message : 'Could not delete the link.')
+    } finally {
+      setBusyId(null)
+    }
+  }
+
+  return (
+    <>
+      {message && (
+        <p role="status" className="mb-3 text-xs font-medium text-accent">
+          {message}
+        </p>
+      )}
+      {shares.length === 0 && (
+        <div className="rounded-2xl border border-line bg-card p-6 text-sm text-muted">
+          No shared links. When you copy a passage link from a quote card, it appears here so you can
+          delete it later.
+        </div>
+      )}
+      <ul className="space-y-3">
+        {shares.map((s) => (
+          <li key={s.id} className="rounded-2xl border border-line bg-card p-4">
+            <p className="reading text-sm italic">“{s.snippet}”</p>
+            <p className="mt-2 text-xs text-muted">
+              {s.bookTitle} · {s.chapterTitle} · Shared {new Date(s.savedAt).toLocaleDateString()}
+            </p>
+            <div className="mt-3 flex gap-4 text-xs font-medium">
+              <button type="button" onClick={() => void copy(s)} className="text-accent hover:underline">
+                Copy link
+              </button>
+              <button
+                type="button"
+                disabled={busyId !== null}
+                onClick={() => void remove(s)}
+                className="text-muted hover:text-ink disabled:opacity-50"
+              >
+                {busyId === s.id ? 'Deleting…' : 'Delete link'}
+              </button>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </>
+  )
+}
+
 export default function MyStuffView({
   vocab,
   bookmarks,
   highlights,
+  shares,
+  onShared,
+  onDeleteShare,
   books = [],
   completed = [],
   totalMinutes = 0,
@@ -379,6 +461,7 @@ export default function MyStuffView({
     { id: 'words', label: `Words (${vocab.length})` },
     { id: 'bookmarks', label: `Bookmarks (${bookmarks.length})` },
     { id: 'highlights', label: `Highlights (${highlights.length})` },
+    { id: 'links', label: `Shared links (${shares.length})` },
     { id: 'ledger', label: 'Ledger' },
     { id: 'backup', label: 'Backup' },
   ]
@@ -647,13 +730,20 @@ export default function MyStuffView({
                   </button>
                   <button
                     type="button"
-                    onClick={() =>
+                    onClick={() => {
+                      const book = books.find((b) => b.id === h.bookId)
+                      // The note stays out: a passage link is public
                       setQuoteCardInput({
                         quote: h.quote,
                         bookTitle: h.bookTitle,
                         bookId: h.bookId,
+                        author: book?.author,
+                        cover: book?.cover,
+                        chapterIndex: h.chapter,
+                        chapterTitle: h.chapterTitle,
+                        paragraphId: h.paragraphId,
                       })
-                    }
+                    }}
                     className="inline-flex items-center gap-1 text-muted hover:text-ink"
                   >
                     <ImageDown size={12} strokeWidth={1.5} aria-hidden="true" />
@@ -672,6 +762,8 @@ export default function MyStuffView({
           </ul>
         </>
       )}
+
+      {tab === 'links' && <SharedLinks shares={shares} onDelete={onDeleteShare} />}
 
       {tab === 'ledger' && (
         <div className="space-y-5">
@@ -750,6 +842,7 @@ export default function MyStuffView({
       {tab === 'backup' && <Backup vocab={vocab} highlights={highlights} bookmarks={bookmarks} />}
 
       <QuoteCardModal
+        onShared={onShared}
         open={quoteCardInput !== null}
         input={quoteCardInput}
         onClose={() => setQuoteCardInput(null)}

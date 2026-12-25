@@ -5,15 +5,18 @@ import { ArrowLeft, Bookmark, LibraryBig, Search, SlidersHorizontal, User as Use
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { BookMeta, Chapter } from './types'
 import {
-  clearAllReaderData,
-  DEFAULT_SETTINGS,
+  beginSignOutCleanup,
+  belongsToAnotherAccount,
   loadAllProgress,
   loadOnboarded,
   loadProgress,
   loadSettings,
   saveAllProgress,
+  saveDataOwner,
   saveOnboarded,
   saveSettings,
+  SIGN_OUT_KEY,
+  signOutCleanupPending,
   type ModernMode,
   type Progress,
   type Settings,
@@ -28,6 +31,8 @@ import {
   type Highlight,
   type HighlightColor,
 } from './lib/sync/highlights'
+import { deleteSharedPassage } from './lib/sync/passagesApi'
+import { loadShares, saveShares, type ShareLink } from './lib/sync/shares'
 import {
   deleteCustomBook,
   loadAllCustomChapters,
@@ -56,10 +61,12 @@ import {
   pushHighlightCloud,
   pushProgressCloud,
   pushSettingsCloud,
+  pushShareCloud,
   pushVocabEntryCloud,
   removeBookmarkCloud,
   removeCustomBookCloud,
   removeHighlightCloud,
+  removeShareCloud,
   removeVocabEntryCloud,
 } from './lib/sync/lazyCloud'
 import { buildDocumentTitle, buildPath, parseRoute, appBaseUrl } from './lib/sync/routes'
@@ -72,6 +79,7 @@ import Toast from './components/shared/Toast'
 import UserAvatar from './components/shared/UserAvatar'
 
 const AboutModal = lazy(() => import('./components/shared/AboutModal'))
+const AccountSwitchDialog = lazy(() => import('./components/shared/AccountSwitchDialog'))
 const AuthModal = lazy(() => import('./components/shared/AuthModal'))
 const ImportBookModal = lazy(() => import('./components/library/ImportBookModal'))
 const IntroView = lazy(() => import('./components/intro/IntroView'))
@@ -130,6 +138,7 @@ export default function App() {
   const [vocab, setVocab] = useState<VocabEntry[]>(loadVocab)
   const [bookmarks, setBookmarks] = useState<BookmarkItem[]>(loadBookmarks)
   const [highlights, setHighlights] = useState<Highlight[]>(loadHighlights)
+  const [shares, setShares] = useState<ShareLink[]>(loadShares)
   const [stats, setStats] = useState<DayLog>(loadStats)
   const [freezes, setFreezes] = useState<string[]>(loadFreezes)
   const [completed, setCompleted] = useState<CompletedChapter[]>(loadCompleted)
@@ -157,12 +166,16 @@ export default function App() {
     return true
   })
   const [user, setUser] = useState<User | null>(null)
+  /** Signed in, but this browser holds another account's data: nothing syncs until the reader chooses */
+  const [switchingTo, setSwitchingTo] = useState<User | null>(null)
   const [syncStatus, setSyncStatus] = useState<SyncStatus>('guest')
   const [syncError, setSyncError] = useState<string | null>(null)
   const [lastSyncedAt, setLastSyncedAt] = useState<number | null>(null)
   const [syncNonce, setSyncNonce] = useState(0)
   // Firebase is large, so guests only download it if they open sign-in
-  const [cloudWanted, setCloudWanted] = useState(landingUrl.includes('oobCode'))
+  const [cloudWanted, setCloudWanted] = useState(
+    () => landingUrl.includes('oobCode') || signOutCleanupPending(),
+  )
   if (showAuth && !cloudWanted) setCloudWanted(true)
   const [view, setView] = useState<View>(initialRoute.kind === 'saved' ? 'saved' : 'read')
   const savedScroll = useRef(0)
@@ -175,6 +188,11 @@ export default function App() {
   const dirtyActivityRef = useRef(false)
   const checkedReturnRef = useRef(false)
   const progressPushTimerRef = useRef<number | undefined>(undefined)
+  const pendingProgressRef = useRef<{ bookId: string; progress: Progress } | null>(null)
+  /** Account whose first merge has fully uploaded; until then this device may hold the only copy */
+  const uploadedUidRef = useRef<string | null>(null)
+  /** Set while an account is being deleted, so background sync can't write data back */
+  const deletingRef = useRef(false)
 
   const latestRef = useRef({
     settings,
@@ -185,6 +203,7 @@ export default function App() {
     bookmarks,
     highlights,
     customBooks,
+    shares,
   })
   useEffect(() => {
     latestRef.current = {
@@ -196,8 +215,9 @@ export default function App() {
       bookmarks,
       highlights,
       customBooks,
+      shares,
     }
-  }, [settings, stats, freezes, completed, vocab, bookmarks, highlights, customBooks])
+  }, [settings, stats, freezes, completed, vocab, bookmarks, highlights, customBooks, shares])
 
   useEffect(() => {
     let cancelled = false
@@ -236,6 +256,7 @@ export default function App() {
   useEffect(() => saveVocab(vocab), [vocab])
   useEffect(() => saveBookmarks(bookmarks), [bookmarks])
   useEffect(() => saveHighlights(highlights), [highlights])
+  useEffect(() => saveShares(shares), [shares])
   useEffect(() => saveStats(stats), [stats])
   useEffect(() => saveFreezes(freezes), [freezes])
   useEffect(() => saveCompleted(completed), [completed])
@@ -270,6 +291,15 @@ export default function App() {
     return () => window.clearTimeout(timer)
   }, [cloudWanted])
 
+  // Signed out in another tab: reload so this one drops the old reader's data too
+  useEffect(() => {
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === SIGN_OUT_KEY && e.newValue === 'data') window.location.reload()
+    }
+    window.addEventListener('storage', onStorage)
+    return () => window.removeEventListener('storage', onStorage)
+  }, [])
+
   // Load Firebase, observe Auth and run initial merge + realtime cross-device sync
   useEffect(() => {
     if (!cloudWanted) return
@@ -285,12 +315,18 @@ export default function App() {
     }
 
     const start = async () => {
-      const [{ auth, firebaseConfigured, EMAIL_LINK_STORAGE_KEY }, fb, cloud] = await Promise.all([
+      const [
+        { auth, clearSignedOutCache, firebaseConfigured, EMAIL_LINK_STORAGE_KEY },
+        fb,
+        cloud,
+      ] = await Promise.all([
         import('./lib/sync/firebase'),
         import('firebase/auth'),
         import('./lib/sync/cloudSync'),
       ])
       if (cancelled || !firebaseConfigured) return
+      await clearSignedOutCache()
+      if (cancelled) return
 
       if (!checkedReturnRef.current) {
         checkedReturnRef.current = true
@@ -319,21 +355,28 @@ export default function App() {
 
       unsubAuth = fb.onAuthStateChanged(auth, (nextUser) => {
         stopCloud()
-        setUser(nextUser)
-        if (!nextUser) {
+        // Checked before setUser, because every change is sent to `user` from then on
+        const blocked = nextUser !== null && belongsToAnotherAccount(nextUser.uid)
+        setSwitchingTo(blocked ? nextUser : null)
+        setUser(blocked ? null : nextUser)
+        if (blocked) setShowAuth(false)
+        if (!nextUser || blocked) {
           setSyncStatus('guest')
           setSyncError(null)
           setLastSyncedAt(null)
           return
         }
+        saveDataOwner(nextUser.uid)
 
         setSyncStatus(navigator.onLine ? 'syncing' : 'offline')
         setSyncError(null)
+        // The reader may sign out or switch account while the first sync is still running
+        const stale = () => cancelled || auth.currentUser?.uid !== nextUser.uid
 
         void (async () => {
           try {
             const remote = await cloud.fetchRemoteSnapshot(nextUser.uid)
-            if (cancelled) return
+            if (stale()) return
             const cur = latestRef.current
             const mergeResult = cloud.mergeSnapshots(
               { ...cur, progress: loadAllProgress() },
@@ -349,6 +392,7 @@ export default function App() {
             setBookmarks(merged.bookmarks)
             setHighlights(merged.highlights)
             setCustomBooks(merged.customBooks)
+            setShares(merged.shares)
             saveAllProgress(merged.progress)
             if (
               remote.settings !== null ||
@@ -360,7 +404,8 @@ export default function App() {
             }
 
             await cloud.uploadMergedDeltas(nextUser.uid, mergeResult, loadAllCustomChapters)
-            if (cancelled) return
+            if (stale()) return
+            uploadedUidRef.current = nextUser.uid
 
             unsubCloud = cloud.subscribeUserCloud(nextUser.uid, {
               onSettings: (s) => setSettings((prev) => ({ ...s, ambientSound: prev.ambientSound })),
@@ -374,12 +419,13 @@ export default function App() {
               onBookmarks: (b) => setBookmarks(b),
               onHighlights: (h) => setHighlights(h),
               onCustomBooks: (cb) => setCustomBooks(cb),
+              onShares: (list) => setShares(list),
             })
 
             setSyncStatus(navigator.onLine ? 'synced' : 'offline')
             if (navigator.onLine) setLastSyncedAt(Date.now())
           } catch (err) {
-            if (cancelled) return
+            if (stale()) return
             setSyncStatus(navigator.onLine ? 'error' : 'offline')
             if (navigator.onLine) {
               setSyncError(err instanceof Error ? err.message : 'Cloud sync unavailable')
@@ -402,7 +448,7 @@ export default function App() {
   useEffect(() => {
     if (!user) return
     const flush = () => {
-      if (!dirtyActivityRef.current) return
+      if (!dirtyActivityRef.current || deletingRef.current) return
       dirtyActivityRef.current = false
       const cur = latestRef.current
       void pushActivityCloud(user.uid, cur.stats, cur.freezes, cur.completed).catch(() => {
@@ -638,6 +684,16 @@ export default function App() {
     setHighlights((list) => list.filter((h) => h.id !== id))
     if (user) void removeHighlightCloud(user.uid, id).catch(() => {})
   }
+  const addShare = (share: ShareLink) => {
+    setShares((list) => [share, ...list])
+    if (user) void pushShareCloud(user.uid, share).catch(() => {})
+  }
+  /** Rejects if the link is still up, so the reader keeps the key and can try again */
+  const deleteShare = async (share: ShareLink) => {
+    await deleteSharedPassage(share.id, share.key)
+    setShares((list) => list.filter((s) => s.id !== share.id))
+    if (user) void removeShareCloud(user.uid, share.id).catch(() => {})
+  }
   const useFreeze = (key: string) => {
     setFreezes((list) => {
       if (list.includes(key)) return list
@@ -688,34 +744,65 @@ export default function App() {
     (bookId: string, progress: Progress) => {
       if (!user) return
       window.clearTimeout(progressPushTimerRef.current)
+      pendingProgressRef.current = { bookId, progress }
       progressPushTimerRef.current = window.setTimeout(() => {
+        pendingProgressRef.current = null
+        if (deletingRef.current) return
         void pushProgressCloud(user.uid, bookId, progress).catch(() => {})
       }, 1500)
     },
     [user],
   )
 
-  const handleBeforeSignOut = async () => {
-    if (!user) return
+  /** Sends anything unsent. Resolves to whether the account now has everything on this device. */
+  const handleBeforeSignOut = async (): Promise<boolean> => {
+    if (!user) return true
+    const cloud = await import('./lib/sync/cloudSync')
+    // Not awaited one by one: offline, a Firestore write never settles. waitForWrites has a time limit.
+    window.clearTimeout(progressPushTimerRef.current)
+    const pending = pendingProgressRef.current
+    pendingProgressRef.current = null
+    if (pending) {
+      void cloud.pushProgressCloud(user.uid, pending.bookId, pending.progress).catch(() => {})
+    }
     if (dirtyActivityRef.current) {
       dirtyActivityRef.current = false
       const cur = latestRef.current
-      await pushActivityCloud(user.uid, cur.stats, cur.freezes, cur.completed).catch(() => {})
+      void cloud.pushActivityCloud(user.uid, cur.stats, cur.freezes, cur.completed).catch(() => {
+        dirtyActivityRef.current = true
+      })
+    }
+    return (await cloud.waitForWrites()) && uploadedUidRef.current === user.uid
+  }
+
+  const handleDeleteCloudData = async (alsoLinks: boolean) => {
+    if (!user) return
+    deletingRef.current = true
+    try {
+      // Links first: their keys are part of the data about to be deleted
+      if (alsoLinks) for (const share of shares) await deleteSharedPassage(share.id, share.key)
+      const cloud = await import('./lib/sync/cloudSync')
+      await cloud.deleteUserCloud(user.uid)
+    } catch (err) {
+      deletingRef.current = false
+      throw err
     }
   }
 
+  /** Wipe this browser's reader data and start again, as whoever is signed in now */
   const handleAfterSignOut = () => {
-    clearAllReaderData()
-    setVocab([])
-    setBookmarks([])
-    setHighlights([])
-    setStats({})
-    setFreezes([])
-    setCompleted([])
-    setCustomBooks([])
-    setSettings(DEFAULT_SETTINGS)
-    setOpen(null)
-    setView('read')
+    beginSignOutCleanup()
+    // A fresh page is the only point where Firestore lets its offline copy be deleted
+    window.location.reload()
+  }
+
+  /** Back out of a sign-in, leaving the other account's data as it was */
+  const cancelAccountSwitch = async () => {
+    const [{ auth }, { signOut }] = await Promise.all([
+      import('./lib/sync/firebase'),
+      import('firebase/auth'),
+    ])
+    await signOut(auth)
   }
 
   const finishOnboarding = useCallback((openBookId?: string) => {
@@ -1115,8 +1202,18 @@ export default function App() {
             }}
             onBeforeSignOut={handleBeforeSignOut}
             onAfterSignOut={handleAfterSignOut}
+            shareCount={shares.length}
+            onDeleteCloudData={handleDeleteCloudData}
             onRetrySync={() => setSyncNonce((n) => n + 1)}
             onClose={() => setShowAuth(false)}
+          />
+        )}
+
+        {switchingTo && (
+          <AccountSwitchDialog
+            email={switchingTo.email}
+            onRemove={handleAfterSignOut}
+            onCancel={cancelAccountSwitch}
           />
         )}
 
@@ -1137,6 +1234,9 @@ export default function App() {
             vocab={vocab}
             bookmarks={bookmarks}
             highlights={highlights}
+            shares={shares}
+            onShared={addShare}
+            onDeleteShare={deleteShare}
             books={books ?? []}
             completed={completed}
             totalMinutes={totalMinutesRead(stats)}
@@ -1276,6 +1376,7 @@ export default function App() {
               onRateChange={(readAloudRate) => updateSettings((s) => ({ ...s, readAloudRate }))}
               onVoiceChange={(readAloudVoice) => updateSettings((s) => ({ ...s, readAloudVoice }))}
               onSaveProgress={handleSaveProgress}
+              onShared={addShare}
               onOpenSettings={toggleStudio}
               onSettingsTriggerPointerDown={markStudioTriggerPress}
               onExitFocus={() => updateSettings((s) => ({ ...s, focusMode: false }))}

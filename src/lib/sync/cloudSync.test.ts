@@ -54,6 +54,7 @@ describe('cloudSync', () => {
         ],
         highlights: [],
         customBooks: [],
+        shares: [{ id: 'laptop', key: 'k', bookTitle: 'Pride', chapterTitle: 'Ch 1', snippet: 's', savedAt: 30 }, { id: 'phone', key: 'k', bookTitle: 'Pride', chapterTitle: 'Ch 1', snippet: 's', savedAt: 20 }],
       },
       {
         settings: DEFAULT_SETTINGS,
@@ -79,6 +80,7 @@ describe('cloudSync', () => {
         bookmarks: [],
         highlights: [],
         customBooks: [],
+        shares: [{ id: 'phone', key: 'k', bookTitle: 'Pride', chapterTitle: 'Ch 1', snippet: 's', savedAt: 20 }],
       },
       500,
     )
@@ -93,5 +95,7 @@ describe('cloudSync', () => {
     expect(result.vocabToUpload).toHaveLength(1)
     expect(result.bookmarksToUpload).toHaveLength(1)
     expect(result.merged.completed).toHaveLength(2)
+    expect(result.merged.shares.map((s) => s.id)).toEqual(['laptop', 'phone'])
+    expect(result.sharesToUpload.map((s) => s.id)).toEqual(['laptop'])
   })
 })

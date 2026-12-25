@@ -1,5 +1,5 @@
 import { neon, type NeonQueryFunction } from '@neondatabase/serverless'
-import { createHash, randomInt } from 'node:crypto'
+import { createHash, createHmac, randomBytes, randomInt } from 'node:crypto'
 
 export type SqlClient = NeonQueryFunction<false, false>
 
@@ -47,6 +47,7 @@ export async function ensurePassageSchema(sql: SqlClient): Promise<void> {
       window_start TIMESTAMPTZ NOT NULL DEFAULT NOW()
     )
   `
+  await sql`ALTER TABLE shared_passages ADD COLUMN IF NOT EXISTS delete_hash CHAR(64)`
   schemaReady = true
 }
 
@@ -60,12 +61,28 @@ export function generatePassageId(length = 8): string {
   return out
 }
 
+/** Secret given once to whoever creates a link; only its hash is stored. */
+export function generateDeleteKey(): string {
+  return randomBytes(24).toString('base64url')
+}
+
+export function hashDeleteKey(key: string): string {
+  return createHash('sha256').update(key).digest('hex')
+}
+
 export async function allowPassageWrite(sql: SqlClient, request: Request): Promise<boolean> {
   const rawIp =
     request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
     request.headers.get('x-real-ip') ||
     'unknown'
-  const ipHash = createHash('sha256').update(rawIp).digest('hex').slice(0, 24)
+  // Keyed, because there are few enough IPv4 addresses to hash them all and look one up.
+  // DATABASE_URL is the secret this server always has; changing it only restarts the counts.
+  const ipHash = createHmac('sha256', process.env.DATABASE_URL ?? '')
+    .update(rawIp)
+    .digest('hex')
+    .slice(0, 24)
+  // Only the last minute matters, so don't keep hashed addresses around
+  await sql`DELETE FROM passage_rate_limits WHERE window_start < NOW() - INTERVAL '1 day'`
   const rows = await sql`
     INSERT INTO passage_rate_limits (bucket_key, hits, window_start)
     VALUES (${`passages:${ipHash}`}, 1, NOW())

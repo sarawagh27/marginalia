@@ -18,6 +18,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint -c config/oxlint.json",
     "test": "vitest run",
+    "test:rules": "firebase emulators:exec --only firestore --project demo-marginalia --config config/firebase/firebase.json \"npx vitest run src/lib/sync/firestoreRules.test.ts\"",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -36,6 +37,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",

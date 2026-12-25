@@ -58,6 +58,7 @@ import ChapterDrawer from './ChapterDrawer'
 import MarginNotesRail from './MarginNotesRail'
 import ModalDialog from '../shared/ModalDialog'
 import ParagraphBlock from './ParagraphBlock'
+import type { ShareLink } from '../../lib/sync/shares'
 import QuoteCardModal from '../shared/QuoteCardModal'
 import ReadAloudBar, { type SleepTimerMode } from './ReadAloudBar'
 import WordDefinitionContent from './WordDefinitionContent'
@@ -87,6 +88,7 @@ interface Props {
   onRateChange: (rate: number) => void
   onVoiceChange: (voice: string) => void
   onSaveProgress?: (bookId: string, progress: Progress) => void
+  onShared: (share: ShareLink) => void
   onOpenSettings: () => void
   onSettingsTriggerPointerDown: () => void
   onExitFocus: () => void
@@ -238,6 +240,7 @@ export default function Reader({
   onRateChange,
   onVoiceChange,
   onSaveProgress,
+  onShared,
   onOpenSettings,
   onSettingsTriggerPointerDown,
   onExitFocus,
@@ -1768,6 +1771,7 @@ export default function Reader({
       />
 
       <QuoteCardModal
+        onShared={onShared}
         open={quoteCardInput !== null}
         input={
           quoteCardInput

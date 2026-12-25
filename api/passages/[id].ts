@@ -1,11 +1,13 @@
-import { ensurePassageSchema, getSql } from '../_db.js'
+import { ensurePassageSchema, getSql, hashDeleteKey } from '../_db.js'
 
 const ID_RE = /^[a-z0-9_-]{6,16}$/i
 
+function passageIdOf(request: Request): string {
+  return new URL(request.url).pathname.split('/').filter(Boolean).at(-1) ?? ''
+}
+
 export async function GET(request: Request): Promise<Response> {
-  const url = new URL(request.url)
-  const segments = url.pathname.split('/').filter(Boolean)
-  const id = segments[segments.length - 1] ?? ''
+  const id = passageIdOf(request)
   if (!ID_RE.test(id)) {
     return Response.json({ error: 'Invalid passage id' }, { status: 400 })
   }
@@ -34,5 +36,39 @@ export async function GET(request: Request): Promise<Response> {
   } catch (err) {
     console.error('GET /api/passages/[id] failed:', err)
     return Response.json({ error: 'Failed to fetch passage' }, { status: 500 })
+  }
+}
+
+/** Delete a passage. Needs the key returned when it was created, as `Authorization: Bearer <key>`. */
+export async function DELETE(request: Request): Promise<Response> {
+  const id = passageIdOf(request)
+  if (!ID_RE.test(id)) {
+    return Response.json({ error: 'Invalid passage id' }, { status: 400 })
+  }
+  const key = /^Bearer ([\w-]{16,128})$/.exec(request.headers.get('authorization') ?? '')?.[1]
+  if (!key) {
+    return Response.json({ error: 'Delete key required' }, { status: 401 })
+  }
+
+  const sql = getSql()
+  if (!sql) {
+    return Response.json({ error: 'Postgres DATABASE_URL not configured' }, { status: 501 })
+  }
+
+  try {
+    await ensurePassageSchema(sql)
+    const deleted = await sql`
+      DELETE FROM shared_passages
+      WHERE id = ${id} AND delete_hash = ${hashDeleteKey(key)}
+      RETURNING id
+    `
+    if (deleted.length > 0) return new Response(null, { status: 204 })
+    const existing = await sql`SELECT id FROM shared_passages WHERE id = ${id}`
+    return existing.length > 0
+      ? Response.json({ error: 'That key does not match this passage' }, { status: 403 })
+      : Response.json({ error: 'Passage not found' }, { status: 404 })
+  } catch (err) {
+    console.error('DELETE /api/passages/[id] failed:', err)
+    return Response.json({ error: 'Failed to delete passage' }, { status: 500 })
   }
 }

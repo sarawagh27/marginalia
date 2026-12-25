@@ -1,12 +1,14 @@
 import { getApp, getApps, initializeApp } from 'firebase/app'
 import { GoogleAuthProvider, getAuth } from 'firebase/auth'
 import {
+  clearIndexedDbPersistence,
   getFirestore,
   initializeFirestore,
   persistentLocalCache,
   persistentMultipleTabManager,
   type Firestore,
 } from 'firebase/firestore'
+import { SIGN_OUT_KEY, signOutCleanupPending } from './storage'
 
 const CUSTOM_AUTH_HOSTS = new Set(['read-marginalia.vercel.app'])
 
@@ -56,3 +58,15 @@ function initDb(): Firestore {
 }
 
 export const db = initDb()
+
+/**
+ * After a sign-out, delete Firestore's offline copy of that reader's data. Must run before Firestore
+ * is first used. If another tab blocks it, the marker stays and the next load tries again.
+ */
+export async function clearSignedOutCache(timeoutMs = 3000): Promise<void> {
+  if (!signOutCleanupPending()) return
+  const cleared = clearIndexedDbPersistence(db)
+    .then(() => localStorage.removeItem(SIGN_OUT_KEY))
+    .catch(() => {})
+  await Promise.race([cleared, new Promise((resolve) => setTimeout(resolve, timeoutMs))])
+}

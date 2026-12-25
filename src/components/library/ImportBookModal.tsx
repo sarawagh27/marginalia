@@ -2,6 +2,7 @@ import { FileText, Upload, X } from 'lucide-react'
 import { useId, useRef, useState } from 'react'
 import { buildImportedBook, parseImportedBook } from '../../lib/books/customBooks'
 import { extractEpub } from '../../lib/books/epubImport'
+import { assertImportSize } from '../../lib/books/importLimits'
 import { extractPdfText } from '../../lib/books/pdfImport'
 import type { BookCover, BookMeta, Chapter } from '../../types'
 import ModalDialog from '../shared/ModalDialog'
@@ -42,6 +43,7 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
 
     if (file.type === 'application/epub+zip' || lowerName.endsWith('.epub')) {
       try {
+        assertImportSize(file, 'EPUB')
         setPdfStatus('Reading EPUB…')
         const bytes = new Uint8Array(await file.arrayBuffer())
         const extracted = await extractEpub(bytes, (done, total) => {
@@ -61,6 +63,7 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
 
     if (file.type === 'application/pdf' || lowerName.endsWith('.pdf')) {
       try {
+        assertImportSize(file, 'PDF')
         setPdfStatus('Opening PDF…')
         const extracted = await extractPdfText(file, (page, total) => {
           setPdfStatus(`Reading PDF… page ${page} of ${total}`)
@@ -76,9 +79,13 @@ export default function ImportBookModal({ open, onClose, onImport }: Props) {
       return
     }
 
-    if (!title.trim()) setTitle(fallbackTitle)
-    const text = await file.text()
-    setRawText(text)
+    try {
+      assertImportSize(file, 'text')
+      setRawText(await file.text())
+      if (!title.trim()) setTitle(fallbackTitle)
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not read that file.')
+    }
   }
 
   const submit = (e: React.FormEvent) => {

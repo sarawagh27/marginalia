@@ -12,6 +12,9 @@ import '@fontsource/instrument-sans/latin-500.css'
 import '@fontsource/instrument-sans/latin-600.css'
 import './index.css'
 import App from './App.tsx'
+import { finishSignOutCleanup } from './lib/sync/storage'
+
+finishSignOutCleanup()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
