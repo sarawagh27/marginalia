@@ -69,6 +69,7 @@ import {
   removeShareCloud,
   removeVocabEntryCloud,
 } from './lib/sync/lazyCloud'
+import NotFound from './components/shared/NotFound'
 import { buildDocumentTitle, buildPath, parseRoute, appBaseUrl } from './lib/sync/routes'
 import { useReadingTimer } from './lib/sync/useReadingTimer'
 import type { SyncStatus } from './components/shared/AuthModal'
@@ -131,6 +132,7 @@ export default function App() {
   const [passageId, setPassageId] = useState<string | null>(
     initialRoute.kind === 'passage' ? initialRoute.passageId : null,
   )
+  const [missing, setMissing] = useState(initialRoute.kind === 'missing')
   const [pendingEmailLink, setPendingEmailLink] = useState(false)
   const [showAuth, setShowAuth] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
@@ -829,6 +831,8 @@ export default function App() {
         scroll: initialRoute.chapterIndex !== undefined ? 0 : (saved?.scroll ?? 0),
         nonce: nonce.current,
       })
+    } else {
+      setMissing(true)
     }
     setInitialReadPending(false)
   }, [books, initialRoute, initialReadPending])
@@ -837,6 +841,10 @@ export default function App() {
     const onPopState = () => {
       skippingUrlSyncRef.current = true
       const next = parseRoute(window.location.pathname)
+      setMissing(
+        next.kind === 'missing' ||
+          (next.kind === 'read' && books !== null && !books.some((b) => b.id === next.bookId)),
+      )
       setShowIntro(next.kind === 'about')
       setPassageId(next.kind === 'passage' ? next.passageId : null)
       setView(next.kind === 'saved' ? 'saved' : 'read')
@@ -912,7 +920,7 @@ export default function App() {
 
   // Keep browser URL & document title synchronized with the active route
   useEffect(() => {
-    if (typeof window === 'undefined' || !books) return
+    if (typeof window === 'undefined' || !books || missing || initialReadPending) return
     const chapterTitle = book && open ? book.chapters[open.chapter]?.title : undefined
     document.title = buildDocumentTitle({
       introActive,
@@ -951,7 +959,7 @@ export default function App() {
       }
     }
     lastRouteBookIdRef.current = book?.id ?? null
-  }, [books, introActive, onboardingActive, passageActive, passageId, view, book, open])
+  }, [books, missing, initialReadPending, introActive, onboardingActive, passageActive, passageId, view, book, open])
   const isLocalHost =
     typeof window !== 'undefined' &&
     (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
@@ -968,6 +976,8 @@ export default function App() {
           : book
             ? `/read/${book.custom ? 'custom' : book.id}`
             : '/library'
+
+  if (missing) return <NotFound />
 
   return (
     <div className={`min-h-screen bg-bg text-ink ${showTabs ? 'max-sm:pb-20' : ''}`}>
@@ -1081,7 +1091,7 @@ export default function App() {
 
             <button
               type="button"
-              aria-label="Account and cloud sync"
+              aria-label={`${accountLabel}: account and cloud sync`}
               onPointerEnter={() => void import('./components/shared/AuthModal')}
               onFocus={() => void import('./components/shared/AuthModal')}
               onClick={() => setShowAuth(true)}

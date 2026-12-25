@@ -63,7 +63,7 @@ jobs:
           pip install playwright
           playwright install chromium --with-deps
 
-      - name: E2E smoke test
+      - name: E2E smoke test and accessibility check
         run: |
           npx vite preview --port 4173 &
           SERVER_PID=$!
@@ -73,3 +73,7 @@ jobs:
             sleep 1
           done
           python tools/e2e_smoke.py
+          python tools/a11y.py phone & PHONE=$!
+          python tools/a11y.py laptop & LAPTOP=$!
+          wait $PHONE
+          wait $LAPTOP

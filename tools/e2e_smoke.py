@@ -235,7 +235,8 @@ with sync_playwright() as p:
     d.screenshot(path=f"{OUT_DIR}/auth-midnight.png")
     d.evaluate("document.documentElement.dataset.theme = 'light'")
     d_auth.get_by_role("button", name="Close account dialog").click()
-    d.get_by_role("button", name="Pride and Prejudice").first.click()
+    # anywhere on a card opens the book, not just its button (force: the button covers the title)
+    d.get_by_role("heading", name="Pride and Prejudice").first.click(force=True)
     expect(d.get_by_text("Key words in chapter")).to_be_visible()
     d.locator(".word", has_text="fortune").first.click()
     margin_def = d.get_by_role("region", name="Margin definition for fortune")
@@ -315,6 +316,16 @@ with sync_playwright() as p:
     d.goto(f"{URL.rstrip('/')}/p/s-{payload}")
     expect(d.get_by_text("A whole minute of bliss!")).to_be_visible()
     expect(d.get_by_role("button", name="Read in White Nights")).to_be_visible()
+
+    # Unknown addresses say so, and offer a way back
+    for path in ("nonsense", "read/not-a-book/1"):
+        d.goto(f"{URL.rstrip('/')}/{path}")
+        expect(d.get_by_role("heading", name="We couldn’t find that page")).to_be_visible()
+        assert d.url.endswith(path), f"{path} was redirected to {d.url}"
+    d.get_by_role("link", name="Go to the library").click()
+    expect(d.get_by_role("heading", name="Your library")).to_be_visible()
+    d.go_back()
+    expect(d.get_by_role("heading", name="We couldn’t find that page")).to_be_visible()
     b.close()
 
 print("ERRORS:", errors if errors else "none")

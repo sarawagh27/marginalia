@@ -4,9 +4,17 @@ export type AppRoute =
   | { kind: 'passage'; passageId: string }
   | { kind: 'read'; bookId: string; chapterIndex?: number }
   | { kind: 'library' }
+  | { kind: 'missing' }
 
 /** Parse a pathname into a structured Marginalia route. */
 export function parseRoute(pathname: string): AppRoute {
+  const base = appBaseUrl()
+  if (base !== '/' && pathname.startsWith(base)) pathname = pathname.slice(base.length - 1)
+  try {
+    decodeURIComponent(pathname)
+  } catch {
+    return { kind: 'missing' } // a broken % code, usually from a link cut short
+  }
   const clean = pathname.replace(/\/+$/, '') || '/'
   if (clean === '/' || clean === '/about') return { kind: 'about' }
   if (clean === '/library') return { kind: 'library' }
@@ -26,7 +34,7 @@ export function parseRoute(pathname: string): AppRoute {
     return { kind: 'read', bookId, chapterIndex }
   }
 
-  return { kind: 'about' }
+  return { kind: 'missing' }
 }
 
 /** Build a canonical browser pathname for a route. */

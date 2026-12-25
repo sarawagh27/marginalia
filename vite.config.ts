@@ -158,11 +158,6 @@ export default defineConfig({
             options: { cacheName: 'cover-art-v1', expiration: { maxEntries: 50 } },
           },
           {
-            urlPattern: /^https:\/\/fonts\.(?:googleapis|gstatic)\.com\/.*/i,
-            handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'google-fonts-v1', expiration: { maxEntries: 20 } },
-          },
-          {
             urlPattern: /^https:\/\/api\.dictionaryapi\.dev\/.*/i,
             handler: 'StaleWhileRevalidate',
             options: { cacheName: 'dictionary-api', expiration: { maxEntries: 500 } },
