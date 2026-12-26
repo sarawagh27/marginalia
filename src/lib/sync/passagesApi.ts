@@ -124,6 +124,9 @@ export async function deleteSharedPassage(id: string, key: string): Promise<void
     method: 'DELETE',
     headers: { Authorization: `Bearer ${key}` },
   }).catch(() => null)
+  if (res?.status === 429) {
+    throw new Error('Too many links deleted at once. Try again in a minute.')
+  }
   if (!res?.ok && res?.status !== 404) {
     throw new Error('Could not delete the shared link. Check your connection and try again.')
   }
@@ -145,12 +148,14 @@ interface ApiPassageRow {
   created_at?: string
 }
 
-export async function fetchSharedPassage(id: string): Promise<SharedPassageRecord | null> {
+/** null when there is no such passage; 'busy' when this address has opened too many just now. */
+export async function fetchSharedPassage(id: string): Promise<SharedPassageRecord | 'busy' | null> {
   if (id.startsWith('s-')) {
     return decodeStatelessPassage(id)
   }
   try {
     const res = await fetch(`/api/passages/${encodeURIComponent(id)}`)
+    if (res.status === 429) return 'busy'
     if (!res.ok) return null
     const data = (await res.json()) as { passage?: ApiPassageRow }
     const row = data.passage

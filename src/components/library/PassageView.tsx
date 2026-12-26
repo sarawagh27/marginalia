@@ -14,7 +14,7 @@ interface Props {
 export default function PassageView({ passageId, books, onOpenPassage, onOpenLibrary }: Props) {
   const [state, setState] = useState<{
     id: string
-    record: SharedPassageRecord | null
+    record: SharedPassageRecord | 'busy' | null
   }>({ id: '', record: null })
   const [copied, setCopied] = useState(false)
 
@@ -29,7 +29,8 @@ export default function PassageView({ passageId, books, onOpenPassage, onOpenLib
   }, [passageId])
 
   const loading = state.id !== passageId
-  const record = state.id === passageId ? state.record : null
+  const busy = !loading && state.record === 'busy'
+  const record = !loading && state.record !== 'busy' ? state.record : null
   const matchingBook = record ? books.find((b) => b.id === record.bookId) : undefined
 
   const copyLink = async () => {
@@ -77,11 +78,12 @@ export default function PassageView({ passageId, books, onOpenPassage, onOpenLib
         {!loading && !record && (
           <div className="space-y-4 rounded-2xl border border-line bg-card p-8">
             <h1 className="font-editorial text-2xl font-medium text-ink">
-              Passage link not found
+              {busy ? 'Too many passages opened at once' : 'Passage link not found'}
             </h1>
             <p className="text-sm leading-relaxed text-muted">
-              This passage link may have expired or been mistyped. You can explore the full public-domain
-              library directly in Marginalia.
+              {busy
+                ? 'We could not open this link just yet. Try again in a minute.'
+                : 'This passage link may have expired or been mistyped. You can explore the full public-domain library directly in Marginalia.'}
             </p>
             <button
               type="button"

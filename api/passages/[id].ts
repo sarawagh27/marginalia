@@ -1,4 +1,4 @@
-import { ensurePassageSchema, getSql, hashDeleteKey } from '../_db.js'
+import { allowPassageRequest, ensurePassageSchema, getSql, hashDeleteKey, rateLimited } from '../_db.js'
 
 const ID_RE = /^[a-z0-9_-]{6,16}$/i
 
@@ -22,6 +22,7 @@ export async function GET(request: Request): Promise<Response> {
 
   try {
     await ensurePassageSchema(sql)
+    if (!(await allowPassageRequest(sql, request, 'views'))) return rateLimited()
     const rows = await sql`
       UPDATE shared_passages
       SET views = views + 1
@@ -57,6 +58,7 @@ export async function DELETE(request: Request): Promise<Response> {
 
   try {
     await ensurePassageSchema(sql)
+    if (!(await allowPassageRequest(sql, request, 'deletes'))) return rateLimited()
     const deleted = await sql`
       DELETE FROM shared_passages
       WHERE id = ${id} AND delete_hash = ${hashDeleteKey(key)}

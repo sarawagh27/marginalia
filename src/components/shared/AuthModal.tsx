@@ -76,7 +76,8 @@ interface Props {
   counts: ReaderCounts
   goalMinutes?: number
   currentBook?: CurrentBookSummary | null
-  pendingEmailLink?: boolean
+  /** Emailed sign-in link waiting for the reader's address. The current URL may have lost its code. */
+  pendingEmailLink?: string | null
   onCompleteEmailLink?: () => void
   onResumeBook?: (bookId: string) => void
   onOpenSaved?: () => void
@@ -92,6 +93,9 @@ interface Props {
 
 /** Firebase only deletes accounts that signed in within the last 5 minutes; leave time to finish. */
 const RECENT_SIGN_IN_MS = 4 * 60_000
+
+/** For new passwords only: older accounts may have 6. Set the same minimum in Firebase's password policy. */
+const MIN_NEW_PASSWORD = 8
 
 function friendlyAuthError(err: unknown): string {
   const code = (err as { code?: string } | null)?.code ?? ''
@@ -120,7 +124,7 @@ function friendlyAuthError(err: unknown): string {
     return 'This login method is already connected to your account.'
   }
   if (code === 'auth/weak-password') {
-    return 'Choose a password of at least 6 characters.'
+    return `Choose a password of at least ${MIN_NEW_PASSWORD} characters.`
   }
   if (code === 'auth/invalid-email') {
     return 'Enter a valid email address.'
@@ -204,7 +208,7 @@ export default function AuthModal({
   counts,
   goalMinutes = 10,
   currentBook = null,
-  pendingEmailLink = false,
+  pendingEmailLink = null,
   onCompleteEmailLink,
   onResumeBook,
   onOpenSaved,
@@ -308,6 +312,10 @@ export default function AuthModal({
   const handleLinkEmail = async (e: FormEvent) => {
     e.preventDefault()
     if (!user || !email.trim() || !password) return
+    if (password.length < MIN_NEW_PASSWORD) {
+      setError(friendlyAuthError({ code: 'auth/weak-password' }))
+      return
+    }
     setError(null)
     setNotice(null)
     setBusy(true)
@@ -352,12 +360,12 @@ export default function AuthModal({
   const handleEmailLinkComplete = async (e: FormEvent) => {
     e.preventDefault()
     const clean = email.trim()
-    if (!clean) return
+    if (!clean || !pendingEmailLink) return
     setError(null)
     setNotice(null)
     setBusy(true)
     try {
-      await signInWithEmailLink(auth, clean, window.location.href)
+      await signInWithEmailLink(auth, clean, pendingEmailLink)
       window.localStorage.removeItem(EMAIL_LINK_STORAGE_KEY)
       onCompleteEmailLink?.()
       onClose()
@@ -371,6 +379,11 @@ export default function AuthModal({
   const handleEmailSubmit = async (e: FormEvent) => {
     e.preventDefault()
     if (!email.trim() || !password) return
+    // minLength alone misses passwords filled in by scripts
+    if (mode === 'signup' && password.length < MIN_NEW_PASSWORD) {
+      setError(friendlyAuthError({ code: 'auth/weak-password' }))
+      return
+    }
     setError(null)
     setNotice(null)
     setBusy(true)
@@ -878,10 +891,10 @@ export default function AuthModal({
                         type="password"
                         autoComplete="new-password"
                         required
-                        minLength={6}
+                        minLength={MIN_NEW_PASSWORD}
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
-                        placeholder="Choose a password (6+ chars)"
+                        placeholder={`Choose a password (${MIN_NEW_PASSWORD}+ chars)`}
                         aria-label="Password"
                         className="w-full rounded-lg border border-line bg-bg px-2.5 py-1.5 text-xs text-ink"
                       />
@@ -1226,10 +1239,10 @@ export default function AuthModal({
                           type={showPassword ? 'text' : 'password'}
                           autoComplete={mode === 'signup' ? 'new-password' : 'current-password'}
                           required
-                          minLength={6}
+                          minLength={mode === 'signup' ? MIN_NEW_PASSWORD : undefined}
                           value={password}
                           onChange={(e) => setPassword(e.target.value)}
-                          placeholder="At least 6 characters"
+                          placeholder={mode === 'signup' ? `At least ${MIN_NEW_PASSWORD} characters` : 'Your password'}
                           className="w-full rounded-xl border border-line bg-bg py-2 pl-3 pr-9 text-sm text-ink transition-colors placeholder:text-muted/60 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
                         />
                         <button

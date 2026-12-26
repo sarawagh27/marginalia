@@ -1,10 +1,11 @@
 import {
-  allowPassageWrite,
+  allowPassageRequest,
   ensurePassageSchema,
   generateDeleteKey,
   generatePassageId,
   getSql,
   hashDeleteKey,
+  rateLimited,
 } from '../_db.js'
 
 interface CreatePassagePayload {
@@ -64,13 +65,7 @@ export async function POST(request: Request): Promise<Response> {
 
   try {
     await ensurePassageSchema(sql)
-    const allowed = await allowPassageWrite(sql, request)
-    if (!allowed) {
-      return Response.json(
-        { error: 'Rate limit exceeded. Try again in a minute.' },
-        { status: 429 },
-      )
-    }
+    if (!(await allowPassageRequest(sql, request, 'passages'))) return rateLimited()
 
     const id = generatePassageId(8)
     const deleteKey = generateDeleteKey()

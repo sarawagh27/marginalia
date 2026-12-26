@@ -4,7 +4,7 @@ import { beforeEach, expect, it, vi } from 'vitest'
 // Stands in for Postgres: enough of the queries the API makes
 const rows = new Map<string, Record<string, unknown>>()
 const hashes = new Map<string, unknown>()
-let hits = 0
+const hits = new Map<string, number>()
 let statements: string[] = []
 let buckets: string[] = []
 vi.mock('@neondatabase/serverless', () => ({
@@ -12,8 +12,10 @@ vi.mock('@neondatabase/serverless', () => ({
     const text = parts.join('?')
     statements.push(text)
     if (text.includes('INSERT INTO passage_rate_limits')) {
-      buckets.push(String(values[0]))
-      return [{ hits: (hits += 1) }]
+      const bucket = String(values[0])
+      buckets.push(bucket)
+      hits.set(bucket, (hits.get(bucket) ?? 0) + 1)
+      return [{ hits: hits.get(bucket) }]
     }
     if (text.includes('INSERT INTO shared_passages')) {
       const row = { id: values[0], book_id: values[1], quote: values[7], note: values[8] }
@@ -43,7 +45,7 @@ const valid = JSON.stringify({ bookId: 'hamlet', bookTitle: 'Hamlet', quote: 'Wo
 beforeEach(() => {
   process.env.DATABASE_URL = 'postgres://fake'
   rows.clear()
-  hits = 0
+  hits.clear()
   statements = []
   buckets = []
 })
@@ -92,6 +94,25 @@ it('keys rate-limit records so an address cannot be guessed from its hash', asyn
 it('refuses the 21st passage in a minute', async () => {
   for (let i = 0; i < 20; i += 1) expect((await post(valid)).status).toBe(201)
   expect((await post(valid)).status).toBe(429)
+})
+
+it('limits views and deletes separately from sharing', async () => {
+  const { id, deleteKey } = (await (await post(valid)).json()) as { id: string; deleteKey: string }
+  const url = `${URL_BASE}/${id}`
+  const view = () => byId.GET(new Request(url))
+  const remove = (key: string) =>
+    byId.DELETE(new Request(url, { method: 'DELETE', headers: { Authorization: `Bearer ${key}` } }))
+
+  for (let i = 0; i < 120; i += 1) expect((await view()).status).toBe(200)
+  statements = []
+  expect((await view()).status).toBe(429)
+  expect(statements.some((s) => s.includes('UPDATE shared_passages'))).toBe(false) // not counted
+
+  for (let i = 0; i < 60; i += 1) expect((await remove('x'.repeat(32))).status).toBe(403)
+  expect((await remove(deleteKey)).status).toBe(429)
+  expect(rows.has(id)).toBe(true)
+
+  expect((await post(valid)).status).toBe(201)
 })
 
 it('deletes a passage only with the key from its creation', async () => {

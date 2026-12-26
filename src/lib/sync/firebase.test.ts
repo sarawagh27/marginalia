@@ -12,7 +12,7 @@ vi.mock('firebase/firestore', () => ({
   persistentMultipleTabManager: vi.fn(),
 }))
 
-import { clearSignedOutCache } from './firebase'
+import { clearSignedOutCache, EMAIL_LINK_STORAGE_KEY } from './firebase'
 import { beginSignOutCleanup, finishSignOutCleanup, SIGN_OUT_KEY } from './storage'
 
 beforeEach(() => {
@@ -24,6 +24,7 @@ it('wipes reader data once, then leaves only the cache to clear', () => {
   localStorage.setItem('cr:vocab', '[1]')
   localStorage.setItem('cr:settings', '{}')
   localStorage.setItem('cr:onboarded', '1')
+  localStorage.setItem(EMAIL_LINK_STORAGE_KEY, 'reader@example.test') // a link never opened
   beginSignOutCleanup()
   expect(Object.keys(localStorage).sort()).toEqual(['cr:onboarded', SIGN_OUT_KEY])
 
