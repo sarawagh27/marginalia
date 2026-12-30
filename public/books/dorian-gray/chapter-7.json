@@ -3,235 +3,434 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "“I suppose you have heard the news, Basil?” said Lord Henry that evening as Hallward was shown into a little private room at the Bristol where dinner had been laid for three."
+      "text": "“I suppose you have heard the news, Basil?” said Lord Henry that evening as Hallward was shown into a little private room at the Bristol where dinner had been laid for three.",
+      "modern": "“I suppose you have heard the news, Basil?” said Lord Henry that evening when Hallward was led into a small private room at the Bristol hotel, where dinner was set for three people."
     },
     {
       "id": "p2",
-      "text": "“No, Harry,” answered the artist, giving his hat and coat to the bowing waiter. “What is it? Nothing about politics, I hope! They don’t interest me. There is hardly a single person in the House of Commons worth painting, though many of them would be the better for a little whitewashing.”"
+      "text": "“No, Harry,” answered the artist, giving his hat and coat to the bowing waiter. “What is it? Nothing about politics, I hope! They don’t interest me. There is hardly a single person in the House of Commons worth painting, though many of them would be the better for a little whitewashing.”",
+      "modern": "“No, Harry,” answered the artist, as he handed his hat and coat to the bowing waiter. “What is it? I hope it is not about politics! They do not interest me. There is hardly anyone in the House of Commons worth painting, even though many of them could use a moral cleanup.”"
     },
     {
       "id": "p3",
-      "text": "“Dorian Gray is engaged to be married,” said Lord Henry, watching him as he spoke."
+      "text": "“Dorian Gray is engaged to be married,” said Lord Henry, watching him as he spoke.",
+      "modern": "“Dorian Gray is engaged to be married,” said Lord Henry, watching him closely as he spoke."
     },
     {
       "id": "p4",
-      "text": "Hallward started and then frowned. “Dorian engaged to be married!” he cried. “Impossible!”"
+      "text": "Hallward started and then frowned. “Dorian engaged to be married!” he cried. “Impossible!”",
+      "modern": "Hallward jumped in surprise and then frowned. “Dorian engaged to be married!” he cried. “That is impossible!”"
     },
     {
       "id": "p5",
-      "text": "“It is perfectly true.”"
+      "text": "“It is perfectly true.”",
+      "modern": "“It is completely true.”"
     },
     {
       "id": "p6",
-      "text": "“To whom?”"
+      "text": "“To whom?”",
+      "modern": "“To whom?”"
     },
     {
       "id": "p7",
-      "text": "“To some little actress or other.”"
+      "text": "“To some little actress or other.”",
+      "modern": "“To some minor actress.”"
     },
     {
       "id": "p8",
-      "text": "“I can’t believe it. Dorian is far too sensible.”"
+      "text": "“I can’t believe it. Dorian is far too sensible.”",
+      "modern": "“I cannot believe it. Dorian has far too much common sense.”"
     },
     {
       "id": "p9",
-      "text": "“Dorian is far too wise not to do foolish things now and then, my dear Basil.”"
+      "text": "“Dorian is far too wise not to do foolish things now and then, my dear Basil.”",
+      "modern": "“Dorian is much too wise not to do silly things once in a while, my dear Basil.”"
     },
     {
       "id": "p10",
-      "text": "“Marriage is hardly a thing that one can do now and then, Harry.”"
+      "text": "“Marriage is hardly a thing that one can do now and then, Harry.”",
+      "modern": "“Marriage is hardly something a person can do once in a while, Harry.”"
     },
     {
       "id": "p11",
-      "text": "“Except in America,” rejoined Lord Henry languidly. “But I didn’t say he was married. I said he was engaged to be married. There is a great difference. I have a distinct remembrance of being married, but I have no recollection at all of being engaged. I am inclined to think that I never was engaged.”"
+      "text": "“Except in America,” rejoined Lord Henry languidly. “But I didn’t say he was married. I said he was engaged to be married. There is a great difference. I have a distinct remembrance of being married, but I have no recollection at all of being engaged. I am inclined to think that I never was engaged.”",
+      "modern": "“Except in America,” Lord Henry replied in a lazy tone. “But I did not say he was married. I said he was engaged to be married. There is a big difference. I clearly remember being married, but I have no memory at all of being engaged. I think I was probably never engaged.”"
     },
     {
       "id": "p12",
-      "text": "“But think of Dorian’s birth, and position, and wealth. It would be absurd for him to marry so much beneath him.”"
+      "text": "“But think of Dorian’s birth, and position, and wealth. It would be absurd for him to marry so much beneath him.”",
+      "modern": "“But think of Dorian’s family, social rank, and money. It would be ridiculous for him to marry so far below his station.”"
     },
     {
       "id": "p13",
-      "text": "“If you want to make him marry this girl, tell him that, Basil. He is sure to do it, then. Whenever a man does a thoroughly stupid thing, it is always from the noblest motives.”"
+      "text": "“If you want to make him marry this girl, tell him that, Basil. He is sure to do it, then. Whenever a man does a thoroughly stupid thing, it is always from the noblest motives.”",
+      "modern": "“If you want to make him marry this girl, Basil, tell him that. He is sure to do it then. (That is sarcastic.) Whenever a man does a completely foolish thing, it always comes from the noblest reasons.”"
     },
     {
       "id": "p14",
-      "text": "“I hope the girl is good, Harry. I don’t want to see Dorian tied to some vile creature, who might degrade his nature and ruin his intellect.”"
+      "text": "“I hope the girl is good, Harry. I don’t want to see Dorian tied to some vile creature, who might degrade his nature and ruin his intellect.”",
+      "modern": "“I hope the girl is a good person, Harry. I do not want to see Dorian stuck with some awful creature who might lower his character and ruin his mind.”"
     },
     {
       "id": "p15",
-      "text": "“Oh, she is better than good—she is beautiful,” murmured Lord Henry, sipping a glass of vermouth and orange-bitters. “Dorian says she is beautiful, and he is not often wrong about things of that kind. Your portrait of him has quickened his appreciation of the personal appearance of other people. It has had that excellent effect, amongst others. We are to see her to-night, if that boy doesn’t forget his appointment.”"
+      "text": "“Oh, she is better than good—she is beautiful,” murmured Lord Henry, sipping a glass of vermouth and orange-bitters. “Dorian says she is beautiful, and he is not often wrong about things of that kind. Your portrait of him has quickened his appreciation of the personal appearance of other people. It has had that excellent effect, amongst others. We are to see her to-night, if that boy doesn’t forget his appointment.”",
+      "modern": "“Oh, she is better than good—she is beautiful,” Lord Henry whispered, taking a sip of his vermouth and orange-bitters. “Dorian says she is beautiful, and he is usually right about those kinds of things. Your portrait of him has sharpened his taste for how other people look. It has had that great effect, among others. We are going to see her tonight, if that boy does not forget his plans.”"
     },
     {
       "id": "p16",
-      "text": "“Are you serious?”"
+      "text": "“Are you serious?”",
+      "modern": "“Are you being serious?”"
     },
     {
       "id": "p17",
-      "text": "“Quite serious, Basil. I should be miserable if I thought I should ever be more serious than I am at the present moment.”"
+      "text": "“Quite serious, Basil. I should be miserable if I thought I should ever be more serious than I am at the present moment.”",
+      "modern": "“It is quite serious, Basil. I would be very unhappy if I thought I could ever be more serious than I am right now.”"
     },
     {
       "id": "p18",
-      "text": "“But do you approve of it, Harry?” asked the painter, walking up and down the room and biting his lip. “You can’t approve of it, possibly. It is some silly infatuation.”"
+      "text": "“But do you approve of it, Harry?” asked the painter, walking up and down the room and biting his lip. “You can’t approve of it, possibly. It is some silly infatuation.”",
+      "modern": "“But do you think this is a good thing, Harry?” asked the painter, as he walked back and forth across the room and bit his lip. “You cannot possibly think it is a good thing. It is just a foolish crush.”"
     },
     {
       "id": "p19",
-      "text": "“I never approve, or disapprove, of anything now. It is an absurd attitude to take towards life. We are not sent into the world to air our moral prejudices. I never take any notice of what common people say, and I never interfere with what charming people do. If a personality fascinates me, whatever mode of expression that personality selects is absolutely delightful to me. Dorian Gray falls in love with a beautiful girl who acts Juliet, and proposes to marry her. Why not? If he wedded Messalina, he would be none the less interesting. You know I am not a champion of marriage. The real drawback to marriage is that it makes one unselfish. And unselfish people are colourless. They lack individuality. Still, there are certain temperaments that marriage makes more complex. They retain their egotism, and add to it many other egos. They are forced to have more than one life. They become more highly organized, and to be highly organized is, I should fancy, the object of man’s existence. Besides, every experience is of value, and whatever one may say against marriage, it is certainly an experience. I hope that Dorian Gray will make this girl his wife, passionately adore her for six months, and then suddenly become fascinated by some one else. He would be a wonderful study.”"
+      "text": "“I never approve, or disapprove, of anything now. It is an absurd attitude to take towards life. We are not sent into the world to air our moral prejudices. I never take any notice of what common people say, and I never interfere with what charming people do. If a personality fascinates me, whatever mode of expression that personality selects is absolutely delightful to me. Dorian Gray falls in love with a beautiful girl who acts Juliet, and proposes to marry her. Why not? If he wedded Messalina, he would be none the less interesting. You know I am not a champion of marriage. The real drawback to marriage is that it makes one unselfish. And unselfish people are colourless. They lack individuality. Still, there are certain temperaments that marriage makes more complex. They retain their egotism, and add to it many other egos. They are forced to have more than one life. They become more highly organized, and to be highly organized is, I should fancy, the object of man’s existence. Besides, every experience is of value, and whatever one may say against marriage, it is certainly an experience. I hope that Dorian Gray will make this girl his wife, passionately adore her for six months, and then suddenly become fascinated by some one else. He would be a wonderful study.”",
+      "modern": "“I never say whether things are good or bad now. It is a silly way to live. We are not put on earth to show off our moral beliefs. I never pay attention to what ordinary people say, and I never stop charming people from doing what they want. If an interesting person draws me in, whatever way that person chooses to show themselves is wonderful to me. Dorian Gray falls in love with a pretty girl who plays Juliet, and he wants to marry her. Why not? If he married Messalina, he would still be just as interesting. You know I do not support marriage. The real problem with marriage is that it makes a person unselfish. And unselfish people are boring and lack personality. Even so, marriage makes some kinds of people more complicated. They keep their selfishness and take on the traits of other people too. They are forced to live more than one life. They become more developed, and being well developed must be the main goal of human life. Also, every new thing you go through is useful, and no matter what people say against marriage, it is definitely something to go through. I hope Dorian Gray marries this girl, loves her wildly for six months, and then suddenly falls in love with someone else. He would make a fascinating subject to study.”"
     },
     {
       "id": "p20",
-      "text": "“You don’t mean a single word of all that, Harry; you know you don’t. If Dorian Gray’s life were spoiled, no one would be sorrier than yourself. You are much better than you pretend to be.”"
+      "text": "“You don’t mean a single word of all that, Harry; you know you don’t. If Dorian Gray’s life were spoiled, no one would be sorrier than yourself. You are much better than you pretend to be.”",
+      "modern": "“You do not mean a single word of that, Harry; you know you do not. If Dorian Gray’s life were ruined, no one would feel worse about it than you. You are much better than you pretend to be.”"
     },
     {
       "id": "p21",
-      "text": "Lord Henry laughed. “The reason we all like to think so well of others is that we are all afraid for ourselves. The basis of optimism is sheer terror. We think that we are generous because we credit our neighbour with the possession of those virtues that are likely to be a benefit to us. We praise the banker that we may overdraw our account, and find good qualities in the highwayman in the hope that he may spare our pockets. I mean everything that I have said. I have the greatest contempt for optimism. As for a spoiled life, no life is spoiled but one whose growth is arrested. If you want to mar a nature, you have merely to reform it. As for marriage, of course that would be silly, but there are other and more interesting bonds between men and women. I will certainly encourage them. They have the charm of being fashionable. But here is Dorian himself. He will tell you more than I can.”"
+      "text": "Lord Henry laughed. “The reason we all like to think so well of others is that we are all afraid for ourselves. The basis of optimism is sheer terror. We think that we are generous because we credit our neighbour with the possession of those virtues that are likely to be a benefit to us. We praise the banker that we may overdraw our account, and find good qualities in the highwayman in the hope that he may spare our pockets. I mean everything that I have said. I have the greatest contempt for optimism. As for a spoiled life, no life is spoiled but one whose growth is arrested. If you want to mar a nature, you have merely to reform it. As for marriage, of course that would be silly, but there are other and more interesting bonds between men and women. I will certainly encourage them. They have the charm of being fashionable. But here is Dorian himself. He will tell you more than I can.”",
+      "modern": "Lord Henry laughed. “The reason we all like to think well of other people is that we are scared for ourselves. Being positive comes from pure fear. We think we are kind because we pretend our neighbours have good traits that might help us. We praise the banker so we can spend more money than we have, and we find good points in the thief hoping he will not rob us. I mean every word I have said. I have total disrespect for positive thinking. As for a ruined life, the only life that is ruined is one that stops growing. If you want to ruin a person, you just have to try to improve them. As for marriage, of course that would be foolish, but there are other, more interesting ties between men and women. I will certainly encourage them. They have the benefit of being popular. But here is Dorian himself. He can tell you more than I can.”"
     },
     {
       "id": "p22",
-      "text": "“My dear Harry, my dear Basil, you must both congratulate me!” said the lad, throwing off his evening cape with its satin-lined wings and shaking each of his friends by the hand in turn. “I have never been so happy. Of course, it is sudden—all really delightful things are. And yet it seems to me to be the one thing I have been looking for all my life.” He was flushed with excitement and pleasure, and looked extraordinarily handsome."
+      "text": "“My dear Harry, my dear Basil, you must both congratulate me!” said the lad, throwing off his evening cape with its satin-lined wings and shaking each of his friends by the hand in turn. “I have never been so happy. Of course, it is sudden—all really delightful things are. And yet it seems to me to be the one thing I have been looking for all my life.” He was flushed with excitement and pleasure, and looked extraordinarily handsome.",
+      "modern": "“My dear Harry, my dear Basil, you must both be happy for me!” said the young man, taking off his evening cape with its satin lining and shaking each of his friends by the hand. “I have never been so happy. Of course, it happened quickly—all truly wonderful things do. And yet it feels like the one thing I have looked for all my life.” His face was red with excitement and joy, and he looked remarkably handsome."
     },
     {
       "id": "p23",
-      "text": "“I hope you will always be very happy, Dorian,” said Hallward, “but I don’t quite forgive you for not having let me know of your engagement. You let Harry know.”"
+      "text": "“I hope you will always be very happy, Dorian,” said Hallward, “but I don’t quite forgive you for not having let me know of your engagement. You let Harry know.”",
+      "modern": "“I hope you will always be very happy, Dorian,” said Hallward, “but I am a bit upset that you did not tell me about your engagement. You told Harry.”"
     },
     {
       "id": "p24",
-      "text": "“And I don’t forgive you for being late for dinner,” broke in Lord Henry, putting his hand on the lad’s shoulder and smiling as he spoke. “Come, let us sit down and try what the new chef here is like, and then you will tell us how it all came about.”"
+      "text": "“And I don’t forgive you for being late for dinner,” broke in Lord Henry, putting his hand on the lad’s shoulder and smiling as he spoke. “Come, let us sit down and try what the new chef here is like, and then you will tell us how it all came about.”",
+      "modern": "“And I am upset that you are late for dinner,” said Lord Henry, putting his hand on the young man’s shoulder and smiling as he spoke. “Come on, let us sit down and see what the new cook here can do, and then you can tell us how it all happened.”"
     },
     {
       "id": "p25",
-      "text": "“There is really not much to tell,” cried Dorian as they took their seats at the small round table. “What happened was simply this. After I left you yesterday evening, Harry, I dressed, had some dinner at that little Italian restaurant in Rupert Street you introduced me to, and went down at eight o’clock to the theatre. Sibyl was playing Rosalind. Of course, the scenery was dreadful and the Orlando absurd. But Sibyl! You should have seen her! When she came on in her boy’s clothes, she was perfectly wonderful. She wore a moss-coloured velvet jerkin with cinnamon sleeves, slim, brown, cross-gartered hose, a dainty little green cap with a hawk’s feather caught in a jewel, and a hooded cloak lined with dull red. She had never seemed to me more exquisite. She had all the delicate grace of that Tanagra figurine that you have in your studio, Basil. Her hair clustered round her face like dark leaves round a pale rose. As for her acting—well, you shall see her to-night. She is simply a born artist. I sat in the dingy box absolutely enthralled. I forgot that I was in London and in the nineteenth century. I was away with my love in a forest that no man had ever seen. After the performance was over, I went behind and spoke to her. As we were sitting together, suddenly there came into her eyes a look that I had never seen there before. My lips moved towards hers. We kissed each other. I can’t describe to you what I felt at that moment. It seemed to me that all my life had been narrowed to one perfect point of rose-coloured joy. She trembled all over and shook like a white narcissus. Then she flung herself on her knees and kissed my hands. I feel that I should not tell you all this, but I can’t help it. Of course, our engagement is a dead secret. She has not even told her own mother. I don’t know what my guardians will say. Lord Radley is sure to be furious. I don’t care. I shall be of age in less than a year, and then I can do what I like. I have been right, Basil, haven’t I, to take my love out of poetry and to find my wife in Shakespeare’s plays? Lips that Shakespeare taught to speak have whispered their secret in my ear. I have had the arms of Rosalind around me, and kissed Juliet on the mouth.”"
+      "text": "“There is really not much to tell,” cried Dorian as they took their seats at the small round table. “What happened was simply this. After I left you yesterday evening, Harry, I dressed, had some dinner at that little Italian restaurant in Rupert Street you introduced me to, and went down at eight o’clock to the theatre. Sibyl was playing Rosalind. Of course, the scenery was dreadful and the Orlando absurd. But Sibyl! You should have seen her! When she came on in her boy’s clothes, she was perfectly wonderful. She wore a moss-coloured velvet jerkin with cinnamon sleeves, slim, brown, cross-gartered hose, a dainty little green cap with a hawk’s feather caught in a jewel, and a hooded cloak lined with dull red. She had never seemed to me more exquisite. She had all the delicate grace of that Tanagra figurine that you have in your studio, Basil. Her hair clustered round her face like dark leaves round a pale rose. As for her acting—well, you shall see her to-night. She is simply a born artist. I sat in the dingy box absolutely enthralled. I forgot that I was in London and in the nineteenth century. I was away with my love in a forest that no man had ever seen. After the performance was over, I went behind and spoke to her. As we were sitting together, suddenly there came into her eyes a look that I had never seen there before. My lips moved towards hers. We kissed each other. I can’t describe to you what I felt at that moment. It seemed to me that all my life had been narrowed to one perfect point of rose-coloured joy. She trembled all over and shook like a white narcissus. Then she flung herself on her knees and kissed my hands. I feel that I should not tell you all this, but I can’t help it. Of course, our engagement is a dead secret. She has not even told her own mother. I don’t know what my guardians will say. Lord Radley is sure to be furious. I don’t care. I shall be of age in less than a year, and then I can do what I like. I have been right, Basil, haven’t I, to take my love out of poetry and to find my wife in Shakespeare’s plays? Lips that Shakespeare taught to speak have whispered their secret in my ear. I have had the arms of Rosalind around me, and kissed Juliet on the mouth.”",
+      "modern": "“There is really not much to tell,” said Dorian happily as they sat down at the small round table. “What happened was simply this. After I left you yesterday evening, Harry, I dressed, had some dinner at that little Italian restaurant in Rupert Street that you showed me, and went down to the theatre at eight o’clock. Sibyl was playing Rosalind. Of course, the scenery was terrible and the actor playing Orlando was ridiculous. But Sibyl! You should have seen her! When she came on stage in her boy’s clothes, she was completely wonderful. She wore a green-brown velvet jacket with light brown sleeves, slim, brown, strapped stockings, a pretty little green cap with a bird’s feather held by a jewel, and a hooded cloak lined with dull red. She had never seemed more beautiful to me. She had all the soft grace of that little clay statue that you have in your studio, Basil. Her hair gathered round her face like dark leaves round a pale rose. As for her acting—well, you will see her to-night. She is simply born to be an artist. I sat in the dirty box completely charmed. I forgot that I was in London and in the nineteenth century. I was away with the person I love in a forest that no man had ever seen. After the show ended, I went backstage and spoke to her. As we were sitting together, a look suddenly came into her eyes that I had never seen there before. My lips moved towards hers. We kissed each other. I cannot describe to you what I felt at that moment. It seemed to me that all my life had led up to one perfect moment of happy joy. She trembled all over and shook like a white flower. Then she fell to her knees and kissed my hands. I feel that I should not tell you all this, but I cannot help it. Of course, our engagement is a complete secret. She has not even told her own mother. I do not know what my guardians will say. Lord Radley is sure to be very angry. I do not care. I will be twenty-one in less than a year, and then I can do what I like. I have been right, Basil, have I not, to take my love out of poetry and to find my wife in Shakespeare’s plays? Lips that Shakespeare taught to speak have whispered their secret to me. I have had the arms of Rosalind around me, and I have kissed Juliet on the mouth.”"
     },
     {
       "id": "p26",
-      "text": "“Yes, Dorian, I suppose you were right,” said Hallward slowly."
+      "text": "“Yes, Dorian, I suppose you were right,” said Hallward slowly.",
+      "modern": "“Yes, Dorian, I suppose you were right,” said Hallward slowly."
     },
     {
       "id": "p27",
-      "text": "“Have you seen her to-day?” asked Lord Henry."
+      "text": "“Have you seen her to-day?” asked Lord Henry.",
+      "modern": "“Have you seen her to-day?” asked Lord Henry."
     },
     {
       "id": "p28",
-      "text": "Dorian Gray shook his head. “I left her in the forest of Arden; I shall find her in an orchard in Verona.”"
+      "text": "Dorian Gray shook his head. “I left her in the forest of Arden; I shall find her in an orchard in Verona.”",
+      "modern": "Dorian Gray shook his head. “I left her in the forest of Arden; I shall find her in an orchard in Verona.”"
     },
     {
       "id": "p29",
-      "text": "Lord Henry sipped his champagne in a meditative manner. “At what particular point did you mention the word marriage, Dorian? And what did she say in answer? Perhaps you forgot all about it.”"
+      "text": "Lord Henry sipped his champagne in a meditative manner. “At what particular point did you mention the word marriage, Dorian? And what did she say in answer? Perhaps you forgot all about it.”",
+      "modern": "Lord Henry took a slow sip of his champagne and thought about it. “At what exact point did you mention the word marriage, Dorian? And what did she say back? Perhaps you forgot all about it.”"
     },
     {
       "id": "p30",
-      "text": "“My dear Harry, I did not treat it as a business transaction, and I did not make any formal proposal. I told her that I loved her, and she said she was not worthy to be my wife. Not worthy! Why, the whole world is nothing to me compared with her.”"
+      "text": "“My dear Harry, I did not treat it as a business transaction, and I did not make any formal proposal. I told her that I loved her, and she said she was not worthy to be my wife. Not worthy! Why, the whole world is nothing to me compared with her.”",
+      "modern": "“My dear Harry, I did not treat it like a business deal, and I did not make any formal proposal. I told her that I loved her, and she said she was not good enough to be my wife. Not good enough! Why, the whole world is nothing to me compared with her.”"
     },
     {
       "id": "p31",
-      "text": "“Women are wonderfully practical,” murmured Lord Henry, “much more practical than we are. In situations of that kind we often forget to say anything about marriage, and they always remind us.”"
+      "text": "“Women are wonderfully practical,” murmured Lord Henry, “much more practical than we are. In situations of that kind we often forget to say anything about marriage, and they always remind us.”",
+      "modern": "“Women are wonderfully practical,” murmured Lord Henry, “much more practical than we are. In situations like that, we often forget to say anything about marriage, and they always remind us.” (Lord Henry is being sarcastic here.)"
     },
     {
       "id": "p32",
-      "text": "Hallward laid his hand upon his arm. “Don’t, Harry. You have annoyed Dorian. He is not like other men. He would never bring misery upon any one. His nature is too fine for that.”"
+      "text": "Hallward laid his hand upon his arm. “Don’t, Harry. You have annoyed Dorian. He is not like other men. He would never bring misery upon any one. His nature is too fine for that.”",
+      "modern": "Hallward put his hand on his arm. “Don’t, Harry. You have annoyed Dorian. He is not like other men. He would never bring misery upon any one. His nature is too good for that.”"
     },
     {
       "id": "p33",
-      "text": "Lord Henry looked across the table. “Dorian is never annoyed with me,” he answered. “I asked the question for the best reason possible, for the only reason, indeed, that excuses one for asking any question—simple curiosity. I have a theory that it is always the women who propose to us, and not we who propose to the women. Except, of course, in middle-class life. But then the middle classes are not modern.”"
+      "text": "Lord Henry looked across the table. “Dorian is never annoyed with me,” he answered. “I asked the question for the best reason possible, for the only reason, indeed, that excuses one for asking any question—simple curiosity. I have a theory that it is always the women who propose to us, and not we who propose to the women. Except, of course, in middle-class life. But then the middle classes are not modern.”",
+      "modern": "Lord Henry looked across the table. “Dorian is never annoyed with me,” he answered. “I asked the question for the best possible reason, and the only one that excuses any question: plain curiosity. I have a theory that it is always the women who propose to us, and not we who propose to them. Except, of course, in middle-class life. But then the middle classes are not modern.”"
     },
     {
       "id": "p34",
-      "text": "Dorian Gray laughed, and tossed his head. “You are quite incorrigible, Harry; but I don’t mind. It is impossible to be angry with you. When you see Sibyl Vane, you will feel that the man who could wrong her would be a beast, a beast without a heart. I cannot understand how any one can wish to shame the thing he loves. I love Sibyl Vane. I want to place her on a pedestal of gold and to see the world worship the woman who is mine. What is marriage? An irrevocable vow. You mock at it for that. Ah! don’t mock. It is an irrevocable vow that I want to take. Her trust makes me faithful, her belief makes me good. When I am with her, I regret all that you have taught me. I become different from what you have known me to be. I am changed, and the mere touch of Sibyl Vane’s hand makes me forget you and all your wrong, fascinating, poisonous, delightful theories.”"
+      "text": "Dorian Gray laughed, and tossed his head. “You are quite incorrigible, Harry; but I don’t mind. It is impossible to be angry with you. When you see Sibyl Vane, you will feel that the man who could wrong her would be a beast, a beast without a heart. I cannot understand how any one can wish to shame the thing he loves. I love Sibyl Vane. I want to place her on a pedestal of gold and to see the world worship the woman who is mine. What is marriage? An irrevocable vow. You mock at it for that. Ah! don’t mock. It is an irrevocable vow that I want to take. Her trust makes me faithful, her belief makes me good. When I am with her, I regret all that you have taught me. I become different from what you have known me to be. I am changed, and the mere touch of Sibyl Vane’s hand makes me forget you and all your wrong, fascinating, poisonous, delightful theories.”",
+      "modern": "Dorian Gray laughed and tossed his head. “You are quite hopeless, Harry, but I don’t mind. It is impossible to be angry with you. When you see Sibyl Vane, you will feel that any man who could wrong her would be a beast, a beast without a heart. I cannot understand how anyone can want to shame the person he loves. I love Sibyl Vane. I want to put her on a golden pedestal, and to see the world worship the woman who is mine. What is marriage? A promise that can never be undone. You make fun of it for that. Ah! Don’t make fun of it. It is just that kind of promise that I want to make. Her trust makes me faithful, and her belief in me makes me good. When I am with her, I am sorry for everything you have taught me. I become different from the person you know. I am changed, and just the touch of Sibyl Vane’s hand makes me forget you and all your wrong, fascinating, poisonous, delightful theories.”"
     },
     {
       "id": "p35",
-      "text": "“And those are ...?” asked Lord Henry, helping himself to some salad."
+      "text": "“And those are ...?” asked Lord Henry, helping himself to some salad.",
+      "modern": "“And those are...?” asked Lord Henry, helping himself to some salad."
     },
     {
       "id": "p36",
-      "text": "“Oh, your theories about life, your theories about love, your theories about pleasure. All your theories, in fact, Harry.”"
+      "text": "“Oh, your theories about life, your theories about love, your theories about pleasure. All your theories, in fact, Harry.”",
+      "modern": "“Oh, your theories about life, your theories about love, your theories about pleasure. All your theories, in fact, Harry.”"
     },
     {
       "id": "p37",
-      "text": "“Pleasure is the only thing worth having a theory about,” he answered in his slow melodious voice. “But I am afraid I cannot claim my theory as my own. It belongs to Nature, not to me. Pleasure is Nature’s test, her sign of approval. When we are happy, we are always good, but when we are good, we are not always happy.”"
+      "text": "“Pleasure is the only thing worth having a theory about,” he answered in his slow melodious voice. “But I am afraid I cannot claim my theory as my own. It belongs to Nature, not to me. Pleasure is Nature’s test, her sign of approval. When we are happy, we are always good, but when we are good, we are not always happy.”",
+      "modern": "“Pleasure is the only thing worth having a theory about,” he answered in his slow, musical voice. “But I am afraid I cannot say that my theory is my own. It belongs to Nature, not to me. Pleasure is Nature’s test, her sign that she approves. When we are happy, we are always good, but when we are good, we are not always happy.”"
     },
     {
       "id": "p38",
-      "text": "“Ah! but what do you mean by good?” cried Basil Hallward."
+      "text": "“Ah! but what do you mean by good?” cried Basil Hallward.",
+      "modern": "“Ah! But what do you mean by good?” cried Basil Hallward."
     },
     {
       "id": "p39",
-      "text": "“Yes,” echoed Dorian, leaning back in his chair and looking at Lord Henry over the heavy clusters of purple-lipped irises that stood in the centre of the table, “what do you mean by good, Harry?”"
+      "text": "“Yes,” echoed Dorian, leaning back in his chair and looking at Lord Henry over the heavy clusters of purple-lipped irises that stood in the centre of the table, “what do you mean by good, Harry?”",
+      "modern": "“Yes,” repeated Dorian, leaning back in his chair and looking at Lord Henry over the heavy bunches of purple-lipped irises in the middle of the table, “what do you mean by good, Harry?”"
     },
     {
       "id": "p40",
-      "text": "“To be good is to be in harmony with one’s self,” he replied, touching the thin stem of his glass with his pale, fine-pointed fingers. “Discord is to be forced to be in harmony with others. One’s own life—that is the important thing. As for the lives of one’s neighbours, if one wishes to be a prig or a Puritan, one can flaunt one’s moral views about them, but they are not one’s concern. Besides, individualism has really the higher aim. Modern morality consists in accepting the standard of one’s age. I consider that for any man of culture to accept the standard of his age is a form of the grossest immorality.”"
+      "text": "“To be good is to be in harmony with one’s self,” he replied, touching the thin stem of his glass with his pale, fine-pointed fingers. “Discord is to be forced to be in harmony with others. One’s own life—that is the important thing. As for the lives of one’s neighbours, if one wishes to be a prig or a Puritan, one can flaunt one’s moral views about them, but they are not one’s concern. Besides, individualism has really the higher aim. Modern morality consists in accepting the standard of one’s age. I consider that for any man of culture to accept the standard of his age is a form of the grossest immorality.”",
+      "modern": "“To be good is to be in harmony with yourself,” he replied, touching the thin stem of his glass with his pale, fine-pointed fingers. “Discord is being forced to be in harmony with others. Your own life: that is the important thing. As for the lives of your neighbours, if you want to be self-righteous or very strict, you can show off your moral views about them, but their lives are not your business. Besides, individualism really has the higher aim. Modern morality means accepting the standards of your own time. I think that for any cultured man to accept the standards of his time is a form of the worst immorality.”"
     },
     {
       "id": "p41",
-      "text": "“But, surely, if one lives merely for one’s self, Harry, one pays a terrible price for doing so?” suggested the painter."
+      "text": "“But, surely, if one lives merely for one’s self, Harry, one pays a terrible price for doing so?” suggested the painter.",
+      "modern": "\"Surely, Harry, if you live only for yourself, you pay a high price for it?\" the painter said."
     },
     {
       "id": "p42",
-      "text": "“Yes, we are overcharged for everything nowadays. I should fancy that the real tragedy of the poor is that they can afford nothing but self-denial. Beautiful sins, like beautiful things, are the privilege of the rich.”"
+      "text": "“Yes, we are overcharged for everything nowadays. I should fancy that the real tragedy of the poor is that they can afford nothing but self-denial. Beautiful sins, like beautiful things, are the privilege of the rich.”",
+      "modern": "\"Yes, everything is too expensive these days. I suppose the real tragedy for poor people is that they can only afford self-denial. Beautiful sins, just like beautiful things, belong only to the rich.\""
     },
     {
       "id": "p43",
-      "text": "“One has to pay in other ways but money.”"
+      "text": "“One has to pay in other ways but money.”",
+      "modern": "\"People pay in other ways besides money.\""
     },
     {
       "id": "p44",
-      "text": "“What sort of ways, Basil?”"
+      "text": "“What sort of ways, Basil?”",
+      "modern": "\"What kind of ways, Basil?\""
     },
     {
       "id": "p45",
-      "text": "“Oh! I should fancy in remorse, in suffering, in ... well, in the consciousness of degradation.”"
+      "text": "“Oh! I should fancy in remorse, in suffering, in ... well, in the consciousness of degradation.”",
+      "modern": "\"Well! I imagine in regret, in pain, and... well, in knowing that you have lowered yourself.\""
     },
     {
       "id": "p46",
-      "text": "Lord Henry shrugged his shoulders. “My dear fellow, mediæval art is charming, but mediæval emotions are out of date. One can use them in fiction, of course. But then the only things that one can use in fiction are the things that one has ceased to use in fact. Believe me, no civilized man ever regrets a pleasure, and no uncivilized man ever knows what a pleasure is.”"
+      "text": "Lord Henry shrugged his shoulders. “My dear fellow, mediæval art is charming, but mediæval emotions are out of date. One can use them in fiction, of course. But then the only things that one can use in fiction are the things that one has ceased to use in fact. Believe me, no civilized man ever regrets a pleasure, and no uncivilized man ever knows what a pleasure is.”",
+      "modern": "Lord Henry lifted his shoulders. \"My dear friend, art from the Middle Ages is lovely, but feelings from the Middle Ages are old-fashioned. You can use them in stories, of course. But the only things you can use in stories are things you no longer do in real life. Trust me, no civilized man ever feels sorry for enjoying himself, and no uncivilized man knows what true enjoyment is.\""
     },
     {
       "id": "p47",
-      "text": "“I know what pleasure is,” cried Dorian Gray. “It is to adore some one.”"
+      "text": "“I know what pleasure is,” cried Dorian Gray. “It is to adore some one.”",
+      "modern": "\"I know what enjoyment is,\" shouted Dorian Gray. \"It is to worship someone.\""
     },
     {
       "id": "p48",
-      "text": "“That is certainly better than being adored,” he answered, toying with some fruits. “Being adored is a nuisance. Women treat us just as humanity treats its gods. They worship us, and are always bothering us to do something for them.”"
+      "text": "“That is certainly better than being adored,” he answered, toying with some fruits. “Being adored is a nuisance. Women treat us just as humanity treats its gods. They worship us, and are always bothering us to do something for them.”",
+      "modern": "\"That is certainly better than being worshipped,\" he replied, playing with some fruit. \"Being worshipped is a bother. Women treat us just like people treat their gods. They worship us and are always annoying us to do things for them.\" (Lord Henry is being sarcastic.)"
     },
     {
       "id": "p49",
-      "text": "“I should have said that whatever they ask for they had first given to us,” murmured the lad gravely. “They create love in our natures. They have a right to demand it back.”"
+      "text": "“I should have said that whatever they ask for they had first given to us,” murmured the lad gravely. “They create love in our natures. They have a right to demand it back.”",
+      "modern": "The young man said seriously in a low voice, \"I would have said that whatever they ask for, they gave to us first. They create love inside us. They have the right to ask for it back.\""
     },
     {
       "id": "p50",
-      "text": "“That is quite true, Dorian,” cried Hallward."
+      "text": "“That is quite true, Dorian,” cried Hallward.",
+      "modern": "Basil Hallward shouted, \"That is completely true, Dorian.\""
     },
     {
       "id": "p51",
-      "text": "“Nothing is ever quite true,” said Lord Henry."
+      "text": "“Nothing is ever quite true,” said Lord Henry.",
+      "modern": "Lord Henry said, \"Nothing is ever completely true.\""
     },
     {
       "id": "p52",
-      "text": "“This is,” interrupted Dorian. “You must admit, Harry, that women give to men the very gold of their lives.”"
+      "text": "“This is,” interrupted Dorian. “You must admit, Harry, that women give to men the very gold of their lives.”",
+      "modern": "Dorian interrupted, \"This is. Harry, you must admit that women give men the very best part of their lives.\""
     },
     {
       "id": "p53",
-      "text": "“Possibly,” he sighed, “but they invariably want it back in such very small change. That is the worry. Women, as some witty Frenchman once put it, inspire us with the desire to do masterpieces and always prevent us from carrying them out.”"
+      "text": "“Possibly,” he sighed, “but they invariably want it back in such very small change. That is the worry. Women, as some witty Frenchman once put it, inspire us with the desire to do masterpieces and always prevent us from carrying them out.”",
+      "modern": "Lord Henry sighed and said, \"Maybe, but they always want it back in tiny amounts. That is the problem. As a clever Frenchman once said, women make us want to create great works of art, but they always stop us from finishing them.\""
     },
     {
       "id": "p54",
-      "text": "“Harry, you are dreadful! I don’t know why I like you so much.”"
+      "text": "“Harry, you are dreadful! I don’t know why I like you so much.”",
+      "modern": "Dorian cried, \"Harry, you are awful! I do not know why I like you so much.\""
     },
     {
       "id": "p55",
-      "text": "“You will always like me, Dorian,” he replied. “Will you have some coffee, you fellows? Waiter, bring coffee, and fine-champagne, and some cigarettes. No, don’t mind the cigarettes—I have some. Basil, I can’t allow you to smoke cigars. You must have a cigarette. A cigarette is the perfect type of a perfect pleasure. It is exquisite, and it leaves one unsatisfied. What more can one want? Yes, Dorian, you will always be fond of me. I represent to you all the sins you have never had the courage to commit.”"
+      "text": "“You will always like me, Dorian,” he replied. “Will you have some coffee, you fellows? Waiter, bring coffee, and fine-champagne, and some cigarettes. No, don’t mind the cigarettes—I have some. Basil, I can’t allow you to smoke cigars. You must have a cigarette. A cigarette is the perfect type of a perfect pleasure. It is exquisite, and it leaves one unsatisfied. What more can one want? Yes, Dorian, you will always be fond of me. I represent to you all the sins you have never had the courage to commit.”",
+      "modern": "Lord Henry answered, \"Dorian, you will always like me. Do you fellows want some coffee? Waiter, bring coffee, fine cognac, and cigarettes. No, do not worry about the cigarettes, I have some. Basil, I will not let you smoke cigars. You must have a cigarette. A cigarette is the ultimate example of a perfect pleasure. It is wonderful, and it leaves you wanting more. What else could anyone want? Yes, Dorian, you will always love me. I represent all the sins that you never had the courage to do.\" (This last line is sarcastic.)"
     },
     {
       "id": "p56",
-      "text": "“What nonsense you talk, Harry!” cried the lad, taking a light from a fire-breathing silver dragon that the waiter had placed on the table. “Let us go down to the theatre. When Sibyl comes on the stage you will have a new ideal of life. She will represent something to you that you have never known.”"
+      "text": "“What nonsense you talk, Harry!” cried the lad, taking a light from a fire-breathing silver dragon that the waiter had placed on the table. “Let us go down to the theatre. When Sibyl comes on the stage you will have a new ideal of life. She will represent something to you that you have never known.”",
+      "modern": "The young man shouted, \"Harry, you talk nonsense!\" As he said this, he lit his cigarette from a silver dragon shaped like a fire-breather that the waiter had put on the table. He added, \"Let us go down to the theatre. When Sibyl appears on stage, you will have a new goal in life. She will show you something you have never known before.\""
     },
     {
       "id": "p57",
-      "text": "“I have known everything,” said Lord Henry, with a tired look in his eyes, “but I am always ready for a new emotion. I am afraid, however, that, for me at any rate, there is no such thing. Still, your wonderful girl may thrill me. I love acting. It is so much more real than life. Let us go. Dorian, you will come with me. I am so sorry, Basil, but there is only room for two in the brougham. You must follow us in a hansom.”"
+      "text": "“I have known everything,” said Lord Henry, with a tired look in his eyes, “but I am always ready for a new emotion. I am afraid, however, that, for me at any rate, there is no such thing. Still, your wonderful girl may thrill me. I love acting. It is so much more real than life. Let us go. Dorian, you will come with me. I am so sorry, Basil, but there is only room for two in the brougham. You must follow us in a hansom.”",
+      "modern": "\"I have experienced everything,\" said Lord Henry, looking tired, \"but I am always ready for a new feeling. I am afraid, though, that I will never find one. Still, your amazing girl might excite me. I love acting. It is much more real than life. Let us go. Dorian, you will come with me. I am so sorry, Basil, but the carriage only has room for two. You must follow us in a cab.\""
     },
     {
       "id": "p58",
-      "text": "They got up and put on their coats, sipping their coffee standing. The painter was silent and preoccupied. There was a gloom over him. He could not bear this marriage, and yet it seemed to him to be better than many other things that might have happened. After a few minutes, they all passed downstairs. He drove off by himself, as had been arranged, and watched the flashing lights of the little brougham in front of him. A strange sense of loss came over him. He felt that Dorian Gray would never again be to him all that he had been in the past. Life had come between them.... His eyes darkened, and the crowded flaring streets became blurred to his eyes. When the cab drew up at the theatre, it seemed to him that he had grown years older."
+      "text": "They got up and put on their coats, sipping their coffee standing. The painter was silent and preoccupied. There was a gloom over him. He could not bear this marriage, and yet it seemed to him to be better than many other things that might have happened. After a few minutes, they all passed downstairs. He drove off by himself, as had been arranged, and watched the flashing lights of the little brougham in front of him. A strange sense of loss came over him. He felt that Dorian Gray would never again be to him all that he had been in the past. Life had come between them.... His eyes darkened, and the crowded flaring streets became blurred to his eyes. When the cab drew up at the theatre, it seemed to him that he had grown years older.",
+      "modern": "They stood up and put on their coats while they finished drinking their coffee. The painter was quiet and lost in thought. He felt very gloomy. He hated this marriage, but he also thought it was better than other things that could have happened. A few minutes later, they all walked downstairs. He drove away alone, as they had planned, and watched the bright lights of the small carriage ahead of him. He felt a strange sense of loss. He felt that Dorian Gray would never be as close to him as he used to be. Life had come between them. His vision grew dark, and the crowded, brightly lit streets became blurry. When his cab stopped at the theatre, he felt as though he had aged many years."
     }
-  ]
+  ],
+  "recap": "Lord Henry tells Basil that Dorian Gray is engaged to marry an actress named Sibyl Vane, shocking both men. Over dinner, an excited Dorian arrives and describes his romantic love for Sibyl and how she brings out his goodness, while Lord Henry cynically muses on marriage and pleasure. Afterwards, the three men head off to the theatre to see Sibyl perform, leaving Basil feeling a gloomy sense of loss and distance from Dorian.",
+  "characters": [
+    {
+      "name": "Basil Hallward",
+      "note": "A serious painter devoted to his art and deeply fascinated by Dorian Gray."
+    },
+    {
+      "name": "Lord Henry Wotton (Harry)",
+      "note": "A witty, cynical nobleman who loves shocking people and exerts a powerful influence over Dorian."
+    },
+    {
+      "name": "Dorian Gray",
+      "note": "A remarkably handsome, impressionable young man who is deeply in love with Sibyl Vane."
+    },
+    {
+      "name": "Lady Brandon",
+      "note": "A loud society hostess where Basil first met Dorian."
+    },
+    {
+      "name": "Lady Agatha",
+      "note": "Lord Henry's aunt who is involved in charity work and likes Dorian."
+    },
+    {
+      "name": "Parker",
+      "note": "Basil's butler."
+    },
+    {
+      "name": "Lord Fermor",
+      "note": "Lord Henry's rough-mannered, cynical uncle who knows London high society secrets."
+    },
+    {
+      "name": "Margaret Devereux",
+      "note": "Dorian's remarkably beautiful mother who eloped and died young."
+    },
+    {
+      "name": "Lord Kelso",
+      "note": "Dorian's cold, wealthy grandfather who mistreated his daughter."
+    },
+    {
+      "name": "Duchess of Harley",
+      "note": "A good-natured, stout guest at Lady Agatha's lunch."
+    },
+    {
+      "name": "Sir Thomas Burdon",
+      "note": "A serious-minded, hypocritical Radical member of Parliament."
+    },
+    {
+      "name": "Mr. Erskine of Treadley",
+      "note": "An intelligent, cultured older gentleman who gave up talking much early in life."
+    },
+    {
+      "name": "Mrs. Vandeleur",
+      "note": "An old, unfashionable, but very kind friend of Lady Agatha."
+    },
+    {
+      "name": "Lord Faudel",
+      "note": "An intelligent, completely bald middle-aged man at the lunch."
+    },
+    {
+      "name": "Victoria, Lady Henry",
+      "note": "Lord Henry's eccentric, untidy wife who has a mania for going to church."
+    },
+    {
+      "name": "Sibyl Vane",
+      "note": "A young, talented actress playing Shakespearean heroines who is deeply in love with Dorian."
+    },
+    {
+      "name": "Mrs. Vane",
+      "note": "Sibyl and James's faded, theatrical mother who worries about money."
+    },
+    {
+      "name": "Mr. Isaacs",
+      "note": "A theatrical manager who has advanced money to the Vane family."
+    },
+    {
+      "name": "James Vane (Jim)",
+      "note": "Sibyl's rough, protective younger brother who is preparing to move to Australia."
+    },
+    {
+      "name": "Lord Radley",
+      "note": "One of Dorian Gray's legal guardians."
+    }
+  ],
+  "difficulty": "medium",
+  "glossary": {
+    "whitewashing": "hiding faults to make someone look innocent.",
+    "languidly": "in a slow and lazy way.",
+    "vile": "extremely bad or unpleasant.",
+    "degrade": "lower the quality or status of.",
+    "vermouth": "a type of flavored wine.",
+    "quickened": "made faster or sharper.",
+    "infatuation": "a foolish and short-lived passion.",
+    "prejudices": "opinions formed without enough thought.",
+    "wedded": "married someone.",
+    "champion": "a strong supporter of a cause.",
+    "colourless": "boring and lacking character.",
+    "temperaments": "mental and emotional natures.",
+    "egotism": "being overly concerned with oneself.",
+    "egos": "selves or personal identities.",
+    "optimism": "hopefulness about the future.",
+    "highwayman": "a robber who stops travelers.",
+    "mar": "damage or spoil something.",
+    "cape": "a sleeveless cloak.",
+    "chef": "a professional cook.",
+    "jerkin": "a short, sleeveless jacket.",
+    "hose": "tight-fitting men's trousers or tights.",
+    "exquisite": "extremely beautiful and delicate.",
+    "figurine": "a small statue.",
+    "dingy": "gloomy and drab.",
+    "enthralled": "filled with wonder and delight.",
+    "narcissus": "a type of white spring flower.",
+    "guardians": "people legally put in charge of a youth.",
+    "transaction": "a business deal.",
+    "incorrigible": "bad beyond correction or reform.",
+    "pedestal": "the base on which a statue stands.",
+    "irrevocable": "impossible to change back.",
+    "mock": "laugh at or make fun of.",
+    "harmony": "a state of agreement or peace.",
+    "discord": "disagreement or conflict.",
+    "prig": "a self-righteously moral person.",
+    "puritan": "someone with very strict moral views.",
+    "flaunt": "show off proudly.",
+    "individualism": "being independent and self-reliant.",
+    "morality": "principles concerning right and wrong.",
+    "immorality": "wickedness or bad behaviour.",
+    "self-denial": "refusing oneself pleasures.",
+    "privilege": "a special right given to some.",
+    "remorse": "deep regret for doing wrong.",
+    "consciousness": "awareness of something.",
+    "degradation": "the state of being lowered in status.",
+    "mediæval": "from the middle ages.",
+    "adore": "love and respect deeply.",
+    "invariably": "always without exception.",
+    "ideal": "a standard of perfection.",
+    "emotion": "a strong feeling.",
+    "brougham": "a horse-drawn carriage.",
+    "hansom": "a two-wheeled horse-drawn cab.",
+    "preoccupied": "lost in thought.",
+    "gloom": "darkness or sadness.",
+    "blurred": "unclear or hard to see."
+  }
 }

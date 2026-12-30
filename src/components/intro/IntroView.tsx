@@ -1358,7 +1358,7 @@ export default function IntroView({
             </p>
             <div className="mt-2">
               <p className="font-press-serif max-w-5xl text-[clamp(1.75rem,2.6vw+0.75rem,2.9rem)] leading-[1.15] tracking-[-0.02em] text-[#f5efe4]">
-                Classic literature was meant to be read with pleasure—not across open dictionary
+                Classic literature was meant to be read with pleasure, not across open dictionary
                 tabs. Every Marginalia volume pairs unabridged public-domain texts with quiet inline
                 definitions, spoiler-safe recaps, and offline studio voice.
               </p>
@@ -1366,19 +1366,19 @@ export default function IntroView({
           </div>
 
           {/* Spacious open middle: direct edition actions & Reading Paper selector (no boxes or dummy form) */}
-          <div className="mt-16 grid gap-10 sm:mt-20 md:grid-cols-[minmax(0,1fr)_auto] md:items-end">
+          <div className="mt-12 grid gap-10 sm:mt-14 md:grid-cols-[minmax(0,1fr)_auto] md:items-start">
             <div className="max-w-lg">
               <p className="font-press-mono text-[10.5px] uppercase tracking-[0.14em] text-[#9b948a]">
                 [ Step Into The Reader ]
               </p>
-              <div className="mt-3 flex items-baseline justify-between gap-4 border-b border-white/20 pb-2.5">
-                <span className="font-editorial text-lg text-[#e7dfd3]">
-                  {book ? `${book.title} — ${book.author}` : `${shelfCount} Curated Editions`}
-                </span>
+              <div className="mt-3 border-b border-white/20 pb-3">
+                <p className="font-editorial text-xl leading-snug text-[#e7dfd3]">
+                  {book ? book.title : `${shelfCount} Curated Editions`}
+                </p>
                 {book && (
-                  <span className="font-press-mono shrink-0 text-[10.5px] tracking-[0.08em] text-[#9b948a]">
-                    {book.chapters.length} CH · {book.year}
-                  </span>
+                  <p className="mt-1 text-[12px] text-[#9b948a]">
+                    {book.author} · {book.year} · {book.chapters.length} chapters
+                  </p>
                 )}
               </div>
 
@@ -1387,9 +1387,10 @@ export default function IntroView({
                   <button
                     type="button"
                     onClick={() => onStartBook(book.id)}
+                    aria-label={`Start Reading ${book.title}`}
                     className="cursor-pointer whitespace-nowrap rounded-full border border-white/45 bg-transparent px-4 py-1.5 font-sans text-[12px] font-medium tracking-[-0.01em] text-[#f5efe4] transition-colors hover:border-white hover:bg-white hover:text-[#0d0c0b]"
                   >
-                    + Read {book.title} +
+                    + Start Reading +
                   </button>
                 )}
                 <button
@@ -1461,7 +1462,7 @@ export default function IntroView({
           </div>
 
           {/* Sparse two-tier Stripe Press style base */}
-          <div className="mt-16 flex flex-wrap items-end justify-between gap-6 text-[11px] leading-relaxed text-[#9b948a] sm:mt-20">
+          <div className="mt-12 flex flex-wrap items-start justify-between gap-6 text-[12px] leading-relaxed text-[#9b948a] sm:mt-14">
             <p className="max-w-md">
               Unabridged{' '}
               <span className="text-[#d6cec1]">Project Gutenberg</span> editions with{' '}
@@ -1523,7 +1524,7 @@ export default function IntroView({
             </nav>
           </div>
 
-          <div className="font-press-mono mt-10 flex flex-wrap items-end justify-between gap-4 border-t border-white/10 pt-5 text-[10px] leading-relaxed tracking-[0.04em] text-[#8f887e]">
+          <div className="font-press-mono mt-8 flex flex-wrap items-end justify-between gap-4 border-t border-white/10 pt-5 text-[11px] leading-relaxed tracking-[0.04em] text-[#8f887e]">
             <div>
               <p className="text-[#cfc7ba]">Marginalia Editions</p>
               <p>Public-Domain Literature · Local-First &amp; Offline-Ready</p>

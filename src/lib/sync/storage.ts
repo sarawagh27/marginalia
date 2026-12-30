@@ -6,7 +6,16 @@ export type PageWidth = 'narrow' | 'standard' | 'wide'
 export type TextAlignMode = 'left' | 'justify'
 export type LetterSpacingMode = 'normal' | 'wide'
 export type ReadingLayout = 'scroll' | 'paginated'
-export type AmbientSound = 'off' | 'rain' | 'storm' | 'hearth' | 'library' | 'sea'
+export type AmbientSound =
+  | 'off'
+  | 'rain'
+  | 'storm'
+  | 'hearth'
+  | 'library'
+  | 'sea'
+  | 'nocturne'
+  | 'prelude'
+  | 'aria'
 
 export interface Settings {
   fontSize: number
@@ -170,6 +179,9 @@ export const SIGN_OUT_KEY = 'marginalia.signOutCleanup'
 /** Account this browser's reader data belongs to. Not a `cr:` key, so it stays out of backups. */
 const OWNER_KEY = 'marginalia.dataOwner'
 
+/** Address a sign-in link was sent to, kept until that link is opened or the reader signs out. */
+export const EMAIL_LINK_STORAGE_KEY = 'marginalia.emailLinkPending'
+
 export function saveDataOwner(uid: string): void {
   try {
     localStorage.setItem(OWNER_KEY, uid)
@@ -192,6 +204,7 @@ function clearSignedOutData(): void {
   clearAllReaderData()
   localStorage.removeItem(SETTINGS_KEY)
   localStorage.removeItem(OWNER_KEY)
+  localStorage.removeItem(EMAIL_LINK_STORAGE_KEY)
 }
 
 /** Wipe reader data now, and tell the next load and any other open tab to do the same. */

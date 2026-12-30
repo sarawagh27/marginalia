@@ -5,7 +5,9 @@ import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 
 const fb = vi.hoisted(() => ({
   signInWithEmailAndPassword: vi.fn<() => Promise<unknown>>(),
+  createUserWithEmailAndPassword: vi.fn<() => Promise<unknown>>(),
   sendPasswordResetEmail: vi.fn<() => Promise<void>>(),
+  signInWithEmailLink: vi.fn<(...args: unknown[]) => Promise<unknown>>(),
 }))
 vi.mock('firebase/auth', async (original) => ({
   ...(await original<typeof import('firebase/auth')>()),
@@ -108,4 +110,35 @@ it('still reports a reset that could not be sent', async () => {
   await resetPassword()
   expect(document.body.textContent).toContain('You appear to be offline')
   expect(document.body.textContent).not.toContain('is on its way')
+})
+
+it('finishes an emailed sign-in with the link from landing, not the current address', async () => {
+  const link = 'https://example.test/?mode=signIn&oobCode=abc'
+  fb.signInWithEmailLink.mockResolvedValueOnce({})
+  await act(async () => root.render(<AuthModal {...props} pendingEmailLink={link} />))
+  await act(async () => document.querySelector<HTMLInputElement>('input[type="email"]')!.form!.requestSubmit())
+  expect(fb.signInWithEmailLink).toHaveBeenCalledWith({}, 'reader@example.test', link)
+})
+
+it('asks for 8 characters in a new password but still accepts an older 6-character one', async () => {
+  fb.signInWithEmailAndPassword.mockClear()
+  fb.signInWithEmailAndPassword.mockResolvedValueOnce({})
+  await act(async () => type('input[type="password"]', 'sixsix'))
+  await signIn()
+  expect(fb.signInWithEmailAndPassword).toHaveBeenCalledOnce()
+
+  await act(async () =>
+    [...document.querySelectorAll('button')]
+      .find((b) => b.textContent?.includes('Create an account'))!
+      .click(),
+  )
+  await act(async () => type('input[type="password"]', 'seven77'))
+  await signIn()
+  expect(fb.createUserWithEmailAndPassword).not.toHaveBeenCalled()
+  expect(document.body.textContent).toContain('at least 8 characters')
+
+  fb.createUserWithEmailAndPassword.mockRejectedValueOnce({ code: 'auth/network-request-failed' })
+  await act(async () => type('input[type="password"]', 'eight888'))
+  await signIn()
+  expect(fb.createUserWithEmailAndPassword).toHaveBeenCalledOnce()
 })

@@ -4,6 +4,8 @@ export type BookCover = 'oxblood' | 'forest' | 'navy' | 'slate' | 'ochre'
 export interface ChapterRef {
   title: string
   file: string
+  /** Has a guide although an earlier chapter doesn't; the unbroken run is guidedChapters */
+  guided?: true
 }
 
 export interface BookMeta {

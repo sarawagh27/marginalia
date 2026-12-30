@@ -199,6 +199,16 @@ export function breakIntoClauses(text: string): string[] {
 }
 
 const HONORIFIC_PREFIX_RE = /^(?:mr|mrs|miss|ms|dr|sir|lady|lord|captain|count|princess|prince)\.?\s+/i
+const NAME_FILLER = new Set(['the', 'and', 'from'])
+
+/** The words of a name worth matching on: "The White Rabbit" gives "white" and "rabbit" */
+function nameParts(name: string): string[] {
+  return name
+    .replace(HONORIFIC_PREFIX_RE, '')
+    .split(/\s+/)
+    .map((p) => cleanWord(p))
+    .filter((p) => p.length >= 3 && !NAME_FILLER.has(p))
+}
 
 /** Match a tapped word (and surrounding sentence) against the current chapter's spoiler-safe character list. */
 export function findCharacterMatch(
@@ -213,24 +223,12 @@ export function findCharacterMatch(
 
   // Prefer multi-word full-name matches present in the sentence (e.g. "Mr. Bennet" vs "Mrs. Bennet")
   for (const ch of characters) {
-    const fullLower = ch.name.toLowerCase()
-    const parts = fullLower
-      .replace(HONORIFIC_PREFIX_RE, '')
-      .split(/\s+/)
-      .map((p) => cleanWord(p))
-      .filter((p) => p.length >= 3)
-    if (!parts.includes(cleanTarget)) continue
-    if (lowerSentence.includes(fullLower)) return ch
+    if (!nameParts(ch.name).includes(cleanTarget)) continue
+    if (lowerSentence.includes(ch.name.toLowerCase())) return ch
   }
 
   for (const ch of characters) {
-    const parts = ch.name
-      .toLowerCase()
-      .replace(HONORIFIC_PREFIX_RE, '')
-      .split(/\s+/)
-      .map((p) => cleanWord(p))
-      .filter((p) => p.length >= 3)
-    if (parts.includes(cleanTarget)) return ch
+    if (nameParts(ch.name).includes(cleanTarget)) return ch
   }
   return null
 }
@@ -241,10 +239,5 @@ export function isCharacterToken(rawWord: string, characters?: Character[]): boo
   if (!/^[A-Z]/.test(rawWord)) return false
   const cleaned = cleanWord(rawWord)
   if (!cleaned || cleaned.length < 3) return false
-  return characters.some((ch) =>
-    ch.name
-      .replace(HONORIFIC_PREFIX_RE, '')
-      .split(/\s+/)
-      .some((part) => cleanWord(part) === cleaned),
-  )
+  return characters.some((ch) => nameParts(ch.name).includes(cleaned))
 }

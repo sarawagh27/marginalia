@@ -72,4 +72,18 @@ describe('literaryGuide on-device intelligence', () => {
     expect(isCharacterToken('Bennet', chars)).toBe(true)
     expect(isCharacterToken('fortune', chars)).toBe(false)
   })
+
+  it('does not take "The" or "And" in a name for the character', () => {
+    const chars = [
+      { name: 'The White Rabbit', note: 'Always late.' },
+      { name: 'Rosencrantz and Guildenstern', note: 'Old schoolfellows.' },
+    ]
+    for (const word of ['The', 'And']) {
+      expect(isCharacterToken(word, chars)).toBe(false)
+      expect(findCharacterMatch(word, 'The White Rabbit ran past.', chars)).toBeNull()
+    }
+    expect(isCharacterToken('Rabbit', chars)).toBe(true)
+    expect(findCharacterMatch('Rabbit', 'The White Rabbit ran past.', chars)?.name).toBe('The White Rabbit')
+    expect(isCharacterToken('Guildenstern', chars)).toBe(true)
+  })
 })

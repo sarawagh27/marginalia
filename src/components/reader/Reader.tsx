@@ -44,6 +44,7 @@ import { bookmarkId, makeSnippet, type Bookmark } from '../../lib/sync/bookmarks
 import { HIGHLIGHT_COLORS, type Highlight, type HighlightColor } from '../../lib/sync/highlights'
 import AudioBars from './AudioBars'
 import ChapterDrawer from './ChapterDrawer'
+import FirstReadTips from './FirstReadTips'
 import MarginNotesRail from './MarginNotesRail'
 import ModalDialog from '../shared/ModalDialog'
 import ParagraphBlock from './ParagraphBlock'
@@ -141,7 +142,8 @@ function readSelectionInParagraph(): PendingSelection | null {
   if (!startPara || startPara !== endPara) return null
 
   const quote = sel.toString().trim()
-  if (!quote) return null
+  // A stray comma or quotation mark isn't worth highlighting
+  if (!/[\p{L}\p{N}]/u.test(quote)) return null
 
   const preStart = document.createRange()
   preStart.setStart(startPara, 0)
@@ -851,6 +853,17 @@ export default function Reader({
                   <span className="h-px w-10 bg-line" />
                 </div>
               </header>
+
+              {/* Anyone who has saved a word or finished a chapter already knows their way around */}
+              {!settings.focusMode && vocab.length === 0 && completed.length === 0 && (
+                <div className={`mx-auto mb-2.5 font-sans text-sm ${widthClass}`}>
+                  <FirstReadTips
+                    hasModern={
+                      settings.modern === 'tap' && chapter.paragraphs.some((p) => p.modern?.trim())
+                    }
+                  />
+                </div>
+              )}
 
               {!settings.focusMode && (prevRecap || keyWords.length > 0) && (
                 <div className={`mx-auto mb-2 space-y-2.5 font-sans text-sm ${widthClass}`}>

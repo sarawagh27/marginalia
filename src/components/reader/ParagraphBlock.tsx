@@ -86,7 +86,8 @@ export default function ParagraphBlock({
   const clauses = !hasMeaningfulModern && paragraph.text.length > 130 ? breakIntoClauses(paragraph.text) : []
   const canBreakClauses = clauses.length > 1
 
-  // On phones the tools stay folded behind one button, except on the first paragraph, which shows them off
+  // The first paragraph always shows its tools, so readers know they exist. On the others, phones fold
+  // them behind one button, a mouse reveals them on hover, and larger touch screens keep them visible
   const toolsOpen = keepBarVisible || isFirst
 
   const report = showModern ? reportUrl(reportRef) : null
@@ -302,9 +303,9 @@ export default function ParagraphBlock({
           className={`flex-wrap items-center gap-x-2 gap-y-1 font-sans text-[11px] text-muted transition-opacity max-md:gap-x-4 max-md:py-1 max-md:text-xs md:flex md:col-span-2 ${
             toolsOpen ? 'flex' : 'hidden'
           } ${
-            keepBarVisible
+            toolsOpen
               ? 'opacity-100'
-              : 'md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100'
+              : 'pointer-fine:md:opacity-0 pointer-fine:md:group-hover:opacity-100 pointer-fine:md:group-focus-within:opacity-100'
           }`}
         >
           {modernMode === 'tap' && hasMeaningfulModern && (

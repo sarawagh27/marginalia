@@ -51,6 +51,10 @@ export async function ensurePassageSchema(sql: SqlClient): Promise<void> {
   schemaReady = true
 }
 
+export function rateLimited(): Response {
+  return Response.json({ error: 'Rate limit exceeded. Try again in a minute.' }, { status: 429 })
+}
+
 const ID_ALPHABET = '23456789abcdefghjkmnpqrstuvwxyz'
 
 export function generatePassageId(length = 8): string {
@@ -70,7 +74,14 @@ export function hashDeleteKey(key: string): string {
   return createHash('sha256').update(key).digest('hex')
 }
 
-export async function allowPassageWrite(sql: SqlClient, request: Request): Promise<boolean> {
+/** Requests one address may make per minute. Counted separately, so viewing never uses up sharing. */
+const LIMITS = { passages: 20, views: 120, deletes: 60 }
+
+export async function allowPassageRequest(
+  sql: SqlClient,
+  request: Request,
+  action: keyof typeof LIMITS,
+): Promise<boolean> {
   const rawIp =
     request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
     request.headers.get('x-real-ip') ||
@@ -85,7 +96,7 @@ export async function allowPassageWrite(sql: SqlClient, request: Request): Promi
   await sql`DELETE FROM passage_rate_limits WHERE window_start < NOW() - INTERVAL '1 day'`
   const rows = await sql`
     INSERT INTO passage_rate_limits (bucket_key, hits, window_start)
-    VALUES (${`passages:${ipHash}`}, 1, NOW())
+    VALUES (${`${action}:${ipHash}`}, 1, NOW())
     ON CONFLICT (bucket_key) DO UPDATE
     SET hits = CASE
           WHEN passage_rate_limits.window_start < NOW() - INTERVAL '1 minute' THEN 1
@@ -98,5 +109,5 @@ export async function allowPassageWrite(sql: SqlClient, request: Request): Promi
     RETURNING hits
   `
   const hits = Number((rows[0] as { hits?: number } | undefined)?.hits ?? 1)
-  return hits <= 20
+  return hits <= LIMITS[action]
 }

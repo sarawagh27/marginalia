@@ -5,6 +5,7 @@ import {
   CloudLightning,
   CloudRain,
   Flame,
+  Music,
   RotateCcw,
   VolumeX,
   Waves,
@@ -115,6 +116,9 @@ const AMBIENTS: { id: AmbientSound; label: string; Icon: LucideIcon }[] = [
   { id: 'hearth', label: ROOM_SOUNDS.hearth.label, Icon: Flame },
   { id: 'library', label: ROOM_SOUNDS.library.label, Icon: Clock },
   { id: 'sea', label: ROOM_SOUNDS.sea.label, Icon: Waves },
+  { id: 'nocturne', label: ROOM_SOUNDS.nocturne.label, Icon: Music },
+  { id: 'prelude', label: ROOM_SOUNDS.prelude.label, Icon: Music },
+  { id: 'aria', label: ROOM_SOUNDS.aria.label, Icon: Music },
 ]
 
 function isAtDefault(settings: Settings): boolean {
@@ -638,7 +642,7 @@ export default function SettingsPanel({
 
               <div>
                 <div className="mb-1 flex items-center justify-between text-[13px]">
-                  <span className="font-medium text-muted">Room sound</span>
+                  <span className="font-medium text-muted">Room sound and music</span>
                   {settings.ambientSound !== 'off' && (
                     <span className="tabular-nums text-[11px] text-muted">
                       {Math.round(settings.ambientVolume * 100)}%

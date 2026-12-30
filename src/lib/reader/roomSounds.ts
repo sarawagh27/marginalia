@@ -8,6 +8,9 @@ export const ROOM_SOUNDS: Record<RoomSound, { label: string; scene: string }> = 
   hearth: { label: 'Hearth', scene: 'A low fire that pops now and then.' },
   library: { label: 'Clock', scene: 'A quiet study and one patient clock.' },
   sea: { label: 'Shore', scene: 'Waves pulling at a pebble beach.' },
+  nocturne: { label: 'Nocturne', scene: 'Chopin, Op. 9 No. 2, on solo piano.' },
+  prelude: { label: 'Prelude', scene: 'Chopin, Op. 28 No. 13, on solo piano.' },
+  aria: { label: 'Aria', scene: 'Bach’s Goldberg Aria, played by Kimiko Ishizaka.' },
 }
 
 /** The sound that suits each book, and why. Keep these free of spoilers. */

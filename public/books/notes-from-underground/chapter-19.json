@@ -3,187 +3,325 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "It was some time, however, before I consented to recognise that truth. Waking up in the morning after some hours of heavy, leaden sleep, and immediately realising all that had happened on the previous day, I was positively amazed at my last night’s sentimentality with Liza, at all those “outcries of horror and pity.” “To think of having such an attack of womanish hysteria, pah!” I concluded. And what did I thrust my address upon her for? What if she comes? Let her come, though; it doesn’t matter.... But obviously, that was not now the chief and the most important matter: I had to make haste and at all costs save my reputation in the eyes of Zverkov and Simonov as quickly as possible; that was the chief business. And I was so taken up that morning that I actually forgot all about Liza."
+      "text": "It was some time, however, before I consented to recognise that truth. Waking up in the morning after some hours of heavy, leaden sleep, and immediately realising all that had happened on the previous day, I was positively amazed at my last night’s sentimentality with Liza, at all those “outcries of horror and pity.” “To think of having such an attack of womanish hysteria, pah!” I concluded. And what did I thrust my address upon her for? What if she comes? Let her come, though; it doesn’t matter.... But obviously, that was not now the chief and the most important matter: I had to make haste and at all costs save my reputation in the eyes of Zverkov and Simonov as quickly as possible; that was the chief business. And I was so taken up that morning that I actually forgot all about Liza.",
+      "modern": "However, it took me some time to admit that truth. I woke up in the morning after sleeping heavily for hours. As soon as I remembered everything that had happened the day before, I was truly shocked by my emotional behaviour with Liza last night, and by all those shouts of horror and pity. I thought to myself, \"Imagine having such a fit of womanish hysteria, yuck!\" And why did I force my address on her? What if she comes? Well, let her come; it does not matter. But clearly, that was not the main and most important issue right now. I had to hurry and save my reputation with Zverkov and Simonov at any cost, as quickly as possible. That was the main task. I was so busy with this that morning that I actually forgot all about Liza."
     },
     {
       "id": "p2",
-      "text": "First of all I had at once to repay what I had borrowed the day before from Simonov. I resolved on a desperate measure: to borrow fifteen roubles straight off from Anton Antonitch. As luck would have it he was in the best of humours that morning, and gave it to me at once, on the first asking. I was so delighted at this that, as I signed the IOU with a swaggering air, I told him casually that the night before “I had been keeping it up with some friends at the Hôtel de Paris; we were giving a farewell party to a comrade, in fact, I might say a friend of my childhood, and you know—a desperate rake, fearfully spoilt—of course, he belongs to a good family, and has considerable means, a brilliant career; he is witty, charming, a regular Lovelace, you understand; we drank an extra ‘half-dozen’ and ...”"
+      "text": "First of all I had at once to repay what I had borrowed the day before from Simonov. I resolved on a desperate measure: to borrow fifteen roubles straight off from Anton Antonitch. As luck would have it he was in the best of humours that morning, and gave it to me at once, on the first asking. I was so delighted at this that, as I signed the IOU with a swaggering air, I told him casually that the night before “I had been keeping it up with some friends at the Hôtel de Paris; we were giving a farewell party to a comrade, in fact, I might say a friend of my childhood, and you know—a desperate rake, fearfully spoilt—of course, he belongs to a good family, and has considerable means, a brilliant career; he is witty, charming, a regular Lovelace, you understand; we drank an extra ‘half-dozen’ and ...”",
+      "modern": "First of all, I had to pay back what I borrowed from Simonov the day before. I decided on a desperate plan: to borrow fifteen roubles right away from Anton Antonitch. As luck would have it, he was in a very good mood that morning and gave me the money at once when I asked. I was so happy about this that as I proudly signed the IOUs, I casually told him that the night before, I had been partying with some friends at the Hôtel de Paris. I said we were giving a farewell party for a comrade, actually a childhood friend of mine, who is a wild and terribly spoiled rake. I added that of course he comes from a good family, has a lot of money, a bright career, is witty, charming, and a true ladies' man. I told him we drank an extra half-dozen drinks and..."
     },
     {
       "id": "p3",
-      "text": "And it went off all right; all this was uttered very easily, unconstrainedly and complacently."
+      "text": "And it went off all right; all this was uttered very easily, unconstrainedly and complacently.",
+      "modern": "And it went well; I said all of this very easily, naturally, and with self-satisfaction."
     },
     {
       "id": "p4",
-      "text": "On reaching home I promptly wrote to Simonov."
+      "text": "On reaching home I promptly wrote to Simonov.",
+      "modern": "As soon as I got home, I wrote to Simonov."
     },
     {
       "id": "p5",
-      "text": "To this hour I am lost in admiration when I recall the truly gentlemanly, good-humoured, candid tone of my letter. With tact and good-breeding, and, above all, entirely without superfluous words, I blamed myself for all that had happened. I defended myself, “if I really may be allowed to defend myself,” by alleging that being utterly unaccustomed to wine, I had been intoxicated with the first glass, which I said, I had drunk before they arrived, while I was waiting for them at the Hôtel de Paris between five and six o’clock. I begged Simonov’s pardon especially; I asked him to convey my explanations to all the others, especially to Zverkov, whom “I seemed to remember as though in a dream” I had insulted. I added that I would have called upon all of them myself, but my head ached, and besides I had not the face to. I was particularly pleased with a certain lightness, almost carelessness (strictly within the bounds of politeness, however), which was apparent in my style, and better than any possible arguments, gave them at once to understand that I took rather an independent view of “all that unpleasantness last night”; that I was by no means so utterly crushed as you, my friends, probably imagine; but on the contrary, looked upon it as a gentleman serenely respecting himself should look upon it. “On a young hero’s past no censure is cast!”"
+      "text": "To this hour I am lost in admiration when I recall the truly gentlemanly, good-humoured, candid tone of my letter. With tact and good-breeding, and, above all, entirely without superfluous words, I blamed myself for all that had happened. I defended myself, “if I really may be allowed to defend myself,” by alleging that being utterly unaccustomed to wine, I had been intoxicated with the first glass, which I said, I had drunk before they arrived, while I was waiting for them at the Hôtel de Paris between five and six o’clock. I begged Simonov’s pardon especially; I asked him to convey my explanations to all the others, especially to Zverkov, whom “I seemed to remember as though in a dream” I had insulted. I added that I would have called upon all of them myself, but my head ached, and besides I had not the face to. I was particularly pleased with a certain lightness, almost carelessness (strictly within the bounds of politeness, however), which was apparent in my style, and better than any possible arguments, gave them at once to understand that I took rather an independent view of “all that unpleasantness last night”; that I was by no means so utterly crushed as you, my friends, probably imagine; but on the contrary, looked upon it as a gentleman serenely respecting himself should look upon it. “On a young hero’s past no censure is cast!”",
+      "modern": "To this day, I still admire the truly gentlemanly, good-humoured, and honest tone of my letter. With tact, good manners, and above all, without any extra words, I blamed myself for everything that happened. I defended myself—if I am really allowed to defend myself—by claiming that since I was not used to wine, I got drunk on the very first glass. I said I drank this before they arrived while I was waiting for them at the Hôtel de Paris between five and six o'clock. I especially begged Simonov's pardon and asked him to pass my explanations on to all the others, particularly Zverkov, whom I felt I had insulted, though I only remembered it like a dream. I added that I would have visited them all myself, but my head ached, and besides I was too ashamed. I especially liked a certain light and almost careless tone—though strictly polite—that showed in my writing style. Better than any arguments, this immediately let them know that I took a rather independent view of all that unpleasantness last night. It showed I was not nearly as crushed as my friends probably thought, but instead looked at it the way a self-respecting gentleman should. (This is said with heavy sarcasm.) \"A young hero's past is never blamed!\""
     },
     {
       "id": "p6",
-      "text": "“There is actually an aristocratic playfulness about it!” I thought admiringly, as I read over the letter. “And it’s all because I am an intellectual and cultivated man! Another man in my place would not have known how to extricate himself, but here I have got out of it and am as jolly as ever again, and all because I am ‘a cultivated and educated man of our day.’ And, indeed, perhaps, everything was due to the wine yesterday. H’m!” ... No, it was not the wine. I did not drink anything at all between five and six when I was waiting for them. I had lied to Simonov; I had lied shamelessly; and indeed I wasn’t ashamed now.... Hang it all though, the great thing was that I was rid of it."
+      "text": "“There is actually an aristocratic playfulness about it!” I thought admiringly, as I read over the letter. “And it’s all because I am an intellectual and cultivated man! Another man in my place would not have known how to extricate himself, but here I have got out of it and am as jolly as ever again, and all because I am ‘a cultivated and educated man of our day.’ And, indeed, perhaps, everything was due to the wine yesterday. H’m!” ... No, it was not the wine. I did not drink anything at all between five and six when I was waiting for them. I had lied to Simonov; I had lied shamelessly; and indeed I wasn’t ashamed now.... Hang it all though, the great thing was that I was rid of it.",
+      "modern": "\"There is even an aristocratic playfulness about it!\" I thought with admiration as I read the letter over again. \"And it is all because I am an intellectual and educated man! Anyone else in my place would not have known how to get out of it, but I managed it and I am as happy as ever, all because I am a cultured and educated man of our time. And perhaps everything was really caused by the wine yesterday. Hmm...\" No, it was not the wine. I did not drink a single drop between five and six when I was waiting for them. I had lied to Simonov; I had lied shamelessly, and I did not even feel ashamed now. Oh well, the main thing was that I was free of the trouble."
     },
     {
       "id": "p7",
-      "text": "I put six roubles in the letter, sealed it up, and asked Apollon to take it to Simonov. When he learned that there was money in the letter, Apollon became more respectful and agreed to take it. Towards evening I went out for a walk. My head was still aching and giddy after yesterday. But as evening came on and the twilight grew denser, my impressions and, following them, my thoughts, grew more and more different and confused. Something was not dead within me, in the depths of my heart and conscience it would not die, and it showed itself in acute depression. For the most part I jostled my way through the most crowded business streets, along Myeshtchansky Street, along Sadovy Street and in Yusupov Garden. I always liked particularly sauntering along these streets in the dusk, just when there were crowds of working people of all sorts going home from their daily work, with faces looking cross with anxiety. What I liked was just that cheap bustle, that bare prose. On this occasion the jostling of the streets irritated me more than ever, I could not make out what was wrong with me, I could not find the clue, something seemed rising up continually in my soul, painfully, and refusing to be appeased. I returned home completely upset, it was just as though some crime were lying on my conscience."
+      "text": "I put six roubles in the letter, sealed it up, and asked Apollon to take it to Simonov. When he learned that there was money in the letter, Apollon became more respectful and agreed to take it. Towards evening I went out for a walk. My head was still aching and giddy after yesterday. But as evening came on and the twilight grew denser, my impressions and, following them, my thoughts, grew more and more different and confused. Something was not dead within me, in the depths of my heart and conscience it would not die, and it showed itself in acute depression. For the most part I jostled my way through the most crowded business streets, along Myeshtchansky Street, along Sadovy Street and in Yusupov Garden. I always liked particularly sauntering along these streets in the dusk, just when there were crowds of working people of all sorts going home from their daily work, with faces looking cross with anxiety. What I liked was just that cheap bustle, that bare prose. On this occasion the jostling of the streets irritated me more than ever, I could not make out what was wrong with me, I could not find the clue, something seemed rising up continually in my soul, painfully, and refusing to be appeased. I returned home completely upset, it was just as though some crime were lying on my conscience.",
+      "modern": "I put six roubles in the letter, sealed it, and asked Apollon to take it to Simonov. When Apollon found out there was money in the letter, he became more polite and agreed to take it. Towards evening, I went out for a walk. My head was still aching and dizzy from the day before. But as evening came and the twilight got darker, my feelings and thoughts grew more confused and changed. Something inside me, deep in my heart and conscience, was not dead and refused to die. It showed itself as a sharp depression. Mostly, I pushed my way through the most crowded business streets, along Myeshtchansky Street, Sadovy Street, and in Yusupov Garden. I always especially liked walking through these streets at dusk, just when crowds of working people were going home from their daily work with worried, cross faces. What I liked was just that cheap bustle and plain reality. This time, the pushing crowds in the street irritated me more than ever. I could not figure out what was wrong with me, and I could not find the answer. Something kept rising up painfully in my soul and refused to calm down. I returned home completely upset, feeling just as if I had a crime on my conscience."
     },
     {
       "id": "p8",
-      "text": "The thought that Liza was coming worried me continually. It seemed queer to me that of all my recollections of yesterday this tormented me, as it were, especially, as it were, quite separately. Everything else I had quite succeeded in forgetting by the evening; I dismissed it all and was still perfectly satisfied with my letter to Simonov. But on this point I was not satisfied at all. It was as though I were worried only by Liza. “What if she comes,” I thought incessantly, “well, it doesn’t matter, let her come! H’m! it’s horrid that she should see, for instance, how I live. Yesterday I seemed such a hero to her, while now, h’m! It’s horrid, though, that I have let myself go so, the room looks like a beggar’s. And I brought myself to go out to dinner in such a suit! And my American leather sofa with the stuffing sticking out. And my dressing-gown, which will not cover me, such tatters, and she will see all this and she will see Apollon. That beast is certain to insult her. He will fasten upon her in order to be rude to me. And I, of course, shall be panic-stricken as usual, I shall begin bowing and scraping before her and pulling my dressing-gown round me, I shall begin smiling, telling lies. Oh, the beastliness! And it isn’t the beastliness of it that matters most! There is something more important, more loathsome, viler! Yes, viler! And to put on that dishonest lying mask again! ...”"
+      "text": "The thought that Liza was coming worried me continually. It seemed queer to me that of all my recollections of yesterday this tormented me, as it were, especially, as it were, quite separately. Everything else I had quite succeeded in forgetting by the evening; I dismissed it all and was still perfectly satisfied with my letter to Simonov. But on this point I was not satisfied at all. It was as though I were worried only by Liza. “What if she comes,” I thought incessantly, “well, it doesn’t matter, let her come! H’m! it’s horrid that she should see, for instance, how I live. Yesterday I seemed such a hero to her, while now, h’m! It’s horrid, though, that I have let myself go so, the room looks like a beggar’s. And I brought myself to go out to dinner in such a suit! And my American leather sofa with the stuffing sticking out. And my dressing-gown, which will not cover me, such tatters, and she will see all this and she will see Apollon. That beast is certain to insult her. He will fasten upon her in order to be rude to me. And I, of course, shall be panic-stricken as usual, I shall begin bowing and scraping before her and pulling my dressing-gown round me, I shall begin smiling, telling lies. Oh, the beastliness! And it isn’t the beastliness of it that matters most! There is something more important, more loathsome, viler! Yes, viler! And to put on that dishonest lying mask again! ...”",
+      "modern": "The thought that Liza was coming worried me constantly. It seemed strange that out of all my memories from yesterday, this one tormented me the most, almost entirely by itself. By evening, I had managed to forget everything else. I put it all behind me and was still very happy with my letter to Simonov. But I was not happy about this at all. It was as if Liza was the only thing worrying me. \"What if she comes?\" I thought over and over. \"Well, it does not matter, let her come! Hmm! It is terrible that she will see how I live, for example. Yesterday I seemed like such a hero to her, but now, hmm! It is terrible that I have let myself go so much, and that my room looks like a beggar's home. And I actually made myself go out to dinner in a suit like this! And my American leather sofa with the stuffing sticking out. And my dressing-gown, which will not even cover me, it is in such rags. She will see all this, and she will see Apollon. That beast is sure to insult her. He will pick a fight with her just to be rude to me. And I, of course, will panic as usual. I will start bowing and scraping before her, pulling my dressing-gown around myself, smiling, and telling lies. Oh, how disgusting! And the disgust is not even the most important part! There is something more important, more sickening, and viler! Yes, viler! And I will have to put on that dishonest, lying mask again...\""
     },
     {
       "id": "p9",
-      "text": "When I reached that thought I fired up all at once."
+      "text": "When I reached that thought I fired up all at once.",
+      "modern": "As soon as I thought of that, I got very angry all at once."
     },
     {
       "id": "p10",
-      "text": "“Why dishonest? How dishonest? I was speaking sincerely last night. I remember there was real feeling in me, too. What I wanted was to excite an honourable feeling in her.... Her crying was a good thing, it will have a good effect.”"
+      "text": "“Why dishonest? How dishonest? I was speaking sincerely last night. I remember there was real feeling in me, too. What I wanted was to excite an honourable feeling in her.... Her crying was a good thing, it will have a good effect.”",
+      "modern": "“Why was I dishonest? How was I dishonest? I spoke from the heart last night. I remember I felt real emotions, too. I wanted to stir up a noble feeling in her. Her crying was a good thing, and it will lead to a good result.”"
     },
     {
       "id": "p11",
-      "text": "Yet I could not feel at ease. All that evening, even when I had come back home, even after nine o’clock, when I calculated that Liza could not possibly come, still she haunted me, and what was worse, she came back to my mind always in the same position. One moment out of all that had happened last night stood vividly before my imagination; the moment when I struck a match and saw her pale, distorted face, with its look of torture. And what a pitiful, what an unnatural, what a distorted smile she had at that moment! But I did not know then, that fifteen years later I should still in my imagination see Liza, always with the pitiful, distorted, inappropriate smile which was on her face at that minute."
+      "text": "Yet I could not feel at ease. All that evening, even when I had come back home, even after nine o’clock, when I calculated that Liza could not possibly come, still she haunted me, and what was worse, she came back to my mind always in the same position. One moment out of all that had happened last night stood vividly before my imagination; the moment when I struck a match and saw her pale, distorted face, with its look of torture. And what a pitiful, what an unnatural, what a distorted smile she had at that moment! But I did not know then, that fifteen years later I should still in my imagination see Liza, always with the pitiful, distorted, inappropriate smile which was on her face at that minute.",
+      "modern": "Still, I could not feel calm. All that evening, even when I came back home, and even after nine o'clock when I figured Liza could not possibly arrive, she still stayed on my mind. What was worse, she always appeared in my thoughts in the exact same way. One single moment from the night before stood out clearly in my mind: the moment when I lit a match and saw her pale, twisted face looking in agony. And what a sad, unnatural, twisted smile she had at that moment! But I did not know then that fifteen years later I would still see Liza in my mind, always with that sad, twisted, and out-of-place smile that was on her face right then."
     },
     {
       "id": "p12",
-      "text": "Next day I was ready again to look upon it all as nonsense, due to over-excited nerves, and, above all, as exaggerated. I was always conscious of that weak point of mine, and sometimes very much afraid of it. “I exaggerate everything, that is where I go wrong,” I repeated to myself every hour. But, however, “Liza will very likely come all the same,” was the refrain with which all my reflections ended. I was so uneasy that I sometimes flew into a fury: “She’ll come, she is certain to come!” I cried, running about the room, “if not today, she will come tomorrow; she’ll find me out! The damnable romanticism of these pure hearts! Oh, the vileness—oh, the silliness—oh, the stupidity of these ‘wretched sentimental souls!’ Why, how fail to understand? How could one fail to understand? ...”"
+      "text": "Next day I was ready again to look upon it all as nonsense, due to over-excited nerves, and, above all, as exaggerated. I was always conscious of that weak point of mine, and sometimes very much afraid of it. “I exaggerate everything, that is where I go wrong,” I repeated to myself every hour. But, however, “Liza will very likely come all the same,” was the refrain with which all my reflections ended. I was so uneasy that I sometimes flew into a fury: “She’ll come, she is certain to come!” I cried, running about the room, “if not today, she will come tomorrow; she’ll find me out! The damnable romanticism of these pure hearts! Oh, the vileness—oh, the silliness—oh, the stupidity of these ‘wretched sentimental souls!’ Why, how fail to understand? How could one fail to understand? ...”",
+      "modern": "The next day, I was ready to view the whole thing as nonsense caused by over-excited nerves, and above all, as something I had blown out of proportion. I always knew about that weak spot of mine, and sometimes I was very afraid of it. I repeated to every hour, \"I blow everything out of proportion, that is where I go wrong.\" But even so, \"Liza will very likely come anyway,\" was the phrase that ended all my thoughts. I was so worried that I sometimes flew into a rage. I cried out as I paced the room, \"She will come, she is certain to come! If not today, she will come tomorrow; she will track me down! The cursed romanticism of these pure hearts! Oh, the vile, silly, and stupid nature of these wretched sentimental souls! Why, how could she fail to understand? How could anyone fail to understand? ...\""
     },
     {
       "id": "p13",
-      "text": "But at this point I stopped short, and in great confusion, indeed."
+      "text": "But at this point I stopped short, and in great confusion, indeed.",
+      "modern": "But right at that point, I stopped suddenly, and I felt very confused indeed."
     },
     {
       "id": "p14",
-      "text": "And how few, how few words, I thought, in passing, were needed; how little of the idyllic (and affectedly, bookishly, artificially idyllic too) had sufficed to turn a whole human life at once according to my will. That’s virginity, to be sure! Freshness of soil!"
+      "text": "And how few, how few words, I thought, in passing, were needed; how little of the idyllic (and affectedly, bookishly, artificially idyllic too) had sufficed to turn a whole human life at once according to my will. That’s virginity, to be sure! Freshness of soil!",
+      "modern": "I thought in passing about how few words had been needed. I thought about how little of that fake, bookish, and artificial storybook charm had been enough to bend a whole human life to my will right away. That is true innocence for you! That is virgin soil!"
     },
     {
       "id": "p15",
-      "text": "At times a thought occurred to me, to go to her, “to tell her all,” and beg her not to come to me. But this thought stirred such wrath in me that I believed I should have crushed that “damned” Liza if she had chanced to be near me at the time. I should have insulted her, have spat at her, have turned her out, have struck her!"
+      "text": "At times a thought occurred to me, to go to her, “to tell her all,” and beg her not to come to me. But this thought stirred such wrath in me that I believed I should have crushed that “damned” Liza if she had chanced to be near me at the time. I should have insulted her, have spat at her, have turned her out, have struck her!",
+      "modern": "Sometimes the thought crossed my mind to go to her, \"tell her everything,\" and beg her not to come to see me. But this thought made me so angry that I believe I would have crushed that cursed Liza if she had happened to be near me then. I would have insulted her, spat on her, thrown her out, and hit her!"
     },
     {
       "id": "p16",
-      "text": "One day passed, however, another and another; she did not come and I began to grow calmer. I felt particularly bold and cheerful after nine o’clock, I even sometimes began dreaming, and rather sweetly: I, for instance, became the salvation of Liza, simply through her coming to me and my talking to her.... I develop her, educate her. Finally, I notice that she loves me, loves me passionately. I pretend not to understand (I don’t know, however, why I pretend, just for effect, perhaps). At last all confusion, transfigured, trembling and sobbing, she flings herself at my feet and says that I am her saviour, and that she loves me better than anything in the world. I am amazed, but.... “Liza,” I say, “can you imagine that I have not noticed your love? I saw it all, I divined it, but I did not dare to approach you first, because I had an influence over you and was afraid that you would force yourself, from gratitude, to respond to my love, would try to rouse in your heart a feeling which was perhaps absent, and I did not wish that ... because it would be tyranny ... it would be indelicate (in short, I launch off at that point into European, inexplicably lofty subtleties a la George Sand), but now, now you are mine, you are my creation, you are pure, you are good, you are my noble wife."
+      "text": "One day passed, however, another and another; she did not come and I began to grow calmer. I felt particularly bold and cheerful after nine o’clock, I even sometimes began dreaming, and rather sweetly: I, for instance, became the salvation of Liza, simply through her coming to me and my talking to her.... I develop her, educate her. Finally, I notice that she loves me, loves me passionately. I pretend not to understand (I don’t know, however, why I pretend, just for effect, perhaps). At last all confusion, transfigured, trembling and sobbing, she flings herself at my feet and says that I am her saviour, and that she loves me better than anything in the world. I am amazed, but.... “Liza,” I say, “can you imagine that I have not noticed your love? I saw it all, I divined it, but I did not dare to approach you first, because I had an influence over you and was afraid that you would force yourself, from gratitude, to respond to my love, would try to rouse in your heart a feeling which was perhaps absent, and I did not wish that ... because it would be tyranny ... it would be indelicate (in short, I launch off at that point into European, inexplicably lofty subtleties a la George Sand), but now, now you are mine, you are my creation, you are pure, you are good, you are my noble wife.",
+      "modern": "However, one day passed, then a second and a third. She did not come, and I began to calm down. I felt especially bold and cheerful after nine o'clock. I even started having rather sweet daydreams. For example, I saved Liza simply because she came to me and I talked to her. I helped her grow and educated her. Finally, I noticed that she loved me, and loved me with great passion. I pretended not to understand (though I do not know why I pretended, perhaps just to show off). At last, in total confusion, transformed, trembling, and sobbing, she threw herself at my feet and said I was her savior, and that she loved me more than anything else in the world. I was surprised, but... I said, \"Liza, can you imagine that I did not notice your love? I saw all of it and guessed it, but I did not dare to come to you first. I had power over you and was afraid you would force yourself out of gratitude to return my love. I was afraid you would try to wake a feeling in your heart that might not really be there, and I did not want that, because it would be cruel and rude.\" (In short, at that point I launched into fancy European subtleties like those in the books of George Sand.) \"But now, now you are mine, you are my creation, you are pure, you are good, and you are my noble wife.\""
     },
     {
       "id": "p17",
-      "text": "‘Into my house come bold and free, Its rightful mistress there to be’.”"
+      "text": "‘Into my house come bold and free, Its rightful mistress there to be’.”",
+      "modern": "“Come into my house as a bold and free person, to be its true mistress.”"
     },
     {
       "id": "p18",
-      "text": "Then we begin living together, go abroad and so on, and so on. In fact, in the end it seemed vulgar to me myself, and I began putting out my tongue at myself."
+      "text": "Then we begin living together, go abroad and so on, and so on. In fact, in the end it seemed vulgar to me myself, and I began putting out my tongue at myself.",
+      "modern": "Then we start living together, we go abroad, and so on, and so on. In the end, it even felt cheap to me, and I started making fun of myself."
     },
     {
       "id": "p19",
-      "text": "Besides, they won’t let her out, “the hussy!” I thought. They don’t let them go out very readily, especially in the evening (for some reason I fancied she would come in the evening, and at seven o’clock precisely). Though she did say she was not altogether a slave there yet, and had certain rights; so, h’m! Damn it all, she will come, she is sure to come!"
+      "text": "Besides, they won’t let her out, “the hussy!” I thought. They don’t let them go out very readily, especially in the evening (for some reason I fancied she would come in the evening, and at seven o’clock precisely). Though she did say she was not altogether a slave there yet, and had certain rights; so, h’m! Damn it all, she will come, she is sure to come!",
+      "modern": "Besides, I thought, her people will not let her out because she is a hussy. They do not let them go out very easily, especially in the evening. For some reason, I imagined she would come in the evening, exactly at seven o'clock. Even though she said she was not entirely a slave there yet and had some rights, h'm! Damn it all, she will come, she is sure to come!"
     },
     {
       "id": "p20",
-      "text": "It was a good thing, in fact, that Apollon distracted my attention at that time by his rudeness. He drove me beyond all patience! He was the bane of my life, the curse laid upon me by Providence. We had been squabbling continually for years, and I hated him. My God, how I hated him! I believe I had never hated anyone in my life as I hated him, especially at some moments. He was an elderly, dignified man, who worked part of his time as a tailor. But for some unknown reason he despised me beyond all measure, and looked down upon me insufferably. Though, indeed, he looked down upon everyone. Simply to glance at that flaxen, smoothly brushed head, at the tuft of hair he combed up on his forehead and oiled with sunflower oil, at that dignified mouth, compressed into the shape of the letter V, made one feel one was confronting a man who never doubted of himself. He was a pedant, to the most extreme point, the greatest pedant I had met on earth, and with that had a vanity only befitting Alexander of Macedon. He was in love with every button on his coat, every nail on his fingers—absolutely in love with them, and he looked it! In his behaviour to me he was a perfect tyrant, he spoke very little to me, and if he chanced to glance at me he gave me a firm, majestically self-confident and invariably ironical look that drove me sometimes to fury. He did his work with the air of doing me the greatest favour, though he did scarcely anything for me, and did not, indeed, consider himself bound to do anything. There could be no doubt that he looked upon me as the greatest fool on earth, and that “he did not get rid of me” was simply that he could get wages from me every month. He consented to do nothing for me for seven roubles a month. Many sins should be forgiven me for what I suffered from him. My hatred reached such a point that sometimes his very step almost threw me into convulsions. What I loathed particularly was his lisp. His tongue must have been a little too long or something of that sort, for he continually lisped, and seemed to be very proud of it, imagining that it greatly added to his dignity. He spoke in a slow, measured tone, with his hands behind his back and his eyes fixed on the ground. He maddened me particularly when he read aloud the psalms to himself behind his partition. Many a battle I waged over that reading! But he was awfully fond of reading aloud in the evenings, in a slow, even, sing-song voice, as though over the dead. It is interesting that that is how he has ended: he hires himself out to read the psalms over the dead, and at the same time he kills rats and makes blacking. But at that time I could not get rid of him, it was as though he were chemically combined with my existence. Besides, nothing would have induced him to consent to leave me. I could not live in furnished lodgings: my lodging was my private solitude, my shell, my cave, in which I concealed myself from all mankind, and Apollon seemed to me, for some reason, an integral part of that flat, and for seven years I could not turn him away."
+      "text": "It was a good thing, in fact, that Apollon distracted my attention at that time by his rudeness. He drove me beyond all patience! He was the bane of my life, the curse laid upon me by Providence. We had been squabbling continually for years, and I hated him. My God, how I hated him! I believe I had never hated anyone in my life as I hated him, especially at some moments. He was an elderly, dignified man, who worked part of his time as a tailor. But for some unknown reason he despised me beyond all measure, and looked down upon me insufferably. Though, indeed, he looked down upon everyone. Simply to glance at that flaxen, smoothly brushed head, at the tuft of hair he combed up on his forehead and oiled with sunflower oil, at that dignified mouth, compressed into the shape of the letter V, made one feel one was confronting a man who never doubted of himself. He was a pedant, to the most extreme point, the greatest pedant I had met on earth, and with that had a vanity only befitting Alexander of Macedon. He was in love with every button on his coat, every nail on his fingers—absolutely in love with them, and he looked it! In his behaviour to me he was a perfect tyrant, he spoke very little to me, and if he chanced to glance at me he gave me a firm, majestically self-confident and invariably ironical look that drove me sometimes to fury. He did his work with the air of doing me the greatest favour, though he did scarcely anything for me, and did not, indeed, consider himself bound to do anything. There could be no doubt that he looked upon me as the greatest fool on earth, and that “he did not get rid of me” was simply that he could get wages from me every month. He consented to do nothing for me for seven roubles a month. Many sins should be forgiven me for what I suffered from him. My hatred reached such a point that sometimes his very step almost threw me into convulsions. What I loathed particularly was his lisp. His tongue must have been a little too long or something of that sort, for he continually lisped, and seemed to be very proud of it, imagining that it greatly added to his dignity. He spoke in a slow, measured tone, with his hands behind his back and his eyes fixed on the ground. He maddened me particularly when he read aloud the psalms to himself behind his partition. Many a battle I waged over that reading! But he was awfully fond of reading aloud in the evenings, in a slow, even, sing-song voice, as though over the dead. It is interesting that that is how he has ended: he hires himself out to read the psalms over the dead, and at the same time he kills rats and makes blacking. But at that time I could not get rid of him, it was as though he were chemically combined with my existence. Besides, nothing would have induced him to consent to leave me. I could not live in furnished lodgings: my lodging was my private solitude, my shell, my cave, in which I concealed myself from all mankind, and Apollon seemed to me, for some reason, an integral part of that flat, and for seven years I could not turn him away.",
+      "modern": "It was actually a good thing that Apollon drew my attention away at that time with his rudeness. He made me lose my temper completely! He was the ruin of my life, a curse sent on me by God. We had been arguing with each other for years, and I hated him. My God, how I hated him! I think I had never hated anyone in my life as much as I hated him, especially at certain times. He was an older, serious man who worked part of the time as a tailor. But for some reason, he looked down on me way too much and was terribly insulting. Though, to be fair, he looked down on everyone. Just looking at that blond, smoothly brushed hair, at the tuft of hair he combed up on his forehead and oiled with sunflower oil, at that serious mouth pressed into the shape of the letter V, made you feel like you were facing a man who never doubted himself. He was the strictest rule-follower I had ever met, and he had a pride fit only for Alexander the Great. He was in love with every button on his coat, every nail on his fingers—completely in love with them, and it showed! When he dealt with me, he acted like a complete tyrant. He spoke very little to me, and if he happened to look at me, he gave me a firm, proudly confident, and always sarcastic look (sarcastic) that sometimes drove me mad. He did his work as if he were doing me a huge favour, even though he hardly did anything for me and did not think he had to do anything. There was no doubt that he thought I was the biggest fool on earth, and that he did not get rid of me only so he could get his wages every month. He agreed to do nothing for me for seven roubles a month. Many of my sins should be forgiven because of what I suffered from him. My hatred got so bad that sometimes his very footsteps almost made me convulse. What I hated most was his lisp. His tongue must have been a bit too long or something, because he always lisped and seemed very proud of it, thinking it made him look much more important. He spoke in a slow, steady voice with his hands behind his back and his eyes fixed on the ground. He drove me crazy especially when he read the psalms to himself behind his partition wall. We had many fights over that reading! But he loved reading aloud in the evenings in a slow, even, sing-song voice, as if he were reading over a dead body. Interestingly, that is how he ends up: he gets paid to read psalms over dead bodies, and at the same time he kills rats and makes shoe polish. But back then I could not get rid of him. It was as if he were chemically mixed into my life. Besides, nothing would have made him agree to leave me. I could not live in furnished rooms. My flat was my private hiding place, my shell, my cave where I hid from all people, and Apollon seemed to be a key part of that flat for some reason, so for seven years I could not send him away."
     },
     {
       "id": "p21",
-      "text": "To be two or three days behind with his wages, for instance, was impossible. He would have made such a fuss, I should not have known where to hide my head. But I was so exasperated with everyone during those days, that I made up my mind for some reason and with some object to punish Apollon and not to pay him for a fortnight the wages that were owing him. I had for a long time—for the last two years—been intending to do this, simply in order to teach him not to give himself airs with me, and to show him that if I liked I could withhold his wages. I purposed to say nothing to him about it, and was purposely silent indeed, in order to score off his pride and force him to be the first to speak of his wages. Then I would take the seven roubles out of a drawer, show him I have the money put aside on purpose, but that I won’t, I won’t, I simply won’t pay him his wages, I won’t just because that is “what I wish,” because “I am master, and it is for me to decide,” because he has been disrespectful, because he has been rude; but if he were to ask respectfully I might be softened and give it to him, otherwise he might wait another fortnight, another three weeks, a whole month...."
+      "text": "To be two or three days behind with his wages, for instance, was impossible. He would have made such a fuss, I should not have known where to hide my head. But I was so exasperated with everyone during those days, that I made up my mind for some reason and with some object to punish Apollon and not to pay him for a fortnight the wages that were owing him. I had for a long time—for the last two years—been intending to do this, simply in order to teach him not to give himself airs with me, and to show him that if I liked I could withhold his wages. I purposed to say nothing to him about it, and was purposely silent indeed, in order to score off his pride and force him to be the first to speak of his wages. Then I would take the seven roubles out of a drawer, show him I have the money put aside on purpose, but that I won’t, I won’t, I simply won’t pay him his wages, I won’t just because that is “what I wish,” because “I am master, and it is for me to decide,” because he has been disrespectful, because he has been rude; but if he were to ask respectfully I might be softened and give it to him, otherwise he might wait another fortnight, another three weeks, a whole month....",
+      "modern": "Being two or three days late with his wages, for example, was impossible. He would have made such a huge fuss that I would not have known where to hide. But I was so annoyed with everyone during those days that I decided, for some reason and with some goal, to punish Apollon and not pay him his due wages for two weeks. I had planned to do this for a long time—for the last two years—simply to teach him not to put on airs with me, and to show him that I could hold back his wages if I wanted to. I planned to say nothing to him about it, and stayed quiet on purpose to strike a blow at his pride and make him be the first to talk about his wages. Then I would take the seven roubles out of a drawer, show him I had the money saved up on purpose, but that I would not, would not, simply would not pay him his wages, and would not pay him just because that is 'what I wish,' because 'I am the master, and I decide,' because he has been disrespectful, and because he has been rude. But if he were to ask nicely, I might soften and give it to him. Otherwise, he could wait another two weeks, another three weeks, a whole month..."
     },
     {
       "id": "p22",
-      "text": "But angry as I was, yet he got the better of me. I could not hold out for four days. He began as he always did begin in such cases, for there had been such cases already, there had been attempts (and it may be observed I knew all this beforehand, I knew his nasty tactics by heart). He would begin by fixing upon me an exceedingly severe stare, keeping it up for several minutes at a time, particularly on meeting me or seeing me out of the house. If I held out and pretended not to notice these stares, he would, still in silence, proceed to further tortures. All at once, à propos of nothing, he would walk softly and smoothly into my room, when I was pacing up and down or reading, stand at the door, one hand behind his back and one foot behind the other, and fix upon me a stare more than severe, utterly contemptuous. If I suddenly asked him what he wanted, he would make me no answer, but continue staring at me persistently for some seconds, then, with a peculiar compression of his lips and a most significant air, deliberately turn round and deliberately go back to his room. Two hours later he would come out again and again present himself before me in the same way. It had happened that in my fury I did not even ask him what he wanted, but simply raised my head sharply and imperiously and began staring back at him. So we stared at one another for two minutes; at last he turned with deliberation and dignity and went back again for two hours."
+      "text": "But angry as I was, yet he got the better of me. I could not hold out for four days. He began as he always did begin in such cases, for there had been such cases already, there had been attempts (and it may be observed I knew all this beforehand, I knew his nasty tactics by heart). He would begin by fixing upon me an exceedingly severe stare, keeping it up for several minutes at a time, particularly on meeting me or seeing me out of the house. If I held out and pretended not to notice these stares, he would, still in silence, proceed to further tortures. All at once, à propos of nothing, he would walk softly and smoothly into my room, when I was pacing up and down or reading, stand at the door, one hand behind his back and one foot behind the other, and fix upon me a stare more than severe, utterly contemptuous. If I suddenly asked him what he wanted, he would make me no answer, but continue staring at me persistently for some seconds, then, with a peculiar compression of his lips and a most significant air, deliberately turn round and deliberately go back to his room. Two hours later he would come out again and again present himself before me in the same way. It had happened that in my fury I did not even ask him what he wanted, but simply raised my head sharply and imperiously and began staring back at him. So we stared at one another for two minutes; at last he turned with deliberation and dignity and went back again for two hours.",
+      "modern": "But angry as I was, he beat me. I could not hold out for four days. He started just like he always did in such cases, because there had been such cases before, and I knew his nasty tricks by heart. He would start by giving me a very hard stare, holding it for several minutes at a time, especially when we met or when he saw me leaving the house. If I held out and acted like I did not notice these stares, he would move on to more torture, still without speaking. Suddenly, for no reason at all, he would walk softly and smoothly into my room when I was pacing or reading, stand by the door with one hand behind his back and one foot behind the other, and give me a stare that was more than harsh—it was completely full of contempt. If I suddenly asked him what he wanted, he would not answer me, but would keep staring at me for a few seconds. Then, with a strange tight-lipped look and a very meaningful manner, he would slowly turn around and slowly walk back to his room. Two hours later, he would come out again and show up in front of me the same way. It happened that in my rage I did not even ask him what he wanted, but just lifted my head sharply and proudly and started staring back at him. So we stared at each other for two minutes. At last, he turned slowly and with dignity and went back for another two hours."
     },
     {
       "id": "p23",
-      "text": "If I were still not brought to reason by all this, but persisted in my revolt, he would suddenly begin sighing while he looked at me, long, deep sighs as though measuring by them the depths of my moral degradation, and, of course, it ended at last by his triumphing completely: I raged and shouted, but still was forced to do what he wanted."
+      "text": "If I were still not brought to reason by all this, but persisted in my revolt, he would suddenly begin sighing while he looked at me, long, deep sighs as though measuring by them the depths of my moral degradation, and, of course, it ended at last by his triumphing completely: I raged and shouted, but still was forced to do what he wanted.",
+      "modern": "If this still did not bring me to my senses and I kept up my rebellion, he would suddenly start sighing while he looked at me—long, deep sighs as if he were measuring how deep my moral fall was. Of course, it always ended with him winning completely. I raged and shouted, but I was still forced to do what he wanted."
     },
     {
       "id": "p24",
-      "text": "This time the usual staring manoeuvres had scarcely begun when I lost my temper and flew at him in a fury. I was irritated beyond endurance apart from him."
+      "text": "This time the usual staring manoeuvres had scarcely begun when I lost my temper and flew at him in a fury. I was irritated beyond endurance apart from him.",
+      "modern": "This time, the usual staring games had barely started when I lost my temper and attacked him in a rage. I was annoyed beyond what I could bear, even apart from him."
     },
     {
       "id": "p25",
-      "text": "“Stay,” I cried, in a frenzy, as he was slowly and silently turning, with one hand behind his back, to go to his room. “Stay! Come back, come back, I tell you!” and I must have bawled so unnaturally, that he turned round and even looked at me with some wonder. However, he persisted in saying nothing, and that infuriated me."
+      "text": "“Stay,” I cried, in a frenzy, as he was slowly and silently turning, with one hand behind his back, to go to his room. “Stay! Come back, come back, I tell you!” and I must have bawled so unnaturally, that he turned round and even looked at me with some wonder. However, he persisted in saying nothing, and that infuriated me.",
+      "modern": "“Stop,” I shouted in a panic, as he slowly and quietly turned around with one hand behind his back to go to his room. “Stop! Come back, come back, I tell you!” I must have yelled so strangely that he turned around and even looked at me with some surprise. Still, he stayed silent, and that made me furious."
     },
     {
       "id": "p26",
-      "text": "“How dare you come and look at me like that without being sent for? Answer!”"
+      "text": "“How dare you come and look at me like that without being sent for? Answer!”",
+      "modern": "“How dare you come and look at me like that when nobody called you? Answer!”"
     },
     {
       "id": "p27",
-      "text": "After looking at me calmly for half a minute, he began turning round again."
+      "text": "After looking at me calmly for half a minute, he began turning round again.",
+      "modern": "After looking at me calmly for thirty seconds, he started to turn around again."
     },
     {
       "id": "p28",
-      "text": "“Stay!” I roared, running up to him, “don’t stir! There. Answer, now: what did you come in to look at?”"
+      "text": "“Stay!” I roared, running up to him, “don’t stir! There. Answer, now: what did you come in to look at?”",
+      "modern": "“Stop!” I roared, running up to him, “do not move! There. Answer now: why did you come in to look at me?”"
     },
     {
       "id": "p29",
-      "text": "“If you have any order to give me it’s my duty to carry it out,” he answered, after another silent pause, with a slow, measured lisp, raising his eyebrows and calmly twisting his head from one side to another, all this with exasperating composure."
+      "text": "“If you have any order to give me it’s my duty to carry it out,” he answered, after another silent pause, with a slow, measured lisp, raising his eyebrows and calmly twisting his head from one side to another, all this with exasperating composure.",
+      "modern": "“If you have any orders for me, it is my job to carry them out,” he answered after another silent pause, speaking with a slow, careful lisp while raising his eyebrows and calmly tilting his head from side to side. He did all this with an extremely annoying calmness."
     },
     {
       "id": "p30",
-      "text": "“That’s not what I am asking you about, you torturer!” I shouted, turning crimson with anger. “I’ll tell you why you came here myself: you see, I don’t give you your wages, you are so proud you don’t want to bow down and ask for it, and so you come to punish me with your stupid stares, to worry me and you have no sus-pic-ion how stupid it is—stupid, stupid, stupid, stupid! ...”"
+      "text": "“That’s not what I am asking you about, you torturer!” I shouted, turning crimson with anger. “I’ll tell you why you came here myself: you see, I don’t give you your wages, you are so proud you don’t want to bow down and ask for it, and so you come to punish me with your stupid stares, to worry me and you have no sus-pic-ion how stupid it is—stupid, stupid, stupid, stupid! ...”",
+      "modern": "“That is not what I am asking you, you tormentor!” I shouted, turning red with anger. “I will tell you why you came here myself: you see, I do not pay you your wages. You are too proud to bow down and ask for the money, so you come to punish me with your silly stares and to annoy me. And you have no i-de-a how silly it is—silly, silly, silly, silly! ...”"
     },
     {
       "id": "p31",
-      "text": "He would have turned round again without a word, but I seized him."
+      "text": "He would have turned round again without a word, but I seized him.",
+      "modern": "He would have turned around again without saying a word, but I grabbed him."
     },
     {
       "id": "p32",
-      "text": "“Listen,” I shouted to him. “Here’s the money, do you see, here it is,” (I took it out of the table drawer); “here’s the seven roubles complete, but you are not going to have it, you ... are ... not ... going ... to ... have it until you come respectfully with bowed head to beg my pardon. Do you hear?”"
+      "text": "“Listen,” I shouted to him. “Here’s the money, do you see, here it is,” (I took it out of the table drawer); “here’s the seven roubles complete, but you are not going to have it, you ... are ... not ... going ... to ... have it until you come respectfully with bowed head to beg my pardon. Do you hear?”",
+      "modern": "“Listen,” I shouted at him. “Here is the money, do you see, here it is,” (I took it out of the table drawer); “here are the exact seven roubles, but you are not going to get it. You ... are ... not ... going ... to ... get it until you come respectfully with a bowed head to ask for my forgiveness. Do you hear?”"
     },
     {
       "id": "p33",
-      "text": "“That cannot be,” he answered, with the most unnatural self-confidence."
+      "text": "“That cannot be,” he answered, with the most unnatural self-confidence.",
+      "modern": "“That cannot happen,” he answered, with a very strange and fake self-assurance."
     },
     {
       "id": "p34",
-      "text": "“It shall be so,” I said, “I give you my word of honour, it shall be!”"
+      "text": "“It shall be so,” I said, “I give you my word of honour, it shall be!”",
+      "modern": "“It will happen,” I said. “I give you my word of honour, it will!”"
     },
     {
       "id": "p35",
-      "text": "“And there’s nothing for me to beg your pardon for,” he went on, as though he had not noticed my exclamations at all. “Why, besides, you called me a ‘torturer,’ for which I can summon you at the police-station at any time for insulting behaviour.”"
+      "text": "“And there’s nothing for me to beg your pardon for,” he went on, as though he had not noticed my exclamations at all. “Why, besides, you called me a ‘torturer,’ for which I can summon you at the police-station at any time for insulting behaviour.”",
+      "modern": "“And I have nothing to ask your forgiveness for,” he continued, as if he had completely ignored my shouts. “Besides, you called me a ‘torturer,’ and I can report you to the police station at any time for insulting behaviour.”"
     },
     {
       "id": "p36",
-      "text": "“Go, summon me,” I roared, “go at once, this very minute, this very second! You are a torturer all the same! a torturer!”"
+      "text": "“Go, summon me,” I roared, “go at once, this very minute, this very second! You are a torturer all the same! a torturer!”",
+      "modern": "“Go and report me,” I screamed. “Go right now, this very minute, this very second! You are a torturer all the same! A torturer!”"
     },
     {
       "id": "p37",
-      "text": "But he merely looked at me, then turned, and regardless of my loud calls to him, he walked to his room with an even step and without looking round."
+      "text": "But he merely looked at me, then turned, and regardless of my loud calls to him, he walked to his room with an even step and without looking round.",
+      "modern": "But he only looked at me, then turned around, and without caring about my loud shouts, he walked to his room with a steady step and without looking back."
     },
     {
       "id": "p38",
-      "text": "“If it had not been for Liza nothing of this would have happened,” I decided inwardly. Then, after waiting a minute, I went myself behind his screen with a dignified and solemn air, though my heart was beating slowly and violently."
+      "text": "“If it had not been for Liza nothing of this would have happened,” I decided inwardly. Then, after waiting a minute, I went myself behind his screen with a dignified and solemn air, though my heart was beating slowly and violently.",
+      "modern": "“If it were not for Liza, none of this would have happened,” I thought to myself. Then, after waiting a minute, I walked behind his screen myself with a proud and serious look, even though my heart was beating slowly and hard."
     },
     {
       "id": "p39",
-      "text": "“Apollon,” I said quietly and emphatically, though I was breathless, “go at once without a minute’s delay and fetch the police-officer.”"
+      "text": "“Apollon,” I said quietly and emphatically, though I was breathless, “go at once without a minute’s delay and fetch the police-officer.”",
+      "modern": "“Apollon,” I said quietly and firmly, even though I was out of breath, “go right now without a minute to lose and bring the police officer.”"
     },
     {
       "id": "p40",
-      "text": "He had meanwhile settled himself at his table, put on his spectacles and taken up some sewing. But, hearing my order, he burst into a guffaw."
+      "text": "He had meanwhile settled himself at his table, put on his spectacles and taken up some sewing. But, hearing my order, he burst into a guffaw.",
+      "modern": "Meanwhile, he had made himself comfortable at his table, put on his glasses, and picked up some sewing. But when he heard my order, he burst out laughing."
     },
     {
       "id": "p41",
-      "text": "“At once, go this minute! Go on, or else you can’t imagine what will happen.”"
+      "text": "“At once, go this minute! Go on, or else you can’t imagine what will happen.”",
+      "modern": "“Go at once, this very minute! Go on, or you cannot imagine what will happen.”"
     },
     {
       "id": "p42",
-      "text": "“You are certainly out of your mind,” he observed, without even raising his head, lisping as deliberately as ever and threading his needle. “Whoever heard of a man sending for the police against himself? And as for being frightened—you are upsetting yourself about nothing, for nothing will come of it.”"
+      "text": "“You are certainly out of your mind,” he observed, without even raising his head, lisping as deliberately as ever and threading his needle. “Whoever heard of a man sending for the police against himself? And as for being frightened—you are upsetting yourself about nothing, for nothing will come of it.”",
+      "modern": "He stated without lifting his head, speaking with the exact same slow lisp as he threaded his needle, \"You have certainly lost your senses. Who ever heard of a man calling the police on himself? And as for being frightened, you are worrying over nothing, because nothing will come of it.\""
     },
     {
       "id": "p43",
-      "text": "“Go!” I shrieked, clutching him by the shoulder. I felt I should strike him in a minute."
+      "text": "“Go!” I shrieked, clutching him by the shoulder. I felt I should strike him in a minute.",
+      "modern": "I screamed, \"Go!\", and grabbed him by the shoulder. I felt I would hit him in a minute."
     },
     {
       "id": "p44",
-      "text": "But I did not notice the door from the passage softly and slowly open at that instant and a figure come in, stop short, and begin staring at us in perplexity I glanced, nearly swooned with shame, and rushed back to my room. There, clutching at my hair with both hands, I leaned my head against the wall and stood motionless in that position."
+      "text": "But I did not notice the door from the passage softly and slowly open at that instant and a figure come in, stop short, and begin staring at us in perplexity I glanced, nearly swooned with shame, and rushed back to my room. There, clutching at my hair with both hands, I leaned my head against the wall and stood motionless in that position.",
+      "modern": "At that moment, I did not notice the door from the hallway open softly and slowly, nor a figure enter, stop, and stare at us in confusion. I looked, almost fainted from shame, and ran back to my room. There, I grabbed my hair with both hands, rested my head against the wall, and stood still in that pose."
     },
     {
       "id": "p45",
-      "text": "Two minutes later I heard Apollon’s deliberate footsteps. “There is some woman asking for you,” he said, looking at me with peculiar severity. Then he stood aside and let in Liza. He would not go away, but stared at us sarcastically."
+      "text": "Two minutes later I heard Apollon’s deliberate footsteps. “There is some woman asking for you,” he said, looking at me with peculiar severity. Then he stood aside and let in Liza. He would not go away, but stared at us sarcastically.",
+      "modern": "Two minutes later, I heard Apollon's slow footsteps. He looked at me with strange sternness and said, \"There is some woman asking for you.\" Then he stepped aside and let Liza in. He refused to leave, and stared at us with mockery. (mocking)"
     },
     {
       "id": "p46",
-      "text": "“Go away, go away,” I commanded in desperation. At that moment my clock began whirring and wheezing and struck seven."
+      "text": "“Go away, go away,” I commanded in desperation. At that moment my clock began whirring and wheezing and struck seven.",
+      "modern": "I ordered in desperation, \"Go away, go away.\" At that moment, my clock made a whirring and wheezing sound and struck seven."
     }
-  ]
+  ],
+  "recap": "The narrator wakes up feeling embarrassed by his emotional outburst toward Liza the previous night, quickly pushing her out of mind to focus on repairing his reputation with Zverkov and Simonov. He borrows money to pay Simonov back and writes a breezy, self-satisfied letter explaining away his behaviour. However, as the days pass, his conscience torments him with the nagging fear that Liza will actually visit his squalid apartment. The anxiety intensifies alongside his ongoing feud with his stubborn, pedantic servant, Apollon, until Liza finally arrives right at seven o'clock.",
+  "characters": [
+    {
+      "name": "The Underground Man",
+      "note": "The lonely, insecure narrator and civil servant who wakes up beside Liza and lectures her on morality and domestic happiness."
+    },
+    {
+      "name": "Anton Antonitch Syetotchkin",
+      "note": "The narrator's official superior who hosts regular Tuesday gatherings."
+    },
+    {
+      "name": "Anton Antonitch's daughters and aunt",
+      "note": "Family members who live with Anton Antonitch."
+    },
+    {
+      "name": "Simonov",
+      "note": "An old schoolfellow organising the farewell dinner who gave the narrator six roubles."
+    },
+    {
+      "name": "Zverkov",
+      "note": "An arrogant army officer and former schoolfellow whom the narrator wanted to challenge to a duel."
+    },
+    {
+      "name": "Ferfitchkin",
+      "note": "A Russianised German schoolfellow who mocks the narrator."
+    },
+    {
+      "name": "Trudolyubov",
+      "note": "A cold army officer and distant relation of Zverkov."
+    },
+    {
+      "name": "Apollon",
+      "note": "The narrator's elderly, extremely pedantic servant and tailor whom he owes overdue wages and bitterly hates."
+    },
+    {
+      "name": "Kolya",
+      "note": "A hussar officer and friend of Zverkov with three thousand serfs."
+    },
+    {
+      "name": "Olympia",
+      "note": "A woman connected to the group who previously laughed at the narrator's looks."
+    },
+    {
+      "name": "Liza",
+      "note": "A twenty-year-old from Riga working in a house of ill-fame who unexpectedly arrives at the narrator's apartment."
+    }
+  ],
+  "difficulty": "medium",
+  "glossary": {
+    "sentimentality": "being too soft-hearted or emotional.",
+    "hysteria": "wild, uncontrollable emotion.",
+    "roubles": "russian money.",
+    "iou": "a signed paper promising to pay a debt.",
+    "swaggering": "walking or behaving in a very proud way.",
+    "rake": "a man who leads an immoral life.",
+    "lovelace": "a charming, heartless seducer.",
+    "unconstrainedly": "freely, without hiding anything.",
+    "complacently": "with too much self-satisfaction.",
+    "candid": "honest and open.",
+    "tact": "skill in dealing with people politely.",
+    "superfluous": "more than is needed.",
+    "alleging": "stating something as a fact without proof.",
+    "serenely": "calmly and peacefully.",
+    "censure": "severe criticism or blame.",
+    "extricate": "free oneself from a difficulty.",
+    "jostled": "pushed or bumped roughly in a crowd.",
+    "prose": "ordinary, dull language.",
+    "appeased": "calmed or made peaceful.",
+    "loathsome": "causing hatred or disgust.",
+    "viler": "more wicked or unpleasant.",
+    "haunted": "kept coming back to mind.",
+    "distorted": "twisted out of its normal shape.",
+    "refrain": "a phrase repeated often.",
+    "damnable": "deserving to be cursed.",
+    "idyllic": "peaceful and charming.",
+    "virginity": "here, freshness or untouched quality.",
+    "divined": "guessed or sensed.",
+    "subtleties": "fine, delicate details.",
+    "hussy": "a cheeky or immoral woman.",
+    "bane": "a cause of constant annoyance or ruin.",
+    "flaxen": "pale yellow in colour.",
+    "pedant": "someone too concerned with small rules.",
+    "convulsions": "sudden, violent shaking of the body.",
+    "loathed": "hated very much.",
+    "chemical": "firmly and permanently joined.",
+    "exasperated": "very angry and annoyed.",
+    "purposed": "intended or planned.",
+    "imperiously": "like a lord or master, proudly.",
+    "frenzy": "a state of wild excitement or panic.",
+    "guffaw": "a loud, rough laugh.",
+    "swooned": "faint from shock."
+  }
 }

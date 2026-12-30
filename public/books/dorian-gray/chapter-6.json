@@ -3,399 +3,633 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "“Mother, Mother, I am so happy!” whispered the girl, burying her face in the lap of the faded, tired-looking woman who, with back turned to the shrill intrusive light, was sitting in the one arm-chair that their dingy sitting-room contained. “I am so happy!” she repeated, “and you must be happy, too!”"
+      "text": "“Mother, Mother, I am so happy!” whispered the girl, burying her face in the lap of the faded, tired-looking woman who, with back turned to the shrill intrusive light, was sitting in the one arm-chair that their dingy sitting-room contained. “I am so happy!” she repeated, “and you must be happy, too!”",
+      "modern": "“Mother, Mother, I am so happy!” whispered the girl. She hid her face in the lap of a tired woman with a faded look. The woman sat in the room's only armchair, with her back to the bright, harsh light of their shabby living-room. “I am so happy!” she said again. “And you must be happy, too!”"
     },
     {
       "id": "p2",
-      "text": "Mrs. Vane winced and put her thin, bismuth-whitened hands on her daughter’s head. “Happy!” she echoed, “I am only happy, Sibyl, when I see you act. You must not think of anything but your acting. Mr. Isaacs has been very good to us, and we owe him money.”"
+      "text": "Mrs. Vane winced and put her thin, bismuth-whitened hands on her daughter’s head. “Happy!” she echoed, “I am only happy, Sibyl, when I see you act. You must not think of anything but your acting. Mr. Isaacs has been very good to us, and we owe him money.”",
+      "modern": "Mrs. Vane flinched. She put her thin hands, made pale with makeup, on her daughter’s head. “Happy!” she repeated. “Sibyl, I am only happy when I see you act. You must think of nothing except your acting. Mr. Isaacs has been very kind to us, and we owe him money.”"
     },
     {
       "id": "p3",
-      "text": "The girl looked up and pouted. “Money, Mother?” she cried, “what does money matter? Love is more than money.”"
+      "text": "The girl looked up and pouted. “Money, Mother?” she cried, “what does money matter? Love is more than money.”",
+      "modern": "The girl looked up and pushed out her lower lip in a pout. “Money, Mother?” she cried. “What does money matter? Love is more than money.”"
     },
     {
       "id": "p4",
-      "text": "“Mr. Isaacs has advanced us fifty pounds to pay off our debts and to get a proper outfit for James. You must not forget that, Sibyl. Fifty pounds is a very large sum. Mr. Isaacs has been most considerate.”"
+      "text": "“Mr. Isaacs has advanced us fifty pounds to pay off our debts and to get a proper outfit for James. You must not forget that, Sibyl. Fifty pounds is a very large sum. Mr. Isaacs has been most considerate.”",
+      "modern": "“Mr. Isaacs gave us fifty pounds in advance to pay our debts and to buy proper clothes for James. Sibyl, you must not forget that. Fifty pounds is a very large amount. Mr. Isaacs has been most kind and thoughtful.”"
     },
     {
       "id": "p5",
-      "text": "“He is not a gentleman, Mother, and I hate the way he talks to me,” said the girl, rising to her feet and going over to the window."
+      "text": "“He is not a gentleman, Mother, and I hate the way he talks to me,” said the girl, rising to her feet and going over to the window.",
+      "modern": "“He is not a gentleman, Mother, and I hate the way he speaks to me,” said the girl. She stood up and walked over to the window."
     },
     {
       "id": "p6",
-      "text": "“I don’t know how we could manage without him,” answered the elder woman querulously."
+      "text": "“I don’t know how we could manage without him,” answered the elder woman querulously.",
+      "modern": "“I do not know how we could get by without him,” replied the older woman in a complaining tone."
     },
     {
       "id": "p7",
-      "text": "Sibyl Vane tossed her head and laughed. “We don’t want him any more, Mother. Prince Charming rules life for us now.” Then she paused. A rose shook in her blood and shadowed her cheeks. Quick breath parted the petals of her lips. They trembled. Some southern wind of passion swept over her and stirred the dainty folds of her dress. “I love him,” she said simply."
+      "text": "Sibyl Vane tossed her head and laughed. “We don’t want him any more, Mother. Prince Charming rules life for us now.” Then she paused. A rose shook in her blood and shadowed her cheeks. Quick breath parted the petals of her lips. They trembled. Some southern wind of passion swept over her and stirred the dainty folds of her dress. “I love him,” she said simply.",
+      "modern": "Sibyl Vane tossed her head back and laughed. “Mother, we do not need him any more. Prince Charming rules our lives now.” Then she stopped. A blush filled her face and warmed her cheeks. Her quick breathing parted her lips, and they shook. A rush of warm passion blew over her and moved the pretty folds of her dress. “I love him,” she said plainly."
     },
     {
       "id": "p8",
-      "text": "“Foolish child! foolish child!” was the parrot-phrase flung in answer. The waving of crooked, false-jewelled fingers gave grotesqueness to the words."
+      "text": "“Foolish child! foolish child!” was the parrot-phrase flung in answer. The waving of crooked, false-jewelled fingers gave grotesqueness to the words.",
+      "modern": "“Silly child! Silly child!” she replied automatically, like a parrot. She waved her crooked fingers, which wore fake jewels, making the words look strange."
     },
     {
       "id": "p9",
-      "text": "The girl laughed again. The joy of a caged bird was in her voice. Her eyes caught the melody and echoed it in radiance, then closed for a moment, as though to hide their secret. When they opened, the mist of a dream had passed across them."
+      "text": "The girl laughed again. The joy of a caged bird was in her voice. Her eyes caught the melody and echoed it in radiance, then closed for a moment, as though to hide their secret. When they opened, the mist of a dream had passed across them.",
+      "modern": "The girl laughed again. Her voice sounded like a trapped bird that was happy. Her eyes showed the music and glowed with it. Then she closed her eyes for a moment to hide a secret. When she opened them again, a dreamy mist seemed to pass across them."
     },
     {
       "id": "p10",
-      "text": "Thin-lipped wisdom spoke at her from the worn chair, hinted at prudence, quoted from that book of cowardice whose author apes the name of common sense. She did not listen. She was free in her prison of passion. Her prince, Prince Charming, was with her. She had called on memory to remake him. She had sent her soul to search for him, and it had brought him back. His kiss burned again upon her mouth. Her eyelids were warm with his breath."
+      "text": "Thin-lipped wisdom spoke at her from the worn chair, hinted at prudence, quoted from that book of cowardice whose author apes the name of common sense. She did not listen. She was free in her prison of passion. Her prince, Prince Charming, was with her. She had called on memory to remake him. She had sent her soul to search for him, and it had brought him back. His kiss burned again upon her mouth. Her eyelids were warm with his breath.",
+      "modern": "Someone sitting in the worn chair gave her cold, careful advice. The advice hinted at being cautious and quoted from a cowardly book that pretends to be sensible. She did not listen. She was free inside her strong feelings. Her prince, Prince Charming, was with her. She used her memory to bring him back. She had sent her soul to look for him, and it brought him back. She could feel his kiss burning on her mouth again. Her eyelids felt warm from his breath."
     },
     {
       "id": "p11",
-      "text": "Then wisdom altered its method and spoke of espial and discovery. This young man might be rich. If so, marriage should be thought of. Against the shell of her ear broke the waves of worldly cunning. The arrows of craft shot by her. She saw the thin lips moving, and smiled."
+      "text": "Then wisdom altered its method and spoke of espial and discovery. This young man might be rich. If so, marriage should be thought of. Against the shell of her ear broke the waves of worldly cunning. The arrows of craft shot by her. She saw the thin lips moving, and smiled.",
+      "modern": "Then the advice changed to talk about spying and finding things out. This young man might be rich. If he is, they should think about marriage. Words of worldly trickery hit against her ear. The sharp arrows of cunning missed her. She watched the thin lips move and smiled."
     },
     {
       "id": "p12",
-      "text": "Suddenly she felt the need to speak. The wordy silence troubled her. “Mother, Mother,” she cried, “why does he love me so much? I know why I love him. I love him because he is like what love himself should be. But what does he see in me? I am not worthy of him. And yet—why, I cannot tell—though I feel so much beneath him, I don’t feel humble. I feel proud, terribly proud. Mother, did you love my father as I love Prince Charming?”"
+      "text": "Suddenly she felt the need to speak. The wordy silence troubled her. “Mother, Mother,” she cried, “why does he love me so much? I know why I love him. I love him because he is like what love himself should be. But what does he see in me? I am not worthy of him. And yet—why, I cannot tell—though I feel so much beneath him, I don’t feel humble. I feel proud, terribly proud. Mother, did you love my father as I love Prince Charming?”",
+      "modern": "Suddenly she felt she needed to speak. The talk filled with worldly advice bothered her. \"Mother, Mother,\" she cried, \"why does he love me so much? I know why I love him. I love him because he is like what love should be. But what does he see in me? I am not good enough for him. And yet—I do not know why—even though I feel so much lower than him, I do not feel humble. I feel proud, terribly proud. Mother, did you love my father as I love Prince Charming?\""
     },
     {
       "id": "p13",
-      "text": "The elder woman grew pale beneath the coarse powder that daubed her cheeks, and her dry lips twitched with a spasm of pain. Sybil rushed to her, flung her arms round her neck, and kissed her. “Forgive me, Mother. I know it pains you to talk about our father. But it only pains you because you loved him so much. Don’t look so sad. I am as happy to-day as you were twenty years ago. Ah! let me be happy for ever!”"
+      "text": "The elder woman grew pale beneath the coarse powder that daubed her cheeks, and her dry lips twitched with a spasm of pain. Sybil rushed to her, flung her arms round her neck, and kissed her. “Forgive me, Mother. I know it pains you to talk about our father. But it only pains you because you loved him so much. Don’t look so sad. I am as happy to-day as you were twenty years ago. Ah! let me be happy for ever!”",
+      "modern": "The older woman turned pale under the thick powder on her cheeks, and her dry lips twitched in pain. Sybil ran to her, put her arms around her neck, and kissed her. \"Forgive me, Mother. I know it hurts you to talk about our father. But it only hurts you because you loved him so much. Do not look so sad. I am as happy today as you were twenty years ago. Oh, let me be happy forever!\""
     },
     {
       "id": "p14",
-      "text": "“My child, you are far too young to think of falling in love. Besides, what do you know of this young man? You don’t even know his name. The whole thing is most inconvenient, and really, when James is going away to Australia, and I have so much to think of, I must say that you should have shown more consideration. However, as I said before, if he is rich ...”"
+      "text": "“My child, you are far too young to think of falling in love. Besides, what do you know of this young man? You don’t even know his name. The whole thing is most inconvenient, and really, when James is going away to Australia, and I have so much to think of, I must say that you should have shown more consideration. However, as I said before, if he is rich ...”",
+      "modern": "\"My child, you are much too young to think of falling in love. Also, what do you know about this young man? You do not even know his name. The whole thing is very troublesome, and really, when James is going away to Australia, and I have so much to worry about, I must say you should have been more thoughtful. Still, as I said before, if he is rich ...\""
     },
     {
       "id": "p15",
-      "text": "“Ah! Mother, Mother, let me be happy!”"
+      "text": "“Ah! Mother, Mother, let me be happy!”",
+      "modern": "\"Oh! Mother, Mother, let me be happy!\""
     },
     {
       "id": "p16",
-      "text": "Mrs. Vane glanced at her, and with one of those false theatrical gestures that so often become a mode of second nature to a stage-player, clasped her in her arms. At this moment, the door opened and a young lad with rough brown hair came into the room. He was thick-set of figure, and his hands and feet were large and somewhat clumsy in movement. He was not so finely bred as his sister. One would hardly have guessed the close relationship that existed between them. Mrs. Vane fixed her eyes on him and intensified her smile. She mentally elevated her son to the dignity of an audience. She felt sure that the tableau was interesting."
+      "text": "Mrs. Vane glanced at her, and with one of those false theatrical gestures that so often become a mode of second nature to a stage-player, clasped her in her arms. At this moment, the door opened and a young lad with rough brown hair came into the room. He was thick-set of figure, and his hands and feet were large and somewhat clumsy in movement. He was not so finely bred as his sister. One would hardly have guessed the close relationship that existed between them. Mrs. Vane fixed her eyes on him and intensified her smile. She mentally elevated her son to the dignity of an audience. She felt sure that the tableau was interesting.",
+      "modern": "Mrs Vane looked at her. Using a fake, dramatic gesture that actors often pick up as a habit, she hugged her. At that moment, the door opened and a young boy with rough brown hair walked into the room. He had a solid build, and his hands and feet were large and moved a bit clumsily. He did not look as refined as his sister. You would hardly guess they were closely related. Mrs Vane stared at him and made her smile bigger. In her mind, she treated her son like an audience. She felt sure the scene looked very interesting."
     },
     {
       "id": "p17",
-      "text": "“You might keep some of your kisses for me, Sibyl, I think,” said the lad with a good-natured grumble."
+      "text": "“You might keep some of your kisses for me, Sibyl, I think,” said the lad with a good-natured grumble.",
+      "modern": "“You might save some of your kisses for me, Sibyl, I think,” said the boy, complaining in a nice way."
     },
     {
       "id": "p18",
-      "text": "“Ah! but you don’t like being kissed, Jim,” she cried. “You are a dreadful old bear.” And she ran across the room and hugged him."
+      "text": "“Ah! but you don’t like being kissed, Jim,” she cried. “You are a dreadful old bear.” And she ran across the room and hugged him.",
+      "modern": "“Oh! But you do not like being kissed, Jim,” she shouted. “You are a terrible old bear.” And she ran across the room and gave him a hug."
     },
     {
       "id": "p19",
-      "text": "James Vane looked into his sister’s face with tenderness. “I want you to come out with me for a walk, Sibyl. I don’t suppose I shall ever see this horrid London again. I am sure I don’t want to.”"
+      "text": "James Vane looked into his sister’s face with tenderness. “I want you to come out with me for a walk, Sibyl. I don’t suppose I shall ever see this horrid London again. I am sure I don’t want to.”",
+      "modern": "James Vane looked at his sister's face with affection. “I want you to come out for a walk with me, Sibyl. I do not suppose I will ever see this awful London again. I am sure I do not want to.”"
     },
     {
       "id": "p20",
-      "text": "“My son, don’t say such dreadful things,” murmured Mrs. Vane, taking up a tawdry theatrical dress, with a sigh, and beginning to patch it. She felt a little disappointed that he had not joined the group. It would have increased the theatrical picturesqueness of the situation."
+      "text": "“My son, don’t say such dreadful things,” murmured Mrs. Vane, taking up a tawdry theatrical dress, with a sigh, and beginning to patch it. She felt a little disappointed that he had not joined the group. It would have increased the theatrical picturesqueness of the situation.",
+      "modern": "“My son, do not say such awful things,” whispered Mrs Vane. She sighed and picked up a cheap, showy theatre dress to mend it. She felt a little let down that he had not joined the group. It would have made the scene look more like a play."
     },
     {
       "id": "p21",
-      "text": "“Why not, Mother? I mean it.”"
+      "text": "“Why not, Mother? I mean it.”",
+      "modern": "“Why not, Mother? I mean it.”"
     },
     {
       "id": "p22",
-      "text": "“You pain me, my son. I trust you will return from Australia in a position of affluence. I believe there is no society of any kind in the Colonies—nothing that I would call society—so when you have made your fortune, you must come back and assert yourself in London.”"
+      "text": "“You pain me, my son. I trust you will return from Australia in a position of affluence. I believe there is no society of any kind in the Colonies—nothing that I would call society—so when you have made your fortune, you must come back and assert yourself in London.”",
+      "modern": "“You hurt me, my son. I hope you will come back from Australia with plenty of money. I believe there is no society of any kind in the colonies—nothing that I would call society—so when you have made your fortune, you must come back and make your mark in London.”"
     },
     {
       "id": "p23",
-      "text": "“Society!” muttered the lad. “I don’t want to know anything about that. I should like to make some money to take you and Sibyl off the stage. I hate it.”"
+      "text": "“Society!” muttered the lad. “I don’t want to know anything about that. I should like to make some money to take you and Sibyl off the stage. I hate it.”",
+      "modern": "“Society!” muttered the boy. “I do not want to know anything about that. I would like to make some money to get you and Sibyl off the stage. I hate it.”"
     },
     {
       "id": "p24",
-      "text": "“Oh, Jim!” said Sibyl, laughing, “how unkind of you! But are you really going for a walk with me? That will be nice! I was afraid you were going to say good-bye to some of your friends—to Tom Hardy, who gave you that hideous pipe, or Ned Langton, who makes fun of you for smoking it. It is very sweet of you to let me have your last afternoon. Where shall we go? Let us go to the park.”"
+      "text": "“Oh, Jim!” said Sibyl, laughing, “how unkind of you! But are you really going for a walk with me? That will be nice! I was afraid you were going to say good-bye to some of your friends—to Tom Hardy, who gave you that hideous pipe, or Ned Langton, who makes fun of you for smoking it. It is very sweet of you to let me have your last afternoon. Where shall we go? Let us go to the park.”",
+      "modern": "“Oh, Jim!” said Sibyl, laughing, “how unkind of you! But are you really going for a walk with me? That will be nice! I was afraid you were going to say goodbye to some of your friends—to Tom Hardy, who gave you that ugly pipe, or Ned Langton, who pokes fun at you for smoking it. It is very kind of you to let me have your last afternoon. Where shall we go? Let us go to the park.”"
     },
     {
       "id": "p25",
-      "text": "“I am too shabby,” he answered, frowning. “Only swell people go to the park.”"
+      "text": "“I am too shabby,” he answered, frowning. “Only swell people go to the park.”",
+      "modern": "He frowned and replied, \"My clothes are too worn out. Only rich people go to the park.\""
     },
     {
       "id": "p26",
-      "text": "“Nonsense, Jim,” she whispered, stroking the sleeve of his coat."
+      "text": "“Nonsense, Jim,” she whispered, stroking the sleeve of his coat.",
+      "modern": "She whispered as she stroked his coat sleeve, \"That is silly, Jim.\""
     },
     {
       "id": "p27",
-      "text": "He hesitated for a moment. “Very well,” he said at last, “but don’t be too long dressing.” She danced out of the door. One could hear her singing as she ran upstairs. Her little feet pattered overhead."
+      "text": "He hesitated for a moment. “Very well,” he said at last, “but don’t be too long dressing.” She danced out of the door. One could hear her singing as she ran upstairs. Her little feet pattered overhead.",
+      "modern": "He paused for a bit. Finally, he said, \"All right, but do not take too long to get dressed.\" She skipped happily out of the door. People could hear her singing as she ran upstairs. Her small feet made quick sounds on the floor above."
     },
     {
       "id": "p28",
-      "text": "He walked up and down the room two or three times. Then he turned to the still figure in the chair. “Mother, are my things ready?” he asked."
+      "text": "He walked up and down the room two or three times. Then he turned to the still figure in the chair. “Mother, are my things ready?” he asked.",
+      "modern": "He paced back and forth across the room a few times. Then he turned to look at the quiet person sitting in the chair. He asked, \"Mother, are my things ready?\""
     },
     {
       "id": "p29",
-      "text": "“Quite ready, James,” she answered, keeping her eyes on her work. For some months past she had felt ill at ease when she was alone with this rough stern son of hers. Her shallow secret nature was troubled when their eyes met. She used to wonder if he suspected anything. The silence, for he made no other observation, became intolerable to her. She began to complain. Women defend themselves by attacking, just as they attack by sudden and strange surrenders. “I hope you will be contented, James, with your sea-faring life,” she said. “You must remember that it is your own choice. You might have entered a solicitor’s office. Solicitors are a very respectable class, and in the country often dine with the best families.”"
+      "text": "“Quite ready, James,” she answered, keeping her eyes on her work. For some months past she had felt ill at ease when she was alone with this rough stern son of hers. Her shallow secret nature was troubled when their eyes met. She used to wonder if he suspected anything. The silence, for he made no other observation, became intolerable to her. She began to complain. Women defend themselves by attacking, just as they attack by sudden and strange surrenders. “I hope you will be contented, James, with your sea-faring life,” she said. “You must remember that it is your own choice. You might have entered a solicitor’s office. Solicitors are a very respectable class, and in the country often dine with the best families.”",
+      "modern": "She kept her eyes on her sewing and replied, \"They are quite ready, James.\" For the last few months, she had felt uneasy whenever she was alone with this rough and serious son of hers. Her shallow and secretive nature felt troubled when their eyes met. She often wondered if he guessed anything. Because he said nothing else, the silence became too much for her to bear. She started to complain. Women protect themselves by attacking, just like they attack by giving up suddenly and strangely. She said, \"I hope you will be happy, James, with your life at sea. You must remember that you chose this yourself. You could have gone to work in a lawyer's office. Lawyers are a very respectable group of people, and in the countryside they often have dinner with the best families.\""
     },
     {
       "id": "p30",
-      "text": "“I hate offices, and I hate clerks,” he replied. “But you are quite right. I have chosen my own life. All I say is, watch over Sibyl. Don’t let her come to any harm. Mother, you must watch over her.”"
+      "text": "“I hate offices, and I hate clerks,” he replied. “But you are quite right. I have chosen my own life. All I say is, watch over Sibyl. Don’t let her come to any harm. Mother, you must watch over her.”",
+      "modern": "He answered, \"I hate offices, and I hate clerks. But you are quite right. I have chosen my own path in life. All I am saying is, take care of Sibyl. Do not let anything bad happen to her. Mother, you must look after her.\""
     },
     {
       "id": "p31",
-      "text": "“James, you really talk very strangely. Of course I watch over Sibyl.”"
+      "text": "“James, you really talk very strangely. Of course I watch over Sibyl.”",
+      "modern": "\"James, you really say very odd things. Of course I take care of Sibyl.\""
     },
     {
       "id": "p32",
-      "text": "“I hear a gentleman comes every night to the theatre and goes behind to talk to her. Is that right? What about that?”"
+      "text": "“I hear a gentleman comes every night to the theatre and goes behind to talk to her. Is that right? What about that?”",
+      "modern": "\"I hear that a gentleman comes to the theatre every night and goes backstage to talk to her. Is that proper? What about that?\""
     },
     {
       "id": "p33",
-      "text": "“You are speaking about things you don’t understand, James. In the profession we are accustomed to receive a great deal of most gratifying attention. I myself used to receive many bouquets at one time. That was when acting was really understood. As for Sibyl, I do not know at present whether her attachment is serious or not. But there is no doubt that the young man in question is a perfect gentleman. He is always most polite to me. Besides, he has the appearance of being rich, and the flowers he sends are lovely.”"
+      "text": "“You are speaking about things you don’t understand, James. In the profession we are accustomed to receive a great deal of most gratifying attention. I myself used to receive many bouquets at one time. That was when acting was really understood. As for Sibyl, I do not know at present whether her attachment is serious or not. But there is no doubt that the young man in question is a perfect gentleman. He is always most polite to me. Besides, he has the appearance of being rich, and the flowers he sends are lovely.”",
+      "modern": "“You are talking about things you do not understand, James. In our job, we are used to getting a lot of very nice attention. I used to get many bunches of flowers myself at one time. That was when people truly understood acting. As for Sibyl, I do not know right now if her relationship is serious or not. But there is no doubt that the young man in question is a true gentleman. He is always very polite to me. Also, he looks like he is rich, and the flowers he sends are beautiful.”"
     },
     {
       "id": "p34",
-      "text": "“You don’t know his name, though,” said the lad harshly."
+      "text": "“You don’t know his name, though,” said the lad harshly.",
+      "modern": "“You do not know his name, though,” said the boy in a harsh tone."
     },
     {
       "id": "p35",
-      "text": "“No,” answered his mother with a placid expression in her face. “He has not yet revealed his real name. I think it is quite romantic of him. He is probably a member of the aristocracy.”"
+      "text": "“No,” answered his mother with a placid expression in her face. “He has not yet revealed his real name. I think it is quite romantic of him. He is probably a member of the aristocracy.”",
+      "modern": "“No,” answered his mother with a calm look on her face. “He has not told us his real name yet. I think it is quite romantic of him. He is probably a member of the upper class.”"
     },
     {
       "id": "p36",
-      "text": "James Vane bit his lip. “Watch over Sibyl, Mother,” he cried, “watch over her.”"
+      "text": "James Vane bit his lip. “Watch over Sibyl, Mother,” he cried, “watch over her.”",
+      "modern": "James Vane bit his lip. “Look after Sibyl, Mother,” he cried, “look after her.”"
     },
     {
       "id": "p37",
-      "text": "“My son, you distress me very much. Sibyl is always under my special care. Of course, if this gentleman is wealthy, there is no reason why she should not contract an alliance with him. I trust he is one of the aristocracy. He has all the appearance of it, I must say. It might be a most brilliant marriage for Sibyl. They would make a charming couple. His good looks are really quite remarkable; everybody notices them.”"
+      "text": "“My son, you distress me very much. Sibyl is always under my special care. Of course, if this gentleman is wealthy, there is no reason why she should not contract an alliance with him. I trust he is one of the aristocracy. He has all the appearance of it, I must say. It might be a most brilliant marriage for Sibyl. They would make a charming couple. His good looks are really quite remarkable; everybody notices them.”",
+      "modern": "“My son, you upset me very much. Sibyl is always under my own special care. Of course, if this gentleman is rich, there is no reason why she should not marry him. I trust he is one of the nobility. He certainly looks like one, I must say. It could be a very brilliant marriage for Sibyl. They would make a lovely couple. His good looks are truly quite striking; everyone notices them.”"
     },
     {
       "id": "p38",
-      "text": "The lad muttered something to himself and drummed on the window-pane with his coarse fingers. He had just turned round to say something when the door opened and Sibyl ran in."
+      "text": "The lad muttered something to himself and drummed on the window-pane with his coarse fingers. He had just turned round to say something when the door opened and Sibyl ran in.",
+      "modern": "The boy muttered something to himself and tapped on the window with his rough fingers. He had just turned around to say something when the door opened and Sibyl ran in."
     },
     {
       "id": "p39",
-      "text": "“How serious you both are!” she cried. “What is the matter?”"
+      "text": "“How serious you both are!” she cried. “What is the matter?”",
+      "modern": "“You both look so serious!” she cried. “What is wrong?”"
     },
     {
       "id": "p40",
-      "text": "“Nothing,” he answered. “I suppose one must be serious sometimes. Good-bye, Mother; I will have my dinner at five o’clock. Everything is packed, except my shirts, so you need not trouble.”"
+      "text": "“Nothing,” he answered. “I suppose one must be serious sometimes. Good-bye, Mother; I will have my dinner at five o’clock. Everything is packed, except my shirts, so you need not trouble.”",
+      "modern": "“Nothing,” he answered. “I suppose a person has to be serious sometimes. Good-bye, Mother; I will have my dinner at five o'clock. Everything is packed except my shirts, so you do not need to worry.”"
     },
     {
       "id": "p41",
-      "text": "“Good-bye, my son,” she answered with a bow of strained stateliness."
+      "text": "“Good-bye, my son,” she answered with a bow of strained stateliness.",
+      "modern": "“Good-bye, my son,” she replied, bowing with forced dignity."
     },
     {
       "id": "p42",
-      "text": "She was extremely annoyed at the tone he had adopted with her, and there was something in his look that had made her feel afraid."
+      "text": "She was extremely annoyed at the tone he had adopted with her, and there was something in his look that had made her feel afraid.",
+      "modern": "She was very angry at the way he had spoken to her, and something in his expression had frightened her."
     },
     {
       "id": "p43",
-      "text": "“Kiss me, Mother,” said the girl. Her flowerlike lips touched the withered cheek and warmed its frost."
+      "text": "“Kiss me, Mother,” said the girl. Her flowerlike lips touched the withered cheek and warmed its frost.",
+      "modern": "“Kiss me, Mother,” said the girl. Her flower-like lips touched the old woman's wrinkled cheek and warmed its coldness."
     },
     {
       "id": "p44",
-      "text": "“My child! my child!” cried Mrs. Vane, looking up to the ceiling in search of an imaginary gallery."
+      "text": "“My child! my child!” cried Mrs. Vane, looking up to the ceiling in search of an imaginary gallery.",
+      "modern": "“My child! My child!” cried Mrs. Vane, looking up at the ceiling as if acting to an audience."
     },
     {
       "id": "p45",
-      "text": "“Come, Sibyl,” said her brother impatiently. He hated his mother’s affectations."
+      "text": "“Come, Sibyl,” said her brother impatiently. He hated his mother’s affectations.",
+      "modern": "“Come, Sibyl,” said her brother impatiently. He hated his mother's fake behaviour."
     },
     {
       "id": "p46",
-      "text": "They went out into the flickering, wind-blown sunlight and strolled down the dreary Euston Road. The passersby glanced in wonder at the sullen heavy youth who, in coarse, ill-fitting clothes, was in the company of such a graceful, refined-looking girl. He was like a common gardener walking with a rose."
+      "text": "They went out into the flickering, wind-blown sunlight and strolled down the dreary Euston Road. The passersby glanced in wonder at the sullen heavy youth who, in coarse, ill-fitting clothes, was in the company of such a graceful, refined-looking girl. He was like a common gardener walking with a rose.",
+      "modern": "They went out into the bright, windy sunlight and walked down the dull Euston Road. People walking past looked in amazement at the moody, grumpy young man in his cheap, poorly fitting clothes who was with such an elegant and refined-looking girl. He looked like an ordinary gardener walking with a rose."
     },
     {
       "id": "p47",
-      "text": "Jim frowned from time to time when he caught the inquisitive glance of some stranger. He had that dislike of being stared at, which comes on geniuses late in life and never leaves the commonplace. Sibyl, however, was quite unconscious of the effect she was producing. Her love was trembling in laughter on her lips. She was thinking of Prince Charming, and, that she might think of him all the more, she did not talk of him, but prattled on about the ship in which Jim was going to sail, about the gold he was certain to find, about the wonderful heiress whose life he was to save from the wicked, red-shirted bushrangers. For he was not to remain a sailor, or a supercargo, or whatever he was going to be. Oh, no! A sailor’s existence was dreadful. Fancy being cooped up in a horrid ship, with the hoarse, hump-backed waves trying to get in, and a black wind blowing the masts down and tearing the sails into long screaming ribands! He was to leave the vessel at Melbourne, bid a polite good-bye to the captain, and go off at once to the gold-fields. Before a week was over he was to come across a large nugget of pure gold, the largest nugget that had ever been discovered, and bring it down to the coast in a waggon guarded by six mounted policemen. The bushrangers were to attack them three times, and be defeated with immense slaughter. Or, no. He was not to go to the gold-fields at all. They were horrid places, where men got intoxicated, and shot each other in bar-rooms, and used bad language. He was to be a nice sheep-farmer, and one evening, as he was riding home, he was to see the beautiful heiress being carried off by a robber on a black horse, and give chase, and rescue her. Of course, she would fall in love with him, and he with her, and they would get married, and come home, and live in an immense house in London. Yes, there were delightful things in store for him. But he must be very good, and not lose his temper, or spend his money foolishly. She was only a year older than he was, but she knew so much more of life. He must be sure, also, to write to her by every mail, and to say his prayers each night before he went to sleep. God was very good, and would watch over him. She would pray for him, too, and in a few years he would come back quite rich and happy."
+      "text": "Jim frowned from time to time when he caught the inquisitive glance of some stranger. He had that dislike of being stared at, which comes on geniuses late in life and never leaves the commonplace. Sibyl, however, was quite unconscious of the effect she was producing. Her love was trembling in laughter on her lips. She was thinking of Prince Charming, and, that she might think of him all the more, she did not talk of him, but prattled on about the ship in which Jim was going to sail, about the gold he was certain to find, about the wonderful heiress whose life he was to save from the wicked, red-shirted bushrangers. For he was not to remain a sailor, or a supercargo, or whatever he was going to be. Oh, no! A sailor’s existence was dreadful. Fancy being cooped up in a horrid ship, with the hoarse, hump-backed waves trying to get in, and a black wind blowing the masts down and tearing the sails into long screaming ribands! He was to leave the vessel at Melbourne, bid a polite good-bye to the captain, and go off at once to the gold-fields. Before a week was over he was to come across a large nugget of pure gold, the largest nugget that had ever been discovered, and bring it down to the coast in a waggon guarded by six mounted policemen. The bushrangers were to attack them three times, and be defeated with immense slaughter. Or, no. He was not to go to the gold-fields at all. They were horrid places, where men got intoxicated, and shot each other in bar-rooms, and used bad language. He was to be a nice sheep-farmer, and one evening, as he was riding home, he was to see the beautiful heiress being carried off by a robber on a black horse, and give chase, and rescue her. Of course, she would fall in love with him, and he with her, and they would get married, and come home, and live in an immense house in London. Yes, there were delightful things in store for him. But he must be very good, and not lose his temper, or spend his money foolishly. She was only a year older than he was, but she knew so much more of life. He must be sure, also, to write to her by every mail, and to say his prayers each night before he went to sleep. God was very good, and would watch over him. She would pray for him, too, and in a few years he would come back quite rich and happy.",
+      "modern": "Jim frowned every now and then when he noticed strangers staring curiously. He hated being watched, a feeling that geniuses get late in life and ordinary people always have. Sibyl, however, had no idea of the impression she was making. Her love was making her laugh with joy. She was thinking of Prince Charming, and so that she could think of him even more, she did not speak of him. Instead, she chattered on about the ship Jim was going to sail on, about the gold he was sure to find, and about the wonderful rich woman whose life he was going to save from the evil bushrangers in red shirts. For he was not going to stay a sailor, or a cargo officer, or whatever he was starting as. Oh, no! A sailor's life was terrible. Just imagine being trapped in a nasty ship, with rough, high waves trying to break in, and a dark wind blowing down the masts and ripping the sails into long, screaming strips! He was to leave the ship in Melbourne, politely say good-bye to the captain, and go straight to the goldfields. Before a week was over, he would find a huge lump of pure gold, the biggest ever found, and bring it to the coast in a wagon guarded by six mounted policemen. The bushrangers would attack them three times and be defeated with heavy losses. Or no, he should not go to the goldfields at all. They were awful places where men got drunk, shot each other in bars, and swore. He was to be a nice sheep farmer, and one evening while riding home, he would see the lovely heiress being kidnapped by a robber on a black horse, chase after him, and rescue her. Of course, they would fall in love, get married, come home, and live in a huge house in London. Yes, wonderful things awaited him. But he had to be very good, not lose his temper, and not waste his money. She was only a year older than him, but she knew so much more about life. He must make sure to write to her with every mail and say his prayers every night before going to sleep. God was very good and would watch over him. She would pray for him too, and in a few years he would return quite rich and happy."
     },
     {
       "id": "p48",
-      "text": "The lad listened sulkily to her and made no answer. He was heart-sick at leaving home."
+      "text": "The lad listened sulkily to her and made no answer. He was heart-sick at leaving home.",
+      "modern": "The boy listened to her with a grumpy look and did not reply. He felt very sad about leaving home."
     },
     {
       "id": "p49",
-      "text": "Yet it was not this alone that made him gloomy and morose. Inexperienced though he was, he had still a strong sense of the danger of Sibyl’s position. This young dandy who was making love to her could mean her no good. He was a gentleman, and he hated him for that, hated him through some curious race-instinct for which he could not account, and which for that reason was all the more dominant within him. He was conscious also of the shallowness and vanity of his mother’s nature, and in that saw infinite peril for Sibyl and Sibyl’s happiness. Children begin by loving their parents; as they grow older they judge them; sometimes they forgive them."
+      "text": "Yet it was not this alone that made him gloomy and morose. Inexperienced though he was, he had still a strong sense of the danger of Sibyl’s position. This young dandy who was making love to her could mean her no good. He was a gentleman, and he hated him for that, hated him through some curious race-instinct for which he could not account, and which for that reason was all the more dominant within him. He was conscious also of the shallowness and vanity of his mother’s nature, and in that saw infinite peril for Sibyl and Sibyl’s happiness. Children begin by loving their parents; as they grow older they judge them; sometimes they forgive them.",
+      "modern": "Yet this was not the only thing that made him sad and grumpy. Even though he had little experience, he still had a strong feeling that Sibyl was in a dangerous situation. This rich young man who was courting her could not possibly wish her well. The man was a gentleman, and Jim hated him for that. He hated him because of a strange, deep-seated instinct from his background that he could not explain, and for that very reason it controlled him all the more. He was also aware that his mother was shallow and vain, and he saw that as a huge danger for Sibyl and her happiness. Children start out loving their parents; as they grow older they judge them; sometimes they forgive them."
     },
     {
       "id": "p50",
-      "text": "His mother! He had something on his mind to ask of her, something that he had brooded on for many months of silence. A chance phrase that he had heard at the theatre, a whispered sneer that had reached his ears one night as he waited at the stage-door, had set loose a train of horrible thoughts. He remembered it as if it had been the lash of a hunting-crop across his face. His brows knit together into a wedge-like furrow, and with a twitch of pain he bit his underlip."
+      "text": "His mother! He had something on his mind to ask of her, something that he had brooded on for many months of silence. A chance phrase that he had heard at the theatre, a whispered sneer that had reached his ears one night as he waited at the stage-door, had set loose a train of horrible thoughts. He remembered it as if it had been the lash of a hunting-crop across his face. His brows knit together into a wedge-like furrow, and with a twitch of pain he bit his underlip.",
+      "modern": "His mother! He had something on his mind to ask her, something that he had thought about angrily for many quiet months. A casual phrase that he had heard at the theatre, a whispered insult that had reached his ears one night as he waited at the stage door, had started a chain of terrible thoughts. He remembered it as if a riding whip had struck him across the face. His eyebrows came together in a tight frown, and with a twitch of pain he bit his bottom lip."
     },
     {
       "id": "p51",
-      "text": "“You are not listening to a word I am saying, Jim,” cried Sibyl, “and I am making the most delightful plans for your future. Do say something.”"
+      "text": "“You are not listening to a word I am saying, Jim,” cried Sibyl, “and I am making the most delightful plans for your future. Do say something.”",
+      "modern": "“You are not listening to a single word I am saying, Jim,” cried Sibyl, “and I am making the most delightful plans for your future. Please say something.”"
     },
     {
       "id": "p52",
-      "text": "“What do you want me to say?”"
+      "text": "“What do you want me to say?”",
+      "modern": "“What do you want me to say?”"
     },
     {
       "id": "p53",
-      "text": "“Oh! that you will be a good boy and not forget us,” she answered, smiling at him."
+      "text": "“Oh! that you will be a good boy and not forget us,” she answered, smiling at him.",
+      "modern": "“Oh! That you will be a good boy and not forget us,” she answered, smiling at him."
     },
     {
       "id": "p54",
-      "text": "He shrugged his shoulders. “You are more likely to forget me than I am to forget you, Sibyl.”"
+      "text": "He shrugged his shoulders. “You are more likely to forget me than I am to forget you, Sibyl.”",
+      "modern": "He shrugged his shoulders. “You are more likely to forget me than I am to forget you, Sibyl.”"
     },
     {
       "id": "p55",
-      "text": "She flushed. “What do you mean, Jim?” she asked."
+      "text": "She flushed. “What do you mean, Jim?” she asked.",
+      "modern": "She turned red. “What do you mean, Jim?” she asked."
     },
     {
       "id": "p56",
-      "text": "“You have a new friend, I hear. Who is he? Why have you not told me about him? He means you no good.”"
+      "text": "“You have a new friend, I hear. Who is he? Why have you not told me about him? He means you no good.”",
+      "modern": "“I hear you have a new friend. Who is he? Why have you not told me about him? He does not mean well by you.”"
     },
     {
       "id": "p57",
-      "text": "“Stop, Jim!” she exclaimed. “You must not say anything against him. I love him.”"
+      "text": "“Stop, Jim!” she exclaimed. “You must not say anything against him. I love him.”",
+      "modern": "“Stop, Jim!” she cried. “You must not say anything bad about him. I love him.”"
     },
     {
       "id": "p58",
-      "text": "“Why, you don’t even know his name,” answered the lad. “Who is he? I have a right to know.”"
+      "text": "“Why, you don’t even know his name,” answered the lad. “Who is he? I have a right to know.”",
+      "modern": "“Well, you do not even know his name,” answered the boy. “Who is he? I have a right to know.”"
     },
     {
       "id": "p59",
-      "text": "“He is called Prince Charming. Don’t you like the name? Oh! you silly boy! you should never forget it. If you only saw him, you would think him the most wonderful person in the world. Some day you will meet him—when you come back from Australia. You will like him so much. Everybody likes him, and I ... love him. I wish you could come to the theatre to-night. He is going to be there, and I am to play Juliet. Oh! how I shall play it! Fancy, Jim, to be in love and play Juliet! To have him sitting there! To play for his delight! I am afraid I may frighten the company, frighten or enthrall them. To be in love is to surpass one’s self. Poor dreadful Mr. Isaacs will be shouting ‘genius’ to his loafers at the bar. He has preached me as a dogma; to-night he will announce me as a revelation. I feel it. And it is all his, his only, Prince Charming, my wonderful lover, my god of graces. But I am poor beside him. Poor? What does that matter? When poverty creeps in at the door, love flies in through the window. Our proverbs want rewriting. They were made in winter, and it is summer now; spring-time for me, I think, a very dance of blossoms in blue skies.”"
+      "text": "“He is called Prince Charming. Don’t you like the name? Oh! you silly boy! you should never forget it. If you only saw him, you would think him the most wonderful person in the world. Some day you will meet him—when you come back from Australia. You will like him so much. Everybody likes him, and I ... love him. I wish you could come to the theatre to-night. He is going to be there, and I am to play Juliet. Oh! how I shall play it! Fancy, Jim, to be in love and play Juliet! To have him sitting there! To play for his delight! I am afraid I may frighten the company, frighten or enthrall them. To be in love is to surpass one’s self. Poor dreadful Mr. Isaacs will be shouting ‘genius’ to his loafers at the bar. He has preached me as a dogma; to-night he will announce me as a revelation. I feel it. And it is all his, his only, Prince Charming, my wonderful lover, my god of graces. But I am poor beside him. Poor? What does that matter? When poverty creeps in at the door, love flies in through the window. Our proverbs want rewriting. They were made in winter, and it is summer now; spring-time for me, I think, a very dance of blossoms in blue skies.”",
+      "modern": "“He is called Prince Charming. Do you not like the name? Oh, you silly boy, you must never forget it. If you only saw him, you would think he is the most wonderful person in the world. One day you will meet him, when you come back from Australia. You will like him so much. Everybody likes him, and I... love him. I wish you could come to the theatre tonight. He is going to be there, and I am going to play Juliet. Oh, how well I will play it! Imagine, Jim, being in love and playing Juliet! To have him sitting right there! To play to make him happy! I am afraid I might frighten the other actors, frighten them or amaze them. Being in love is like being better than your usual self. Poor, dreadful Mr Isaacs will be shouting the word ‘genius’ to his lazy friends at the bar. He has talked about me like a fixed rule before; tonight he will announce me as a miracle. I can feel it. And it is all for him, only for him, Prince Charming, my wonderful lover, my god of charm. But I am poor next to him. Poor? What does that matter? When poverty creeps in at the door, love flies in through the window. Our old sayings need to be written again. They were made in winter, and it is summer now. It is spring for me, I think, like a dance of flowers under blue skies.”"
     },
     {
       "id": "p60",
-      "text": "“He is a gentleman,” said the lad sullenly."
+      "text": "“He is a gentleman,” said the lad sullenly.",
+      "modern": "“He is a gentleman,” said the boy in a grumpy way."
     },
     {
       "id": "p61",
-      "text": "“A prince!” she cried musically. “What more do you want?”"
+      "text": "“A prince!” she cried musically. “What more do you want?”",
+      "modern": "“A prince!” she sang out. “What more do you want?”"
     },
     {
       "id": "p62",
-      "text": "“He wants to enslave you.”"
+      "text": "“He wants to enslave you.”",
+      "modern": "“He wants to make you his slave.”"
     },
     {
       "id": "p63",
-      "text": "“I shudder at the thought of being free.”"
+      "text": "“I shudder at the thought of being free.”",
+      "modern": "“I tremble at the thought of being free.”"
     },
     {
       "id": "p64",
-      "text": "“I want you to beware of him.”"
+      "text": "“I want you to beware of him.”",
+      "modern": "“I want you to be careful of him.”"
     },
     {
       "id": "p65",
-      "text": "“To see him is to worship him; to know him is to trust him.”"
+      "text": "“To see him is to worship him; to know him is to trust him.”",
+      "modern": "“Seeing him makes you worship him. Knowing him makes you trust him.”"
     },
     {
       "id": "p66",
-      "text": "“Sibyl, you are mad about him.”"
+      "text": "“Sibyl, you are mad about him.”",
+      "modern": "“Sibyl, you are crazy about him.”"
     },
     {
       "id": "p67",
-      "text": "She laughed and took his arm. “You dear old Jim, you talk as if you were a hundred. Some day you will be in love yourself. Then you will know what it is. Don’t look so sulky. Surely you should be glad to think that, though you are going away, you leave me happier than I have ever been before. Life has been hard for us both, terribly hard and difficult. But it will be different now. You are going to a new world, and I have found one. Here are two chairs; let us sit down and see the smart people go by.”"
+      "text": "She laughed and took his arm. “You dear old Jim, you talk as if you were a hundred. Some day you will be in love yourself. Then you will know what it is. Don’t look so sulky. Surely you should be glad to think that, though you are going away, you leave me happier than I have ever been before. Life has been hard for us both, terribly hard and difficult. But it will be different now. You are going to a new world, and I have found one. Here are two chairs; let us sit down and see the smart people go by.”",
+      "modern": "She laughed and took his arm. “Dear old Jim, you talk like you are a hundred years old. One day you will fall in love too. Then you will understand what it is like. Do not look so grumpy. Surely you should be glad to know that even though you are leaving, you are leaving me happier than I have ever been. Life has been hard for both of us, very hard and difficult. But things will be different now. You are going to a new world, and I have found one. Here are two chairs. Let us sit down and watch the fashionable people walk past.”"
     },
     {
       "id": "p68",
-      "text": "They took their seats amidst a crowd of watchers. The tulip-beds across the road flamed like throbbing rings of fire. A white dust—tremulous cloud of orris-root it seemed—hung in the panting air. The brightly coloured parasols danced and dipped like monstrous butterflies."
+      "text": "They took their seats amidst a crowd of watchers. The tulip-beds across the road flamed like throbbing rings of fire. A white dust—tremulous cloud of orris-root it seemed—hung in the panting air. The brightly coloured parasols danced and dipped like monstrous butterflies.",
+      "modern": "They sat down among a crowd of people who were watching. The tulip beds across the road shone brightly like burning rings of fire. A white dust hung in the heavy air, looking like a shaky cloud of perfume. The bright parasols moved up and down like giant butterflies."
     },
     {
       "id": "p69",
-      "text": "She made her brother talk of himself, his hopes, his prospects. He spoke slowly and with effort. They passed words to each other as players at a game pass counters. Sibyl felt oppressed. She could not communicate her joy. A faint smile curving that sullen mouth was all the echo she could win. After some time she became silent. Suddenly she caught a glimpse of golden hair and laughing lips, and in an open carriage with two ladies Dorian Gray drove past."
+      "text": "She made her brother talk of himself, his hopes, his prospects. He spoke slowly and with effort. They passed words to each other as players at a game pass counters. Sibyl felt oppressed. She could not communicate her joy. A faint smile curving that sullen mouth was all the echo she could win. After some time she became silent. Suddenly she caught a glimpse of golden hair and laughing lips, and in an open carriage with two ladies Dorian Gray drove past.",
+      "modern": "She made her brother talk about himself, his hopes, and his future. He spoke slowly and with difficulty. They passed words back and forth like game pieces. Sibyl felt weighed down. She could not share her joy with him. A small smile on his grumpy mouth was the only reaction she could get. After a while, she became quiet. Suddenly, she saw golden hair and laughing lips, and Dorian Gray drove past in an open carriage with two ladies."
     },
     {
       "id": "p70",
-      "text": "She started to her feet. “There he is!” she cried."
+      "text": "She started to her feet. “There he is!” she cried.",
+      "modern": "She jumped to her feet. “There he is!” she cried."
     },
     {
       "id": "p71",
-      "text": "“Who?” said Jim Vane."
+      "text": "“Who?” said Jim Vane.",
+      "modern": "“Who?” asked Jim Vane."
     },
     {
       "id": "p72",
-      "text": "“Prince Charming,” she answered, looking after the victoria."
+      "text": "“Prince Charming,” she answered, looking after the victoria.",
+      "modern": "“Prince Charming,” she answered, watching the carriage drive away."
     },
     {
       "id": "p73",
-      "text": "He jumped up and seized her roughly by the arm. “Show him to me. Which is he? Point him out. I must see him!” he exclaimed; but at that moment the Duke of Berwick’s four-in-hand came between, and when it had left the space clear, the carriage had swept out of the park."
+      "text": "He jumped up and seized her roughly by the arm. “Show him to me. Which is he? Point him out. I must see him!” he exclaimed; but at that moment the Duke of Berwick’s four-in-hand came between, and when it had left the space clear, the carriage had swept out of the park.",
+      "modern": "He jumped up and grabbed her arm hard. \"Show him to me. Which man is he? Point him out. I must see him!\" he shouted. But right then, the Duke of Berwick's coach with four horses drove right between them. When it passed, the carriage had driven away out of the park."
     },
     {
       "id": "p74",
-      "text": "“He is gone,” murmured Sibyl sadly. “I wish you had seen him.”"
+      "text": "“He is gone,” murmured Sibyl sadly. “I wish you had seen him.”",
+      "modern": "\"He is gone,\" Sibyl said in a sad voice. \"I wish you had seen him.\""
     },
     {
       "id": "p75",
-      "text": "“I wish I had, for as sure as there is a God in heaven, if he ever does you any wrong, I shall kill him.”"
+      "text": "“I wish I had, for as sure as there is a God in heaven, if he ever does you any wrong, I shall kill him.”",
+      "modern": "\"I wish I had. As surely as there is a God in heaven, if he ever hurts you in any way, I will kill him.\""
     },
     {
       "id": "p76",
-      "text": "She looked at him in horror. He repeated his words. They cut the air like a dagger. The people round began to gape. A lady standing close to her tittered."
+      "text": "She looked at him in horror. He repeated his words. They cut the air like a dagger. The people round began to gape. A lady standing close to her tittered.",
+      "modern": "She looked at him with great fear. He said the words again. They cut through the air like a knife. The people standing near began to stare with open mouths. A lady standing close by gave a small, silly laugh."
     },
     {
       "id": "p77",
-      "text": "“Come away, Jim; come away,” she whispered. He followed her doggedly as she passed through the crowd. He felt glad at what he had said."
+      "text": "“Come away, Jim; come away,” she whispered. He followed her doggedly as she passed through the crowd. He felt glad at what he had said.",
+      "modern": "\"Come away, Jim; come away,\" she whispered. He followed her stubbornly as she walked through the crowd. He was glad he had said those words."
     },
     {
       "id": "p78",
-      "text": "When they reached the Achilles Statue, she turned round. There was pity in her eyes that became laughter on her lips. She shook her head at him. “You are foolish, Jim, utterly foolish; a bad-tempered boy, that is all. How can you say such horrible things? You don’t know what you are talking about. You are simply jealous and unkind. Ah! I wish you would fall in love. Love makes people good, and what you said was wicked.”"
+      "text": "When they reached the Achilles Statue, she turned round. There was pity in her eyes that became laughter on her lips. She shook her head at him. “You are foolish, Jim, utterly foolish; a bad-tempered boy, that is all. How can you say such horrible things? You don’t know what you are talking about. You are simply jealous and unkind. Ah! I wish you would fall in love. Love makes people good, and what you said was wicked.”",
+      "modern": "When they reached the Achilles Statue, she turned around. There was pity in her eyes, which turned into a smile on her mouth. She shook her head at him. \"You are foolish, Jim, totally foolish. You are just a bad-tempered boy, that is all. How can you say such awful things? You do not know what you are talking about. You are simply jealous and mean. Oh, I wish you would fall in love. Love makes people good, and what you said was evil.\""
     },
     {
       "id": "p79",
-      "text": "“I am sixteen,” he answered, “and I know what I am about. Mother is no help to you. She doesn’t understand how to look after you. I wish now that I was not going to Australia at all. I have a great mind to chuck the whole thing up. I would, if my articles hadn’t been signed.”"
+      "text": "“I am sixteen,” he answered, “and I know what I am about. Mother is no help to you. She doesn’t understand how to look after you. I wish now that I was not going to Australia at all. I have a great mind to chuck the whole thing up. I would, if my articles hadn’t been signed.”",
+      "modern": "\"I am sixteen,\" he replied, \"and I know what I am doing. Mother is no help to you. She does not know how to look after you. I wish now that I was not going to Australia at all. I have a strong mind to give the whole thing up. I would do it if my work papers had not been signed.\""
     },
     {
       "id": "p80",
-      "text": "“Oh, don’t be so serious, Jim. You are like one of the heroes of those silly melodramas Mother used to be so fond of acting in. I am not going to quarrel with you. I have seen him, and oh! to see him is perfect happiness. We won’t quarrel. I know you would never harm any one I love, would you?”"
+      "text": "“Oh, don’t be so serious, Jim. You are like one of the heroes of those silly melodramas Mother used to be so fond of acting in. I am not going to quarrel with you. I have seen him, and oh! to see him is perfect happiness. We won’t quarrel. I know you would never harm any one I love, would you?”",
+      "modern": "\"Oh, do not be so serious, Jim. You are like one of the heroes from those silly plays Mother used to love acting in. I am not going to fight with you. I have seen him, and oh, seeing him is complete happiness. We will not fight. I know you would never hurt anyone I love, would you?\""
     },
     {
       "id": "p81",
-      "text": "“Not as long as you love him, I suppose,” was the sullen answer."
+      "text": "“Not as long as you love him, I suppose,” was the sullen answer.",
+      "modern": "“Not as long as you love him, I suppose,” he answered in a grumpy tone."
     },
     {
       "id": "p82",
-      "text": "“I shall love him for ever!” she cried."
+      "text": "“I shall love him for ever!” she cried.",
+      "modern": "“I shall love him for ever!” she cried."
     },
     {
       "id": "p83",
-      "text": "“And he?”"
+      "text": "“And he?”",
+      "modern": "“And he?”"
     },
     {
       "id": "p84",
-      "text": "“For ever, too!”"
+      "text": "“For ever, too!”",
+      "modern": "“For ever, too!”"
     },
     {
       "id": "p85",
-      "text": "“He had better.”"
+      "text": "“He had better.”",
+      "modern": "“He had better.”"
     },
     {
       "id": "p86",
-      "text": "She shrank from him. Then she laughed and put her hand on his arm. He was merely a boy."
+      "text": "She shrank from him. Then she laughed and put her hand on his arm. He was merely a boy.",
+      "modern": "She moved back from him. Then she laughed and put her hand on his arm. He was only a boy."
     },
     {
       "id": "p87",
-      "text": "At the Marble Arch they hailed an omnibus, which left them close to their shabby home in the Euston Road. It was after five o’clock, and Sibyl had to lie down for a couple of hours before acting. Jim insisted that she should do so. He said that he would sooner part with her when their mother was not present. She would be sure to make a scene, and he detested scenes of every kind."
+      "text": "At the Marble Arch they hailed an omnibus, which left them close to their shabby home in the Euston Road. It was after five o’clock, and Sibyl had to lie down for a couple of hours before acting. Jim insisted that she should do so. He said that he would sooner part with her when their mother was not present. She would be sure to make a scene, and he detested scenes of every kind.",
+      "modern": "At the Marble Arch they called a bus, which dropped them near their worn-out home in the Euston Road. It was past five o’clock, and Sibyl needed to rest for two hours before her play. Jim demanded that she must do this. He said he would rather say goodbye to her when their mother was not there. Their mother would surely make a fuss, and he hated any kind of fuss."
     },
     {
       "id": "p88",
-      "text": "In Sybil’s own room they parted. There was jealousy in the lad’s heart, and a fierce murderous hatred of the stranger who, as it seemed to him, had come between them. Yet, when her arms were flung round his neck, and her fingers strayed through his hair, he softened and kissed her with real affection. There were tears in his eyes as he went downstairs."
+      "text": "In Sybil’s own room they parted. There was jealousy in the lad’s heart, and a fierce murderous hatred of the stranger who, as it seemed to him, had come between them. Yet, when her arms were flung round his neck, and her fingers strayed through his hair, he softened and kissed her with real affection. There were tears in his eyes as he went downstairs.",
+      "modern": "They said goodbye in Sibyl’s own room. The boy felt jealousy in his heart, and a strong, murderous hate for the stranger who, he felt, had come between them. Yet, when she threw her arms around his neck and ran her fingers through his hair, his heart melted and he kissed her with true affection. There were tears in his eyes as he walked downstairs."
     },
     {
       "id": "p89",
-      "text": "His mother was waiting for him below. She grumbled at his unpunctuality, as he entered. He made no answer, but sat down to his meagre meal. The flies buzzed round the table and crawled over the stained cloth. Through the rumble of omnibuses, and the clatter of street-cabs, he could hear the droning voice devouring each minute that was left to him."
+      "text": "His mother was waiting for him below. She grumbled at his unpunctuality, as he entered. He made no answer, but sat down to his meagre meal. The flies buzzed round the table and crawled over the stained cloth. Through the rumble of omnibuses, and the clatter of street-cabs, he could hear the droning voice devouring each minute that was left to him.",
+      "modern": "His mother was waiting for him downstairs. She complained about him being late when he walked in. He did not say anything, but sat down to his small meal. Flies buzzed around the table and walked over the dirty cloth. Through the noise of the buses and the clatter of street cabs, he could hear the droning voice eating up every minute he had left."
     },
     {
       "id": "p90",
-      "text": "After some time, he thrust away his plate and put his head in his hands. He felt that he had a right to know. It should have been told to him before, if it was as he suspected. Leaden with fear, his mother watched him. Words dropped mechanically from her lips. A tattered lace handkerchief twitched in her fingers. When the clock struck six, he got up and went to the door. Then he turned back and looked at her. Their eyes met. In hers he saw a wild appeal for mercy. It enraged him."
+      "text": "After some time, he thrust away his plate and put his head in his hands. He felt that he had a right to know. It should have been told to him before, if it was as he suspected. Leaden with fear, his mother watched him. Words dropped mechanically from her lips. A tattered lace handkerchief twitched in her fingers. When the clock struck six, he got up and went to the door. Then he turned back and looked at her. Their eyes met. In hers he saw a wild appeal for mercy. It enraged him.",
+      "modern": "After a while, he pushed his plate away and put his head in his hands. He felt that he had a right to know. They should have told him before if things were as he suspected. Heavy with fear, his mother watched him. Words came out of her mouth without thought. A torn lace handkerchief moved in her fingers. When the clock struck six, he stood up and went to the door. Then he turned around and looked at her. Their eyes met. In her eyes, he saw a desperate plea for mercy. It made him angry."
     },
     {
       "id": "p91",
-      "text": "“Mother, I have something to ask you,” he said. Her eyes wandered vaguely about the room. She made no answer. “Tell me the truth. I have a right to know. Were you married to my father?”"
+      "text": "“Mother, I have something to ask you,” he said. Her eyes wandered vaguely about the room. She made no answer. “Tell me the truth. I have a right to know. Were you married to my father?”",
+      "modern": "\"Mother, I have something to ask you,\" he said. Her eyes wandered aimlessly around the room. She did not answer. \"Tell me the truth. I have a right to know. Were you married to my father?\""
     },
     {
       "id": "p92",
-      "text": "She heaved a deep sigh. It was a sigh of relief. The terrible moment, the moment that night and day, for weeks and months, she had dreaded, had come at last, and yet she felt no terror. Indeed, in some measure it was a disappointment to her. The vulgar directness of the question called for a direct answer. The situation had not been gradually led up to. It was crude. It reminded her of a bad rehearsal."
+      "text": "She heaved a deep sigh. It was a sigh of relief. The terrible moment, the moment that night and day, for weeks and months, she had dreaded, had come at last, and yet she felt no terror. Indeed, in some measure it was a disappointment to her. The vulgar directness of the question called for a direct answer. The situation had not been gradually led up to. It was crude. It reminded her of a bad rehearsal.",
+      "modern": "She let out a deep sigh. It was a sigh of relief. The terrible moment—the moment she had dreaded day and night for weeks and months—had finally arrived, yet she felt no fear. In fact, it was a bit of a disappointment to her. The blunt and direct question demanded a direct answer. There had been no gradual build-up to the conversation. It was clumsy. It reminded her of a bad rehearsal."
     },
     {
       "id": "p93",
-      "text": "“No,” she answered, wondering at the harsh simplicity of life."
+      "text": "“No,” she answered, wondering at the harsh simplicity of life.",
+      "modern": "\"No,\" she answered, amazed at the harsh and simple way life works."
     },
     {
       "id": "p94",
-      "text": "“My father was a scoundrel then!” cried the lad, clenching his fists."
+      "text": "“My father was a scoundrel then!” cried the lad, clenching his fists.",
+      "modern": "\"Then my father was a villain!\" cried the boy, clenching his fists."
     },
     {
       "id": "p95",
-      "text": "She shook her head. “I knew he was not free. We loved each other very much. If he had lived, he would have made provision for us. Don’t speak against him, my son. He was your father, and a gentleman. Indeed, he was highly connected.”"
+      "text": "She shook her head. “I knew he was not free. We loved each other very much. If he had lived, he would have made provision for us. Don’t speak against him, my son. He was your father, and a gentleman. Indeed, he was highly connected.”",
+      "modern": "She shook her head. \"I knew he was not free. We loved each other very much. If he had lived, he would have taken care of us. Do not speak badly of him, my son. He was your father, and a gentleman. In fact, he had important family connections.\""
     },
     {
       "id": "p96",
-      "text": "An oath broke from his lips. “I don’t care for myself,” he exclaimed, “but don’t let Sibyl.... It is a gentleman, isn’t it, who is in love with her, or says he is? Highly connected, too, I suppose.”"
+      "text": "An oath broke from his lips. “I don’t care for myself,” he exclaimed, “but don’t let Sibyl.... It is a gentleman, isn’t it, who is in love with her, or says he is? Highly connected, too, I suppose.”",
+      "modern": "An angry curse escaped his lips. \"I do not care about myself,\" he shouted, \"but do not let Sibyl... It is a gentleman who is in love with her, or says he is, isn't it? He has important connections too, I suppose.\""
     },
     {
       "id": "p97",
-      "text": "For a moment a hideous sense of humiliation came over the woman. Her head drooped. She wiped her eyes with shaking hands. “Sibyl has a mother,” she murmured; “I had none.”"
+      "text": "For a moment a hideous sense of humiliation came over the woman. Her head drooped. She wiped her eyes with shaking hands. “Sibyl has a mother,” she murmured; “I had none.”",
+      "modern": "For a second, the woman felt a terrible sense of shame. Her head dropped. She wiped her eyes with trembling hands. “Sibyl has a mother,” she whispered; “I had none.”"
     },
     {
       "id": "p98",
-      "text": "The lad was touched. He went towards her, and stooping down, he kissed her. “I am sorry if I have pained you by asking about my father,” he said, “but I could not help it. I must go now. Good-bye. Don’t forget that you will have only one child now to look after, and believe me that if this man wrongs my sister, I will find out who he is, track him down, and kill him like a dog. I swear it.”"
+      "text": "The lad was touched. He went towards her, and stooping down, he kissed her. “I am sorry if I have pained you by asking about my father,” he said, “but I could not help it. I must go now. Good-bye. Don’t forget that you will have only one child now to look after, and believe me that if this man wrongs my sister, I will find out who he is, track him down, and kill him like a dog. I swear it.”",
+      "modern": "The boy felt pity. He walked over to her, bent down, and kissed her. “I am sorry if I hurt you by asking about my father,” he said, “but I had to ask. I must go now. Good-bye. Do not forget that you will now have only one child to look after, and believe me, if this man treats my sister badly, I will find out who he is, hunt him down, and kill him like a dog. I swear it.”"
     },
     {
       "id": "p99",
-      "text": "The exaggerated folly of the threat, the passionate gesture that accompanied it, the mad melodramatic words, made life seem more vivid to her. She was familiar with the atmosphere. She breathed more freely, and for the first time for many months she really admired her son. She would have liked to have continued the scene on the same emotional scale, but he cut her short. Trunks had to be carried down and mufflers looked for. The lodging-house drudge bustled in and out. There was the bargaining with the cabman. The moment was lost in vulgar details. It was with a renewed feeling of disappointment that she waved the tattered lace handkerchief from the window, as her son drove away. She was conscious that a great opportunity had been wasted. She consoled herself by telling Sibyl how desolate she felt her life would be, now that she had only one child to look after. She remembered the phrase. It had pleased her. Of the threat she said nothing. It was vividly and dramatically expressed. She felt that they would all laugh at it some day."
+      "text": "The exaggerated folly of the threat, the passionate gesture that accompanied it, the mad melodramatic words, made life seem more vivid to her. She was familiar with the atmosphere. She breathed more freely, and for the first time for many months she really admired her son. She would have liked to have continued the scene on the same emotional scale, but he cut her short. Trunks had to be carried down and mufflers looked for. The lodging-house drudge bustled in and out. There was the bargaining with the cabman. The moment was lost in vulgar details. It was with a renewed feeling of disappointment that she waved the tattered lace handkerchief from the window, as her son drove away. She was conscious that a great opportunity had been wasted. She consoled herself by telling Sibyl how desolate she felt her life would be, now that she had only one child to look after. She remembered the phrase. It had pleased her. Of the threat she said nothing. It was vividly and dramatically expressed. She felt that they would all laugh at it some day.",
+      "modern": "The silly exaggeration of the threat, the strong gesture that went with it, and the crazy theatrical words made life feel more exciting to her. She knew this world well. She breathed more easily, and for the first time in many months, she truly admired her son. She would have liked to keep the dramatic mood going, but he stopped her. Trunks had to be carried down and scarves had to be found. The cleaning girl hurried in and out. There was arguing over the fare with the cab driver. The moment was ruined by ordinary details. She felt disappointed all over again as she waved her torn lace handkerchief from the window while her son drove away. She felt that a great theatrical moment had been wasted. She comforted herself by telling Sibyl how lonely her life would feel now that she only had one child to care for. She remembered the phrase. She liked it. She said nothing about the threat. It had been spoken in a vivid and dramatic way. She felt that they would all laugh at it one day."
     }
-  ]
+  ],
+  "recap": "Sibyl Vane tells her mother and her brother, Jim, that she is madly in love with a wonderful gentleman she calls \"Prince Charming.\" While Jim is packing to leave England to start a new life in Australia, he worries about Sibyl's mysterious suitor and makes a fierce vow to track down and kill the man if he ever wrongs her. Later, just before leaving, Jim confronts his mother and discovers the truth that she and his father were never married. As Jim drives away to catch his ship, Dorian Gray briefly passes them in the park, and Sibyl eagerly points him out to her brother.",
+  "characters": [
+    {
+      "name": "Basil Hallward",
+      "note": "A serious painter devoted to his art and deeply fascinated by Dorian Gray."
+    },
+    {
+      "name": "Lord Henry Wotton (Harry)",
+      "note": "A witty, cynical nobleman who loves shocking people and exerts a powerful influence over Dorian."
+    },
+    {
+      "name": "Dorian Gray",
+      "note": "A remarkably handsome, impressionable young man who is deeply in love with Sibyl Vane."
+    },
+    {
+      "name": "Lady Brandon",
+      "note": "A loud society hostess where Basil first met Dorian."
+    },
+    {
+      "name": "Lady Agatha",
+      "note": "Lord Henry's aunt who is involved in charity work and likes Dorian."
+    },
+    {
+      "name": "Parker",
+      "note": "Basil's butler."
+    },
+    {
+      "name": "Lord Fermor",
+      "note": "Lord Henry's rough-mannered, cynical uncle who knows London high society secrets."
+    },
+    {
+      "name": "Margaret Devereux",
+      "note": "Dorian's remarkably beautiful mother who eloped and died young."
+    },
+    {
+      "name": "Lord Kelso",
+      "note": "Dorian's cold, wealthy grandfather who mistreated his daughter."
+    },
+    {
+      "name": "Duchess of Harley",
+      "note": "A good-natured, stout guest at Lady Agatha's lunch."
+    },
+    {
+      "name": "Sir Thomas Burdon",
+      "note": "A serious-minded, hypocritical Radical member of Parliament."
+    },
+    {
+      "name": "Mr. Erskine of Treadley",
+      "note": "An intelligent, cultured older gentleman who gave up talking much early in life."
+    },
+    {
+      "name": "Mrs. Vandeleur",
+      "note": "An old, unfashionable, but very kind friend of Lady Agatha."
+    },
+    {
+      "name": "Lord Faudel",
+      "note": "An intelligent, completely bald middle-aged man at the lunch."
+    },
+    {
+      "name": "Victoria, Lady Henry",
+      "note": "Lord Henry's eccentric, untidy wife who has a mania for going to church."
+    },
+    {
+      "name": "Sibyl Vane",
+      "note": "A young, talented actress playing Shakespearean heroines who is deeply in love with Dorian."
+    },
+    {
+      "name": "Mrs. Vane",
+      "note": "Sibyl and James's faded, theatrical mother who worries about money."
+    },
+    {
+      "name": "Mr. Isaacs",
+      "note": "A theatrical manager who has advanced money to the Vane family."
+    },
+    {
+      "name": "James Vane (Jim)",
+      "note": "Sibyl's rough, protective younger brother who is preparing to move to Australia."
+    }
+  ],
+  "difficulty": "medium",
+  "glossary": {
+    "shrill": "high and unpleasant to the ear.",
+    "intrusive": "getting in where not wanted.",
+    "dingy": "dirty and dull.",
+    "winced": "made a small, painful movement.",
+    "pouted": "pushed out the lips in mild anger.",
+    "querulously": "in a complaining way.",
+    "parrot-phrase": "something repeated without really thinking.",
+    "grotesqueness": "ugliness or strangeness.",
+    "radiance": "bright, shining beauty.",
+    "apes": "here, copies badly.",
+    "espial": "spying or watching secretly.",
+    "cunning": "trickiness and cleverness.",
+    "spasm": "a sudden, sharp twitch.",
+    "inconvenient": "causing trouble or annoyance.",
+    "consideration": "thoughtfulness for others.",
+    "theatrical": "exaggerated, like acting on a stage.",
+    "thick-set": "short and heavy in build.",
+    "intensified": "made stronger.",
+    "tableau": "a still picture made by people.",
+    "tawdry": "cheap and showy.",
+    "affluence": "wealth and plenty.",
+    "colonies": "lands ruled by another country.",
+    "assert": "state strongly.",
+    "shabby": "old and worn-out.",
+    "solicitor": "a lawyer who gives legal advice.",
+    "gratifying": "giving pleasure or satisfaction.",
+    "bouquets": "bunches of flowers.",
+    "placid": "calm and peaceful.",
+    "revealed": "made known.",
+    "aristocracy": "people of high social rank.",
+    "flickering": "burning with an unsteady light.",
+    "sullen": "bad-tempered and silent.",
+    "inquisitive": "curious and prying.",
+    "prattled": "talked on in a silly, happy way.",
+    "cooped": "shut up in a small space.",
+    "ribands": "ribbons.",
+    "intoxicated": "drunk.",
+    "morose": "gloomy and unhappy.",
+    "dandy": "a man who cares too much about clothes.",
+    "dominant": "most powerful.",
+    "brooded": "thought long and unhappily about something.",
+    "lash": "the striking part of a whip.",
+    "enthrall": "charm greatly.",
+    "dogma": "a belief stated as a sure fact.",
+    "revelation": "something surprising made known.",
+    "tremulous": "shaking slightly.",
+    "victoria": "a type of horse-drawn carriage.",
+    "doggedly": "in a stubborn way.",
+    "melodramas": "old plays full of excitement and silly emotion.",
+    "dogged": "followed closely and stubbornly.",
+    "crude": "rough and unpolished.",
+    "provision": "money or food for the future.",
+    "mufflers": "warm scarves."
+  }
 }

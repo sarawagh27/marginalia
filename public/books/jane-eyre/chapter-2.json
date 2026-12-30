@@ -3,179 +3,336 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "I resisted all the way: a new thing for me, and a circumstance which greatly strengthened the bad opinion Bessie and Miss Abbot were disposed to entertain of me. The fact is, I was a trifle beside myself; or rather out of myself, as the French would say: I was conscious that a moment’s mutiny had already rendered me liable to strange penalties, and, like any other rebel slave, I felt resolved, in my desperation, to go all lengths."
+      "text": "I resisted all the way: a new thing for me, and a circumstance which greatly strengthened the bad opinion Bessie and Miss Abbot were disposed to entertain of me. The fact is, I was a trifle beside myself; or rather out of myself, as the French would say: I was conscious that a moment’s mutiny had already rendered me liable to strange penalties, and, like any other rebel slave, I felt resolved, in my desperation, to go all lengths.",
+      "modern": "I fought back all the way. This was new for me, and it made Bessie and Miss Abbot think even worse of me than they already did. The truth is that I was a little beside myself, or rather “out of myself”, as the French would say. I knew that one moment of rebellion had already put me in danger of strange punishments, and like any other slave who rebels, I was desperate enough to go as far as I could."
     },
     {
       "id": "p2",
-      "text": "“Hold her arms, Miss Abbot: she’s like a mad cat.”"
+      "text": "“Hold her arms, Miss Abbot: she’s like a mad cat.”",
+      "modern": "“Hold her arms, Miss Abbot. She’s like a mad cat.”"
     },
     {
       "id": "p3",
-      "text": "“For shame! for shame!” cried the lady’s-maid. “What shocking conduct, Miss Eyre, to strike a young gentleman, your benefactress’s son! Your young master.”"
+      "text": "“For shame! for shame!” cried the lady’s-maid. “What shocking conduct, Miss Eyre, to strike a young gentleman, your benefactress’s son! Your young master.”",
+      "modern": "“Shame on you! Shame on you!” cried the lady’s maid. “What shocking behaviour, Miss Eyre, to hit a young gentleman, the son of the woman who supports you! Your young master.”"
     },
     {
       "id": "p4",
-      "text": "“Master! How is he my master? Am I a servant?”"
+      "text": "“Master! How is he my master? Am I a servant?”",
+      "modern": "“Master! How is he my master? Am I a servant?”"
     },
     {
       "id": "p5",
-      "text": "“No; you are less than a servant, for you do nothing for your keep. There, sit down, and think over your wickedness.”"
+      "text": "“No; you are less than a servant, for you do nothing for your keep. There, sit down, and think over your wickedness.”",
+      "modern": "“No, you are less than a servant, because you do nothing to earn your food and home. There, sit down and think about how wicked you have been.”"
     },
     {
       "id": "p6",
-      "text": "They had got me by this time into the apartment indicated by Mrs. Reed, and had thrust me upon a stool: my impulse was to rise from it like a spring; their two pair of hands arrested me instantly."
+      "text": "They had got me by this time into the apartment indicated by Mrs. Reed, and had thrust me upon a stool: my impulse was to rise from it like a spring; their two pair of hands arrested me instantly.",
+      "modern": "By now they had got me into the room Mrs. Reed had named, and had pushed me onto a stool. My first urge was to jump up like a spring, but their two pairs of hands stopped me at once."
     },
     {
       "id": "p7",
-      "text": "“If you don’t sit still, you must be tied down,” said Bessie. “Miss Abbot, lend me your garters; she would break mine directly.”"
+      "text": "“If you don’t sit still, you must be tied down,” said Bessie. “Miss Abbot, lend me your garters; she would break mine directly.”",
+      "modern": "“If you don’t sit still, you’ll have to be tied down,” said Bessie. “Miss Abbot, lend me your garters. She would break mine straight away.”"
     },
     {
       "id": "p8",
-      "text": "Miss Abbot turned to divest a stout leg of the necessary ligature. This preparation for bonds, and the additional ignominy it inferred, took a little of the excitement out of me."
+      "text": "Miss Abbot turned to divest a stout leg of the necessary ligature. This preparation for bonds, and the additional ignominy it inferred, took a little of the excitement out of me.",
+      "modern": "Miss Abbot turned away to take the garter she needed off her thick leg. Seeing them get ready to tie me up, and thinking of the extra shame it would bring, calmed me down a little."
     },
     {
       "id": "p9",
-      "text": "“Don’t take them off,” I cried; “I will not stir.”"
+      "text": "“Don’t take them off,” I cried; “I will not stir.”",
+      "modern": "“Don’t take them off,” I cried. “I won’t move.”"
     },
     {
       "id": "p10",
-      "text": "In guarantee whereof, I attached myself to my seat by my hands."
+      "text": "In guarantee whereof, I attached myself to my seat by my hands.",
+      "modern": "To prove it, I held on to my seat with my hands."
     },
     {
       "id": "p11",
-      "text": "“Mind you don’t,” said Bessie; and when she had ascertained that I was really subsiding, she loosened her hold of me; then she and Miss Abbot stood with folded arms, looking darkly and doubtfully on my face, as incredulous of my sanity."
+      "text": "“Mind you don’t,” said Bessie; and when she had ascertained that I was really subsiding, she loosened her hold of me; then she and Miss Abbot stood with folded arms, looking darkly and doubtfully on my face, as incredulous of my sanity.",
+      "modern": "“Make sure you don’t,” said Bessie. When she was certain that I really was calming down, she let go of me. Then she and Miss Abbot stood with folded arms, looking at my face darkly and doubtfully, as if they were not sure I was sane."
     },
     {
       "id": "p12",
-      "text": "“She never did so before,” at last said Bessie, turning to the Abigail."
+      "text": "“She never did so before,” at last said Bessie, turning to the Abigail.",
+      "modern": "“She’s never done this before,” Bessie said at last, turning to the lady’s maid."
     },
     {
       "id": "p13",
-      "text": "“But it was always in her,” was the reply. “I’ve told Missis often my opinion about the child, and Missis agreed with me. She’s an underhand little thing: I never saw a girl of her age with so much cover.”"
+      "text": "“But it was always in her,” was the reply. “I’ve told Missis often my opinion about the child, and Missis agreed with me. She’s an underhand little thing: I never saw a girl of her age with so much cover.”",
+      "modern": "“But it was always in her,” was the reply. “I’ve often told Missis what I think of the child, and Missis agreed with me. She’s a sly little thing. I never saw a girl of her age hide so much.”"
     },
     {
       "id": "p14",
-      "text": "Bessie answered not; but ere long, addressing me, she said—"
+      "text": "Bessie answered not; but ere long, addressing me, she said—",
+      "modern": "Bessie did not answer, but before long she spoke to me and said:"
     },
     {
       "id": "p15",
-      "text": "“You ought to be aware, Miss, that you are under obligations to Mrs. Reed: she keeps you: if she were to turn you off, you would have to go to the poorhouse.”"
+      "text": "“You ought to be aware, Miss, that you are under obligations to Mrs. Reed: she keeps you: if she were to turn you off, you would have to go to the poorhouse.”",
+      "modern": "“You should know, Miss, that you owe a lot to Mrs. Reed. She pays for your keep. If she sent you away, you would have to go to the poorhouse.”"
     },
     {
       "id": "p16",
-      "text": "I had nothing to say to these words: they were not new to me: my very first recollections of existence included hints of the same kind. This reproach of my dependence had become a vague sing-song in my ear: very painful and crushing, but only half intelligible. Miss Abbot joined in—"
+      "text": "I had nothing to say to these words: they were not new to me: my very first recollections of existence included hints of the same kind. This reproach of my dependence had become a vague sing-song in my ear: very painful and crushing, but only half intelligible. Miss Abbot joined in—",
+      "modern": "I had nothing to say to this. It was not new to me: my very earliest memories included hints of the same kind. Being blamed for depending on others had become like a dull, repeated song in my ear. It was very painful and crushing, but I only half understood it. Miss Abbot joined in:"
     },
     {
       "id": "p17",
-      "text": "“And you ought not to think yourself on an equality with the Misses Reed and Master Reed, because Missis kindly allows you to be brought up with them. They will have a great deal of money, and you will have none: it is your place to be humble, and to try to make yourself agreeable to them.”"
+      "text": "“And you ought not to think yourself on an equality with the Misses Reed and Master Reed, because Missis kindly allows you to be brought up with them. They will have a great deal of money, and you will have none: it is your place to be humble, and to try to make yourself agreeable to them.”",
+      "modern": "“And you shouldn’t think you are equal to the Misses Reed and Master Reed just because Missis kindly lets you be brought up with them. They will have a great deal of money, and you will have none. Your place is to be humble, and to try to make them like you.”"
     },
     {
       "id": "p18",
-      "text": "“What we tell you is for your good,” added Bessie, in no harsh voice, “you should try to be useful and pleasant, then, perhaps, you would have a home here; but if you become passionate and rude, Missis will send you away, I am sure.”"
+      "text": "“What we tell you is for your good,” added Bessie, in no harsh voice, “you should try to be useful and pleasant, then, perhaps, you would have a home here; but if you become passionate and rude, Missis will send you away, I am sure.”",
+      "modern": "“We’re telling you this for your own good,” added Bessie, in a voice that was not harsh. “You should try to be useful and pleasant. Then, perhaps, you would have a home here. But if you get angry and rude, I’m sure Missis will send you away.”"
     },
     {
       "id": "p19",
-      "text": "“Besides,” said Miss Abbot, “God will punish her: He might strike her dead in the midst of her tantrums, and then where would she go? Come, Bessie, we will leave her: I wouldn’t have her heart for anything. Say your prayers, Miss Eyre, when you are by yourself; for if you don’t repent, something bad might be permitted to come down the chimney and fetch you away.”"
+      "text": "“Besides,” said Miss Abbot, “God will punish her: He might strike her dead in the midst of her tantrums, and then where would she go? Come, Bessie, we will leave her: I wouldn’t have her heart for anything. Say your prayers, Miss Eyre, when you are by yourself; for if you don’t repent, something bad might be permitted to come down the chimney and fetch you away.”",
+      "modern": "“Besides,” said Miss Abbot, “God will punish her. He might strike her dead in the middle of one of her tantrums, and then where would she go? Come, Bessie, let’s leave her. I wouldn’t have a heart like hers for anything. Say your prayers, Miss Eyre, when you’re alone, because if you aren’t sorry, something bad might be allowed to come down the chimney and take you away.”"
     },
     {
       "id": "p20",
-      "text": "They went, shutting the door, and locking it behind them."
+      "text": "They went, shutting the door, and locking it behind them.",
+      "modern": "They left, shutting the door and locking it behind them."
     },
     {
       "id": "p21",
-      "text": "The red-room was a square chamber, very seldom slept in, I might say never, indeed, unless when a chance influx of visitors at Gateshead Hall rendered it necessary to turn to account all the accommodation it contained: yet it was one of the largest and stateliest chambers in the mansion. A bed supported on massive pillars of mahogany, hung with curtains of deep red damask, stood out like a tabernacle in the centre; the two large windows, with their blinds always drawn down, were half shrouded in festoons and falls of similar drapery; the carpet was red; the table at the foot of the bed was covered with a crimson cloth; the walls were a soft fawn colour with a blush of pink in it; the wardrobe, the toilet-table, the chairs were of darkly polished old mahogany. Out of these deep surrounding shades rose high, and glared white, the piled-up mattresses and pillows of the bed, spread with a snowy Marseilles counterpane. Scarcely less prominent was an ample cushioned easy-chair near the head of the bed, also white, with a footstool before it; and looking, as I thought, like a pale throne."
+      "text": "The red-room was a square chamber, very seldom slept in, I might say never, indeed, unless when a chance influx of visitors at Gateshead Hall rendered it necessary to turn to account all the accommodation it contained: yet it was one of the largest and stateliest chambers in the mansion. A bed supported on massive pillars of mahogany, hung with curtains of deep red damask, stood out like a tabernacle in the centre; the two large windows, with their blinds always drawn down, were half shrouded in festoons and falls of similar drapery; the carpet was red; the table at the foot of the bed was covered with a crimson cloth; the walls were a soft fawn colour with a blush of pink in it; the wardrobe, the toilet-table, the chairs were of darkly polished old mahogany. Out of these deep surrounding shades rose high, and glared white, the piled-up mattresses and pillows of the bed, spread with a snowy Marseilles counterpane. Scarcely less prominent was an ample cushioned easy-chair near the head of the bed, also white, with a footstool before it; and looking, as I thought, like a pale throne.",
+      "modern": "The red room was a square bedroom that was very rarely slept in. I might even say never, except when a sudden crowd of visitors at Gateshead Hall meant that every room was needed. Yet it was one of the largest and grandest bedrooms in the house. A bed with huge mahogany posts, hung with deep red curtains, stood in the centre like a holy tent. The two large windows, with their blinds always down, were half hidden by loops and folds of similar cloth. The carpet was red, and the table at the foot of the bed was covered with a deep red cloth. The walls were a soft light brown with a touch of pink. The wardrobe, the dressing table and the chairs were made of old mahogany, polished until it was dark. Among these deep, dark colours, the bed’s piled-up mattresses and pillows rose high and shone white under a snowy cotton bedspread. Almost as noticeable was a large, cushioned easy chair near the head of the bed. It was white too, with a footstool in front of it, and I thought it looked like a pale throne."
     },
     {
       "id": "p22",
-      "text": "This room was chill, because it seldom had a fire; it was silent, because remote from the nursery and kitchen; solemn, because it was known to be so seldom entered. The house-maid alone came here on Saturdays, to wipe from the mirrors and the furniture a week’s quiet dust: and Mrs. Reed herself, at far intervals, visited it to review the contents of a certain secret drawer in the wardrobe, where were stored divers parchments, her jewel-casket, and a miniature of her deceased husband; and in those last words lies the secret of the red-room—the spell which kept it so lonely in spite of its grandeur."
+      "text": "This room was chill, because it seldom had a fire; it was silent, because remote from the nursery and kitchen; solemn, because it was known to be so seldom entered. The house-maid alone came here on Saturdays, to wipe from the mirrors and the furniture a week’s quiet dust: and Mrs. Reed herself, at far intervals, visited it to review the contents of a certain secret drawer in the wardrobe, where were stored divers parchments, her jewel-casket, and a miniature of her deceased husband; and in those last words lies the secret of the red-room—the spell which kept it so lonely in spite of its grandeur.",
+      "modern": "This room was cold, because it rarely had a fire. It was silent, because it was far from the nursery and the kitchen. It was solemn, because everyone knew that people hardly ever went in. Only the housemaid came here, on Saturdays, to wipe a week’s quiet dust from the mirrors and furniture. Once in a long while, Mrs. Reed herself came to look through a secret drawer in the wardrobe, where she kept various documents, her jewel box and a tiny portrait of her dead husband. Those last words hold the secret of the red room: the spell that kept it so lonely even though it was so grand."
     },
     {
       "id": "p23",
-      "text": "Mr. Reed had been dead nine years: it was in this chamber he breathed his last; here he lay in state; hence his coffin was borne by the undertaker’s men; and, since that day, a sense of dreary consecration had guarded it from frequent intrusion."
+      "text": "Mr. Reed had been dead nine years: it was in this chamber he breathed his last; here he lay in state; hence his coffin was borne by the undertaker’s men; and, since that day, a sense of dreary consecration had guarded it from frequent intrusion.",
+      "modern": "Mr. Reed had been dead for nine years. It was in this room that he took his last breath. Here his body was laid out for people to pay their respects, and from here the undertaker’s men carried his coffin. Since that day, a gloomy, almost holy feeling had kept people from coming in often."
     },
     {
       "id": "p24",
-      "text": "My seat, to which Bessie and the bitter Miss Abbot had left me riveted, was a low ottoman near the marble chimney-piece; the bed rose before me; to my right hand there was the high, dark wardrobe, with subdued, broken reflections varying the gloss of its panels; to my left were the muffled windows; a great looking-glass between them repeated the vacant majesty of the bed and room. I was not quite sure whether they had locked the door; and when I dared move, I got up and went to see. Alas! yes: no jail was ever more secure. Returning, I had to cross before the looking-glass; my fascinated glance involuntarily explored the depth it revealed. All looked colder and darker in that visionary hollow than in reality: and the strange little figure there gazing at me, with a white face and arms specking the gloom, and glittering eyes of fear moving where all else was still, had the effect of a real spirit: I thought it like one of the tiny phantoms, half fairy, half imp, Bessie’s evening stories represented as coming out of lone, ferny dells in moors, and appearing before the eyes of belated travellers. I returned to my stool."
+      "text": "My seat, to which Bessie and the bitter Miss Abbot had left me riveted, was a low ottoman near the marble chimney-piece; the bed rose before me; to my right hand there was the high, dark wardrobe, with subdued, broken reflections varying the gloss of its panels; to my left were the muffled windows; a great looking-glass between them repeated the vacant majesty of the bed and room. I was not quite sure whether they had locked the door; and when I dared move, I got up and went to see. Alas! yes: no jail was ever more secure. Returning, I had to cross before the looking-glass; my fascinated glance involuntarily explored the depth it revealed. All looked colder and darker in that visionary hollow than in reality: and the strange little figure there gazing at me, with a white face and arms specking the gloom, and glittering eyes of fear moving where all else was still, had the effect of a real spirit: I thought it like one of the tiny phantoms, half fairy, half imp, Bessie’s evening stories represented as coming out of lone, ferny dells in moors, and appearing before the eyes of belated travellers. I returned to my stool.",
+      "modern": "The seat where Bessie and the bitter Miss Abbot had left me, as if fixed in place, was a low, padded stool near the marble fireplace. The bed rose up in front of me. On my right was the tall, dark wardrobe, with dim, broken reflections changing the shine of its panels. On my left were the covered windows, and between them a large mirror showed the empty grandeur of the bed and room all over again. I was not quite sure whether they had locked the door, so when I dared to move, I got up and went to see. Alas, yes! No jail was ever more secure. On my way back I had to pass the mirror, and I could not help looking into its depths. Everything in that dreamlike space looked colder and darker than in real life. The strange little figure staring at me from it, its white face and arms like specks in the gloom, its eyes shining with fear and moving where everything else was still, looked like a real ghost. It made me think of one of the tiny spirits, half fairy and half imp, in Bessie’s evening stories, which came out of lonely, ferny valleys on the moors and appeared to travellers who were out late. I went back to my stool."
     },
     {
       "id": "p25",
-      "text": "Superstition was with me at that moment; but it was not yet her hour for complete victory: my blood was still warm; the mood of the revolted slave was still bracing me with its bitter vigour; I had to stem a rapid rush of retrospective thought before I quailed to the dismal present."
+      "text": "Superstition was with me at that moment; but it was not yet her hour for complete victory: my blood was still warm; the mood of the revolted slave was still bracing me with its bitter vigour; I had to stem a rapid rush of retrospective thought before I quailed to the dismal present.",
+      "modern": "I was feeling superstitious at that moment, but superstition had not yet completely won. My blood was still hot, and the bitter energy of a slave who has rebelled still gave me strength. A fast rush of thoughts about the past had to be held back before I could give in to the gloomy present."
     },
     {
       "id": "p26",
-      "text": "All John Reed’s violent tyrannies, all his sisters’ proud indifference, all his mother’s aversion, all the servants’ partiality, turned up in my disturbed mind like a dark deposit in a turbid well. Why was I always suffering, always browbeaten, always accused, for ever condemned? Why could I never please? Why was it useless to try to win any one’s favour? Eliza, who was headstrong and selfish, was respected. Georgiana, who had a spoiled temper, a very acrid spite, a captious and insolent carriage, was universally indulged. Her beauty, her pink cheeks and golden curls, seemed to give delight to all who looked at her, and to purchase indemnity for every fault. John no one thwarted, much less punished; though he twisted the necks of the pigeons, killed the little pea-chicks, set the dogs at the sheep, stripped the hothouse vines of their fruit, and broke the buds off the choicest plants in the conservatory: he called his mother “old girl,” too; sometimes reviled her for her dark skin, similar to his own; bluntly disregarded her wishes; not unfrequently tore and spoiled her silk attire; and he was still “her own darling.” I dared commit no fault: I strove to fulfil every duty; and I was termed naughty and tiresome, sullen and sneaking, from morning to noon, and from noon to night."
+      "text": "All John Reed’s violent tyrannies, all his sisters’ proud indifference, all his mother’s aversion, all the servants’ partiality, turned up in my disturbed mind like a dark deposit in a turbid well. Why was I always suffering, always browbeaten, always accused, for ever condemned? Why could I never please? Why was it useless to try to win any one’s favour? Eliza, who was headstrong and selfish, was respected. Georgiana, who had a spoiled temper, a very acrid spite, a captious and insolent carriage, was universally indulged. Her beauty, her pink cheeks and golden curls, seemed to give delight to all who looked at her, and to purchase indemnity for every fault. John no one thwarted, much less punished; though he twisted the necks of the pigeons, killed the little pea-chicks, set the dogs at the sheep, stripped the hothouse vines of their fruit, and broke the buds off the choicest plants in the conservatory: he called his mother “old girl,” too; sometimes reviled her for her dark skin, similar to his own; bluntly disregarded her wishes; not unfrequently tore and spoiled her silk attire; and he was still “her own darling.” I dared commit no fault: I strove to fulfil every duty; and I was termed naughty and tiresome, sullen and sneaking, from morning to noon, and from noon to night.",
+      "modern": "All John Reed’s violent bullying, all his sisters’ proud coldness, all his mother’s dislike and all the servants’ unfairness rose up in my troubled mind, like dark mud in a cloudy well. Why was I always suffering, always bullied, always accused, always found guilty? Why could I never please anyone? Why was it useless to try to make anyone like me? Eliza, who was stubborn and selfish, was respected. Georgiana, who was spoiled, spiteful, fault-finding and rude, was always allowed her own way by everyone. Her beauty, her pink cheeks and golden curls, seemed to delight everyone who looked at her, and to excuse every fault. Nobody stopped John, still less punished him, although he twisted the pigeons’ necks, killed the little peacock chicks, set the dogs on the sheep, stripped the fruit from the hothouse vines, and broke the buds off the finest plants in the conservatory. He also called his mother “old girl”, sometimes insulted her for her dark skin, which was like his own, rudely ignored what she wanted, and often tore and ruined her silk clothes. Yet he was still “her own darling”. I did not dare do anything wrong. I tried hard to do everything I should, and I was called naughty and annoying, sulky and sneaky, from morning to noon and from noon to night."
     },
     {
       "id": "p27",
-      "text": "My head still ached and bled with the blow and fall I had received: no one had reproved John for wantonly striking me; and because I had turned against him to avert farther irrational violence, I was loaded with general opprobrium."
+      "text": "My head still ached and bled with the blow and fall I had received: no one had reproved John for wantonly striking me; and because I had turned against him to avert farther irrational violence, I was loaded with general opprobrium.",
+      "modern": "My head still ached and bled from the blow and the fall. Nobody had told John off for hitting me for no reason, and because I had turned on him to stop any more senseless violence, everyone blamed me."
     },
     {
       "id": "p28",
-      "text": "“Unjust!—unjust!” said my reason, forced by the agonising stimulus into precocious though transitory power: and Resolve, equally wrought up, instigated some strange expedient to achieve escape from insupportable oppression—as running away, or, if that could not be effected, never eating or drinking more, and letting myself die."
+      "text": "“Unjust!—unjust!” said my reason, forced by the agonising stimulus into precocious though transitory power: and Resolve, equally wrought up, instigated some strange expedient to achieve escape from insupportable oppression—as running away, or, if that could not be effected, never eating or drinking more, and letting myself die.",
+      "modern": "“Unfair! Unfair!” said my reason, which the pain had made strong and grown-up for a short time. My determination, just as stirred up, pushed me to think of some strange way to escape from this unbearable cruelty, such as running away or, if I could not do that, never eating or drinking again and letting myself die."
     },
     {
       "id": "p29",
-      "text": "What a consternation of soul was mine that dreary afternoon! How all my brain was in tumult, and all my heart in insurrection! Yet in what darkness, what dense ignorance, was the mental battle fought! I could not answer the ceaseless inward question—why I thus suffered; now, at the distance of—I will not say how many years, I see it clearly."
+      "text": "What a consternation of soul was mine that dreary afternoon! How all my brain was in tumult, and all my heart in insurrection! Yet in what darkness, what dense ignorance, was the mental battle fought! I could not answer the ceaseless inward question—why I thus suffered; now, at the distance of—I will not say how many years, I see it clearly.",
+      "modern": "How shocked and upset my soul was that gloomy afternoon! My whole brain was in confusion, and my whole heart was in rebellion! Yet I fought this battle in my mind in such darkness and such deep ignorance! I could not answer the question that never stopped inside me: why did I suffer like this? Now, after I will not say how many years, I see it clearly."
     },
     {
       "id": "p30",
-      "text": "I was a discord in Gateshead Hall: I was like nobody there; I had nothing in harmony with Mrs. Reed or her children, or her chosen vassalage. If they did not love me, in fact, as little did I love them. They were not bound to regard with affection a thing that could not sympathise with one amongst them; a heterogeneous thing, opposed to them in temperament, in capacity, in propensities; a useless thing, incapable of serving their interest, or adding to their pleasure; a noxious thing, cherishing the germs of indignation at their treatment, of contempt of their judgment. I know that had I been a sanguine, brilliant, careless, exacting, handsome, romping child—though equally dependent and friendless—Mrs. Reed would have endured my presence more complacently; her children would have entertained for me more of the cordiality of fellow-feeling; the servants would have been less prone to make me the scapegoat of the nursery."
+      "text": "I was a discord in Gateshead Hall: I was like nobody there; I had nothing in harmony with Mrs. Reed or her children, or her chosen vassalage. If they did not love me, in fact, as little did I love them. They were not bound to regard with affection a thing that could not sympathise with one amongst them; a heterogeneous thing, opposed to them in temperament, in capacity, in propensities; a useless thing, incapable of serving their interest, or adding to their pleasure; a noxious thing, cherishing the germs of indignation at their treatment, of contempt of their judgment. I know that had I been a sanguine, brilliant, careless, exacting, handsome, romping child—though equally dependent and friendless—Mrs. Reed would have endured my presence more complacently; her children would have entertained for me more of the cordiality of fellow-feeling; the servants would have been less prone to make me the scapegoat of the nursery.",
+      "modern": "I did not fit in at Gateshead Hall. I was like nobody there. I had nothing in common with Mrs. Reed, her children or the servants she favoured. If they did not love me, the truth is that I loved them just as little. They had no duty to be fond of a creature who could not share the feelings of a single one of them: a creature who was different, and their opposite in nature, in abilities and in tastes; a useless creature, who could not help them or add to their pleasure; a harmful creature, with anger growing inside her at how they treated her, and scorn for their opinions. I know that if I had been a cheerful, clever, carefree, demanding, pretty, playful child, even one just as dependent and friendless, Mrs. Reed would have put up with me more happily. Her children would have been warmer and friendlier to me, and the servants would have been less quick to blame me for everything in the nursery."
     },
     {
       "id": "p31",
-      "text": "Daylight began to forsake the red-room; it was past four o’clock, and the beclouded afternoon was tending to drear twilight. I heard the rain still beating continuously on the staircase window, and the wind howling in the grove behind the hall; I grew by degrees cold as a stone, and then my courage sank. My habitual mood of humiliation, self-doubt, forlorn depression, fell damp on the embers of my decaying ire. All said I was wicked, and perhaps I might be so; what thought had I been but just conceiving of starving myself to death? That certainly was a crime: and was I fit to die? Or was the vault under the chancel of Gateshead Church an inviting bourne? In such vault I had been told did Mr. Reed lie buried; and led by this thought to recall his idea, I dwelt on it with gathering dread. I could not remember him; but I knew that he was my own uncle—my mother’s brother—that he had taken me when a parentless infant to his house; and that in his last moments he had required a promise of Mrs. Reed that she would rear and maintain me as one of her own children. Mrs. Reed probably considered she had kept this promise; and so she had, I dare say, as well as her nature would permit her; but how could she really like an interloper not of her race, and unconnected with her, after her husband’s death, by any tie? It must have been most irksome to find herself bound by a hard-wrung pledge to stand in the stead of a parent to a strange child she could not love, and to see an uncongenial alien permanently intruded on her own family group."
+      "text": "Daylight began to forsake the red-room; it was past four o’clock, and the beclouded afternoon was tending to drear twilight. I heard the rain still beating continuously on the staircase window, and the wind howling in the grove behind the hall; I grew by degrees cold as a stone, and then my courage sank. My habitual mood of humiliation, self-doubt, forlorn depression, fell damp on the embers of my decaying ire. All said I was wicked, and perhaps I might be so; what thought had I been but just conceiving of starving myself to death? That certainly was a crime: and was I fit to die? Or was the vault under the chancel of Gateshead Church an inviting bourne? In such vault I had been told did Mr. Reed lie buried; and led by this thought to recall his idea, I dwelt on it with gathering dread. I could not remember him; but I knew that he was my own uncle—my mother’s brother—that he had taken me when a parentless infant to his house; and that in his last moments he had required a promise of Mrs. Reed that she would rear and maintain me as one of her own children. Mrs. Reed probably considered she had kept this promise; and so she had, I dare say, as well as her nature would permit her; but how could she really like an interloper not of her race, and unconnected with her, after her husband’s death, by any tie? It must have been most irksome to find herself bound by a hard-wrung pledge to stand in the stead of a parent to a strange child she could not love, and to see an uncongenial alien permanently intruded on her own family group.",
+      "modern": "Daylight began to leave the red room. It was past four o’clock, and the cloudy afternoon was turning into a dreary dusk. I heard the rain still beating without a break on the staircase window, and the wind howling in the trees behind the house. Little by little I grew as cold as a stone, and then my courage sank. My usual feelings of shame, self-doubt and lonely sadness fell like damp on the last sparks of my dying anger. Everyone said I was wicked, and perhaps I was. Had I not just been thinking of starving myself to death? That was certainly a crime. And was I fit to die? Or was the burial vault under Gateshead Church an inviting place to end up? I had been told that Mr. Reed lay buried in that vault. This made me think of him, and I went on thinking with growing dread. I could not remember him, but I knew that he was my own uncle, my mother’s brother. I knew that he had taken me into his house when I was a baby without parents, and that as he was dying he had made Mrs. Reed promise to bring me up and look after me as one of her own children. Mrs. Reed probably thought she had kept this promise, and I dare say she had, as well as her nature would let her. But how could she really like an outsider who was not from her family, and who had no tie to her after her husband’s death? It must have been very annoying to be bound by a promise that had been forced from her, to act as a parent to a strange child she could not love, and to see an outsider she had nothing in common with pushed into her family for good."
     },
     {
       "id": "p32",
-      "text": "A singular notion dawned upon me. I doubted not—never doubted—that if Mr. Reed had been alive he would have treated me kindly; and now, as I sat looking at the white bed and overshadowed walls—occasionally also turning a fascinated eye towards the dimly gleaming mirror—I began to recall what I had heard of dead men, troubled in their graves by the violation of their last wishes, revisiting the earth to punish the perjured and avenge the oppressed; and I thought Mr. Reed’s spirit, harassed by the wrongs of his sister’s child, might quit its abode—whether in the church vault or in the unknown world of the departed—and rise before me in this chamber. I wiped my tears and hushed my sobs, fearful lest any sign of violent grief might waken a preternatural voice to comfort me, or elicit from the gloom some haloed face, bending over me with strange pity. This idea, consolatory in theory, I felt would be terrible if realised: with all my might I endeavoured to stifle it—I endeavoured to be firm. Shaking my hair from my eyes, I lifted my head and tried to look boldly round the dark room; at this moment a light gleamed on the wall. Was it, I asked myself, a ray from the moon penetrating some aperture in the blind? No; moonlight was still, and this stirred; while I gazed, it glided up to the ceiling and quivered over my head. I can now conjecture readily that this streak of light was, in all likelihood, a gleam from a lantern carried by some one across the lawn: but then, prepared as my mind was for horror, shaken as my nerves were by agitation, I thought the swift darting beam was a herald of some coming vision from another world. My heart beat thick, my head grew hot; a sound filled my ears, which I deemed the rushing of wings; something seemed near me; I was oppressed, suffocated: endurance broke down; I rushed to the door and shook the lock in desperate effort. Steps came running along the outer passage; the key turned, Bessie and Abbot entered."
+      "text": "A singular notion dawned upon me. I doubted not—never doubted—that if Mr. Reed had been alive he would have treated me kindly; and now, as I sat looking at the white bed and overshadowed walls—occasionally also turning a fascinated eye towards the dimly gleaming mirror—I began to recall what I had heard of dead men, troubled in their graves by the violation of their last wishes, revisiting the earth to punish the perjured and avenge the oppressed; and I thought Mr. Reed’s spirit, harassed by the wrongs of his sister’s child, might quit its abode—whether in the church vault or in the unknown world of the departed—and rise before me in this chamber. I wiped my tears and hushed my sobs, fearful lest any sign of violent grief might waken a preternatural voice to comfort me, or elicit from the gloom some haloed face, bending over me with strange pity. This idea, consolatory in theory, I felt would be terrible if realised: with all my might I endeavoured to stifle it—I endeavoured to be firm. Shaking my hair from my eyes, I lifted my head and tried to look boldly round the dark room; at this moment a light gleamed on the wall. Was it, I asked myself, a ray from the moon penetrating some aperture in the blind? No; moonlight was still, and this stirred; while I gazed, it glided up to the ceiling and quivered over my head. I can now conjecture readily that this streak of light was, in all likelihood, a gleam from a lantern carried by some one across the lawn: but then, prepared as my mind was for horror, shaken as my nerves were by agitation, I thought the swift darting beam was a herald of some coming vision from another world. My heart beat thick, my head grew hot; a sound filled my ears, which I deemed the rushing of wings; something seemed near me; I was oppressed, suffocated: endurance broke down; I rushed to the door and shook the lock in desperate effort. Steps came running along the outer passage; the key turned, Bessie and Abbot entered.",
+      "modern": "A strange idea came to me. I did not doubt, and had never doubted, that if Mr. Reed had been alive he would have treated me kindly. Now, as I sat looking at the white bed and the shadowy walls, and sometimes could not help glancing at the dimly shining mirror, I began to remember what I had heard about dead people. If their last wishes were not obeyed, they could not rest in their graves, and they came back to earth to punish those who had broken their promises and to take revenge for those who had been treated cruelly. I thought that Mr. Reed’s spirit, troubled by the wrongs done to his sister’s child, might leave its home, whether that was the church vault or the unknown world of the dead, and appear before me in this room. I wiped my tears and quietened my sobs. I was afraid that any sign of wild grief might wake a ghostly voice to comfort me, or bring out of the darkness a face with a halo, bending over me with strange pity. The idea was comforting in theory, but I felt it would be terrible if it really happened. I tried with all my strength to push the thought away and to be brave. Shaking my hair out of my eyes, I lifted my head and tried to look boldly around the dark room. At that moment a light shone on the wall. Was it, I asked myself, a ray of moonlight coming through some gap in the blind? No. Moonlight was still, and this moved. While I stared, it slid up to the ceiling and trembled above my head. Now I can easily guess that this streak of light was probably from a lantern that someone was carrying across the lawn. But then, with my mind ready for horror and my nerves badly shaken, I thought the quick, darting beam was a sign that some ghost was coming from another world. My heart beat hard, and my head grew hot. A sound filled my ears, which I took to be the rushing of wings. Something seemed to be near me. I felt crushed and could not breathe. I could not bear any more. I rushed to the door and shook the lock with desperate effort. Footsteps came running along the passage outside, the key turned, and Bessie and Abbot came in."
     },
     {
       "id": "p33",
-      "text": "“Miss Eyre, are you ill?” said Bessie."
+      "text": "“Miss Eyre, are you ill?” said Bessie.",
+      "modern": "“Miss Eyre, are you ill?” said Bessie."
     },
     {
       "id": "p34",
-      "text": "“What a dreadful noise! it went quite through me!” exclaimed Abbot."
+      "text": "“What a dreadful noise! it went quite through me!” exclaimed Abbot.",
+      "modern": "“What a dreadful noise! It went right through me!” cried Abbot."
     },
     {
       "id": "p35",
-      "text": "“Take me out! Let me go into the nursery!” was my cry."
+      "text": "“Take me out! Let me go into the nursery!” was my cry.",
+      "modern": "“Take me out! Let me go into the nursery!” I cried."
     },
     {
       "id": "p36",
-      "text": "“What for? Are you hurt? Have you seen something?” again demanded Bessie."
+      "text": "“What for? Are you hurt? Have you seen something?” again demanded Bessie.",
+      "modern": "“Why? Are you hurt? Have you seen something?” Bessie asked again."
     },
     {
       "id": "p37",
-      "text": "“Oh! I saw a light, and I thought a ghost would come.” I had now got hold of Bessie’s hand, and she did not snatch it from me."
+      "text": "“Oh! I saw a light, and I thought a ghost would come.” I had now got hold of Bessie’s hand, and she did not snatch it from me.",
+      "modern": "“Oh! I saw a light, and I thought a ghost would come.” By now I had taken hold of Bessie’s hand, and she did not pull it away from me."
     },
     {
       "id": "p38",
-      "text": "“She has screamed out on purpose,” declared Abbot, in some disgust. “And what a scream! If she had been in great pain one would have excused it, but she only wanted to bring us all here: I know her naughty tricks.”"
+      "text": "“She has screamed out on purpose,” declared Abbot, in some disgust. “And what a scream! If she had been in great pain one would have excused it, but she only wanted to bring us all here: I know her naughty tricks.”",
+      "modern": "“She screamed on purpose,” Abbot declared, rather disgusted. “And what a scream! If she had been in great pain, we could have excused it, but she only wanted to bring us all here. I know her naughty tricks.”"
     },
     {
       "id": "p39",
-      "text": "“What is all this?” demanded another voice peremptorily; and Mrs. Reed came along the corridor, her cap flying wide, her gown rustling stormily. “Abbot and Bessie, I believe I gave orders that Jane Eyre should be left in the red-room till I came to her myself.”"
+      "text": "“What is all this?” demanded another voice peremptorily; and Mrs. Reed came along the corridor, her cap flying wide, her gown rustling stormily. “Abbot and Bessie, I believe I gave orders that Jane Eyre should be left in the red-room till I came to her myself.”",
+      "modern": "“What is all this?” another voice demanded sharply, and Mrs. Reed came along the corridor, her cap flying out and her gown rustling angrily. “Abbot and Bessie, I believe I gave orders that Jane Eyre should be left in the red room until I came to her myself.”"
     },
     {
       "id": "p40",
-      "text": "“Miss Jane screamed so loud, ma’am,” pleaded Bessie."
+      "text": "“Miss Jane screamed so loud, ma’am,” pleaded Bessie.",
+      "modern": "“Miss Jane screamed so loudly, ma’am,” Bessie pleaded."
     },
     {
       "id": "p41",
-      "text": "“Let her go,” was the only answer. “Loose Bessie’s hand, child: you cannot succeed in getting out by these means, be assured. I abhor artifice, particularly in children; it is my duty to show you that tricks will not answer: you will now stay here an hour longer, and it is only on condition of perfect submission and stillness that I shall liberate you then.”"
+      "text": "“Let her go,” was the only answer. “Loose Bessie’s hand, child: you cannot succeed in getting out by these means, be assured. I abhor artifice, particularly in children; it is my duty to show you that tricks will not answer: you will now stay here an hour longer, and it is only on condition of perfect submission and stillness that I shall liberate you then.”",
+      "modern": "“Let her go,” was the only answer. “Let go of Bessie’s hand, child. You can be sure that you won’t get out this way. I hate trickery, especially in children. It is my duty to show you that tricks will not work. You will now stay here an hour longer, and even then I will only let you out if you are perfectly obedient and still.”"
     },
     {
       "id": "p42",
-      "text": "“O aunt! have pity! Forgive me! I cannot endure it—let me be punished some other way! I shall be killed if—”"
+      "text": "“O aunt! have pity! Forgive me! I cannot endure it—let me be punished some other way! I shall be killed if—”",
+      "modern": "“Oh, aunt! Have pity! Forgive me! I can’t bear it. Let me be punished some other way! It will kill me if—”"
     },
     {
       "id": "p43",
-      "text": "“Silence! This violence is all most repulsive:” and so, no doubt, she felt it. I was a precocious actress in her eyes; she sincerely looked on me as a compound of virulent passions, mean spirit, and dangerous duplicity."
+      "text": "“Silence! This violence is all most repulsive:” and so, no doubt, she felt it. I was a precocious actress in her eyes; she sincerely looked on me as a compound of virulent passions, mean spirit, and dangerous duplicity.",
+      "modern": "“Silence! This violent behaviour is quite disgusting.” And no doubt she really felt that. In her eyes I was a clever little actress. She sincerely saw me as a mixture of fierce passions, a mean spirit and dangerous dishonesty."
     },
     {
       "id": "p44",
-      "text": "Bessie and Abbot having retreated, Mrs. Reed, impatient of my now frantic anguish and wild sobs, abruptly thrust me back and locked me in, without farther parley. I heard her sweeping away; and soon after she was gone, I suppose I had a species of fit: unconsciousness closed the scene."
+      "text": "Bessie and Abbot having retreated, Mrs. Reed, impatient of my now frantic anguish and wild sobs, abruptly thrust me back and locked me in, without farther parley. I heard her sweeping away; and soon after she was gone, I suppose I had a species of fit: unconsciousness closed the scene.",
+      "modern": "When Bessie and Abbot had gone, Mrs. Reed, who had no patience with my frantic distress and wild sobbing, suddenly pushed me back in and locked the door without another word. I heard her sweep away. Soon after she had gone, I suppose I had a kind of fit, and I fell unconscious."
     }
-  ]
+  ],
+  "recap": "Bessie and Miss Abbot lock Jane in the red room, a grand, cold bedroom that is hardly ever used because her uncle, Mr. Reed, died there nine years ago. Alone, Jane thinks about how unfairly she is treated, and remembers that Mr. Reed made his wife promise to bring her up as her own child. As it grows dark, a moving light makes her think that his ghost is coming, and she screams. Mrs. Reed believes it is a trick and locks her in again, and Jane faints.",
+  "characters": [
+    {
+      "name": "Jane Eyre",
+      "note": "The narrator, remembering when she was ten. She is an orphan who lives with her aunt's family."
+    },
+    {
+      "name": "Mrs. Reed",
+      "note": "Jane's aunt by marriage. She promised her dying husband that she would bring Jane up as her own child."
+    },
+    {
+      "name": "Mr. Reed",
+      "note": "Jane's uncle, her mother's brother. He took Jane in as a baby and died nine years ago."
+    },
+    {
+      "name": "John Reed",
+      "note": "Mrs. Reed's fourteen-year-old son, who bullies Jane and is never punished."
+    },
+    {
+      "name": "Eliza and Georgiana Reed",
+      "note": "John's sisters. Eliza is stubborn, and Georgiana is pretty and spoiled."
+    },
+    {
+      "name": "Bessie",
+      "note": "The nurse, who looks after the children. She is a little kinder to Jane than Abbot is."
+    },
+    {
+      "name": "Miss Abbot",
+      "note": "Mrs. Reed's maid, who thinks Jane is sly."
+    }
+  ],
+  "glossary": {
+    "disposed": "here, likely.",
+    "trifle": "here, a little.",
+    "mutiny": "a fight against people in charge.",
+    "liable": "likely to be given something bad.",
+    "benefactress": "a woman who helps someone with money or a home.",
+    "keep": "here, food and a place to live.",
+    "apartment": "here, a single room.",
+    "thrust": "pushed hard.",
+    "arrested": "here, stopped.",
+    "garters": "bands that hold up stockings.",
+    "divest": "take something off.",
+    "ligature": "something used for tying.",
+    "ignominy": "public shame.",
+    "ascertained": "found out for certain.",
+    "subsiding": "here, calming down.",
+    "incredulous": "not able to believe.",
+    "abigail": "a lady's maid.",
+    "missis": "a servant's word for the lady of the house.",
+    "underhand": "sly and secret.",
+    "ere long": "soon.",
+    "obligations": "here, a debt of thanks.",
+    "poorhouse": "a place where very poor people had to live.",
+    "reproach": "blame.",
+    "influx": "a sudden arrival of many people.",
+    "stateliest": "grandest.",
+    "mahogany": "a dark, reddish-brown wood.",
+    "damask": "a thick cloth with a woven pattern.",
+    "tabernacle": "a holy tent.",
+    "festoons": "loops of hanging cloth.",
+    "crimson": "deep red.",
+    "toilet-table": "a dressing table.",
+    "counterpane": "a bedspread.",
+    "divers": "here, several different.",
+    "parchments": "old documents.",
+    "casket": "here, a small box for jewels.",
+    "miniature": "a very small painting of a person.",
+    "deceased": "dead.",
+    "lay in state": "was laid out so people could pay respects.",
+    "consecration": "a feeling that a place is holy.",
+    "riveted": "here, fixed in place.",
+    "ottoman": "a low, padded seat.",
+    "looking-glass": "a mirror.",
+    "phantoms": "ghosts.",
+    "imp": "a small, naughty spirit.",
+    "dells": "small valleys with trees.",
+    "belated": "here, out late.",
+    "quailed": "felt afraid and gave in.",
+    "turbid": "cloudy and muddy.",
+    "browbeaten": "bullied with hard words.",
+    "captious": "always finding fault.",
+    "insolent": "rude and without respect.",
+    "indemnity": "here, freedom from punishment.",
+    "thwarted": "stopped from doing something.",
+    "reviled": "insulted.",
+    "wantonly": "cruelly and for no reason.",
+    "opprobrium": "strong blame from everyone.",
+    "precocious": "grown-up for one's age.",
+    "expedient": "a quick way to solve a problem.",
+    "insurrection": "a rebellion.",
+    "vassalage": "here, the servants loyal to her.",
+    "heterogeneous": "very different from the others.",
+    "noxious": "harmful.",
+    "sanguine": "cheerful and hopeful.",
+    "scapegoat": "a person blamed for what others do.",
+    "ire": "anger.",
+    "vault": "here, an underground room for burying people.",
+    "chancel": "the part of a church near the altar.",
+    "bourne": "here, a place where a journey ends.",
+    "interloper": "a person who does not belong.",
+    "irksome": "annoying.",
+    "perjured": "people who broke a serious promise.",
+    "preternatural": "not natural; ghostly.",
+    "aperture": "a small opening.",
+    "herald": "a sign that something is coming.",
+    "peremptorily": "in a way that allows no argument.",
+    "abhor": "hate.",
+    "artifice": "clever tricks.",
+    "duplicity": "dishonest behaviour.",
+    "parley": "talk."
+  },
+  "difficulty": "hard"
 }

@@ -3,59 +3,133 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "The long and the short of it is, gentlemen, that it is better to do nothing! Better conscious inertia! And so hurrah for underground! Though I have said that I envy the normal man to the last drop of my bile, yet I should not care to be in his place such as he is now (though I shall not cease envying him). No, no; anyway the underground life is more advantageous. There, at any rate, one can ... Oh, but even now I am lying! I am lying because I know myself that it is not underground that is better, but something different, quite different, for which I am thirsting, but which I cannot find! Damn underground!"
+      "text": "The long and the short of it is, gentlemen, that it is better to do nothing! Better conscious inertia! And so hurrah for underground! Though I have said that I envy the normal man to the last drop of my bile, yet I should not care to be in his place such as he is now (though I shall not cease envying him). No, no; anyway the underground life is more advantageous. There, at any rate, one can ... Oh, but even now I am lying! I am lying because I know myself that it is not underground that is better, but something different, quite different, for which I am thirsting, but which I cannot find! Damn underground!",
+      "modern": "To put it simply, gentlemen, it is better to do nothing at all! It is better to just sit still and know it! So hurrah for the underground! Even though I said I envy the normal man so much that it makes me bitter, I would not want to be in his place as he is now (though I will keep on envying him). No, no; life underground is better anyway. There, at least, a person can... Oh, but even now I am lying! I am lying because I know very well that the underground is not better. Something else is better, quite different, which I am thirsty for, but which I cannot find! Damn the underground!"
     },
     {
       "id": "p2",
-      "text": "I will tell you another thing that would be better, and that is, if I myself believed in anything of what I have just written. I swear to you, gentlemen, there is not one thing, not one word of what I have written that I really believe. That is, I believe it, perhaps, but at the same time I feel and suspect that I am lying like a cobbler."
+      "text": "I will tell you another thing that would be better, and that is, if I myself believed in anything of what I have just written. I swear to you, gentlemen, there is not one thing, not one word of what I have written that I really believe. That is, I believe it, perhaps, but at the same time I feel and suspect that I am lying like a cobbler.",
+      "modern": "I will tell you something else that would be better. It would be better if I actually believed anything I just wrote. I swear to you, gentlemen, there is not one single thing, not a single word of what I wrote that I truly believe. That is, I believe it perhaps, but at the same time I feel and suspect that I am lying like a rug."
     },
     {
       "id": "p3",
-      "text": "“Then why have you written all this?” you will say to me. “I ought to put you underground for forty years without anything to do and then come to you in your cellar, to find out what stage you have reached! How can a man be left with nothing to do for forty years?”"
+      "text": "“Then why have you written all this?” you will say to me. “I ought to put you underground for forty years without anything to do and then come to you in your cellar, to find out what stage you have reached! How can a man be left with nothing to do for forty years?”",
+      "modern": "You will say to me, \"Then why have you written all this?\" You might say, \"I ought to lock you underground for forty years with nothing to do, and then come to your cellar to see what state you are in! How can a man be left with nothing to do for forty years?\""
     },
     {
       "id": "p4",
-      "text": "“Isn’t that shameful, isn’t that humiliating?” you will say, perhaps, wagging your heads contemptuously. “You thirst for life and try to settle the problems of life by a logical tangle. And how persistent, how insolent are your sallies, and at the same time what a scare you are in! You talk nonsense and are pleased with it; you say impudent things and are in continual alarm and apologising for them. You declare that you are afraid of nothing and at the same time try to ingratiate yourself in our good opinion. You declare that you are gnashing your teeth and at the same time you try to be witty so as to amuse us. You know that your witticisms are not witty, but you are evidently well satisfied with their literary value. You may, perhaps, have really suffered, but you have no respect for your own suffering. You may have sincerity, but you have no modesty; out of the pettiest vanity you expose your sincerity to publicity and ignominy. You doubtlessly mean to say something, but hide your last word through fear, because you have not the resolution to utter it, and only have a cowardly impudence. You boast of consciousness, but you are not sure of your ground, for though your mind works, yet your heart is darkened and corrupt, and you cannot have a full, genuine consciousness without a pure heart. And how intrusive you are, how you insist and grimace! Lies, lies, lies!”"
+      "text": "“Isn’t that shameful, isn’t that humiliating?” you will say, perhaps, wagging your heads contemptuously. “You thirst for life and try to settle the problems of life by a logical tangle. And how persistent, how insolent are your sallies, and at the same time what a scare you are in! You talk nonsense and are pleased with it; you say impudent things and are in continual alarm and apologising for them. You declare that you are afraid of nothing and at the same time try to ingratiate yourself in our good opinion. You declare that you are gnashing your teeth and at the same time you try to be witty so as to amuse us. You know that your witticisms are not witty, but you are evidently well satisfied with their literary value. You may, perhaps, have really suffered, but you have no respect for your own suffering. You may have sincerity, but you have no modesty; out of the pettiest vanity you expose your sincerity to publicity and ignominy. You doubtlessly mean to say something, but hide your last word through fear, because you have not the resolution to utter it, and only have a cowardly impudence. You boast of consciousness, but you are not sure of your ground, for though your mind works, yet your heart is darkened and corrupt, and you cannot have a full, genuine consciousness without a pure heart. And how intrusive you are, how you insist and grimace! Lies, lies, lies!”",
+      "modern": "You might also say, shaking your heads with contempt, \"Isn't that shameful, isn't that humiliating? You thirst for life, yet you try to solve life's problems with a tangled web of logic. How stubborn and bold your attacks are, and yet what a coward you are! You talk nonsense and are happy about it; you say rude things and are constantly worried and saying sorry for them. You claim you are afraid of nothing, and at the same time you try to get us to like you. You declare that you are grinding your teeth in anger, and at the same time you try to be witty to make us laugh. You know your jokes are not funny, but you are clearly quite pleased with how they look on paper. You may have truly suffered, but you have no respect for your own pain. You may be honest, but you have no modesty; out of petty vanity, you expose your honesty to the public to be shamed. You surely mean to say something, but you hide your final point out of fear, because you lack the courage to say it, and you only have a cowardly boldness. You boast about your self-awareness, but you are standing on shaky ground. For even though your mind works, your heart is dark and spoiled, and you cannot have true, full self-awareness without a pure heart. And how pushy you are, how you insist and pull faces! Lies, lies, lies!\""
     },
     {
       "id": "p5",
-      "text": "Of course I have myself made up all the things you say. That, too, is from underground. I have been for forty years listening to you through a crack under the floor. I have invented them myself, there was nothing else I could invent. It is no wonder that I have learned it by heart and it has taken a literary form...."
+      "text": "Of course I have myself made up all the things you say. That, too, is from underground. I have been for forty years listening to you through a crack under the floor. I have invented them myself, there was nothing else I could invent. It is no wonder that I have learned it by heart and it has taken a literary form....",
+      "modern": "Of course, I made up all those things you said myself. That comes from the underground too. For forty years I have been listening to you through a crack under the floor. I invented those words myself because there was nothing else I could invent. It is no wonder that I have learned them by heart and that they sound like a piece of writing..."
     },
     {
       "id": "p6",
-      "text": "But can you really be so credulous as to think that I will print all this and give it to you to read too? And another problem: why do I call you “gentlemen,” why do I address you as though you really were my readers? Such confessions as I intend to make are never printed nor given to other people to read. Anyway, I am not strong-minded enough for that, and I don’t see why I should be. But you see a fancy has occurred to me and I want to realise it at all costs. Let me explain."
+      "text": "But can you really be so credulous as to think that I will print all this and give it to you to read too? And another problem: why do I call you “gentlemen,” why do I address you as though you really were my readers? Such confessions as I intend to make are never printed nor given to other people to read. Anyway, I am not strong-minded enough for that, and I don’t see why I should be. But you see a fancy has occurred to me and I want to realise it at all costs. Let me explain.",
+      "modern": "But can you really be so gullible as to think I will print all this and give it to you to read as well? And another question: why do I call you \"gentlemen,\" why do I speak to you as if you really were my readers? Confessions like the ones I plan to make are never printed or given to other people to read. Anyway, I am not strong enough in my mind for that, and I do not see why I should be. But you see, an idea has popped into my head and I want to carry it out no matter what. Let me explain."
     },
     {
       "id": "p7",
-      "text": "Every man has reminiscences which he would not tell to everyone, but only to his friends. He has other matters in his mind which he would not reveal even to his friends, but only to himself, and that in secret. But there are other things which a man is afraid to tell even to himself, and every decent man has a number of such things stored away in his mind. The more decent he is, the greater the number of such things in his mind. Anyway, I have only lately determined to remember some of my early adventures. Till now I have always avoided them, even with a certain uneasiness. Now, when I am not only recalling them, but have actually decided to write an account of them, I want to try the experiment whether one can, even with oneself, be perfectly open and not take fright at the whole truth. I will observe, in parenthesis, that Heine says that a true autobiography is almost an impossibility, and that man is bound to lie about himself. He considers that Rousseau certainly told lies about himself in his confessions, and even intentionally lied, out of vanity. I am convinced that Heine is right; I quite understand how sometimes one may, out of sheer vanity, attribute regular crimes to oneself, and indeed I can very well conceive that kind of vanity. But Heine judged of people who made their confessions to the public. I write only for myself, and I wish to declare once and for all that if I write as though I were addressing readers, that is simply because it is easier for me to write in that form. It is a form, an empty form—I shall never have readers. I have made this plain already ..."
+      "text": "Every man has reminiscences which he would not tell to everyone, but only to his friends. He has other matters in his mind which he would not reveal even to his friends, but only to himself, and that in secret. But there are other things which a man is afraid to tell even to himself, and every decent man has a number of such things stored away in his mind. The more decent he is, the greater the number of such things in his mind. Anyway, I have only lately determined to remember some of my early adventures. Till now I have always avoided them, even with a certain uneasiness. Now, when I am not only recalling them, but have actually decided to write an account of them, I want to try the experiment whether one can, even with oneself, be perfectly open and not take fright at the whole truth. I will observe, in parenthesis, that Heine says that a true autobiography is almost an impossibility, and that man is bound to lie about himself. He considers that Rousseau certainly told lies about himself in his confessions, and even intentionally lied, out of vanity. I am convinced that Heine is right; I quite understand how sometimes one may, out of sheer vanity, attribute regular crimes to oneself, and indeed I can very well conceive that kind of vanity. But Heine judged of people who made their confessions to the public. I write only for myself, and I wish to declare once and for all that if I write as though I were addressing readers, that is simply because it is easier for me to write in that form. It is a form, an empty form—I shall never have readers. I have made this plain already ...",
+      "modern": "Every person has memories that they would not tell to just anyone, but only to their friends. They have other thoughts in their mind that they would not reveal even to their friends, but only to themselves, in secret. But there are other things that a person is afraid to tell even to themselves, and every decent person has a number of such things hidden away in their mind. The more decent they are, the more such things they have in their mind. Anyway, only recently have I decided to remember some of my early adventures. Until now I have always avoided them, even with a certain uneasiness. Now, when I am not only remembering them, but have actually decided to write about them, I want to test if a person can be completely open, even with themselves, and not get scared of the whole truth. I will mention, as a side note, that Heine says a true autobiography is almost impossible, and that a man is bound to lie about himself. He believes that Rousseau certainly lied about himself in his confessions, and even lied on purpose out of vanity. I am sure Heine is right; I fully understand how someone might, out of pure vanity, blame themselves for actual crimes, and I can easily imagine that kind of vanity. But Heine was talking about people who confess to the public. I am writing only for myself, and I want to state once and for all that if I write as though I were talking to readers, that is simply because it is easier for me to write in that way. It is a form, an empty form—I will never have readers. I have already made this clear..."
     },
     {
       "id": "p8",
-      "text": "I don’t wish to be hampered by any restrictions in the compilation of my notes. I shall not attempt any system or method. I will jot things down as I remember them."
+      "text": "I don’t wish to be hampered by any restrictions in the compilation of my notes. I shall not attempt any system or method. I will jot things down as I remember them.",
+      "modern": "I do not want any rules to tie me down as I put these notes together. I will not try to use any system or method. I will just jot things down as I remember them."
     },
     {
       "id": "p9",
-      "text": "But here, perhaps, someone will catch at the word and ask me: if you really don’t reckon on readers, why do you make such compacts with yourself—and on paper too—that is, that you won’t attempt any system or method, that you jot things down as you remember them, and so on, and so on? Why are you explaining? Why do you apologise?"
+      "text": "But here, perhaps, someone will catch at the word and ask me: if you really don’t reckon on readers, why do you make such compacts with yourself—and on paper too—that is, that you won’t attempt any system or method, that you jot things down as you remember them, and so on, and so on? Why are you explaining? Why do you apologise?",
+      "modern": "Someone might stop me at this word and ask: if you truly do not care about readers, why do you make such rules with yourself—and write them down too—promising not to use a system or method, and writing things down just as you remember them? Why are you explaining yourself? Why are you saying sorry?"
     },
     {
       "id": "p10",
-      "text": "Well, there it is, I answer."
+      "text": "Well, there it is, I answer.",
+      "modern": "Well, that is just how it is, I answer."
     },
     {
       "id": "p11",
-      "text": "There is a whole psychology in all this, though. Perhaps it is simply that I am a coward. And perhaps that I purposely imagine an audience before me in order that I may be more dignified while I write. There are perhaps thousands of reasons. Again, what is my object precisely in writing? If it is not for the benefit of the public why should I not simply recall these incidents in my own mind without putting them on paper?"
+      "text": "There is a whole psychology in all this, though. Perhaps it is simply that I am a coward. And perhaps that I purposely imagine an audience before me in order that I may be more dignified while I write. There are perhaps thousands of reasons. Again, what is my object precisely in writing? If it is not for the benefit of the public why should I not simply recall these incidents in my own mind without putting them on paper?",
+      "modern": "Still, there is a whole world of psychology in all this. Maybe it is simply because I am a coward. And maybe I imagine an audience on purpose so that I can act more dignified while I write. There might be thousands of reasons. Also, what is my exact goal in writing? If it is not to help the public, why do I not just think about these events in my head instead of putting them on paper?"
     },
     {
       "id": "p12",
-      "text": "Quite so; but yet it is more imposing on paper. There is something more impressive in it; I shall be better able to criticise myself and improve my style. Besides, I shall perhaps obtain actual relief from writing. Today, for instance, I am particularly oppressed by one memory of a distant past. It came back vividly to my mind a few days ago, and has remained haunting me like an annoying tune that one cannot get rid of. And yet I must get rid of it somehow. I have hundreds of such reminiscences; but at times some one stands out from the hundred and oppresses me. For some reason I believe that if I write it down I should get rid of it. Why not try?"
+      "text": "Quite so; but yet it is more imposing on paper. There is something more impressive in it; I shall be better able to criticise myself and improve my style. Besides, I shall perhaps obtain actual relief from writing. Today, for instance, I am particularly oppressed by one memory of a distant past. It came back vividly to my mind a few days ago, and has remained haunting me like an annoying tune that one cannot get rid of. And yet I must get rid of it somehow. I have hundreds of such reminiscences; but at times some one stands out from the hundred and oppresses me. For some reason I believe that if I write it down I should get rid of it. Why not try?",
+      "modern": "That is true, but things look more important on paper. They have a stronger effect; I will be better able to judge myself and improve how I write. Also, writing might actually bring me relief. Today, for example, I feel very weighed down by one memory from the distant past. It came back clearly to my mind a few days ago, and it has stayed with me like an annoying tune that a person cannot get out of their head. Yet I must get rid of it somehow. I have hundreds of memories like that, but sometimes one stands out from the rest and oppresses me. For some reason, I believe that if I write it down, I will be free of it. Why not try?"
     },
     {
       "id": "p13",
-      "text": "Besides, I am bored, and I never have anything to do. Writing will be a sort of work. They say work makes man kind-hearted and honest. Well, here is a chance for me, anyway."
+      "text": "Besides, I am bored, and I never have anything to do. Writing will be a sort of work. They say work makes man kind-hearted and honest. Well, here is a chance for me, anyway.",
+      "modern": "Besides, I am bored, and I never have anything to do. Writing will be a kind of work. People say work makes a person kind and honest. Well, here is a chance for me to find out, anyway."
     },
     {
       "id": "p14",
-      "text": "Snow is falling today, yellow and dingy. It fell yesterday, too, and a few days ago. I fancy it is the wet snow that has reminded me of that incident which I cannot shake off now. And so let it be a story à propos of the falling snow."
+      "text": "Snow is falling today, yellow and dingy. It fell yesterday, too, and a few days ago. I fancy it is the wet snow that has reminded me of that incident which I cannot shake off now. And so let it be a story à propos of the falling snow.",
+      "modern": "Snow is falling today, looking yellow and dirty. It fell yesterday, too, and a few days ago. I think it is this wet snow that has reminded me of that event which I cannot shake off now. So let this be a story about the falling snow."
     }
-  ]
+  ],
+  "recap": "The Underground Man confesses that he doesn't truly believe what he has written and that his imagined audience of readers is a fictional device he uses to structure his thoughts. He explains that he writes for himself to process shameful memories and relieve his boredom, specifically haunted by an old incident brought to mind by the falling snow. This chapter concludes the introductory section of his notes before he begins recounting his past adventures.",
+  "characters": [
+    {
+      "name": "The Underground Man",
+      "note": "The lonely narrator and retired official who argues that excessive consciousness is a disease and compares his intellectual paralysis to being a mouse."
+    }
+  ],
+  "difficulty": "medium",
+  "glossary": {
+    "inertia": "staying still and doing nothing.",
+    "bile": "bitter fluid in the body; bad temper.",
+    "advantageous": "helpful or useful.",
+    "cobbler": "a person who mends shoes.",
+    "shameful": "causing a feeling of guilt.",
+    "humiliating": "making you feel very embarrassed.",
+    "contemptuously": "showing strong dislike or disrespect.",
+    "tangle": "a messy, confusing twist.",
+    "persistent": "continuing firmly without stopping.",
+    "insolent": "rude and lacking respect.",
+    "sallies": "sudden sharp remarks or attacks.",
+    "scare": "a state of fear or panic.",
+    "impudent": "not showing respect; rude.",
+    "continual": "happening over and over again.",
+    "apologising": "saying sorry for something.",
+    "ingratiate": "try to make people like you.",
+    "gnashing": "grinding teeth together in anger.",
+    "witticisms": "clever and funny remarks.",
+    "sincerity": "being honest and truly meant.",
+    "pettiest": "very small and unimportant.",
+    "ignominy": "public shame or disgrace.",
+    "doubtlessly": "without any doubt.",
+    "resolution": "firm determination to do something.",
+    "utter": "to say out loud.",
+    "consciousness": "awareness of one's mind and surroundings.",
+    "corrupt": "dishonest or morally bad.",
+    "intrusive": "getting involved where not wanted.",
+    "grimace": "make a twisted face.",
+    "credulous": "too ready to believe things.",
+    "confessions": "admitting hidden secrets or bad acts.",
+    "strong-minded": "having a very firm and strong will.",
+    "fancy": "an idea or sudden desire.",
+    "reminiscences": "memories of past events.",
+    "reveal": "to show or make known.",
+    "determined": "having made a firm decision.",
+    "parenthesis": "a remark added as an aside.",
+    "autobiography": "the story of a person's own life.",
+    "sheer": "pure; absolute.",
+    "attribute": "to say something belongs to or was done by someone.",
+    "hampered": "held back or slowed down.",
+    "compilation": "gathering things into a collection.",
+    "compacts": "formal agreements with oneself.",
+    "psychology": "the study of the mind.",
+    "dignified": "calm, serious, and deserving respect.",
+    "imposing": "grand and impressive to look at.",
+    "oppressed": "weighed down with worries.",
+    "vividly": "clearly and brightly in the mind.",
+    "haunting": "staying in one's thoughts constantly.",
+    "dingy": "gloomy, dark, and dirty.",
+    "à propos": "fitting to the occasion."
+  }
 }

@@ -68,6 +68,17 @@ interface ReadingPath {
 
 const READING_PATHS: ReadingPath[] = [
   {
+    id: 'first-classic',
+    title: 'Your first classic',
+    subtitle: 'Welcoming places to start if you are new to classics.',
+    bookIds: [
+      'white-nights',
+      'the-great-gatsby',
+      'alice-in-wonderland',
+      'sherlock-holmes',
+    ],
+  },
+  {
     id: 'weekend',
     title: 'Finish in a weekend',
     subtitle: 'Compact novellas and plays you can finish across two or three evenings.',
@@ -121,6 +132,17 @@ const READING_PATHS: ReadingPath[] = [
     title: 'Myth & tragedy',
     subtitle: 'Ancient sea voyages and Shakespearean courts haunted by fate and vengeance.',
     bookIds: ['the-odyssey', 'hamlet', 'macbeth', 'romeo-and-juliet'],
+  },
+  {
+    id: 'human-mind',
+    title: 'Inside the human mind',
+    subtitle: 'Guilt, alienation, and awakening, told from the inside.',
+    bookIds: [
+      'notes-from-underground',
+      'crime-and-punishment',
+      'the-metamorphosis',
+      'the-awakening',
+    ],
   },
 ]
 

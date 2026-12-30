@@ -111,7 +111,7 @@ export default function ChapterDrawer({
               {book.chapters.map((c, idx) => {
                 const current = idx === chapterIndex
                 const isDone = doneSet.has(idx)
-                const isGuided = Boolean(book.guidedChapters && idx < book.guidedChapters)
+                const isGuided = idx < (book.guidedChapters ?? 0) || c.guided
                 return (
                   <li key={c.file}>
                     <button

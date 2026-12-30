@@ -3,863 +3,1273 @@
   "paragraphs": [
     {
       "id": "p1",
-      "text": "We were seated at breakfast one morning, my wife and I, when the maid brought in a telegram. It was from Sherlock Holmes and ran in this way:"
+      "text": "We were seated at breakfast one morning, my wife and I, when the maid brought in a telegram. It was from Sherlock Holmes and ran in this way:",
+      "modern": "My wife and I were sitting at breakfast one morning when the maid brought in a telegram. It was from Sherlock Holmes and said this:"
     },
     {
       "id": "p2",
-      "text": "“Have you a couple of days to spare? Have just been wired for from the west of England in connection with Boscombe Valley tragedy. Shall be glad if you will come with me. Air and scenery perfect. Leave Paddington by the 11:15.”"
+      "text": "“Have you a couple of days to spare? Have just been wired for from the west of England in connection with Boscombe Valley tragedy. Shall be glad if you will come with me. Air and scenery perfect. Leave Paddington by the 11:15.”",
+      "modern": "“Do you have a couple of free days? I have just received a telegram from the west of England about the Boscombe Valley tragedy. I will be glad if you come with me. The air and scenery are perfect. Catch the 11:15 train from Paddington.”"
     },
     {
       "id": "p3",
-      "text": "“What do you say, dear?” said my wife, looking across at me. “Will you go?”"
+      "text": "“What do you say, dear?” said my wife, looking across at me. “Will you go?”",
+      "modern": "“What do you say, dear?” asked my wife, looking across at me. “Will you go?”"
     },
     {
       "id": "p4",
-      "text": "“I really don’t know what to say. I have a fairly long list at present.”"
+      "text": "“I really don’t know what to say. I have a fairly long list at present.”",
+      "modern": "“I really do not know what to say. I have a rather long list of patients right now.”"
     },
     {
       "id": "p5",
-      "text": "“Oh, Anstruther would do your work for you. You have been looking a little pale lately. I think that the change would do you good, and you are always so interested in Mr. Sherlock Holmes’ cases.”"
+      "text": "“Oh, Anstruther would do your work for you. You have been looking a little pale lately. I think that the change would do you good, and you are always so interested in Mr. Sherlock Holmes’ cases.”",
+      "modern": "“Oh, Anstruther can do your work for you. You have looked a little pale recently. I think the change will do you good, and you are always so interested in Mr Sherlock Holmes’ cases.”"
     },
     {
       "id": "p6",
-      "text": "“I should be ungrateful if I were not, seeing what I gained through one of them,” I answered. “But if I am to go, I must pack at once, for I have only half an hour.”"
+      "text": "“I should be ungrateful if I were not, seeing what I gained through one of them,” I answered. “But if I am to go, I must pack at once, for I have only half an hour.”",
+      "modern": "“I would be ungrateful if I were not, considering what I gained through one of them,” I replied. “But if I am to go, I must pack immediately, because I have only half an hour left.”"
     },
     {
       "id": "p7",
-      "text": "My experience of camp life in Afghanistan had at least had the effect of making me a prompt and ready traveller. My wants were few and simple, so that in less than the time stated I was in a cab with my valise, rattling away to Paddington Station. Sherlock Holmes was pacing up and down the platform, his tall, gaunt figure made even gaunter and taller by his long grey travelling-cloak and close-fitting cloth cap."
+      "text": "My experience of camp life in Afghanistan had at least had the effect of making me a prompt and ready traveller. My wants were few and simple, so that in less than the time stated I was in a cab with my valise, rattling away to Paddington Station. Sherlock Holmes was pacing up and down the platform, his tall, gaunt figure made even gaunter and taller by his long grey travelling-cloak and close-fitting cloth cap.",
+      "modern": "My time living in army camps in Afghanistan had at least taught me to pack quickly and be ready to travel. My needs were few and simple, so in less than the time I mentioned, I was in a cab with my bag, driving fast to Paddington Station. Sherlock Holmes was walking back and forth on the platform. His tall, thin body looked even thinner and taller because of his long grey travelling coat and tight cloth cap."
     },
     {
       "id": "p8",
-      "text": "“It is really very good of you to come, Watson,” said he. “It makes a considerable difference to me, having someone with me on whom I can thoroughly rely. Local aid is always either worthless or else biassed. If you will keep the two corner seats I shall get the tickets.”"
+      "text": "“It is really very good of you to come, Watson,” said he. “It makes a considerable difference to me, having someone with me on whom I can thoroughly rely. Local aid is always either worthless or else biassed. If you will keep the two corner seats I shall get the tickets.”",
+      "modern": "“It is really very kind of you to come, Watson,” he said. “It makes a big difference to me to have someone with me that I can fully trust. Local help is always either useless or biased. If you hold the two corner seats, I will buy the tickets.”"
     },
     {
       "id": "p9",
-      "text": "We had the carriage to ourselves save for an immense litter of papers which Holmes had brought with him. Among these he rummaged and read, with intervals of note-taking and of meditation, until we were past Reading. Then he suddenly rolled them all into a gigantic ball and tossed them up onto the rack."
+      "text": "We had the carriage to ourselves save for an immense litter of papers which Holmes had brought with him. Among these he rummaged and read, with intervals of note-taking and of meditation, until we were past Reading. Then he suddenly rolled them all into a gigantic ball and tossed them up onto the rack.",
+      "modern": "We had the train carriage to ourselves except for a huge mess of papers that Holmes had brought. He searched through them and read them. He also stopped to take notes and think until we passed Reading. Then he suddenly rolled them all into a giant ball and threw them up onto the luggage rack."
     },
     {
       "id": "p10",
-      "text": "“Have you heard anything of the case?” he asked."
+      "text": "“Have you heard anything of the case?” he asked.",
+      "modern": "“Have you heard anything about the case?” he asked."
     },
     {
       "id": "p11",
-      "text": "“Not a word. I have not seen a paper for some days.”"
+      "text": "“Not a word. I have not seen a paper for some days.”",
+      "modern": "“Not a word. I have not read a newspaper for a few days.”"
     },
     {
       "id": "p12",
-      "text": "“The London press has not had very full accounts. I have just been looking through all the recent papers in order to master the particulars. It seems, from what I gather, to be one of those simple cases which are so extremely difficult.”"
+      "text": "“The London press has not had very full accounts. I have just been looking through all the recent papers in order to master the particulars. It seems, from what I gather, to be one of those simple cases which are so extremely difficult.”",
+      "modern": "“The London newspapers do not have very full reports. I have just looked through all the recent papers to learn the details. From what I gather, it seems to be one of those simple cases that are extremely difficult.”"
     },
     {
       "id": "p13",
-      "text": "“That sounds a little paradoxical.”"
+      "text": "“That sounds a little paradoxical.”",
+      "modern": "“That sounds a little contradictory.”"
     },
     {
       "id": "p14",
-      "text": "“But it is profoundly true. Singularity is almost invariably a clue. The more featureless and commonplace a crime is, the more difficult it is to bring it home. In this case, however, they have established a very serious case against the son of the murdered man.”"
+      "text": "“But it is profoundly true. Singularity is almost invariably a clue. The more featureless and commonplace a crime is, the more difficult it is to bring it home. In this case, however, they have established a very serious case against the son of the murdered man.”",
+      "modern": "“But it is very true. Being unusual is almost always a clue. The more ordinary and boring a crime is, the harder it is to prove who did it. In this case, though, they have built a very serious case against the son of the murdered man.”"
     },
     {
       "id": "p15",
-      "text": "“It is a murder, then?”"
+      "text": "“It is a murder, then?”",
+      "modern": "“It is a murder, then?”"
     },
     {
       "id": "p16",
-      "text": "“Well, it is conjectured to be so. I shall take nothing for granted until I have the opportunity of looking personally into it. I will explain the state of things to you, as far as I have been able to understand it, in a very few words."
+      "text": "“Well, it is conjectured to be so. I shall take nothing for granted until I have the opportunity of looking personally into it. I will explain the state of things to you, as far as I have been able to understand it, in a very few words.",
+      "modern": "“Well, people are guessing that it is. I will not assume anything until I get the chance to look into it myself. I will explain the situation to you, as well as I understand it, in very few words.”"
     },
     {
       "id": "p17",
-      "text": "“Boscombe Valley is a country district not very far from Ross, in Herefordshire. The largest landed proprietor in that part is a Mr. John Turner, who made his money in Australia and returned some years ago to the old country. One of the farms which he held, that of Hatherley, was let to Mr. Charles McCarthy, who was also an ex-Australian. The men had known each other in the colonies, so that it was not unnatural that when they came to settle down they should do so as near each other as possible. Turner was apparently the richer man, so McCarthy became his tenant but still remained, it seems, upon terms of perfect equality, as they were frequently together. McCarthy had one son, a lad of eighteen, and Turner had an only daughter of the same age, but neither of them had wives living. They appear to have avoided the society of the neighbouring English families and to have led retired lives, though both the McCarthys were fond of sport and were frequently seen at the race-meetings of the neighbourhood. McCarthy kept two servants—a man and a girl. Turner had a considerable household, some half-dozen at the least. That is as much as I have been able to gather about the families. Now for the facts."
+      "text": "“Boscombe Valley is a country district not very far from Ross, in Herefordshire. The largest landed proprietor in that part is a Mr. John Turner, who made his money in Australia and returned some years ago to the old country. One of the farms which he held, that of Hatherley, was let to Mr. Charles McCarthy, who was also an ex-Australian. The men had known each other in the colonies, so that it was not unnatural that when they came to settle down they should do so as near each other as possible. Turner was apparently the richer man, so McCarthy became his tenant but still remained, it seems, upon terms of perfect equality, as they were frequently together. McCarthy had one son, a lad of eighteen, and Turner had an only daughter of the same age, but neither of them had wives living. They appear to have avoided the society of the neighbouring English families and to have led retired lives, though both the McCarthys were fond of sport and were frequently seen at the race-meetings of the neighbourhood. McCarthy kept two servants—a man and a girl. Turner had a considerable household, some half-dozen at the least. That is as much as I have been able to gather about the families. Now for the facts.",
+      "modern": "“Boscombe Valley is a rural area not far from Ross in Herefordshire. The biggest landowner there is Mr John Turner. He made his money in Australia and came back to Britain a few years ago. He rented out one of his farms, called Hatherley, to Mr Charles McCarthy, who also used to live in Australia. The two men knew each other in the colonies. Because of this, it made sense for them to live close to each other when they moved back. Turner seemed to be the richer man, so McCarthy became his tenant. But they still seemed to be complete equals, as they spent a lot of time together. McCarthy had an eighteen-year-old son, and Turner had an only daughter of the same age. Neither man had a wife. They seemed to avoid the local English families and lived quiet lives. Even so, both McCarthys loved sports and were often seen at local horse races. McCarthy employed two servants, a man and a girl. Turner had a much larger household with at least six staff members. That is all I have been able to find out about the families. Now for the facts."
     },
     {
       "id": "p18",
-      "text": "“On June 3rd, that is, on Monday last, McCarthy left his house at Hatherley about three in the afternoon and walked down to the Boscombe Pool, which is a small lake formed by the spreading out of the stream which runs down the Boscombe Valley. He had been out with his serving-man in the morning at Ross, and he had told the man that he must hurry, as he had an appointment of importance to keep at three. From that appointment he never came back alive."
+      "text": "“On June 3rd, that is, on Monday last, McCarthy left his house at Hatherley about three in the afternoon and walked down to the Boscombe Pool, which is a small lake formed by the spreading out of the stream which runs down the Boscombe Valley. He had been out with his serving-man in the morning at Ross, and he had told the man that he must hurry, as he had an appointment of importance to keep at three. From that appointment he never came back alive.",
+      "modern": "“On Monday the third of June, McCarthy left his house at Hatherley at about three in the afternoon. He walked down to Boscombe Pool, which is a small lake formed by a widening stream that flows through Boscombe Valley. That morning, he had been out in Ross with his manservant. He told the man he had to hurry back because he had an important appointment at three o'clock. He never came back from that appointment alive."
     },
     {
       "id": "p19",
-      "text": "“From Hatherley Farmhouse to the Boscombe Pool is a quarter of a mile, and two people saw him as he passed over this ground. One was an old woman, whose name is not mentioned, and the other was William Crowder, a game-keeper in the employ of Mr. Turner. Both these witnesses depose that Mr. McCarthy was walking alone. The game-keeper adds that within a few minutes of his seeing Mr. McCarthy pass he had seen his son, Mr. James McCarthy, going the same way with a gun under his arm. To the best of his belief, the father was actually in sight at the time, and the son was following him. He thought no more of the matter until he heard in the evening of the tragedy that had occurred."
+      "text": "“From Hatherley Farmhouse to the Boscombe Pool is a quarter of a mile, and two people saw him as he passed over this ground. One was an old woman, whose name is not mentioned, and the other was William Crowder, a game-keeper in the employ of Mr. Turner. Both these witnesses depose that Mr. McCarthy was walking alone. The game-keeper adds that within a few minutes of his seeing Mr. McCarthy pass he had seen his son, Mr. James McCarthy, going the same way with a gun under his arm. To the best of his belief, the father was actually in sight at the time, and the son was following him. He thought no more of the matter until he heard in the evening of the tragedy that had occurred.",
+      "modern": "“The distance from Hatherley Farmhouse to Boscombe Pool is a quarter of a mile. Two people saw him as he walked along this route. One was an old woman whose name is not given. The other was William Crowder, a gamekeeper who worked for Mr Turner. Both witnesses stated that Mr McCarthy was walking alone. The gamekeeper added that a few minutes after he saw Mr McCarthy walk past, he saw his son, Mr James McCarthy, walking the same way with a gun under his arm. As far as he could tell, the father was still in sight at the time, and the son was following him. He did not think anything more about it until that evening, when he heard about the tragedy that had happened."
     },
     {
       "id": "p20",
-      "text": "“The two McCarthys were seen after the time when William Crowder, the game-keeper, lost sight of them. The Boscombe Pool is thickly wooded round, with just a fringe of grass and of reeds round the edge. A girl of fourteen, Patience Moran, who is the daughter of the lodge-keeper of the Boscombe Valley estate, was in one of the woods picking flowers. She states that while she was there she saw, at the border of the wood and close by the lake, Mr. McCarthy and his son, and that they appeared to be having a violent quarrel. She heard Mr. McCarthy the elder using very strong language to his son, and she saw the latter raise up his hand as if to strike his father. She was so frightened by their violence that she ran away and told her mother when she reached home that she had left the two McCarthys quarrelling near Boscombe Pool, and that she was afraid that they were going to fight. She had hardly said the words when young Mr. McCarthy came running up to the lodge to say that he had found his father dead in the wood, and to ask for the help of the lodge-keeper. He was much excited, without either his gun or his hat, and his right hand and sleeve were observed to be stained with fresh blood. On following him they found the dead body stretched out upon the grass beside the pool. The head had been beaten in by repeated blows of some heavy and blunt weapon. The injuries were such as might very well have been inflicted by the butt-end of his son’s gun, which was found lying on the grass within a few paces of the body. Under these circumstances the young man was instantly arrested, and a verdict of ‘wilful murder’ having been returned at the inquest on Tuesday, he was on Wednesday brought before the magistrates at Ross, who have referred the case to the next Assizes. Those are the main facts of the case as they came out before the coroner and the police-court.”"
+      "text": "“The two McCarthys were seen after the time when William Crowder, the game-keeper, lost sight of them. The Boscombe Pool is thickly wooded round, with just a fringe of grass and of reeds round the edge. A girl of fourteen, Patience Moran, who is the daughter of the lodge-keeper of the Boscombe Valley estate, was in one of the woods picking flowers. She states that while she was there she saw, at the border of the wood and close by the lake, Mr. McCarthy and his son, and that they appeared to be having a violent quarrel. She heard Mr. McCarthy the elder using very strong language to his son, and she saw the latter raise up his hand as if to strike his father. She was so frightened by their violence that she ran away and told her mother when she reached home that she had left the two McCarthys quarrelling near Boscombe Pool, and that she was afraid that they were going to fight. She had hardly said the words when young Mr. McCarthy came running up to the lodge to say that he had found his father dead in the wood, and to ask for the help of the lodge-keeper. He was much excited, without either his gun or his hat, and his right hand and sleeve were observed to be stained with fresh blood. On following him they found the dead body stretched out upon the grass beside the pool. The head had been beaten in by repeated blows of some heavy and blunt weapon. The injuries were such as might very well have been inflicted by the butt-end of his son’s gun, which was found lying on the grass within a few paces of the body. Under these circumstances the young man was instantly arrested, and a verdict of ‘wilful murder’ having been returned at the inquest on Tuesday, he was on Wednesday brought before the magistrates at Ross, who have referred the case to the next Assizes. Those are the main facts of the case as they came out before the coroner and the police-court.”",
+      "modern": "“The two McCarthys were seen again after William Crowder the gamekeeper lost sight of them. Boscombe Pool is surrounded by thick woods, with just a narrow strip of grass and reeds along the edge. Patience Moran, a fourteen-year-old girl whose father was the gatekeeper for the Boscombe Valley estate, was in the woods picking flowers. She said that while she was there, she saw Mr McCarthy and his son at the edge of the wood near the lake. They looked like they were having a fierce argument. She heard the older Mr McCarthy shouting angrily at his son. She also saw the son lift his hand as if he were going to hit his father. She was so scared by their anger that she ran away. When she got home, she told her mother that she had left the two McCarthys arguing near Boscombe Pool and that she was afraid they were going to fight. She had barely finished saying this when young Mr McCarthy came running up to the gatehouse. He said he had found his father dead in the wood and asked the gatekeeper for help. He was very excited, and he did not have his gun or his hat. People noticed that his right hand and sleeve were stained with fresh blood. When they followed him, they found the dead body stretched out on the grass beside the pool. The head had been smashed in by repeated hits from a heavy, blunt object. The injuries looked like they could easily have been caused by the butt-end of his son's gun, which was found lying on the grass just a few paces from the body. Because of all this, the young man was arrested right away. The inquest on Tuesday returned a verdict of wilful murder. On Wednesday, he was brought before the magistrates in Ross, who sent the case on to the next Assizes. Those are the main facts of the case as they were presented at the coroner's inquiry and the police court.”"
     },
     {
       "id": "p21",
-      "text": "“I could hardly imagine a more damning case,” I remarked. “If ever circumstantial evidence pointed to a criminal it does so here.”"
+      "text": "“I could hardly imagine a more damning case,” I remarked. “If ever circumstantial evidence pointed to a criminal it does so here.”",
+      "modern": "I said, \"I can hardly imagine a case that looks worse. If circumstantial evidence ever pointed to a criminal, it does so here.\""
     },
     {
       "id": "p22",
-      "text": "“Circumstantial evidence is a very tricky thing,” answered Holmes thoughtfully. “It may seem to point very straight to one thing, but if you shift your own point of view a little, you may find it pointing in an equally uncompromising manner to something entirely different. It must be confessed, however, that the case looks exceedingly grave against the young man, and it is very possible that he is indeed the culprit. There are several people in the neighbourhood, however, and among them Miss Turner, the daughter of the neighbouring landowner, who believe in his innocence, and who have retained Lestrade, whom you may recollect in connection with the Study in Scarlet, to work out the case in his interest. Lestrade, being rather puzzled, has referred the case to me, and hence it is that two middle-aged gentlemen are flying westward at fifty miles an hour instead of quietly digesting their breakfasts at home.”"
+      "text": "“Circumstantial evidence is a very tricky thing,” answered Holmes thoughtfully. “It may seem to point very straight to one thing, but if you shift your own point of view a little, you may find it pointing in an equally uncompromising manner to something entirely different. It must be confessed, however, that the case looks exceedingly grave against the young man, and it is very possible that he is indeed the culprit. There are several people in the neighbourhood, however, and among them Miss Turner, the daughter of the neighbouring landowner, who believe in his innocence, and who have retained Lestrade, whom you may recollect in connection with the Study in Scarlet, to work out the case in his interest. Lestrade, being rather puzzled, has referred the case to me, and hence it is that two middle-aged gentlemen are flying westward at fifty miles an hour instead of quietly digesting their breakfasts at home.”",
+      "modern": "Holmes answered thoughtfully, \"Circumstantial evidence is a very tricky thing. It can seem to point straight at one conclusion. But if you change your viewpoint a little, you might find it pointing just as strongly to something completely different. Even so, I must admit that the case looks very serious for the young man, and it is quite possible he really is the guilty party. However, several people in the neighbourhood believe he is innocent, including Miss Turner, the daughter of the local landowner. They have hired Lestrade—whom you might remember from the Study in Scarlet case—to look into the matter on the young man's behalf. Lestrade got rather stuck, so he passed the case on to me. That is why two middle-aged men are rushing west at fifty miles an hour instead of quietly digesting their breakfasts at home.\""
     },
     {
       "id": "p23",
-      "text": "“I am afraid,” said I, “that the facts are so obvious that you will find little credit to be gained out of this case.”"
+      "text": "“I am afraid,” said I, “that the facts are so obvious that you will find little credit to be gained out of this case.”",
+      "modern": "I said, \"I am afraid the facts are so plain that you won't get much credit out of this case.\""
     },
     {
       "id": "p24",
-      "text": "“There is nothing more deceptive than an obvious fact,” he answered, laughing. “Besides, we may chance to hit upon some other obvious facts which may have been by no means obvious to Mr. Lestrade. You know me too well to think that I am boasting when I say that I shall either confirm or destroy his theory by means which he is quite incapable of employing, or even of understanding. To take the first example to hand, I very clearly perceive that in your bedroom the window is upon the right-hand side, and yet I question whether Mr. Lestrade would have noted even so self-evident a thing as that.”"
+      "text": "“There is nothing more deceptive than an obvious fact,” he answered, laughing. “Besides, we may chance to hit upon some other obvious facts which may have been by no means obvious to Mr. Lestrade. You know me too well to think that I am boasting when I say that I shall either confirm or destroy his theory by means which he is quite incapable of employing, or even of understanding. To take the first example to hand, I very clearly perceive that in your bedroom the window is upon the right-hand side, and yet I question whether Mr. Lestrade would have noted even so self-evident a thing as that.”",
+      "modern": "He laughed and answered, \"Nothing is more misleading than a plain fact. Besides, we might happen to notice some other plain facts that were not plain at all to Mr Lestrade. You know me too well to think I am boasting when I say that I will either prove or disprove his theory using methods he could never manage or even understand. To take the first example that comes to mind, I can plainly see that the window in your bedroom is on the right-hand side. Yet I doubt whether Mr Lestrade would have noticed even a fact as obvious as that.\""
     },
     {
       "id": "p25",
-      "text": "“How on earth—”"
+      "text": "“How on earth—”",
+      "modern": "“How on earth—”"
     },
     {
       "id": "p26",
-      "text": "“My dear fellow, I know you well. I know the military neatness which characterises you. You shave every morning, and in this season you shave by the sunlight; but since your shaving is less and less complete as we get farther back on the left side, until it becomes positively slovenly as we get round the angle of the jaw, it is surely very clear that that side is less illuminated than the other. I could not imagine a man of your habits looking at himself in an equal light and being satisfied with such a result. I only quote this as a trivial example of observation and inference. Therein lies my métier, and it is just possible that it may be of some service in the investigation which lies before us. There are one or two minor points which were brought out in the inquest, and which are worth considering.”"
+      "text": "“My dear fellow, I know you well. I know the military neatness which characterises you. You shave every morning, and in this season you shave by the sunlight; but since your shaving is less and less complete as we get farther back on the left side, until it becomes positively slovenly as we get round the angle of the jaw, it is surely very clear that that side is less illuminated than the other. I could not imagine a man of your habits looking at himself in an equal light and being satisfied with such a result. I only quote this as a trivial example of observation and inference. Therein lies my métier, and it is just possible that it may be of some service in the investigation which lies before us. There are one or two minor points which were brought out in the inquest, and which are worth considering.”",
+      "modern": "“My dear friend, I know you well. I know your military neatness. You shave every morning, and right now you do it by sunlight. But your shave gets less and less neat as we move round the left side of your face, until it is quite messy near the back of your jaw. It is very clear that that side of your face gets less light than the other. A man with your habits would not look at himself in even light and be happy with that result. I only mention this as a small example of observation and deduction. That is my job, and it might just be useful in the investigation ahead of us. There are one or two small points from the inquest that are worth thinking about.”"
     },
     {
       "id": "p27",
-      "text": "“What are they?”"
+      "text": "“What are they?”",
+      "modern": "“What are they?”"
     },
     {
       "id": "p28",
-      "text": "“It appears that his arrest did not take place at once, but after the return to Hatherley Farm. On the inspector of constabulary informing him that he was a prisoner, he remarked that he was not surprised to hear it, and that it was no more than his deserts. This observation of his had the natural effect of removing any traces of doubt which might have remained in the minds of the coroner’s jury.”"
+      "text": "“It appears that his arrest did not take place at once, but after the return to Hatherley Farm. On the inspector of constabulary informing him that he was a prisoner, he remarked that he was not surprised to hear it, and that it was no more than his deserts. This observation of his had the natural effect of removing any traces of doubt which might have remained in the minds of the coroner’s jury.”",
+      "modern": "“It seems he was not arrested right away, but only after they got back to Hatherley Farm. When the police inspector told him he was under arrest, he said he was not surprised and that he got what he deserved. This remark naturally removed any remaining doubt from the minds of the coroner’s jury.”"
     },
     {
       "id": "p29",
-      "text": "“It was a confession,” I ejaculated."
+      "text": "“It was a confession,” I ejaculated.",
+      "modern": "“It was a confession,” I cried out."
     },
     {
       "id": "p30",
-      "text": "“No, for it was followed by a protestation of innocence.”"
+      "text": "“No, for it was followed by a protestation of innocence.”",
+      "modern": "“No, because it was followed by a claim that he was innocent.”"
     },
     {
       "id": "p31",
-      "text": "“Coming on the top of such a damning series of events, it was at least a most suspicious remark.”"
+      "text": "“Coming on the top of such a damning series of events, it was at least a most suspicious remark.”",
+      "modern": "“Coming after such terrible events, it was at the very least a most suspicious remark.”"
     },
     {
       "id": "p32",
-      "text": "“On the contrary,” said Holmes, “it is the brightest rift which I can at present see in the clouds. However innocent he might be, he could not be such an absolute imbecile as not to see that the circumstances were very black against him. Had he appeared surprised at his own arrest, or feigned indignation at it, I should have looked upon it as highly suspicious, because such surprise or anger would not be natural under the circumstances, and yet might appear to be the best policy to a scheming man. His frank acceptance of the situation marks him as either an innocent man, or else as a man of considerable self-restraint and firmness. As to his remark about his deserts, it was also not unnatural if you consider that he stood beside the dead body of his father, and that there is no doubt that he had that very day so far forgotten his filial duty as to bandy words with him, and even, according to the little girl whose evidence is so important, to raise his hand as if to strike him. The self-reproach and contrition which are displayed in his remark appear to me to be the signs of a healthy mind rather than of a guilty one.”"
+      "text": "“On the contrary,” said Holmes, “it is the brightest rift which I can at present see in the clouds. However innocent he might be, he could not be such an absolute imbecile as not to see that the circumstances were very black against him. Had he appeared surprised at his own arrest, or feigned indignation at it, I should have looked upon it as highly suspicious, because such surprise or anger would not be natural under the circumstances, and yet might appear to be the best policy to a scheming man. His frank acceptance of the situation marks him as either an innocent man, or else as a man of considerable self-restraint and firmness. As to his remark about his deserts, it was also not unnatural if you consider that he stood beside the dead body of his father, and that there is no doubt that he had that very day so far forgotten his filial duty as to bandy words with him, and even, according to the little girl whose evidence is so important, to raise his hand as if to strike him. The self-reproach and contrition which are displayed in his remark appear to me to be the signs of a healthy mind rather than of a guilty one.”",
+      "modern": "“On the contrary,” said Holmes, “it is the brightest ray of hope that I can see in the clouds right now. Even if he were innocent, he could not be so stupid as to not see that the evidence looked very bad for him. If he had acted surprised by his arrest, or pretended to be angry about it, I would have found that very suspicious. Such surprise or anger would not be natural in that situation, even though a clever man might think it was the best way to act. His honest acceptance of the situation shows he is either an innocent man, or a man with a lot of self-control and firmness. As for his remark about getting what he deserved, that is also quite natural. After all, he was standing next to his dead father's body, and he had surely forgotten his duty as a son that very day by arguing with him. According to the little girl's very important evidence, he even raised his hand as if to hit him. The guilt and regret shown in his remark seem to me to be signs of a healthy mind rather than a guilty one.”"
     },
     {
       "id": "p33",
-      "text": "I shook my head. “Many men have been hanged on far slighter evidence,” I remarked."
+      "text": "I shook my head. “Many men have been hanged on far slighter evidence,” I remarked.",
+      "modern": "I shook my head. I said, \"Many men have been hanged with much less proof than this.\""
     },
     {
       "id": "p34",
-      "text": "“So they have. And many men have been wrongfully hanged.”"
+      "text": "“So they have. And many men have been wrongfully hanged.”",
+      "modern": "\"That is true. And many men have been hanged by mistake.\""
     },
     {
       "id": "p35",
-      "text": "“What is the young man’s own account of the matter?”"
+      "text": "“What is the young man’s own account of the matter?”",
+      "modern": "\"What does the young man say happened?\""
     },
     {
       "id": "p36",
-      "text": "“It is, I am afraid, not very encouraging to his supporters, though there are one or two points in it which are suggestive. You will find it here, and may read it for yourself.”"
+      "text": "“It is, I am afraid, not very encouraging to his supporters, though there are one or two points in it which are suggestive. You will find it here, and may read it for yourself.”",
+      "modern": "\"I am afraid it does not help his friends very much, although one or two things in it are interesting. You will find it right here and can read it yourself.\""
     },
     {
       "id": "p37",
-      "text": "He picked out from his bundle a copy of the local Herefordshire paper, and having turned down the sheet he pointed out the paragraph in which the unfortunate young man had given his own statement of what had occurred. I settled myself down in the corner of the carriage and read it very carefully. It ran in this way:"
+      "text": "He picked out from his bundle a copy of the local Herefordshire paper, and having turned down the sheet he pointed out the paragraph in which the unfortunate young man had given his own statement of what had occurred. I settled myself down in the corner of the carriage and read it very carefully. It ran in this way:",
+      "modern": "He took a local Herefordshire newspaper out of his bundle, folded the page, and pointed to the section where the poor young man had told his story of what happened. I got comfortable in the corner of the railway carriage and read it very closely. It said this:"
     },
     {
       "id": "p38",
-      "text": "“Mr. James McCarthy, the only son of the deceased, was then called and gave evidence as follows: ‘I had been away from home for three days at Bristol, and had only just returned upon the morning of last Monday, the 3rd. My father was absent from home at the time of my arrival, and I was informed by the maid that he had driven over to Ross with John Cobb, the groom. Shortly after my return I heard the wheels of his trap in the yard, and, looking out of my window, I saw him get out and walk rapidly out of the yard, though I was not aware in which direction he was going. I then took my gun and strolled out in the direction of the Boscombe Pool, with the intention of visiting the rabbit warren which is upon the other side. On my way I saw William Crowder, the game-keeper, as he had stated in his evidence; but he is mistaken in thinking that I was following my father. I had no idea that he was in front of me. When about a hundred yards from the pool I heard a cry of “Cooee!” which was a usual signal between my father and myself. I then hurried forward, and found him standing by the pool. He appeared to be much surprised at seeing me and asked me rather roughly what I was doing there. A conversation ensued which led to high words and almost to blows, for my father was a man of a very violent temper. Seeing that his passion was becoming ungovernable, I left him and returned towards Hatherley Farm. I had not gone more than 150 yards, however, when I heard a hideous outcry behind me, which caused me to run back again. I found my father expiring upon the ground, with his head terribly injured. I dropped my gun and held him in my arms, but he almost instantly expired. I knelt beside him for some minutes, and then made my way to Mr. Turner’s lodge-keeper, his house being the nearest, to ask for assistance. I saw no one near my father when I returned, and I have no idea how he came by his injuries. He was not a popular man, being somewhat cold and forbidding in his manners, but he had, as far as I know, no active enemies. I know nothing further of the matter.’"
+      "text": "“Mr. James McCarthy, the only son of the deceased, was then called and gave evidence as follows: ‘I had been away from home for three days at Bristol, and had only just returned upon the morning of last Monday, the 3rd. My father was absent from home at the time of my arrival, and I was informed by the maid that he had driven over to Ross with John Cobb, the groom. Shortly after my return I heard the wheels of his trap in the yard, and, looking out of my window, I saw him get out and walk rapidly out of the yard, though I was not aware in which direction he was going. I then took my gun and strolled out in the direction of the Boscombe Pool, with the intention of visiting the rabbit warren which is upon the other side. On my way I saw William Crowder, the game-keeper, as he had stated in his evidence; but he is mistaken in thinking that I was following my father. I had no idea that he was in front of me. When about a hundred yards from the pool I heard a cry of “Cooee!” which was a usual signal between my father and myself. I then hurried forward, and found him standing by the pool. He appeared to be much surprised at seeing me and asked me rather roughly what I was doing there. A conversation ensued which led to high words and almost to blows, for my father was a man of a very violent temper. Seeing that his passion was becoming ungovernable, I left him and returned towards Hatherley Farm. I had not gone more than 150 yards, however, when I heard a hideous outcry behind me, which caused me to run back again. I found my father expiring upon the ground, with his head terribly injured. I dropped my gun and held him in my arms, but he almost instantly expired. I knelt beside him for some minutes, and then made my way to Mr. Turner’s lodge-keeper, his house being the nearest, to ask for assistance. I saw no one near my father when I returned, and I have no idea how he came by his injuries. He was not a popular man, being somewhat cold and forbidding in his manners, but he had, as far as I know, no active enemies. I know nothing further of the matter.’",
+      "modern": "\"Mr James McCarthy, the only son of the dead man, was called next and said: 'I had been away from home in Bristol for three days and only got back on the morning of Monday the 3rd. My father was not at home when I arrived, and the maid told me he had driven to Ross with John Cobb the groom. Soon after I got back, I heard his carriage wheels in the yard. I looked out of my window and saw him get out and walk quickly out of the yard, though I did not know where he was going. Then I took my gun and went for a walk towards Boscombe Pool to visit the rabbit area on the other side. On my way, I saw William Crowder the gamekeeper, just as he said in his evidence. But he is wrong to think I was following my father. I had no idea he was ahead of me. When I was about a hundred yards from the pool, I heard a \"Cooee!\" shout. My father and I usually used that signal. I hurried forward and found him standing by the pool. He seemed very surprised to see me and asked me rather roughly what I was doing there. We started talking, which led to angry words and almost to a fight, because my father had a very bad temper. When I saw he was getting too angry to control, I left him and walked back towards Hatherley Farm. But I had only gone about 150 yards when I heard a terrible scream behind me, which made me run back. I found my father dying on the ground, with very bad injuries to his head. I dropped my gun and held him in my arms, but he died almost at once. I knelt next to him for a few minutes and then went to Mr Turner's gatekeeper, whose house was the closest, to ask for help. I saw no one near my father when I went back, and I have no idea how he got his injuries. He was not a popular man because his manners were a bit cold and unfriendly, but as far as I know, he had no active enemies. I know nothing more about it.'\""
     },
     {
       "id": "p39",
-      "text": "“The Coroner: Did your father make any statement to you before he died?"
+      "text": "“The Coroner: Did your father make any statement to you before he died?",
+      "modern": "\"The Coroner: Did your father say anything to you before he died?\""
     },
     {
       "id": "p40",
-      "text": "“Witness: He mumbled a few words, but I could only catch some allusion to a rat."
+      "text": "“Witness: He mumbled a few words, but I could only catch some allusion to a rat.",
+      "modern": "\"Witness: He muttered a few words, but I could only catch some mention of a rat.\""
     },
     {
       "id": "p41",
-      "text": "“The Coroner: What did you understand by that?"
+      "text": "“The Coroner: What did you understand by that?",
+      "modern": "“The Coroner: What did you understand by that?"
     },
     {
       "id": "p42",
-      "text": "“Witness: It conveyed no meaning to me. I thought that he was delirious."
+      "text": "“Witness: It conveyed no meaning to me. I thought that he was delirious.",
+      "modern": "“Witness: It did not mean anything to me. I thought he was out of his mind."
     },
     {
       "id": "p43",
-      "text": "“The Coroner: What was the point upon which you and your father had this final quarrel?"
+      "text": "“The Coroner: What was the point upon which you and your father had this final quarrel?",
+      "modern": "“The Coroner: What was the subject of this final argument between you and your father?"
     },
     {
       "id": "p44",
-      "text": "“Witness: I should prefer not to answer."
+      "text": "“Witness: I should prefer not to answer.",
+      "modern": "“Witness: I would rather not answer."
     },
     {
       "id": "p45",
-      "text": "“The Coroner: I am afraid that I must press it."
+      "text": "“The Coroner: I am afraid that I must press it.",
+      "modern": "“The Coroner: I am afraid I have to insist."
     },
     {
       "id": "p46",
-      "text": "“Witness: It is really impossible for me to tell you. I can assure you that it has nothing to do with the sad tragedy which followed."
+      "text": "“Witness: It is really impossible for me to tell you. I can assure you that it has nothing to do with the sad tragedy which followed.",
+      "modern": "“Witness: It is truly impossible for me to tell you. I can assure you that it has nothing to do with the sad tragedy that came after."
     },
     {
       "id": "p47",
-      "text": "“The Coroner: That is for the court to decide. I need not point out to you that your refusal to answer will prejudice your case considerably in any future proceedings which may arise."
+      "text": "“The Coroner: That is for the court to decide. I need not point out to you that your refusal to answer will prejudice your case considerably in any future proceedings which may arise.",
+      "modern": "“The Coroner: The court must decide that. I do not need to point out that your refusal to answer will hurt your position a lot in any future legal steps that might happen."
     },
     {
       "id": "p48",
-      "text": "“Witness: I must still refuse."
+      "text": "“Witness: I must still refuse.",
+      "modern": "“Witness: I still have to refuse."
     },
     {
       "id": "p49",
-      "text": "“The Coroner: I understand that the cry of ‘Cooee’ was a common signal between you and your father?"
+      "text": "“The Coroner: I understand that the cry of ‘Cooee’ was a common signal between you and your father?",
+      "modern": "“The Coroner: I understand that shouting ‘Cooee’ was a usual signal between you and your father?"
     },
     {
       "id": "p50",
-      "text": "“Witness: It was."
+      "text": "“Witness: It was.",
+      "modern": "“Witness: It was."
     },
     {
       "id": "p51",
-      "text": "“The Coroner: How was it, then, that he uttered it before he saw you, and before he even knew that you had returned from Bristol?"
+      "text": "“The Coroner: How was it, then, that he uttered it before he saw you, and before he even knew that you had returned from Bristol?",
+      "modern": "“The Coroner: How was it, then, that he shouted it before he saw you, and before he even knew that you had come back from Bristol?"
     },
     {
       "id": "p52",
-      "text": "“Witness (with considerable confusion): I do not know."
+      "text": "“Witness (with considerable confusion): I do not know.",
+      "modern": "“Witness (very confused): I do not know."
     },
     {
       "id": "p53",
-      "text": "“A Juryman: Did you see nothing which aroused your suspicions when you returned on hearing the cry and found your father fatally injured?"
+      "text": "“A Juryman: Did you see nothing which aroused your suspicions when you returned on hearing the cry and found your father fatally injured?",
+      "modern": "“A Juryman: Did you see nothing that made you suspicious when you came back after hearing the shout and found your father hurt so badly?"
     },
     {
       "id": "p54",
-      "text": "“Witness: Nothing definite."
+      "text": "“Witness: Nothing definite.",
+      "modern": "“Witness: Nothing clear."
     },
     {
       "id": "p55",
-      "text": "“The Coroner: What do you mean?"
+      "text": "“The Coroner: What do you mean?",
+      "modern": "“The Coroner: What do you mean?"
     },
     {
       "id": "p56",
-      "text": "“Witness: I was so disturbed and excited as I rushed out into the open, that I could think of nothing except of my father. Yet I have a vague impression that as I ran forward something lay upon the ground to the left of me. It seemed to me to be something grey in colour, a coat of some sort, or a plaid perhaps. When I rose from my father I looked round for it, but it was gone."
+      "text": "“Witness: I was so disturbed and excited as I rushed out into the open, that I could think of nothing except of my father. Yet I have a vague impression that as I ran forward something lay upon the ground to the left of me. It seemed to me to be something grey in colour, a coat of some sort, or a plaid perhaps. When I rose from my father I looked round for it, but it was gone.",
+      "modern": "“Witness: I was so upset and excited as I ran out into the open space that I could think of nothing except my father. Yet I have a slight feeling that as I ran forward, something was lying on the ground to my left. It looked to me like something grey, some kind of coat or perhaps a shawl. When I stood up from my father, I looked around for it, but it had gone."
     },
     {
       "id": "p57",
-      "text": "“‘Do you mean that it disappeared before you went for help?’"
+      "text": "“‘Do you mean that it disappeared before you went for help?’",
+      "modern": "“Do you mean that it vanished before you went to get help?”"
     },
     {
       "id": "p58",
-      "text": "“‘Yes, it was gone.’"
+      "text": "“‘Yes, it was gone.’",
+      "modern": "“Yes, it was gone.”"
     },
     {
       "id": "p59",
-      "text": "“‘You cannot say what it was?’"
+      "text": "“‘You cannot say what it was?’",
+      "modern": "“You cannot say what it was?”"
     },
     {
       "id": "p60",
-      "text": "“‘No, I had a feeling something was there.’"
+      "text": "“‘No, I had a feeling something was there.’",
+      "modern": "“No, I had a feeling that something was there.”"
     },
     {
       "id": "p61",
-      "text": "“‘How far from the body?’"
+      "text": "“‘How far from the body?’",
+      "modern": "“How far from the body was it?”"
     },
     {
       "id": "p62",
-      "text": "“‘A dozen yards or so.’"
+      "text": "“‘A dozen yards or so.’",
+      "modern": "“About twelve yards or so.”"
     },
     {
       "id": "p63",
-      "text": "“‘And how far from the edge of the wood?’"
+      "text": "“‘And how far from the edge of the wood?’",
+      "modern": "“And how far from the edge of the wood?”"
     },
     {
       "id": "p64",
-      "text": "“‘About the same.’"
+      "text": "“‘About the same.’",
+      "modern": "“About the same distance.”"
     },
     {
       "id": "p65",
-      "text": "“‘Then if it was removed it was while you were within a dozen yards of it?’"
+      "text": "“‘Then if it was removed it was while you were within a dozen yards of it?’",
+      "modern": "“So if it was taken away, that happened while you were only a few steps away from it?”"
     },
     {
       "id": "p66",
-      "text": "“‘Yes, but with my back towards it.’"
+      "text": "“‘Yes, but with my back towards it.’",
+      "modern": "“Yes, but my back was turned to it.”"
     },
     {
       "id": "p67",
-      "text": "“This concluded the examination of the witness.”"
+      "text": "“This concluded the examination of the witness.”",
+      "modern": "“This was the end of the witness's questioning.”"
     },
     {
       "id": "p68",
-      "text": "“I see,” said I as I glanced down the column, “that the coroner in his concluding remarks was rather severe upon young McCarthy. He calls attention, and with reason, to the discrepancy about his father having signalled to him before seeing him, also to his refusal to give details of his conversation with his father, and his singular account of his father’s dying words. They are all, as he remarks, very much against the son.”"
+      "text": "“I see,” said I as I glanced down the column, “that the coroner in his concluding remarks was rather severe upon young McCarthy. He calls attention, and with reason, to the discrepancy about his father having signalled to him before seeing him, also to his refusal to give details of his conversation with his father, and his singular account of his father’s dying words. They are all, as he remarks, very much against the son.”",
+      "modern": "“I see,” I said as I looked down the newspaper column, “that the coroner was quite harsh on young McCarthy in his final speech. He points out, quite rightly, the mismatch in his story about his father waving to him before seeing him. He also mentions his refusal to share details of his chat with his father, and his strange story about his father's last words. As he says, all these things look very bad for the son.”"
     },
     {
       "id": "p69",
-      "text": "Holmes laughed softly to himself and stretched himself out upon the cushioned seat. “Both you and the coroner have been at some pains,” said he, “to single out the very strongest points in the young man’s favour. Don’t you see that you alternately give him credit for having too much imagination and too little? Too little, if he could not invent a cause of quarrel which would give him the sympathy of the jury; too much, if he evolved from his own inner consciousness anything so outré as a dying reference to a rat, and the incident of the vanishing cloth. No, sir, I shall approach this case from the point of view that what this young man says is true, and we shall see whither that hypothesis will lead us. And now here is my pocket Petrarch, and not another word shall I say of this case until we are on the scene of action. We lunch at Swindon, and I see that we shall be there in twenty minutes.”"
+      "text": "Holmes laughed softly to himself and stretched himself out upon the cushioned seat. “Both you and the coroner have been at some pains,” said he, “to single out the very strongest points in the young man’s favour. Don’t you see that you alternately give him credit for having too much imagination and too little? Too little, if he could not invent a cause of quarrel which would give him the sympathy of the jury; too much, if he evolved from his own inner consciousness anything so outré as a dying reference to a rat, and the incident of the vanishing cloth. No, sir, I shall approach this case from the point of view that what this young man says is true, and we shall see whither that hypothesis will lead us. And now here is my pocket Petrarch, and not another word shall I say of this case until we are on the scene of action. We lunch at Swindon, and I see that we shall be there in twenty minutes.”",
+      "modern": "Holmes gave a quiet laugh to himself and stretched out on the padded seat. “Both you and the coroner have worked hard,” he said, “to pick out the very things that help the young man the most. Don't you see that you accuse him both of having too much imagination and too little at the same time? Too little, if he could not make up a reason for an argument that would make the jury feel sorry for him; too much, if he made up something as strange as a dying mention of a rat and the missing coat all by himself. No, sir, I will look at this case believing that what this young man says is true, and we shall see where that idea takes us. Now, here is my small book of Petrarch poems, and I will not say another word about this case until we arrive at the place. We are having lunch at Swindon, and I see we will be there in twenty minutes.”"
     },
     {
       "id": "p70",
-      "text": "It was nearly four o’clock when we at last, after passing through the beautiful Stroud Valley, and over the broad gleaming Severn, found ourselves at the pretty little country-town of Ross. A lean, ferret-like man, furtive and sly-looking, was waiting for us upon the platform. In spite of the light brown dustcoat and leather-leggings which he wore in deference to his rustic surroundings, I had no difficulty in recognising Lestrade, of Scotland Yard. With him we drove to the Hereford Arms where a room had already been engaged for us."
+      "text": "It was nearly four o’clock when we at last, after passing through the beautiful Stroud Valley, and over the broad gleaming Severn, found ourselves at the pretty little country-town of Ross. A lean, ferret-like man, furtive and sly-looking, was waiting for us upon the platform. In spite of the light brown dustcoat and leather-leggings which he wore in deference to his rustic surroundings, I had no difficulty in recognising Lestrade, of Scotland Yard. With him we drove to the Hereford Arms where a room had already been engaged for us.",
+      "modern": "It was nearly four o'clock when we finally arrived at the pretty little country town of Ross, after riding through the lovely Stroud Valley and across the wide, shining Severn river. A thin, ferret-like man with a sneaky look was waiting for us on the train platform. Even though he wore a light brown dust coat and leather leg guards to fit in with the country style, I easily knew he was Lestrade from Scotland Yard. We took a carriage with him to the Hereford Arms hotel, where a room was already booked for us."
     },
     {
       "id": "p71",
-      "text": "“I have ordered a carriage,” said Lestrade as we sat over a cup of tea. “I knew your energetic nature, and that you would not be happy until you had been on the scene of the crime.”"
+      "text": "“I have ordered a carriage,” said Lestrade as we sat over a cup of tea. “I knew your energetic nature, and that you would not be happy until you had been on the scene of the crime.”",
+      "modern": "“I have booked a carriage,” Lestrade said as we drank a cup of tea. “I know how active you are, and that you would not be happy until you visited the place where the crime happened.”"
     },
     {
       "id": "p72",
-      "text": "“It was very nice and complimentary of you,” Holmes answered. “It is entirely a question of barometric pressure.”"
+      "text": "“It was very nice and complimentary of you,” Holmes answered. “It is entirely a question of barometric pressure.”",
+      "modern": "“That was very kind and flattering of you,” Holmes replied. (This was sarcastic.) “It all depends on the air pressure.”"
     },
     {
       "id": "p73",
-      "text": "Lestrade looked startled. “I do not quite follow,” he said."
+      "text": "Lestrade looked startled. “I do not quite follow,” he said.",
+      "modern": "Lestrade looked surprised. \"I do not quite understand,\" he said."
     },
     {
       "id": "p74",
-      "text": "“How is the glass? Twenty-nine, I see. No wind, and not a cloud in the sky. I have a caseful of cigarettes here which need smoking, and the sofa is very much superior to the usual country hotel abomination. I do not think that it is probable that I shall use the carriage to-night.”"
+      "text": "“How is the glass? Twenty-nine, I see. No wind, and not a cloud in the sky. I have a caseful of cigarettes here which need smoking, and the sofa is very much superior to the usual country hotel abomination. I do not think that it is probable that I shall use the carriage to-night.”",
+      "modern": "“What is the barometer doing? It is at twenty-nine, I see. There is no wind, and the sky is clear. I have a box of cigarettes here that need to be smoked, and this sofa is much better than the terrible beds in country hotels. It is not likely that I will use the carriage tonight.”"
     },
     {
       "id": "p75",
-      "text": "Lestrade laughed indulgently. “You have, no doubt, already formed your conclusions from the newspapers,” he said. “The case is as plain as a pikestaff, and the more one goes into it the plainer it becomes. Still, of course, one can’t refuse a lady, and such a very positive one, too. She has heard of you, and would have your opinion, though I repeatedly told her that there was nothing which you could do which I had not already done. Why, bless my soul! here is her carriage at the door.”"
+      "text": "Lestrade laughed indulgently. “You have, no doubt, already formed your conclusions from the newspapers,” he said. “The case is as plain as a pikestaff, and the more one goes into it the plainer it becomes. Still, of course, one can’t refuse a lady, and such a very positive one, too. She has heard of you, and would have your opinion, though I repeatedly told her that there was nothing which you could do which I had not already done. Why, bless my soul! here is her carriage at the door.”",
+      "modern": "Lestrade laughed kindly. (He was being sarcastic.) \"You have no doubt already made up your mind from reading the newspapers,\" he said. \"The case is as clear as day, and the more you look into it, the clearer it gets. Still, of course, you cannot say no to a lady, especially one who is so sure of herself. She has heard of you and wants your opinion, even though I told her repeatedly that there is nothing you could do that I have not already done. Goodness me! Here is her carriage at the door now.\""
     },
     {
       "id": "p76",
-      "text": "He had hardly spoken before there rushed into the room one of the most lovely young women that I have ever seen in my life. Her violet eyes shining, her lips parted, a pink flush upon her cheeks, all thought of her natural reserve lost in her overpowering excitement and concern."
+      "text": "He had hardly spoken before there rushed into the room one of the most lovely young women that I have ever seen in my life. Her violet eyes shining, her lips parted, a pink flush upon her cheeks, all thought of her natural reserve lost in her overpowering excitement and concern.",
+      "modern": "He had barely finished speaking when one of the most beautiful young women I have ever seen in my life rushed into the room. Her violet eyes were shining, her lips were apart, and her cheeks were pink. She had completely forgotten her usual shyness because she was so excited and worried."
     },
     {
       "id": "p77",
-      "text": "“Oh, Mr. Sherlock Holmes!” she cried, glancing from one to the other of us, and finally, with a woman’s quick intuition, fastening upon my companion, “I am so glad that you have come. I have driven down to tell you so. I know that James didn’t do it. I know it, and I want you to start upon your work knowing it, too. Never let yourself doubt upon that point. We have known each other since we were little children, and I know his faults as no one else does; but he is too tender-hearted to hurt a fly. Such a charge is absurd to anyone who really knows him.”"
+      "text": "“Oh, Mr. Sherlock Holmes!” she cried, glancing from one to the other of us, and finally, with a woman’s quick intuition, fastening upon my companion, “I am so glad that you have come. I have driven down to tell you so. I know that James didn’t do it. I know it, and I want you to start upon your work knowing it, too. Never let yourself doubt upon that point. We have known each other since we were little children, and I know his faults as no one else does; but he is too tender-hearted to hurt a fly. Such a charge is absurd to anyone who really knows him.”",
+      "modern": "\"Oh, Mr. Sherlock Holmes!\" she cried, looking quickly from one of us to the other. With a woman's quick instinct, she finally guessed who my companion was. \"I am so glad that you have come. I drove down here just to tell you that. I know that James did not do it. I know it, and I want you to start your work knowing it too. Never let yourself doubt that for a second. We have known each other since we were small children, and I know his faults better than anyone else does. But he is too kind-hearted to hurt a fly. Such a charge is ridiculous to anyone who really knows him.\""
     },
     {
       "id": "p78",
-      "text": "“I hope we may clear him, Miss Turner,” said Sherlock Holmes. “You may rely upon my doing all that I can.”"
+      "text": "“I hope we may clear him, Miss Turner,” said Sherlock Holmes. “You may rely upon my doing all that I can.”",
+      "modern": "\"I hope we may clear him, Miss Turner,\" Sherlock Holmes said. \"You can trust me to do everything that I can.\""
     },
     {
       "id": "p79",
-      "text": "“But you have read the evidence. You have formed some conclusion? Do you not see some loophole, some flaw? Do you not yourself think that he is innocent?”"
+      "text": "“But you have read the evidence. You have formed some conclusion? Do you not see some loophole, some flaw? Do you not yourself think that he is innocent?”",
+      "modern": "\"But you have read the evidence. Have you reached a conclusion? Do you not see a loophole or a mistake? Do you not think yourself that he is innocent?\""
     },
     {
       "id": "p80",
-      "text": "“I think that it is very probable.”"
+      "text": "“I think that it is very probable.”",
+      "modern": "\"I think that is very likely.\""
     },
     {
       "id": "p81",
-      "text": "“There, now!” she cried, throwing back her head and looking defiantly at Lestrade. “You hear! He gives me hopes.”"
+      "text": "“There, now!” she cried, throwing back her head and looking defiantly at Lestrade. “You hear! He gives me hopes.”",
+      "modern": "\"There now!\" she cried. She threw back her head and looked proudly and stubbornly at Lestrade. \"You heard! He gives me hope.\""
     },
     {
       "id": "p82",
-      "text": "Lestrade shrugged his shoulders. “I am afraid that my colleague has been a little quick in forming his conclusions,” he said."
+      "text": "Lestrade shrugged his shoulders. “I am afraid that my colleague has been a little quick in forming his conclusions,” he said.",
+      "modern": "Lestrade raised his shoulders. \"I am afraid my colleague has made up his mind a little too fast,\" he said."
     },
     {
       "id": "p83",
-      "text": "“But he is right. Oh! I know that he is right. James never did it. And about his quarrel with his father, I am sure that the reason why he would not speak about it to the coroner was because I was concerned in it.”"
+      "text": "“But he is right. Oh! I know that he is right. James never did it. And about his quarrel with his father, I am sure that the reason why he would not speak about it to the coroner was because I was concerned in it.”",
+      "modern": "\"But he is right. Oh! I know he is right. James never did it. And regarding his argument with his father, I am sure the reason he would not talk about it to the coroner was because I was part of it.\""
     },
     {
       "id": "p84",
-      "text": "“In what way?” asked Holmes."
+      "text": "“In what way?” asked Holmes.",
+      "modern": "\"In what way?\" asked Holmes."
     },
     {
       "id": "p85",
-      "text": "“It is no time for me to hide anything. James and his father had many disagreements about me. Mr. McCarthy was very anxious that there should be a marriage between us. James and I have always loved each other as brother and sister; but of course he is young and has seen very little of life yet, and—and—well, he naturally did not wish to do anything like that yet. So there were quarrels, and this, I am sure, was one of them.”"
+      "text": "“It is no time for me to hide anything. James and his father had many disagreements about me. Mr. McCarthy was very anxious that there should be a marriage between us. James and I have always loved each other as brother and sister; but of course he is young and has seen very little of life yet, and—and—well, he naturally did not wish to do anything like that yet. So there were quarrels, and this, I am sure, was one of them.”",
+      "modern": "\"This is no time for me to hide anything. James and his father had many arguments about me. Mr McCarthy very much wanted us to get married. James and I have always loved each other like brother and sister; but of course he is young and has seen very little of the world yet, and—and—well, naturally he did not want to do anything like that yet. So there were arguments, and this, I am sure, was one of them.\""
     },
     {
       "id": "p86",
-      "text": "“And your father?” asked Holmes. “Was he in favour of such a union?”"
+      "text": "“And your father?” asked Holmes. “Was he in favour of such a union?”",
+      "modern": "\"And your father?\" asked Holmes. \"Was he in favour of such a marriage?\""
     },
     {
       "id": "p87",
-      "text": "“No, he was averse to it also. No one but Mr. McCarthy was in favour of it.” A quick blush passed over her fresh young face as Holmes shot one of his keen, questioning glances at her."
+      "text": "“No, he was averse to it also. No one but Mr. McCarthy was in favour of it.” A quick blush passed over her fresh young face as Holmes shot one of his keen, questioning glances at her.",
+      "modern": "\"No, he was against it too. No one except Mr McCarthy was in favour of it.\" A quick blush crossed her fresh young face as Holmes gave her one of his sharp, questioning looks."
     },
     {
       "id": "p88",
-      "text": "“Thank you for this information,” said he. “May I see your father if I call to-morrow?”"
+      "text": "“Thank you for this information,” said he. “May I see your father if I call to-morrow?”",
+      "modern": "\"Thank you for this information,\" he said. \"May I see your father if I visit tomorrow?\""
     },
     {
       "id": "p89",
-      "text": "“I am afraid the doctor won’t allow it.”"
+      "text": "“I am afraid the doctor won’t allow it.”",
+      "modern": "“I am worried the doctor will not let it happen.”"
     },
     {
       "id": "p90",
-      "text": "“The doctor?”"
+      "text": "“The doctor?”",
+      "modern": "“The doctor?”"
     },
     {
       "id": "p91",
-      "text": "“Yes, have you not heard? Poor father has never been strong for years back, but this has broken him down completely. He has taken to his bed, and Dr. Willows says that he is a wreck and that his nervous system is shattered. Mr. McCarthy was the only man alive who had known dad in the old days in Victoria.”"
+      "text": "“Yes, have you not heard? Poor father has never been strong for years back, but this has broken him down completely. He has taken to his bed, and Dr. Willows says that he is a wreck and that his nervous system is shattered. Mr. McCarthy was the only man alive who had known dad in the old days in Victoria.”",
+      "modern": "“Yes, have you not heard? My poor father has been weak for years, but this has totally ruined his health. He is now stuck in bed, and Dr. Willows says he is ruined and his nerves are destroyed. Mr. McCarthy was the only living man who had known dad back in the old days in Victoria.”"
     },
     {
       "id": "p92",
-      "text": "“Ha! In Victoria! That is important.”"
+      "text": "“Ha! In Victoria! That is important.”",
+      "modern": "“Ah! In Victoria! That matters.”"
     },
     {
       "id": "p93",
-      "text": "“Yes, at the mines.”"
+      "text": "“Yes, at the mines.”",
+      "modern": "“Yes, at the mines.”"
     },
     {
       "id": "p94",
-      "text": "“Quite so; at the gold-mines, where, as I understand, Mr. Turner made his money.”"
+      "text": "“Quite so; at the gold-mines, where, as I understand, Mr. Turner made his money.”",
+      "modern": "“Indeed; at the gold mines, where, as I understand, Mr. Turner made his wealth.”"
     },
     {
       "id": "p95",
-      "text": "“Yes, certainly.”"
+      "text": "“Yes, certainly.”",
+      "modern": "“Yes, certainly.”"
     },
     {
       "id": "p96",
-      "text": "“Thank you, Miss Turner. You have been of material assistance to me.”"
+      "text": "“Thank you, Miss Turner. You have been of material assistance to me.”",
+      "modern": "“Thank you, Miss Turner. You have been a great help to me.”"
     },
     {
       "id": "p97",
-      "text": "“You will tell me if you have any news to-morrow. No doubt you will go to the prison to see James. Oh, if you do, Mr. Holmes, do tell him that I know him to be innocent.”"
+      "text": "“You will tell me if you have any news to-morrow. No doubt you will go to the prison to see James. Oh, if you do, Mr. Holmes, do tell him that I know him to be innocent.”",
+      "modern": "\"You will tell me tomorrow if you hear any news. No doubt you will go to the prison to see James. Oh, if you do, Mr. Holmes, please tell him that I know he is innocent.\""
     },
     {
       "id": "p98",
-      "text": "“I will, Miss Turner.”"
+      "text": "“I will, Miss Turner.”",
+      "modern": "\"I will, Miss Turner.\""
     },
     {
       "id": "p99",
-      "text": "“I must go home now, for dad is very ill, and he misses me so if I leave him. Good-bye, and God help you in your undertaking.” She hurried from the room as impulsively as she had entered, and we heard the wheels of her carriage rattle off down the street."
+      "text": "“I must go home now, for dad is very ill, and he misses me so if I leave him. Good-bye, and God help you in your undertaking.” She hurried from the room as impulsively as she had entered, and we heard the wheels of her carriage rattle off down the street.",
+      "modern": "\"I must go home now, because Dad is very ill, and he misses me a lot when I am away. Goodbye, and God help you with your mission.\" She hurried out of the room just as quickly as she had entered, and we heard the wheels of her carriage rattling away down the street."
     },
     {
       "id": "p100",
-      "text": "“I am ashamed of you, Holmes,” said Lestrade with dignity after a few minutes’ silence. “Why should you raise up hopes which you are bound to disappoint? I am not over-tender of heart, but I call it cruel.”"
+      "text": "“I am ashamed of you, Holmes,” said Lestrade with dignity after a few minutes’ silence. “Why should you raise up hopes which you are bound to disappoint? I am not over-tender of heart, but I call it cruel.”",
+      "modern": "\"I am disappointed in you, Holmes,\" Lestrade said with dignity after a few minutes of silence. \"Why should you raise up hopes that you are sure to crush? I am not a very soft-hearted person, but I call that cruel.\""
     },
     {
       "id": "p101",
-      "text": "“I think that I see my way to clearing James McCarthy,” said Holmes. “Have you an order to see him in prison?”"
+      "text": "“I think that I see my way to clearing James McCarthy,” said Holmes. “Have you an order to see him in prison?”",
+      "modern": "\"I think I can see a way to clear James McCarthy,\" said Holmes. \"Do you have a pass to see him in prison?\""
     },
     {
       "id": "p102",
-      "text": "“Yes, but only for you and me.”"
+      "text": "“Yes, but only for you and me.”",
+      "modern": "\"Yes, but only for you and me.\""
     },
     {
       "id": "p103",
-      "text": "“Then I shall reconsider my resolution about going out. We have still time to take a train to Hereford and see him to-night?”"
+      "text": "“Then I shall reconsider my resolution about going out. We have still time to take a train to Hereford and see him to-night?”",
+      "modern": "\"Then I will change my mind about staying in. Do we still have time to catch a train to Hereford and see him tonight?\""
     },
     {
       "id": "p104",
-      "text": "“Ample.”"
+      "text": "“Ample.”",
+      "modern": "\"Plenty of time.\""
     },
     {
       "id": "p105",
-      "text": "“Then let us do so. Watson, I fear that you will find it very slow, but I shall only be away a couple of hours.”"
+      "text": "“Then let us do so. Watson, I fear that you will find it very slow, but I shall only be away a couple of hours.”",
+      "modern": "\"Then let us do that. Watson, I am afraid you will find it very boring, but I will only be gone for two hours.\""
     },
     {
       "id": "p106",
-      "text": "I walked down to the station with them, and then wandered through the streets of the little town, finally returning to the hotel, where I lay upon the sofa and tried to interest myself in a yellow-backed novel. The puny plot of the story was so thin, however, when compared to the deep mystery through which we were groping, and I found my attention wander so continually from the action to the fact, that I at last flung it across the room and gave myself up entirely to a consideration of the events of the day. Supposing that this unhappy young man’s story were absolutely true, then what hellish thing, what absolutely unforeseen and extraordinary calamity could have occurred between the time when he parted from his father, and the moment when, drawn back by his screams, he rushed into the glade? It was something terrible and deadly. What could it be? Might not the nature of the injuries reveal something to my medical instincts? I rang the bell and called for the weekly county paper, which contained a verbatim account of the inquest. In the surgeon’s deposition it was stated that the posterior third of the left parietal bone and the left half of the occipital bone had been shattered by a heavy blow from a blunt weapon. I marked the spot upon my own head. Clearly such a blow must have been struck from behind. That was to some extent in favour of the accused, as when seen quarrelling he was face to face with his father. Still, it did not go for very much, for the older man might have turned his back before the blow fell. Still, it might be worth while to call Holmes’ attention to it. Then there was the peculiar dying reference to a rat. What could that mean? It could not be delirium. A man dying from a sudden blow does not commonly become delirious. No, it was more likely to be an attempt to explain how he met his fate. But what could it indicate? I cudgelled my brains to find some possible explanation. And then the incident of the grey cloth seen by young McCarthy. If that were true the murderer must have dropped some part of his dress, presumably his overcoat, in his flight, and must have had the hardihood to return and to carry it away at the instant when the son was kneeling with his back turned not a dozen paces off. What a tissue of mysteries and improbabilities the whole thing was! I did not wonder at Lestrade’s opinion, and yet I had so much faith in Sherlock Holmes’ insight that I could not lose hope as long as every fresh fact seemed to strengthen his conviction of young McCarthy’s innocence."
+      "text": "I walked down to the station with them, and then wandered through the streets of the little town, finally returning to the hotel, where I lay upon the sofa and tried to interest myself in a yellow-backed novel. The puny plot of the story was so thin, however, when compared to the deep mystery through which we were groping, and I found my attention wander so continually from the action to the fact, that I at last flung it across the room and gave myself up entirely to a consideration of the events of the day. Supposing that this unhappy young man’s story were absolutely true, then what hellish thing, what absolutely unforeseen and extraordinary calamity could have occurred between the time when he parted from his father, and the moment when, drawn back by his screams, he rushed into the glade? It was something terrible and deadly. What could it be? Might not the nature of the injuries reveal something to my medical instincts? I rang the bell and called for the weekly county paper, which contained a verbatim account of the inquest. In the surgeon’s deposition it was stated that the posterior third of the left parietal bone and the left half of the occipital bone had been shattered by a heavy blow from a blunt weapon. I marked the spot upon my own head. Clearly such a blow must have been struck from behind. That was to some extent in favour of the accused, as when seen quarrelling he was face to face with his father. Still, it did not go for very much, for the older man might have turned his back before the blow fell. Still, it might be worth while to call Holmes’ attention to it. Then there was the peculiar dying reference to a rat. What could that mean? It could not be delirium. A man dying from a sudden blow does not commonly become delirious. No, it was more likely to be an attempt to explain how he met his fate. But what could it indicate? I cudgelled my brains to find some possible explanation. And then the incident of the grey cloth seen by young McCarthy. If that were true the murderer must have dropped some part of his dress, presumably his overcoat, in his flight, and must have had the hardihood to return and to carry it away at the instant when the son was kneeling with his back turned not a dozen paces off. What a tissue of mysteries and improbabilities the whole thing was! I did not wonder at Lestrade’s opinion, and yet I had so much faith in Sherlock Holmes’ insight that I could not lose hope as long as every fresh fact seemed to strengthen his conviction of young McCarthy’s innocence.",
+      "modern": "I walked down to the station with them. Then I walked through the streets of the small town and finally went back to the hotel. I lay on the sofa and tried to get interested in a cheap novel with a yellow paper cover. However, the weak plot of the story seemed so poor when compared to the deep mystery we were trying to solve. My mind kept wandering from the story in the book to the facts of the case. At last, I threw the book across the room and spent all my time thinking about the events of the day. If the sad story told by the young man was totally true, then what evil thing, what totally unexpected and strange disaster, could have happened between the time he left his father and the moment he ran back into the clearing after hearing his screams? It was something terrible and deadly. What could it be? Might not the kind of injuries tell me something using my medical knowledge? I rang the bell and asked for the local weekly newspaper, which had a word-for-word report of the inquest. The doctor's statement said that the back part of the left side of the skull and the left half of the back of the skull had been smashed by a heavy blow from a flat-sided weapon. I touched the spot on my own head. Clearly, such a blow must have been hit from behind. That helped the accused person a bit, because when they were seen arguing, he was facing his father. Still, it did not mean very much, because the older man might have turned his back before the blow landed. Even so, it might be worth pointing out to Holmes. Then there was the strange dying mention of a rat. What could that mean? It could not be a feverish confusion. A man dying from a sudden blow does not usually become delirious. No, it was more likely an attempt to explain how he met his death. But what could it point to? I thought very hard to try to find any possible explanation. And then there was the detail of the grey cloth seen by young McCarthy. If that was true, the murderer must have dropped a piece of his clothing, likely his overcoat, as he ran away. He must also have been brave enough to come back and pick it up at the very moment when the son was kneeling with his back turned not twelve paces away. What a bundle of mysteries and unlikely things the whole case was! I was not surprised by what Lestrade thought. Yet, I had so much faith in Sherlock Holmes' cleverness that I could not lose hope, especially as every new fact seemed to make him more sure that young McCarthy was innocent."
     },
     {
       "id": "p107",
-      "text": "It was late before Sherlock Holmes returned. He came back alone, for Lestrade was staying in lodgings in the town."
+      "text": "It was late before Sherlock Holmes returned. He came back alone, for Lestrade was staying in lodgings in the town.",
+      "modern": "It was late when Sherlock Holmes came back. He returned by himself, because Lestrade was staying in rented rooms in the town."
     },
     {
       "id": "p108",
-      "text": "“The glass still keeps very high,” he remarked as he sat down. “It is of importance that it should not rain before we are able to go over the ground. On the other hand, a man should be at his very best and keenest for such nice work as that, and I did not wish to do it when fagged by a long journey. I have seen young McCarthy.”"
+      "text": "“The glass still keeps very high,” he remarked as he sat down. “It is of importance that it should not rain before we are able to go over the ground. On the other hand, a man should be at his very best and keenest for such nice work as that, and I did not wish to do it when fagged by a long journey. I have seen young McCarthy.”",
+      "modern": "\"The air pressure on the barometer is still very high,\" he said as he sat down. \"It is important that it does not rain before we are able to examine the ground. On the other hand, a man must be at his very best and sharpest for such careful work as that, and I did not want to do it when tired out by a long journey. I have seen young McCarthy.\""
     },
     {
       "id": "p109",
-      "text": "“And what did you learn from him?”"
+      "text": "“And what did you learn from him?”",
+      "modern": "\"And what did you learn from him?\""
     },
     {
       "id": "p110",
-      "text": "“Nothing.”"
+      "text": "“Nothing.”",
+      "modern": "\"Nothing.\""
     },
     {
       "id": "p111",
-      "text": "“Could he throw no light?”"
+      "text": "“Could he throw no light?”",
+      "modern": "\"Could he shed no light on it?\""
     },
     {
       "id": "p112",
-      "text": "“None at all. I was inclined to think at one time that he knew who had done it and was screening him or her, but I am convinced now that he is as puzzled as everyone else. He is not a very quick-witted youth, though comely to look at and, I should think, sound at heart.”"
+      "text": "“None at all. I was inclined to think at one time that he knew who had done it and was screening him or her, but I am convinced now that he is as puzzled as everyone else. He is not a very quick-witted youth, though comely to look at and, I should think, sound at heart.”",
+      "modern": "\"None at all. For a while, I was inclined to think that he knew who did it and was protecting a man or woman, but now I am sure that he is just as confused as everyone else. He is not a very bright young man, though he is good-looking and, I would say, a good person at heart.\""
     },
     {
       "id": "p113",
-      "text": "“I cannot admire his taste,” I remarked, “if it is indeed a fact that he was averse to a marriage with so charming a young lady as this Miss Turner.”"
+      "text": "“I cannot admire his taste,” I remarked, “if it is indeed a fact that he was averse to a marriage with so charming a young lady as this Miss Turner.”",
+      "modern": "I said, \"I cannot praise his good sense, if it is true that he did not want to marry such a lovely young woman as Miss Turner.\""
     },
     {
       "id": "p114",
-      "text": "“Ah, thereby hangs a rather painful tale. This fellow is madly, insanely, in love with her, but some two years ago, when he was only a lad, and before he really knew her, for she had been away five years at a boarding-school, what does the idiot do but get into the clutches of a barmaid in Bristol and marry her at a registry office? No one knows a word of the matter, but you can imagine how maddening it must be to him to be upbraided for not doing what he would give his very eyes to do, but what he knows to be absolutely impossible. It was sheer frenzy of this sort which made him throw his hands up into the air when his father, at their last interview, was goading him on to propose to Miss Turner. On the other hand, he had no means of supporting himself, and his father, who was by all accounts a very hard man, would have thrown him over utterly had he known the truth. It was with his barmaid wife that he had spent the last three days in Bristol, and his father did not know where he was. Mark that point. It is of importance. Good has come out of evil, however, for the barmaid, finding from the papers that he is in serious trouble and likely to be hanged, has thrown him over utterly and has written to him to say that she has a husband already in the Bermuda Dockyard, so that there is really no tie between them. I think that that bit of news has consoled young McCarthy for all that he has suffered.”"
+      "text": "“Ah, thereby hangs a rather painful tale. This fellow is madly, insanely, in love with her, but some two years ago, when he was only a lad, and before he really knew her, for she had been away five years at a boarding-school, what does the idiot do but get into the clutches of a barmaid in Bristol and marry her at a registry office? No one knows a word of the matter, but you can imagine how maddening it must be to him to be upbraided for not doing what he would give his very eyes to do, but what he knows to be absolutely impossible. It was sheer frenzy of this sort which made him throw his hands up into the air when his father, at their last interview, was goading him on to propose to Miss Turner. On the other hand, he had no means of supporting himself, and his father, who was by all accounts a very hard man, would have thrown him over utterly had he known the truth. It was with his barmaid wife that he had spent the last three days in Bristol, and his father did not know where he was. Mark that point. It is of importance. Good has come out of evil, however, for the barmaid, finding from the papers that he is in serious trouble and likely to be hanged, has thrown him over utterly and has written to him to say that she has a husband already in the Bermuda Dockyard, so that there is really no tie between them. I think that that bit of news has consoled young McCarthy for all that he has suffered.”",
+      "modern": "\"Ah, there is a rather sad story behind that. This young man is wildly and crazily in love with her. But about two years ago, when he was just a boy and before he really knew her because she had been away at boarding school for five years, the fool went and got trapped by a barmaid in Bristol and married her at a registry office. No one knows a single word about it. But you can imagine how driving mad it must be for him to be blamed for not doing what he would give his very eyes to do, while knowing it is completely impossible. It was just this kind of madness that made him throw his hands up in the air when his father, at their last meeting, was pushing him to propose to Miss Turner. On the other hand, he had no money to live on. His father, who everyone says was a very harsh man, would have totally abandoned him if he had known the truth. He had spent the last three days with his barmaid wife in Bristol, and his father did not know where he was. Pay attention to that detail. It is important. However, good has come out of bad. The barmaid saw in the newspapers that he is in deep trouble and might be hanged. So she has completely abandoned him. She has written to tell him that she already has a husband who works in the Bermuda Dockyard, meaning there is truly no bond between them. I think that piece of news has comforted young McCarthy for all the pain he has gone through.\""
     },
     {
       "id": "p115",
-      "text": "“But if he is innocent, who has done it?”"
+      "text": "“But if he is innocent, who has done it?”",
+      "modern": "\"But if he is not guilty, who did it?\""
     },
     {
       "id": "p116",
-      "text": "“Ah! who? I would call your attention very particularly to two points. One is that the murdered man had an appointment with someone at the pool, and that the someone could not have been his son, for his son was away, and he did not know when he would return. The second is that the murdered man was heard to cry ‘Cooee!’ before he knew that his son had returned. Those are the crucial points upon which the case depends. And now let us talk about George Meredith, if you please, and we shall leave all minor matters until to-morrow.”"
+      "text": "“Ah! who? I would call your attention very particularly to two points. One is that the murdered man had an appointment with someone at the pool, and that the someone could not have been his son, for his son was away, and he did not know when he would return. The second is that the murdered man was heard to cry ‘Cooee!’ before he knew that his son had returned. Those are the crucial points upon which the case depends. And now let us talk about George Meredith, if you please, and we shall leave all minor matters until to-morrow.”",
+      "modern": "\"Ah, who? I want you to notice two points very carefully. One is that the murdered man had a meeting with someone at the pool. That person could not have been his son, because his son was away and did not know when he would come back. The second point is that the murdered man was heard shouting 'Cooee!' before he knew that his son had come back. Those are the key points the whole case rests on. And now, let us talk about George Meredith, please, and we can leave all smaller matters until tomorrow.\""
     },
     {
       "id": "p117",
-      "text": "There was no rain, as Holmes had foretold, and the morning broke bright and cloudless. At nine o’clock Lestrade called for us with the carriage, and we set off for Hatherley Farm and the Boscombe Pool."
+      "text": "There was no rain, as Holmes had foretold, and the morning broke bright and cloudless. At nine o’clock Lestrade called for us with the carriage, and we set off for Hatherley Farm and the Boscombe Pool.",
+      "modern": "There was no rain, just as Holmes had predicted, and the morning started bright and clear. At nine o'clock, Lestrade came to pick us up in a carriage, and we set off for Hatherley Farm and Boscombe Pool."
     },
     {
       "id": "p118",
-      "text": "“There is serious news this morning,” Lestrade observed. “It is said that Mr. Turner, of the Hall, is so ill that his life is despaired of.”"
+      "text": "“There is serious news this morning,” Lestrade observed. “It is said that Mr. Turner, of the Hall, is so ill that his life is despaired of.”",
+      "modern": "Lestrade remarked, \"There is serious news this morning. They say that Mr. Turner from the Hall is so sick that doctors do not expect him to live.\""
     },
     {
       "id": "p119",
-      "text": "“An elderly man, I presume?” said Holmes."
+      "text": "“An elderly man, I presume?” said Holmes.",
+      "modern": "Holmes asked, \"An older man, I suppose?\""
     },
     {
       "id": "p120",
-      "text": "“About sixty; but his constitution has been shattered by his life abroad, and he has been in failing health for some time. This business has had a very bad effect upon him. He was an old friend of McCarthy’s, and, I may add, a great benefactor to him, for I have learned that he gave him Hatherley Farm rent free.”"
+      "text": "“About sixty; but his constitution has been shattered by his life abroad, and he has been in failing health for some time. This business has had a very bad effect upon him. He was an old friend of McCarthy’s, and, I may add, a great benefactor to him, for I have learned that he gave him Hatherley Farm rent free.”",
+      "modern": "\"About sixty. But his health has been ruined by his life abroad, and he has been getting weaker for some time. This whole affair has affected him very badly. He was an old friend of McCarthy's, and I might add, a great helper to him, because I have learned that he let him live at Hatherley Farm without paying rent.\""
     },
     {
       "id": "p121",
-      "text": "“Indeed! That is interesting,” said Holmes."
+      "text": "“Indeed! That is interesting,” said Holmes.",
+      "modern": "“Really! That is interesting,” said Holmes."
     },
     {
       "id": "p122",
-      "text": "“Oh, yes! In a hundred other ways he has helped him. Everybody about here speaks of his kindness to him.”"
+      "text": "“Oh, yes! In a hundred other ways he has helped him. Everybody about here speaks of his kindness to him.”",
+      "modern": "“Oh, yes! He has helped him in many other ways too. Everyone around here talks about how kind he has been to him.”"
     },
     {
       "id": "p123",
-      "text": "“Really! Does it not strike you as a little singular that this McCarthy, who appears to have had little of his own, and to have been under such obligations to Turner, should still talk of marrying his son to Turner’s daughter, who is, presumably, heiress to the estate, and that in such a very cocksure manner, as if it were merely a case of a proposal and all else would follow? It is the more strange, since we know that Turner himself was averse to the idea. The daughter told us as much. Do you not deduce something from that?”"
+      "text": "“Really! Does it not strike you as a little singular that this McCarthy, who appears to have had little of his own, and to have been under such obligations to Turner, should still talk of marrying his son to Turner’s daughter, who is, presumably, heiress to the estate, and that in such a very cocksure manner, as if it were merely a case of a proposal and all else would follow? It is the more strange, since we know that Turner himself was averse to the idea. The daughter told us as much. Do you not deduce something from that?”",
+      "modern": "“Really! Do you not find it a bit strange that McCarthy, who seems to have had little of his own and owed so much to Turner, still talked about marrying his son to Turner's daughter—who will likely inherit the estate—and was so very confident about it, as if he only had to ask and it would definitely happen? It is even stranger because we know Turner himself did not like the idea. The daughter told us as much. Do you not draw a conclusion from that?”"
     },
     {
       "id": "p124",
-      "text": "“We have got to the deductions and the inferences,” said Lestrade, winking at me. “I find it hard enough to tackle facts, Holmes, without flying away after theories and fancies.”"
+      "text": "“We have got to the deductions and the inferences,” said Lestrade, winking at me. “I find it hard enough to tackle facts, Holmes, without flying away after theories and fancies.”",
+      "modern": "“We have reached the stage of deductions and guesses,” said Lestrade, winking at me. “I find it hard enough to deal with facts, Holmes, without chasing after theories and ideas.”"
     },
     {
       "id": "p125",
-      "text": "“You are right,” said Holmes demurely; “you do find it very hard to tackle the facts.”"
+      "text": "“You are right,” said Holmes demurely; “you do find it very hard to tackle the facts.”",
+      "modern": "“You are right,” said Holmes quietly (in a sarcastic way); “you do find it very hard to deal with the facts.”"
     },
     {
       "id": "p126",
-      "text": "“Anyhow, I have grasped one fact which you seem to find it difficult to get hold of,” replied Lestrade with some warmth."
+      "text": "“Anyhow, I have grasped one fact which you seem to find it difficult to get hold of,” replied Lestrade with some warmth.",
+      "modern": "“Anyway, I have understood one fact that you seem to find hard to grasp,” replied Lestrade with some annoyance."
     },
     {
       "id": "p127",
-      "text": "“And that is—”"
+      "text": "“And that is—”",
+      "modern": "“And that is—”"
     },
     {
       "id": "p128",
-      "text": "“That McCarthy senior met his death from McCarthy junior and that all theories to the contrary are the merest moonshine.”"
+      "text": "“That McCarthy senior met his death from McCarthy junior and that all theories to the contrary are the merest moonshine.”",
+      "modern": "“That the older McCarthy was killed by the younger McCarthy, and that all theories saying otherwise are pure nonsense.”"
     },
     {
       "id": "p129",
-      "text": "“Well, moonshine is a brighter thing than fog,” said Holmes, laughing. “But I am very much mistaken if this is not Hatherley Farm upon the left.”"
+      "text": "“Well, moonshine is a brighter thing than fog,” said Holmes, laughing. “But I am very much mistaken if this is not Hatherley Farm upon the left.”",
+      "modern": "“Well, moonlight is brighter than fog,” said Holmes with a laugh. “But I will be very surprised if this is not Hatherley Farm on our left.”"
     },
     {
       "id": "p130",
-      "text": "“Yes, that is it.” It was a widespread, comfortable-looking building, two-storied, slate-roofed, with great yellow blotches of lichen upon the grey walls. The drawn blinds and the smokeless chimneys, however, gave it a stricken look, as though the weight of this horror still lay heavy upon it. We called at the door, when the maid, at Holmes’ request, showed us the boots which her master wore at the time of his death, and also a pair of the son’s, though not the pair which he had then had. Having measured these very carefully from seven or eight different points, Holmes desired to be led to the court-yard, from which we all followed the winding track which led to Boscombe Pool."
+      "text": "“Yes, that is it.” It was a widespread, comfortable-looking building, two-storied, slate-roofed, with great yellow blotches of lichen upon the grey walls. The drawn blinds and the smokeless chimneys, however, gave it a stricken look, as though the weight of this horror still lay heavy upon it. We called at the door, when the maid, at Holmes’ request, showed us the boots which her master wore at the time of his death, and also a pair of the son’s, though not the pair which he had then had. Having measured these very carefully from seven or eight different points, Holmes desired to be led to the court-yard, from which we all followed the winding track which led to Boscombe Pool.",
+      "modern": "“Yes, that is it.” It was a large, comfortable-looking house with two floors, a roof of slate, and big yellow patches of lichen on its grey walls. Still, the closed blinds and the cold chimneys made it look sad, as if the heavy weight of the recent horror was still upon it. We knocked at the door, and at Holmes's request, the maid showed us the boots her master wore when he died, as well as a pair belonging to the son, though not the ones he wore then. Holmes measured these very carefully from seven or eight different spots. Then he asked to be taken to the yard, and from there we all followed the winding path that led to Boscombe Pool."
     },
     {
       "id": "p131",
-      "text": "Sherlock Holmes was transformed when he was hot upon such a scent as this. Men who had only known the quiet thinker and logician of Baker Street would have failed to recognise him. His face flushed and darkened. His brows were drawn into two hard black lines, while his eyes shone out from beneath them with a steely glitter. His face was bent downward, his shoulders bowed, his lips compressed, and the veins stood out like whipcord in his long, sinewy neck. His nostrils seemed to dilate with a purely animal lust for the chase, and his mind was so absolutely concentrated upon the matter before him that a question or remark fell unheeded upon his ears, or, at the most, only provoked a quick, impatient snarl in reply. Swiftly and silently he made his way along the track which ran through the meadows, and so by way of the woods to the Boscombe Pool. It was damp, marshy ground, as is all that district, and there were marks of many feet, both upon the path and amid the short grass which bounded it on either side. Sometimes Holmes would hurry on, sometimes stop dead, and once he made quite a little detour into the meadow. Lestrade and I walked behind him, the detective indifferent and contemptuous, while I watched my friend with the interest which sprang from the conviction that every one of his actions was directed towards a definite end."
+      "text": "Sherlock Holmes was transformed when he was hot upon such a scent as this. Men who had only known the quiet thinker and logician of Baker Street would have failed to recognise him. His face flushed and darkened. His brows were drawn into two hard black lines, while his eyes shone out from beneath them with a steely glitter. His face was bent downward, his shoulders bowed, his lips compressed, and the veins stood out like whipcord in his long, sinewy neck. His nostrils seemed to dilate with a purely animal lust for the chase, and his mind was so absolutely concentrated upon the matter before him that a question or remark fell unheeded upon his ears, or, at the most, only provoked a quick, impatient snarl in reply. Swiftly and silently he made his way along the track which ran through the meadows, and so by way of the woods to the Boscombe Pool. It was damp, marshy ground, as is all that district, and there were marks of many feet, both upon the path and amid the short grass which bounded it on either side. Sometimes Holmes would hurry on, sometimes stop dead, and once he made quite a little detour into the meadow. Lestrade and I walked behind him, the detective indifferent and contemptuous, while I watched my friend with the interest which sprang from the conviction that every one of his actions was directed towards a definite end.",
+      "modern": "Sherlock Holmes changed completely when he was on a hot trail like this. People who only knew the quiet thinker and logician from Baker Street would not have known him. His face went red and dark. His eyebrows formed two hard black lines, and his eyes shone from beneath them like steel. His face pointed down, his shoulders were bent, his lips were tightly shut, and the veins stood out like rope on his long, strong neck. His nose seemed to flare with a wild, animal desire for the hunt. His mind was so totally focused on his work that if someone spoke to him or asked a question, he did not hear it, or at most he just gave a quick, angry growl. He moved fast and silently along the path through the fields and into the woods toward Boscombe Pool. The ground was wet and marshy, like the whole area, and there were many footprints on the path and in the short grass on both sides. Sometimes Holmes hurried on, sometimes he stopped completely, and once he walked off into the meadow for a short loop. Lestrade and I walked behind him. The detective did not care and acted superior, while I watched my friend with deep interest, sure that everything he did had a clear purpose."
     },
     {
       "id": "p132",
-      "text": "The Boscombe Pool, which is a little reed-girt sheet of water some fifty yards across, is situated at the boundary between the Hatherley Farm and the private park of the wealthy Mr. Turner. Above the woods which lined it upon the farther side we could see the red, jutting pinnacles which marked the site of the rich landowner’s dwelling. On the Hatherley side of the pool the woods grew very thick, and there was a narrow belt of sodden grass twenty paces across between the edge of the trees and the reeds which lined the lake. Lestrade showed us the exact spot at which the body had been found, and, indeed, so moist was the ground, that I could plainly see the traces which had been left by the fall of the stricken man. To Holmes, as I could see by his eager face and peering eyes, very many other things were to be read upon the trampled grass. He ran round, like a dog who is picking up a scent, and then turned upon my companion."
+      "text": "The Boscombe Pool, which is a little reed-girt sheet of water some fifty yards across, is situated at the boundary between the Hatherley Farm and the private park of the wealthy Mr. Turner. Above the woods which lined it upon the farther side we could see the red, jutting pinnacles which marked the site of the rich landowner’s dwelling. On the Hatherley side of the pool the woods grew very thick, and there was a narrow belt of sodden grass twenty paces across between the edge of the trees and the reeds which lined the lake. Lestrade showed us the exact spot at which the body had been found, and, indeed, so moist was the ground, that I could plainly see the traces which had been left by the fall of the stricken man. To Holmes, as I could see by his eager face and peering eyes, very many other things were to be read upon the trampled grass. He ran round, like a dog who is picking up a scent, and then turned upon my companion.",
+      "modern": "Boscombe Pool is a small body of water about fifty yards wide, surrounded by reeds, and it sits on the line between Hatherley Farm and the private park of the rich Mr. Turner. Above the woods on the far side, we could see the red, pointed tops of the rich landowner's house. On the Hatherley side of the pool, the woods were very thick, and there was a narrow strip of wet grass twenty paces wide between the trees and the reeds at the lake's edge. Lestrade showed us the exact spot where the body was found. The ground was so wet that I could clearly see the marks left when the dead man fell. Holmes had an eager face and searching eyes, and I could tell he was reading many other things in the trampled grass. He ran around like a dog trying to find a smell, and then he turned to my companion."
     },
     {
       "id": "p133",
-      "text": "“What did you go into the pool for?” he asked."
+      "text": "“What did you go into the pool for?” he asked.",
+      "modern": "“Why did you go into the pool?” he asked."
     },
     {
       "id": "p134",
-      "text": "“I fished about with a rake. I thought there might be some weapon or other trace. But how on earth—”"
+      "text": "“I fished about with a rake. I thought there might be some weapon or other trace. But how on earth—”",
+      "modern": "“I poked around with a rake. I thought there might be a weapon or some other clue. But how on earth—”"
     },
     {
       "id": "p135",
-      "text": "“Oh, tut, tut! I have no time! That left foot of yours with its inward twist is all over the place. A mole could trace it, and there it vanishes among the reeds. Oh, how simple it would all have been had I been here before they came like a herd of buffalo and wallowed all over it. Here is where the party with the lodge-keeper came, and they have covered all tracks for six or eight feet round the body. But here are three separate tracks of the same feet.” He drew out a lens and lay down upon his waterproof to have a better view, talking all the time rather to himself than to us. “These are young McCarthy’s feet. Twice he was walking, and once he ran swiftly, so that the soles are deeply marked and the heels hardly visible. That bears out his story. He ran when he saw his father on the ground. Then here are the father’s feet as he paced up and down. What is this, then? It is the butt-end of the gun as the son stood listening. And this? Ha, ha! What have we here? Tiptoes! tiptoes! Square, too, quite unusual boots! They come, they go, they come again—of course that was for the cloak. Now where did they come from?” He ran up and down, sometimes losing, sometimes finding the track until we were well within the edge of the wood and under the shadow of a great beech, the largest tree in the neighbourhood. Holmes traced his way to the farther side of this and lay down once more upon his face with a little cry of satisfaction. For a long time he remained there, turning over the leaves and dried sticks, gathering up what seemed to me to be dust into an envelope and examining with his lens not only the ground but even the bark of the tree as far as he could reach. A jagged stone was lying among the moss, and this also he carefully examined and retained. Then he followed a pathway through the wood until he came to the high road, where all traces were lost."
+      "text": "“Oh, tut, tut! I have no time! That left foot of yours with its inward twist is all over the place. A mole could trace it, and there it vanishes among the reeds. Oh, how simple it would all have been had I been here before they came like a herd of buffalo and wallowed all over it. Here is where the party with the lodge-keeper came, and they have covered all tracks for six or eight feet round the body. But here are three separate tracks of the same feet.” He drew out a lens and lay down upon his waterproof to have a better view, talking all the time rather to himself than to us. “These are young McCarthy’s feet. Twice he was walking, and once he ran swiftly, so that the soles are deeply marked and the heels hardly visible. That bears out his story. He ran when he saw his father on the ground. Then here are the father’s feet as he paced up and down. What is this, then? It is the butt-end of the gun as the son stood listening. And this? Ha, ha! What have we here? Tiptoes! tiptoes! Square, too, quite unusual boots! They come, they go, they come again—of course that was for the cloak. Now where did they come from?” He ran up and down, sometimes losing, sometimes finding the track until we were well within the edge of the wood and under the shadow of a great beech, the largest tree in the neighbourhood. Holmes traced his way to the farther side of this and lay down once more upon his face with a little cry of satisfaction. For a long time he remained there, turning over the leaves and dried sticks, gathering up what seemed to me to be dust into an envelope and examining with his lens not only the ground but even the bark of the tree as far as he could reach. A jagged stone was lying among the moss, and this also he carefully examined and retained. Then he followed a pathway through the wood until he came to the high road, where all traces were lost.",
+      "modern": "“Oh, come on! I have no time! That left foot of yours turns inward and it is marked all over the place. A blind mole could track it, and then it disappears among the reeds. Oh, how easy all of this would have been if I had got here before they trampled all over it like a herd of buffalo. This is where the group with the gatekeeper came, and they ruined all the tracks for six or eight feet around the body. But here are three separate sets of prints from the same feet.” He took out a magnifying glass and lay down on his waterproof sheet to see better, talking mostly to himself rather than to us. “These are young McCarthy's feet. Twice he walked, and once he ran fast, so the soles are dug in deep and the heels are hard to see. That fits his story. He ran when he saw his father on the ground. Then here are the father's feet as he walked back and forth. Now what is this? It is the bottom of the gun where the son stood and listened. And this? Ha, ha! What do we have here? Tiptoes! Tiptoes! Square boots too, which is very strange! They come, they go, they come back—that was obviously for the cloak. Now where did they come from?” He ran back and forth, sometimes losing the trail and sometimes finding it, until we were well inside the edge of the woods in the shadow of a huge beech tree, the biggest tree nearby. Holmes followed the tracks to the far side of it and lay down flat on his face again with a little cry of joy. He stayed there for a long time, turning over leaves and dry sticks, putting what looked like dust into an envelope, and using his glass to look not only at the ground but even at the tree bark as high as he could reach. He found a sharp stone in the moss, and he checked that carefully and kept it too. Then he followed a path through the woods until he reached the main road, where all tracks disappeared."
     },
     {
       "id": "p136",
-      "text": "“It has been a case of considerable interest,” he remarked, returning to his natural manner. “I fancy that this grey house on the right must be the lodge. I think that I will go in and have a word with Moran, and perhaps write a little note. Having done that, we may drive back to our luncheon. You may walk to the cab, and I shall be with you presently.”"
+      "text": "“It has been a case of considerable interest,” he remarked, returning to his natural manner. “I fancy that this grey house on the right must be the lodge. I think that I will go in and have a word with Moran, and perhaps write a little note. Having done that, we may drive back to our luncheon. You may walk to the cab, and I shall be with you presently.”",
+      "modern": "“This has been a very interesting case,” he said, going back to his usual manner. “I think that grey house on the right must be the gatehouse. I think I will go inside and have a word with Moran, and maybe write a quick note. Once I do that, we can drive back for lunch. You can walk to the cab, and I will be with you in a moment.”"
     },
     {
       "id": "p137",
-      "text": "It was about ten minutes before we regained our cab and drove back into Ross, Holmes still carrying with him the stone which he had picked up in the wood."
+      "text": "It was about ten minutes before we regained our cab and drove back into Ross, Holmes still carrying with him the stone which he had picked up in the wood.",
+      "modern": "About ten minutes later, we got back into our cab and drove back to Ross. Holmes was still carrying the stone he had picked up in the wood."
     },
     {
       "id": "p138",
-      "text": "“This may interest you, Lestrade,” he remarked, holding it out. “The murder was done with it.”"
+      "text": "“This may interest you, Lestrade,” he remarked, holding it out. “The murder was done with it.”",
+      "modern": "“This might interest you, Lestrade,” he said, holding it out. “The murder was committed with it.”"
     },
     {
       "id": "p139",
-      "text": "“I see no marks.”"
+      "text": "“I see no marks.”",
+      "modern": "“I cannot see any marks on it.”"
     },
     {
       "id": "p140",
-      "text": "“There are none.”"
+      "text": "“There are none.”",
+      "modern": "“There are not any.”"
     },
     {
       "id": "p141",
-      "text": "“How do you know, then?”"
+      "text": "“How do you know, then?”",
+      "modern": "“Then how do you know?”"
     },
     {
       "id": "p142",
-      "text": "“The grass was growing under it. It had only lain there a few days. There was no sign of a place whence it had been taken. It corresponds with the injuries. There is no sign of any other weapon.”"
+      "text": "“The grass was growing under it. It had only lain there a few days. There was no sign of a place whence it had been taken. It corresponds with the injuries. There is no sign of any other weapon.”",
+      "modern": "“The grass was growing underneath it. It had only been sitting there for a few days. There was no sign of the place where it had been taken from. It matches the wounds. There is no sign of any other weapon.”"
     },
     {
       "id": "p143",
-      "text": "“And the murderer?”"
+      "text": "“And the murderer?”",
+      "modern": "“And the murderer?”"
     },
     {
       "id": "p144",
-      "text": "“Is a tall man, left-handed, limps with the right leg, wears thick-soled shooting-boots and a grey cloak, smokes Indian cigars, uses a cigar-holder, and carries a blunt pen-knife in his pocket. There are several other indications, but these may be enough to aid us in our search.”"
+      "text": "“Is a tall man, left-handed, limps with the right leg, wears thick-soled shooting-boots and a grey cloak, smokes Indian cigars, uses a cigar-holder, and carries a blunt pen-knife in his pocket. There are several other indications, but these may be enough to aid us in our search.”",
+      "modern": "“Is a tall man, is left-handed, has a limp in his right leg, wears thick-soled shooting boots and a grey cloak, smokes Indian cigars, uses a cigar holder, and carries a dull pocket knife. There are several other clues, but these should be enough to help us with our search.”"
     },
     {
       "id": "p145",
-      "text": "Lestrade laughed. “I am afraid that I am still a sceptic,” he said. “Theories are all very well, but we have to deal with a hard-headed British jury.”"
+      "text": "Lestrade laughed. “I am afraid that I am still a sceptic,” he said. “Theories are all very well, but we have to deal with a hard-headed British jury.”",
+      "modern": "Lestrade laughed. He said, \"I am afraid I still doubt this. Theories are fine, but we have to deal with a practical British jury.\""
     },
     {
       "id": "p146",
-      "text": "“Nous verrons,” answered Holmes calmly. “You work your own method, and I shall work mine. I shall be busy this afternoon, and shall probably return to London by the evening train.”"
+      "text": "“Nous verrons,” answered Holmes calmly. “You work your own method, and I shall work mine. I shall be busy this afternoon, and shall probably return to London by the evening train.”",
+      "modern": "\"We shall see,\" answered Holmes calmly. \"You work your own way, and I will work mine. I will be busy this afternoon, and I will probably go back to London on the evening train.\""
     },
     {
       "id": "p147",
-      "text": "“And leave your case unfinished?”"
+      "text": "“And leave your case unfinished?”",
+      "modern": "\"And leave your case unfinished?\""
     },
     {
       "id": "p148",
-      "text": "“No, finished.”"
+      "text": "“No, finished.”",
+      "modern": "\"No, finished.\""
     },
     {
       "id": "p149",
-      "text": "“But the mystery?”"
+      "text": "“But the mystery?”",
+      "modern": "\"But what about the mystery?\""
     },
     {
       "id": "p150",
-      "text": "“It is solved.”"
+      "text": "“It is solved.”",
+      "modern": "\"It is solved.\""
     },
     {
       "id": "p151",
-      "text": "“Who was the criminal, then?”"
+      "text": "“Who was the criminal, then?”",
+      "modern": "\"Who was the criminal, then?\""
     },
     {
       "id": "p152",
-      "text": "“The gentleman I describe.”"
+      "text": "“The gentleman I describe.”",
+      "modern": "\"The gentleman I told you about.\""
     },
     {
       "id": "p153",
-      "text": "“But who is he?”"
+      "text": "“But who is he?”",
+      "modern": "“But who is he?”"
     },
     {
       "id": "p154",
-      "text": "“Surely it would not be difficult to find out. This is not such a populous neighbourhood.”"
+      "text": "“Surely it would not be difficult to find out. This is not such a populous neighbourhood.”",
+      "modern": "“Surely it would not be hard to find out. This area is not that crowded.”"
     },
     {
       "id": "p155",
-      "text": "Lestrade shrugged his shoulders. “I am a practical man,” he said, “and I really cannot undertake to go about the country looking for a left-handed gentleman with a game leg. I should become the laughing-stock of Scotland Yard.”"
+      "text": "Lestrade shrugged his shoulders. “I am a practical man,” he said, “and I really cannot undertake to go about the country looking for a left-handed gentleman with a game leg. I should become the laughing-stock of Scotland Yard.”",
+      "modern": "Lestrade shrugged. “I am a practical man,” he said, “and I really cannot go all over the country looking for a left-handed man with a bad leg. Scotland Yard would laugh at me.”"
     },
     {
       "id": "p156",
-      "text": "“All right,” said Holmes quietly. “I have given you the chance. Here are your lodgings. Good-bye. I shall drop you a line before I leave.”"
+      "text": "“All right,” said Holmes quietly. “I have given you the chance. Here are your lodgings. Good-bye. I shall drop you a line before I leave.”",
+      "modern": "“Very well,” Holmes said quietly. “I gave you the chance. Here is where you are staying. Good-bye. I will write to you before I leave.”"
     },
     {
       "id": "p157",
-      "text": "Having left Lestrade at his rooms, we drove to our hotel, where we found lunch upon the table. Holmes was silent and buried in thought with a pained expression upon his face, as one who finds himself in a perplexing position."
+      "text": "Having left Lestrade at his rooms, we drove to our hotel, where we found lunch upon the table. Holmes was silent and buried in thought with a pained expression upon his face, as one who finds himself in a perplexing position.",
+      "modern": "After we left Lestrade at his rooms, we drove to our hotel, where lunch was waiting on the table. Holmes was quiet and deep in thought. He looked upset, like a man who is in a very difficult situation."
     },
     {
       "id": "p158",
-      "text": "“Look here, Watson,” he said when the cloth was cleared “just sit down in this chair and let me preach to you for a little. I don’t know quite what to do, and I should value your advice. Light a cigar and let me expound.”"
+      "text": "“Look here, Watson,” he said when the cloth was cleared “just sit down in this chair and let me preach to you for a little. I don’t know quite what to do, and I should value your advice. Light a cigar and let me expound.”",
+      "modern": "“Look here, Watson,” he said after the table was cleared, “just sit in this chair and let me talk to you for a bit. I am not quite sure what to do, and I would really like your advice. Light a cigar and let me explain.”"
     },
     {
       "id": "p159",
-      "text": "“Pray do so.”"
+      "text": "“Pray do so.”",
+      "modern": "“Please do.”"
     },
     {
       "id": "p160",
-      "text": "“Well, now, in considering this case there are two points about young McCarthy’s narrative which struck us both instantly, although they impressed me in his favour and you against him. One was the fact that his father should, according to his account, cry ‘Cooee!’ before seeing him. The other was his singular dying reference to a rat. He mumbled several words, you understand, but that was all that caught the son’s ear. Now from this double point our research must commence, and we will begin it by presuming that what the lad says is absolutely true.”"
+      "text": "“Well, now, in considering this case there are two points about young McCarthy’s narrative which struck us both instantly, although they impressed me in his favour and you against him. One was the fact that his father should, according to his account, cry ‘Cooee!’ before seeing him. The other was his singular dying reference to a rat. He mumbled several words, you understand, but that was all that caught the son’s ear. Now from this double point our research must commence, and we will begin it by presuming that what the lad says is absolutely true.”",
+      "modern": "“Well now, when we look at this case, there are two parts of young McCarthy’s story that both of us noticed right away. They made me believe he is innocent, but they made you think he is guilty. One was the fact that, according to his story, his father shouted ‘Cooee!’ before he saw him. The other was his strange dying mention of a rat. He muttered several words, you see, but that was the only part the son heard. Now, our investigation must start from these two points. We will begin by assuming that everything the boy says is completely true.”"
     },
     {
       "id": "p161",
-      "text": "“What of this ‘Cooee!’ then?”"
+      "text": "“What of this ‘Cooee!’ then?”",
+      "modern": "“What about this shout of ‘Cooee!’ then?”"
     },
     {
       "id": "p162",
-      "text": "“Well, obviously it could not have been meant for the son. The son, as far as he knew, was in Bristol. It was mere chance that he was within earshot. The ‘Cooee!’ was meant to attract the attention of whoever it was that he had the appointment with. But ‘Cooee’ is a distinctly Australian cry, and one which is used between Australians. There is a strong presumption that the person whom McCarthy expected to meet him at Boscombe Pool was someone who had been in Australia.”"
+      "text": "“Well, obviously it could not have been meant for the son. The son, as far as he knew, was in Bristol. It was mere chance that he was within earshot. The ‘Cooee!’ was meant to attract the attention of whoever it was that he had the appointment with. But ‘Cooee’ is a distinctly Australian cry, and one which is used between Australians. There is a strong presumption that the person whom McCarthy expected to meet him at Boscombe Pool was someone who had been in Australia.”",
+      "modern": "“Well, clearly it could not have been meant for his son. As far as the father knew, his son was in Bristol. It was just luck that the son was close enough to hear. The shout was meant to get the attention of the person he had a meeting with. But ‘Cooee’ is a very Australian call, used by Australians. It is very likely that the person McCarthy expected to meet at Boscombe Pool had lived in Australia.”"
     },
     {
       "id": "p163",
-      "text": "“What of the rat, then?”"
+      "text": "“What of the rat, then?”",
+      "modern": "“What about the rat, then?”"
     },
     {
       "id": "p164",
-      "text": "Sherlock Holmes took a folded paper from his pocket and flattened it out on the table. “This is a map of the Colony of Victoria,” he said. “I wired to Bristol for it last night.” He put his hand over part of the map. “What do you read?”"
+      "text": "Sherlock Holmes took a folded paper from his pocket and flattened it out on the table. “This is a map of the Colony of Victoria,” he said. “I wired to Bristol for it last night.” He put his hand over part of the map. “What do you read?”",
+      "modern": "Sherlock Holmes took a folded paper from his pocket and laid it flat on the table. “This is a map of the Colony of Victoria,” he said. “I sent a telegram to Bristol for it last night.” He put his hand over part of the map. “What do you see?”"
     },
     {
       "id": "p165",
-      "text": "“ARAT,” I read."
+      "text": "“ARAT,” I read.",
+      "modern": "“ARAT,” I read."
     },
     {
       "id": "p166",
-      "text": "“And now?” He raised his hand."
+      "text": "“And now?” He raised his hand.",
+      "modern": "“And now?” He lifted his hand."
     },
     {
       "id": "p167",
-      "text": "“BALLARAT.”"
+      "text": "“BALLARAT.”",
+      "modern": "“BALLARAT.”"
     },
     {
       "id": "p168",
-      "text": "“Quite so. That was the word the man uttered, and of which his son only caught the last two syllables. He was trying to utter the name of his murderer. So and so, of Ballarat.”"
+      "text": "“Quite so. That was the word the man uttered, and of which his son only caught the last two syllables. He was trying to utter the name of his murderer. So and so, of Ballarat.”",
+      "modern": "“That is right. That was the word the man said, and his son only heard the last two parts of it. He was trying to say the name of the person who killed him. Someone from Ballarat.”"
     },
     {
       "id": "p169",
-      "text": "“It is wonderful!” I exclaimed."
+      "text": "“It is wonderful!” I exclaimed.",
+      "modern": "\"It is amazing!\" I cried."
     },
     {
       "id": "p170",
-      "text": "“It is obvious. And now, you see, I had narrowed the field down considerably. The possession of a grey garment was a third point which, granting the son’s statement to be correct, was a certainty. We have come now out of mere vagueness to the definite conception of an Australian from Ballarat with a grey cloak.”"
+      "text": "“It is obvious. And now, you see, I had narrowed the field down considerably. The possession of a grey garment was a third point which, granting the son’s statement to be correct, was a certainty. We have come now out of mere vagueness to the definite conception of an Australian from Ballarat with a grey cloak.”",
+      "modern": "\"It is clear. And now, you see, I had made the possibilities much smaller. Having a grey piece of clothing was a third fact which, if the son's story was true, was a sure thing. We have moved from simple guesswork to the clear idea of a man from Ballarat in Australia who wears a grey cloak.\""
     },
     {
       "id": "p171",
-      "text": "“Certainly.”"
+      "text": "“Certainly.”",
+      "modern": "\"Indeed.\""
     },
     {
       "id": "p172",
-      "text": "“And one who was at home in the district, for the pool can only be approached by the farm or by the estate, where strangers could hardly wander.”"
+      "text": "“And one who was at home in the district, for the pool can only be approached by the farm or by the estate, where strangers could hardly wander.”",
+      "modern": "\"And he knew the local area well, because the pool can only be reached through the farm or the estate, where people from outside would hardly walk around.\""
     },
     {
       "id": "p173",
-      "text": "“Quite so.”"
+      "text": "“Quite so.”",
+      "modern": "\"That is right.\""
     },
     {
       "id": "p174",
-      "text": "“Then comes our expedition of to-day. By an examination of the ground I gained the trifling details which I gave to that imbecile Lestrade, as to the personality of the criminal.”"
+      "text": "“Then comes our expedition of to-day. By an examination of the ground I gained the trifling details which I gave to that imbecile Lestrade, as to the personality of the criminal.”",
+      "modern": "\"Then came our trip today. By looking at the ground, I found the small details that I told to that foolish Lestrade about what the criminal was like.\""
     },
     {
       "id": "p175",
-      "text": "“But how did you gain them?”"
+      "text": "“But how did you gain them?”",
+      "modern": "\"But how did you find them?\""
     },
     {
       "id": "p176",
-      "text": "“You know my method. It is founded upon the observation of trifles.”"
+      "text": "“You know my method. It is founded upon the observation of trifles.”",
+      "modern": "\"You know how I work. It is based on noticing small things.\""
     },
     {
       "id": "p177",
-      "text": "“His height I know that you might roughly judge from the length of his stride. His boots, too, might be told from their traces.”"
+      "text": "“His height I know that you might roughly judge from the length of his stride. His boots, too, might be told from their traces.”",
+      "modern": "“I know you could roughly guess how tall he is from how long his steps are. You could also tell his boots from their footprints.”"
     },
     {
       "id": "p178",
-      "text": "“Yes, they were peculiar boots.”"
+      "text": "“Yes, they were peculiar boots.”",
+      "modern": "“Yes, those boots were unusual.”"
     },
     {
       "id": "p179",
-      "text": "“But his lameness?”"
+      "text": "“But his lameness?”",
+      "modern": "“But what about his limp?”"
     },
     {
       "id": "p180",
-      "text": "“The impression of his right foot was always less distinct than his left. He put less weight upon it. Why? Because he limped—he was lame.”"
+      "text": "“The impression of his right foot was always less distinct than his left. He put less weight upon it. Why? Because he limped—he was lame.”",
+      "modern": "“The mark of his right foot was always less clear than his left. He put less weight on it. Why? Because he limped—he was lame.”"
     },
     {
       "id": "p181",
-      "text": "“But his left-handedness.”"
+      "text": "“But his left-handedness.”",
+      "modern": "“But his being left-handed.”"
     },
     {
       "id": "p182",
-      "text": "“You were yourself struck by the nature of the injury as recorded by the surgeon at the inquest. The blow was struck from immediately behind, and yet was upon the left side. Now, how can that be unless it were by a left-handed man? He had stood behind that tree during the interview between the father and son. He had even smoked there. I found the ash of a cigar, which my special knowledge of tobacco ashes enables me to pronounce as an Indian cigar. I have, as you know, devoted some attention to this, and written a little monograph on the ashes of 140 different varieties of pipe, cigar, and cigarette tobacco. Having found the ash, I then looked round and discovered the stump among the moss where he had tossed it. It was an Indian cigar, of the variety which are rolled in Rotterdam.”"
+      "text": "“You were yourself struck by the nature of the injury as recorded by the surgeon at the inquest. The blow was struck from immediately behind, and yet was upon the left side. Now, how can that be unless it were by a left-handed man? He had stood behind that tree during the interview between the father and son. He had even smoked there. I found the ash of a cigar, which my special knowledge of tobacco ashes enables me to pronounce as an Indian cigar. I have, as you know, devoted some attention to this, and written a little monograph on the ashes of 140 different varieties of pipe, cigar, and cigarette tobacco. Having found the ash, I then looked round and discovered the stump among the moss where he had tossed it. It was an Indian cigar, of the variety which are rolled in Rotterdam.”",
+      "modern": "“You yourself noticed how the doctor described the wound at the inquest. The blow came from directly behind, yet it hit the left side. Now, how can that happen unless a left-handed man did it? He stood behind that tree while the father and son were talking. He even smoked there. I found cigar ash, and because of my special knowledge of tobacco ash, I can tell it is an Indian cigar. As you know, I have spent some time on this subject and written a small book on the ash of 140 different kinds of pipe, cigar, and cigarette tobacco. Once I found the ash, I looked around and spotted the leftover stump in the moss where he threw it. It was an Indian cigar of the kind that is rolled in Rotterdam.”"
     },
     {
       "id": "p183",
-      "text": "“And the cigar-holder?”"
+      "text": "“And the cigar-holder?”",
+      "modern": "“And the cigar holder?”"
     },
     {
       "id": "p184",
-      "text": "“I could see that the end had not been in his mouth. Therefore he used a holder. The tip had been cut off, not bitten off, but the cut was not a clean one, so I deduced a blunt pen-knife.”"
+      "text": "“I could see that the end had not been in his mouth. Therefore he used a holder. The tip had been cut off, not bitten off, but the cut was not a clean one, so I deduced a blunt pen-knife.”",
+      "modern": "“I could see that the end had not been in his mouth. So he used a holder. The tip was cut off, not bitten off, but the cut was not neat, so I guessed he used a dull pocketknife.”"
     },
     {
       "id": "p185",
-      "text": "“Holmes,” I said, “you have drawn a net round this man from which he cannot escape, and you have saved an innocent human life as truly as if you had cut the cord which was hanging him. I see the direction in which all this points. The culprit is—”"
+      "text": "“Holmes,” I said, “you have drawn a net round this man from which he cannot escape, and you have saved an innocent human life as truly as if you had cut the cord which was hanging him. I see the direction in which all this points. The culprit is—”",
+      "modern": "I said, \"Holmes, you have trapped this man so he cannot get away. You have saved an innocent life just as surely as if you had cut the rope at a hanging. I see where all this leads. The guilty person is—\""
     },
     {
       "id": "p186",
-      "text": "“Mr. John Turner,” cried the hotel waiter, opening the door of our sitting-room, and ushering in a visitor."
+      "text": "“Mr. John Turner,” cried the hotel waiter, opening the door of our sitting-room, and ushering in a visitor.",
+      "modern": "\"Mr. John Turner,\" shouted the hotel waiter, as he opened the door to our sitting-room and brought in a visitor."
     },
     {
       "id": "p187",
-      "text": "The man who entered was a strange and impressive figure. His slow, limping step and bowed shoulders gave the appearance of decrepitude, and yet his hard, deep-lined, craggy features, and his enormous limbs showed that he was possessed of unusual strength of body and of character. His tangled beard, grizzled hair, and outstanding, drooping eyebrows combined to give an air of dignity and power to his appearance, but his face was of an ashen white, while his lips and the corners of his nostrils were tinged with a shade of blue. It was clear to me at a glance that he was in the grip of some deadly and chronic disease."
+      "text": "The man who entered was a strange and impressive figure. His slow, limping step and bowed shoulders gave the appearance of decrepitude, and yet his hard, deep-lined, craggy features, and his enormous limbs showed that he was possessed of unusual strength of body and of character. His tangled beard, grizzled hair, and outstanding, drooping eyebrows combined to give an air of dignity and power to his appearance, but his face was of an ashen white, while his lips and the corners of his nostrils were tinged with a shade of blue. It was clear to me at a glance that he was in the grip of some deadly and chronic disease.",
+      "modern": "The man who walked in looked odd and striking. His slow, limping walk and bent shoulders made him look very old and weak. Yet his hard, deeply lined, rough face and huge arms and legs showed that he had great physical strength and a strong will. His messy beard, grey hair, and thick, drooping eyebrows gave him a look of dignity and power. At the same time, his face was as pale as ash, and his lips and the corners of his nose had a bluish tint. I could see right away that he was suffering from a serious, long-term illness."
     },
     {
       "id": "p188",
-      "text": "“Pray sit down on the sofa,” said Holmes gently. “You had my note?”"
+      "text": "“Pray sit down on the sofa,” said Holmes gently. “You had my note?”",
+      "modern": "\"Please sit down on the sofa,\" Holmes said softly. \"Did you get my note?\""
     },
     {
       "id": "p189",
-      "text": "“Yes, the lodge-keeper brought it up. You said that you wished to see me here to avoid scandal.”"
+      "text": "“Yes, the lodge-keeper brought it up. You said that you wished to see me here to avoid scandal.”",
+      "modern": "\"Yes, the gatekeeper brought it up. You said you wanted to see me here so people would not gossip.\""
     },
     {
       "id": "p190",
-      "text": "“I thought people would talk if I went to the Hall.”"
+      "text": "“I thought people would talk if I went to the Hall.”",
+      "modern": "\"I thought people would talk if I went to the Hall.\""
     },
     {
       "id": "p191",
-      "text": "“And why did you wish to see me?” He looked across at my companion with despair in his weary eyes, as though his question was already answered."
+      "text": "“And why did you wish to see me?” He looked across at my companion with despair in his weary eyes, as though his question was already answered.",
+      "modern": "\"And why did you want to see me?\" He looked at my friend with tired, hopeless eyes, as if he already knew the answer."
     },
     {
       "id": "p192",
-      "text": "“Yes,” said Holmes, answering the look rather than the words. “It is so. I know all about McCarthy.”"
+      "text": "“Yes,” said Holmes, answering the look rather than the words. “It is so. I know all about McCarthy.”",
+      "modern": "\"Yes,\" said Holmes, answering the look instead of the words. \"It is true. I know everything about McCarthy.\""
     },
     {
       "id": "p193",
-      "text": "The old man sank his face in his hands. “God help me!” he cried. “But I would not have let the young man come to harm. I give you my word that I would have spoken out if it went against him at the Assizes.”"
+      "text": "The old man sank his face in his hands. “God help me!” he cried. “But I would not have let the young man come to harm. I give you my word that I would have spoken out if it went against him at the Assizes.”",
+      "modern": "The old man put his face in his hands. \"God help me!\" he cried. \"But I would not have let the young man get hurt. I give you my word that I would have spoken up if the trial went against him.\""
     },
     {
       "id": "p194",
-      "text": "“I am glad to hear you say so,” said Holmes gravely."
+      "text": "“I am glad to hear you say so,” said Holmes gravely.",
+      "modern": "\"I am glad to hear you say that,\" said Holmes seriously."
     },
     {
       "id": "p195",
-      "text": "“I would have spoken now had it not been for my dear girl. It would break her heart—it will break her heart when she hears that I am arrested.”"
+      "text": "“I would have spoken now had it not been for my dear girl. It would break her heart—it will break her heart when she hears that I am arrested.”",
+      "modern": "\"I would have spoken now if it were not for my dear girl. It would break her heart—it will break her heart when she hears that I am arrested.\""
     },
     {
       "id": "p196",
-      "text": "“It may not come to that,” said Holmes."
+      "text": "“It may not come to that,” said Holmes.",
+      "modern": "\"It may not come to that,\" said Holmes."
     },
     {
       "id": "p197",
-      "text": "“What?”"
+      "text": "“What?”",
+      "modern": "\"What?\""
     },
     {
       "id": "p198",
-      "text": "“I am no official agent. I understand that it was your daughter who required my presence here, and I am acting in her interests. Young McCarthy must be got off, however.”"
+      "text": "“I am no official agent. I understand that it was your daughter who required my presence here, and I am acting in her interests. Young McCarthy must be got off, however.”",
+      "modern": "\"I am not a police officer. I understand that it was your daughter who asked me to come here, and I am working for her. Young McCarthy must still be freed, though.\""
     },
     {
       "id": "p199",
-      "text": "“I am a dying man,” said old Turner. “I have had diabetes for years. My doctor says it is a question whether I shall live a month. Yet I would rather die under my own roof than in a gaol.”"
+      "text": "“I am a dying man,” said old Turner. “I have had diabetes for years. My doctor says it is a question whether I shall live a month. Yet I would rather die under my own roof than in a gaol.”",
+      "modern": "\"I am a dying man,\" said old Turner. \"I have had diabetes for years. My doctor says I might not live a month. Still, I would rather die in my own home than in a prison.\""
     },
     {
       "id": "p200",
-      "text": "Holmes rose and sat down at the table with his pen in his hand and a bundle of paper before him. “Just tell us the truth,” he said. “I shall jot down the facts. You will sign it, and Watson here can witness it. Then I could produce your confession at the last extremity to save young McCarthy. I promise you that I shall not use it unless it is absolutely needed.”"
+      "text": "Holmes rose and sat down at the table with his pen in his hand and a bundle of paper before him. “Just tell us the truth,” he said. “I shall jot down the facts. You will sign it, and Watson here can witness it. Then I could produce your confession at the last extremity to save young McCarthy. I promise you that I shall not use it unless it is absolutely needed.”",
+      "modern": "Holmes stood up and sat at the table with a pen in his hand and a stack of paper in front of him. \"Just tell us the truth,\" he said. \"I will write down the facts. You will sign the paper, and Watson can sign as a witness. Then I can use your confession at the very last moment to save young McCarthy. I promise you that I will not use it unless it is totally necessary.\""
     },
     {
       "id": "p201",
-      "text": "“It’s as well,” said the old man; “it’s a question whether I shall live to the Assizes, so it matters little to me, but I should wish to spare Alice the shock. And now I will make the thing clear to you; it has been a long time in the acting, but will not take me long to tell."
+      "text": "“It’s as well,” said the old man; “it’s a question whether I shall live to the Assizes, so it matters little to me, but I should wish to spare Alice the shock. And now I will make the thing clear to you; it has been a long time in the acting, but will not take me long to tell.",
+      "modern": "“It is just as well,” said the old man. “I might not live until the trial, so it does not matter much to me, but I would like to save Alice from the shock. Now I will make the matter clear to you. It took a long time to happen, but it will not take me long to tell.”"
     },
     {
       "id": "p202",
-      "text": "“You didn’t know this dead man, McCarthy. He was a devil incarnate. I tell you that. God keep you out of the clutches of such a man as he. His grip has been upon me these twenty years, and he has blasted my life. I’ll tell you first how I came to be in his power."
+      "text": "“You didn’t know this dead man, McCarthy. He was a devil incarnate. I tell you that. God keep you out of the clutches of such a man as he. His grip has been upon me these twenty years, and he has blasted my life. I’ll tell you first how I came to be in his power.",
+      "modern": "“You did not know this dead man, McCarthy. He was a pure devil, I tell you. May God keep you out of the hands of such a man. His grip has been on me for twenty years, and he has ruined my life. I will tell you first how I came to be in his power.”"
     },
     {
       "id": "p203",
-      "text": "“It was in the early ’60’s at the diggings. I was a young chap then, hot-blooded and reckless, ready to turn my hand at anything; I got among bad companions, took to drink, had no luck with my claim, took to the bush, and in a word became what you would call over here a highway robber. There were six of us, and we had a wild, free life of it, sticking up a station from time to time, or stopping the wagons on the road to the diggings. Black Jack of Ballarat was the name I went under, and our party is still remembered in the colony as the Ballarat Gang."
+      "text": "“It was in the early ’60’s at the diggings. I was a young chap then, hot-blooded and reckless, ready to turn my hand at anything; I got among bad companions, took to drink, had no luck with my claim, took to the bush, and in a word became what you would call over here a highway robber. There were six of us, and we had a wild, free life of it, sticking up a station from time to time, or stopping the wagons on the road to the diggings. Black Jack of Ballarat was the name I went under, and our party is still remembered in the colony as the Ballarat Gang.",
+      "modern": "“It was in the early 1860s at the goldfields. I was a young man then, wild and reckless, ready to try any job. I fell in with bad friends, started drinking, had no luck finding gold, turned to the bush, and became what you would call a highway robber over here. There were six of us, and we had a wild, free life, robbing a sheep station now and then or stopping wagons on the road to the diggings. My name was Black Jack of Ballarat, and our group is still remembered in the colony as the Ballarat Gang.”"
     },
     {
       "id": "p204",
-      "text": "“One day a gold convoy came down from Ballarat to Melbourne, and we lay in wait for it and attacked it. There were six troopers and six of us, so it was a close thing, but we emptied four of their saddles at the first volley. Three of our boys were killed, however, before we got the swag. I put my pistol to the head of the wagon-driver, who was this very man McCarthy. I wish to the Lord that I had shot him then, but I spared him, though I saw his wicked little eyes fixed on my face, as though to remember every feature. We got away with the gold, became wealthy men, and made our way over to England without being suspected. There I parted from my old pals and determined to settle down to a quiet and respectable life. I bought this estate, which chanced to be in the market, and I set myself to do a little good with my money, to make up for the way in which I had earned it. I married, too, and though my wife died young she left me my dear little Alice. Even when she was just a baby her wee hand seemed to lead me down the right path as nothing else had ever done. In a word, I turned over a new leaf and did my best to make up for the past. All was going well when McCarthy laid his grip upon me."
+      "text": "“One day a gold convoy came down from Ballarat to Melbourne, and we lay in wait for it and attacked it. There were six troopers and six of us, so it was a close thing, but we emptied four of their saddles at the first volley. Three of our boys were killed, however, before we got the swag. I put my pistol to the head of the wagon-driver, who was this very man McCarthy. I wish to the Lord that I had shot him then, but I spared him, though I saw his wicked little eyes fixed on my face, as though to remember every feature. We got away with the gold, became wealthy men, and made our way over to England without being suspected. There I parted from my old pals and determined to settle down to a quiet and respectable life. I bought this estate, which chanced to be in the market, and I set myself to do a little good with my money, to make up for the way in which I had earned it. I married, too, and though my wife died young she left me my dear little Alice. Even when she was just a baby her wee hand seemed to lead me down the right path as nothing else had ever done. In a word, I turned over a new leaf and did my best to make up for the past. All was going well when McCarthy laid his grip upon me.",
+      "modern": "“One day a gold transport came down from Ballarat to Melbourne, and we waited for it and attacked it. There were six policemen and six of us, so it was a close fight, but we shot four of them out of their saddles with our first shots. Three of our boys were killed, however, before we took the loot. I put my pistol to the head of the wagon driver, who was this very man McCarthy. I wish to God I had shot him then, but I spared him, even though I saw his evil little eyes staring at my face, as if to remember every part of it. We got away with the gold, became rich men, and travelled to England without anyone suspecting us. There I left my old friends and decided to live a quiet and respectable life. I bought this estate, which happened to be for sale, and I tried to do some good with my money to make up for how I had earned it. I got married too, and though my wife died young, she left me my dear little Alice. Even when she was just a baby, her little hand seemed to guide me down the right path like nothing else ever had. In short, I started a new life and did my best to make up for the past. Everything was going well when McCarthy got his claws into me.”"
     },
     {
       "id": "p205",
-      "text": "“I had gone up to town about an investment, and I met him in Regent Street with hardly a coat to his back or a boot to his foot."
+      "text": "“I had gone up to town about an investment, and I met him in Regent Street with hardly a coat to his back or a boot to his foot.",
+      "modern": "“I had gone up to London about an investment, and I met him in Regent Street wearing hardly any coat or shoes.”"
     },
     {
       "id": "p206",
-      "text": "“‘Here we are, Jack,’ says he, touching me on the arm; ‘we’ll be as good as a family to you. There’s two of us, me and my son, and you can have the keeping of us. If you don’t—it’s a fine, law-abiding country is England, and there’s always a policeman within hail.’"
+      "text": "“‘Here we are, Jack,’ says he, touching me on the arm; ‘we’ll be as good as a family to you. There’s two of us, me and my son, and you can have the keeping of us. If you don’t—it’s a fine, law-abiding country is England, and there’s always a policeman within hail.’",
+      "modern": "“‘Here we are, Jack,’ he said, touching my arm. ‘We will stick to you like family. There are two of us, me and my son, and you can support us. If you do not—well, England is a fine, law-abiding country, and there is always a policeman close by.’”"
     },
     {
       "id": "p207",
-      "text": "“Well, down they came to the west country, there was no shaking them off, and there they have lived rent free on my best land ever since. There was no rest for me, no peace, no forgetfulness; turn where I would, there was his cunning, grinning face at my elbow. It grew worse as Alice grew up, for he soon saw I was more afraid of her knowing my past than of the police. Whatever he wanted he must have, and whatever it was I gave him without question, land, money, houses, until at last he asked a thing which I could not give. He asked for Alice."
+      "text": "“Well, down they came to the west country, there was no shaking them off, and there they have lived rent free on my best land ever since. There was no rest for me, no peace, no forgetfulness; turn where I would, there was his cunning, grinning face at my elbow. It grew worse as Alice grew up, for he soon saw I was more afraid of her knowing my past than of the police. Whatever he wanted he must have, and whatever it was I gave him without question, land, money, houses, until at last he asked a thing which I could not give. He asked for Alice.",
+      "modern": "“Well, they came down to the west country, there was no getting rid of them, and they have lived without paying rent on my best land ever since. There was no rest for me, no peace, no forgetfulness; wherever I looked, his clever, smiling face was right beside me. It got worse as Alice grew up, because he soon saw I was more afraid of her finding out about my past than of the police. Whatever he wanted he had to have, and whatever it was I gave it to him without question—land, money, houses—until at last he asked for something I could not give. He asked for Alice.”"
     },
     {
       "id": "p208",
-      "text": "“His son, you see, had grown up, and so had my girl, and as I was known to be in weak health, it seemed a fine stroke to him that his lad should step into the whole property. But there I was firm. I would not have his cursed stock mixed with mine; not that I had any dislike to the lad, but his blood was in him, and that was enough. I stood firm. McCarthy threatened. I braved him to do his worst. We were to meet at the pool midway between our houses to talk it over."
+      "text": "“His son, you see, had grown up, and so had my girl, and as I was known to be in weak health, it seemed a fine stroke to him that his lad should step into the whole property. But there I was firm. I would not have his cursed stock mixed with mine; not that I had any dislike to the lad, but his blood was in him, and that was enough. I stood firm. McCarthy threatened. I braved him to do his worst. We were to meet at the pool midway between our houses to talk it over.",
+      "modern": "“His son, you see, had grown up, and so had my girl, and since I was known to be in bad health, it seemed like a smart plan to him that his boy should inherit the whole property. But I stood firm on that. I would not have his cursed family mixed with mine. It was not that I disliked the boy, but his father's blood was in him, and that was enough. I stood firm. McCarthy made threats. I dared him to do his worst. We were to meet at the pool halfway between our houses to talk it over.”"
     },
     {
       "id": "p209",
-      "text": "“When I went down there I found him talking with his son, so I smoked a cigar and waited behind a tree until he should be alone. But as I listened to his talk all that was black and bitter in me seemed to come uppermost. He was urging his son to marry my daughter with as little regard for what she might think as if she were a slut from off the streets. It drove me mad to think that I and all that I held most dear should be in the power of such a man as this. Could I not snap the bond? I was already a dying and a desperate man. Though clear of mind and fairly strong of limb, I knew that my own fate was sealed. But my memory and my girl! Both could be saved if I could but silence that foul tongue. I did it, Mr. Holmes. I would do it again. Deeply as I have sinned, I have led a life of martyrdom to atone for it. But that my girl should be entangled in the same meshes which held me was more than I could suffer. I struck him down with no more compunction than if he had been some foul and venomous beast. His cry brought back his son; but I had gained the cover of the wood, though I was forced to go back to fetch the cloak which I had dropped in my flight. That is the true story, gentlemen, of all that occurred.”"
+      "text": "“When I went down there I found him talking with his son, so I smoked a cigar and waited behind a tree until he should be alone. But as I listened to his talk all that was black and bitter in me seemed to come uppermost. He was urging his son to marry my daughter with as little regard for what she might think as if she were a slut from off the streets. It drove me mad to think that I and all that I held most dear should be in the power of such a man as this. Could I not snap the bond? I was already a dying and a desperate man. Though clear of mind and fairly strong of limb, I knew that my own fate was sealed. But my memory and my girl! Both could be saved if I could but silence that foul tongue. I did it, Mr. Holmes. I would do it again. Deeply as I have sinned, I have led a life of martyrdom to atone for it. But that my girl should be entangled in the same meshes which held me was more than I could suffer. I struck him down with no more compunction than if he had been some foul and venomous beast. His cry brought back his son; but I had gained the cover of the wood, though I was forced to go back to fetch the cloak which I had dropped in my flight. That is the true story, gentlemen, of all that occurred.”",
+      "modern": "\"When I went down there, I found him talking to his son. So I smoked a cigar and hid behind a tree until he was by himself. But as I listened to him talk, all my dark and bitter feelings rose to the top. He was pushing his son to marry my daughter without caring at all what she might think, as if she were a common street girl. It made me furious to think that I and everything I cared about most were in the power of a man like him. Could I not break that bond? I was already a dying and desperate man. Even though my mind was clear and my limbs were fairly strong, I knew my own fate was sealed. But my memory and my girl! Both could be saved if I could only shut that filthy mouth. I did it, Mr Holmes. I would do it again. Even though I have sinned greatly, I have lived a life of suffering to make up for it. But I could not bear the thought of my girl getting caught in the same traps that held me. I struck him down with no more pity than if he had been a dirty, poisonous beast. His cry brought his son back, but I managed to reach the cover of the woods. However, I had to go back to get the cloak I dropped while running away. Gentlemen, that is the true story of everything that happened.\""
     },
     {
       "id": "p210",
-      "text": "“Well, it is not for me to judge you,” said Holmes as the old man signed the statement which had been drawn out. “I pray that we may never be exposed to such a temptation.”"
+      "text": "“Well, it is not for me to judge you,” said Holmes as the old man signed the statement which had been drawn out. “I pray that we may never be exposed to such a temptation.”",
+      "modern": "\"Well, it is not my place to judge you,\" Holmes said while the old man signed the written statement."
     },
     {
       "id": "p211",
-      "text": "“I pray not, sir. And what do you intend to do?”"
+      "text": "“I pray not, sir. And what do you intend to do?”",
+      "modern": "\"I hope not, sir. And what do you plan to do?\""
     },
     {
       "id": "p212",
-      "text": "“In view of your health, nothing. You are yourself aware that you will soon have to answer for your deed at a higher court than the Assizes. I will keep your confession, and if McCarthy is condemned I shall be forced to use it. If not, it shall never be seen by mortal eye; and your secret, whether you be alive or dead, shall be safe with us.”"
+      "text": "“In view of your health, nothing. You are yourself aware that you will soon have to answer for your deed at a higher court than the Assizes. I will keep your confession, and if McCarthy is condemned I shall be forced to use it. If not, it shall never be seen by mortal eye; and your secret, whether you be alive or dead, shall be safe with us.”",
+      "modern": "\"Because of your health, I will do nothing. You know yourself that you will soon have to answer for your crime in a higher court than the regular courts. I will keep your confession. If McCarthy is found guilty, I will have to use it. If not, no human eye will ever see it. Your secret will be safe with us, whether you are alive or dead.\""
     },
     {
       "id": "p213",
-      "text": "“Farewell, then,” said the old man solemnly. “Your own deathbeds, when they come, will be the easier for the thought of the peace which you have given to mine.” Tottering and shaking in all his giant frame, he stumbled slowly from the room."
+      "text": "“Farewell, then,” said the old man solemnly. “Your own deathbeds, when they come, will be the easier for the thought of the peace which you have given to mine.” Tottering and shaking in all his giant frame, he stumbled slowly from the room.",
+      "modern": "\"Goodbye, then,\" the old man said seriously. \"When your own time to die comes, it will be easier for you to think of the peace you have brought to mine.\" Shaking and unsteady in his huge body, he slowly stumbled out of the room."
     },
     {
       "id": "p214",
-      "text": "“God help us!” said Holmes after a long silence. “Why does fate play such tricks with poor, helpless worms? I never hear of such a case as this that I do not think of Baxter’s words, and say, ‘There, but for the grace of God, goes Sherlock Holmes.’”"
+      "text": "“God help us!” said Holmes after a long silence. “Why does fate play such tricks with poor, helpless worms? I never hear of such a case as this that I do not think of Baxter’s words, and say, ‘There, but for the grace of God, goes Sherlock Holmes.’”",
+      "modern": "\"God help us!\" Holmes said after a long silence. \"Why does fate play such cruel games with poor, helpless people? Whenever I hear about a case like this, I think of Baxter's words and say, 'There, but for the grace of God, goes Sherlock Holmes.'\""
     },
     {
       "id": "p215",
-      "text": "James McCarthy was acquitted at the Assizes on the strength of a number of objections which had been drawn out by Holmes and submitted to the defending counsel. Old Turner lived for seven months after our interview, but he is now dead; and there is every prospect that the son and daughter may come to live happily together in ignorance of the black cloud which rests upon their past."
+      "text": "James McCarthy was acquitted at the Assizes on the strength of a number of objections which had been drawn out by Holmes and submitted to the defending counsel. Old Turner lived for seven months after our interview, but he is now dead; and there is every prospect that the son and daughter may come to live happily together in ignorance of the black cloud which rests upon their past.",
+      "modern": "James McCarthy was found not guilty at the court trial. This was because of several legal points that Holmes wrote down and gave to the lawyer for the defence. Old Turner lived for seven months after our meeting, but he has now passed away. There is every hope that the son and daughter will live happily together without ever knowing about the dark cloud that hangs over their past."
     }
-  ]
+  ],
+  "recap": "Sherlock Holmes and Dr. Watson travel to the west of England to investigate the murder of Charles McCarthy at Boscombe Pool, a crime for which the victim's son, James McCarthy, has been wrongly accused. Holmes uses his exceptional powers of observation and deduction to determine that the true killer was an old acquaintance from Australia with a personal grudge. Through a deathbed confession, the real murderer is revealed, allowing the innocent young man to go free.",
+  "characters": [
+    {
+      "name": "Sherlock Holmes",
+      "note": "A brilliant, cold, and precise consulting detective living in Baker Street who uses extraordinary powers of observation and reasoning."
+    },
+    {
+      "name": "Dr. John Watson",
+      "note": "Holmes's close friend, former roommate, and chronicler, who has recently married and returned to practicing medicine."
+    },
+    {
+      "name": "Irene Adler",
+      "note": "A clever and beautiful American-born former opera singer living in London who holds a dangerous photograph threatening the King of Bohemia."
+    },
+    {
+      "name": "Wilhelm Gottsreich Sigismond von Ormstein",
+      "note": "The towering, wealthy hereditary King of Bohemia who visits Holmes in disguise under the fake name Count Von Kramm."
+    },
+    {
+      "name": "Godfrey Norton",
+      "note": "A handsome lawyer from the Inner Temple who visits Irene Adler frequently."
+    },
+    {
+      "name": "Mr. Jabez Wilson",
+      "note": "A stout, red-headed London pawnbroker who falls victim to a strange scheme involving the Red-headed League."
+    },
+    {
+      "name": "Vincent Spaulding",
+      "note": "Jabez Wilson's clever and hardworking assistant who is later revealed to be the notorious criminal John Clay in disguise."
+    },
+    {
+      "name": "Duncan Ross",
+      "note": "The man who runs the fictitious Red-headed League office, actually one of John Clay's criminal accomplices."
+    },
+    {
+      "name": "Peter Jones",
+      "note": "An official police agent from Scotland Yard who assists in catching criminals."
+    },
+    {
+      "name": "Mr. Merryweather",
+      "note": "The gloomy chairman of directors for the city bank targeted by the thieves."
+    },
+    {
+      "name": "John Clay",
+      "note": "A brilliant, aristocratic, and dangerous young criminal, thief, forger, and murderer also known as Vincent Spaulding."
+    },
+    {
+      "name": "Miss Mary Sutherland",
+      "note": "An earnest, short-sighted woman who visits Holmes seeking help to find her mysteriously vanished fiancé."
+    },
+    {
+      "name": "Mr. Hosmer Angel",
+      "note": "Mary Sutherland's shy, whispering, and mysterious fiancé who vanished on the way to their wedding."
+    },
+    {
+      "name": "Mr. James Windibank",
+      "note": "Mary Sutherland's clever, sallow-skinned stepfather who works as a wine traveller."
+    },
+    {
+      "name": "Mr. Charles McCarthy",
+      "note": "An ex-Australian farmer living in Boscombe Valley who is brutally murdered near a pool."
+    },
+    {
+      "name": "Mr. James McCarthy",
+      "note": "Charles McCarthy's eighteen-year-old son who is wrongfully accused of his father's murder."
+    },
+    {
+      "name": "Mr. John Turner",
+      "note": "A wealthy local landowner and former Australian criminal who secretly murdered Charles McCarthy."
+    },
+    {
+      "name": "Miss Alice Turner",
+      "note": "John Turner's kind and lovely daughter who believes in James McCarthy's innocence."
+    },
+    {
+      "name": "William Crowder",
+      "note": "A gamekeeper employed by Mr. Turner who sees the McCarthys near the woods."
+    },
+    {
+      "name": "Patience Moran",
+      "note": "A fourteen-year-old lodge-keeper's daughter who witnesses a violent quarrel between the McCarthys."
+    },
+    {
+      "name": "Lestrade",
+      "note": "An official detective from Scotland Yard working on the Boscombe Valley murder case."
+    },
+    {
+      "name": "Dr. Willows",
+      "note": "A local doctor treating the ailing Mr. Turner."
+    }
+  ],
+  "difficulty": "medium",
+  "glossary": {
+    "wired": "sent a telegram.",
+    "scenery": "beautiful natural views.",
+    "valise": "a small travelling bag.",
+    "gaunt": "very thin and bony.",
+    "biassed": "unfairly favouring one side.",
+    "litter": "a messy pile of things.",
+    "rummaged": "searched through by moving things around.",
+    "meditation": "deep thought.",
+    "rack": "a shelf for bags on a train.",
+    "paradoxical": "seemingly impossible, but true.",
+    "singularity": "something unusual or strange.",
+    "invariably": "almost always.",
+    "conjectured": "guessed without proof.",
+    "proprietor": "an owner of land or a business.",
+    "tenant": "someone who rents land or a house.",
+    "colonies": "lands ruled by another country far away.",
+    "depose": "state as a witness in court.",
+    "wilful": "deliberate and intentional.",
+    "inquest": "an official investigation into a death.",
+    "assizes": "major courts of law.",
+    "coroner": "an official who investigates deaths.",
+    "damning": "strongly proving guilt.",
+    "circumstantial": "pointing to guilt without direct proof.",
+    "uncompromising": "firm and refusing to change.",
+    "culprit": "the person who broke the law.",
+    "retained": "hired a lawyer or detective.",
+    "recollect": "remember.",
+    "obvious": "very easy to see or understand.",
+    "inference": "a conclusion reached from evidence.",
+    "métier": "an occupation or activity one is good at.",
+    "deserts": "what someone justly deserves.",
+    "ejaculated": "said suddenly and loudly.",
+    "protestation": "a strong declaration of innocence.",
+    "imbecile": "a very foolish person.",
+    "feigned": "pretended.",
+    "bandy": "argue or trade words back and forth.",
+    "contrition": "deep sorrow for doing wrong.",
+    "allusion": "an indirect mention of something.",
+    "delirious": "confused and talking wildly from illness.",
+    "prejudice": "harm or damage a case.",
+    "discrepancy": "a difference between two facts.",
+    "outré": "strange and unusual.",
+    "hypothesis": "a theory to be tested.",
+    "petrarch": "a book of poetry.",
+    "furtive": "secretive and trying to hide.",
+    "deference": "polite respect.",
+    "barometric": "relating to air pressure in the weather.",
+    "abomination": "something terrible and hateful.",
+    "indulgently": "with a kind, smiling tolerance.",
+    "intuition": "a strong gut feeling.",
+    "averse": "strongly opposed or disliking.",
+    "material": "important and helpful.",
+    "puny": "small and weak.",
+    "groping": "searching blindly in the dark.",
+    "verbatim": "word for word.",
+    "posterior": "towards the back.",
+    "parietal": "a bone in the side and top of the skull.",
+    "occipital": "the bone at the back of the skull.",
+    "cudgelled": "thought very hard.",
+    "hardihood": "bold courage.",
+    "fagged": "tired out.",
+    "comely": "pleasant to look at.",
+    "upbraided": "scolded or blamed.",
+    "frenzy": "a state of wild excitement.",
+    "goading": "pushing someone into action.",
+    "crucial": "extremely important.",
+    "constitution": "a person's physical health and strength.",
+    "benefactor": "someone who gives money or help.",
+    "cocksure": "overly confident.",
+    "deduce": "reach a conclusion from facts.",
+    "demurely": "quietly and with mock modesty.",
+    "moonshine": "foolish talk or nonsense.",
+    "lichen": "crusty plant growth on rocks or walls.",
+    "logician": "someone skilled in logical reasoning.",
+    "whipcord": "strong twisted cord.",
+    "dilate": "widen or expand.",
+    "unheeded": "ignored.",
+    "detour": "a longer path around something.",
+    "reed-girt": "surrounded by tall wetland plants.",
+    "sodden": "soaked through with water.",
+    "sceptic": "someone who doubts things.",
+    "nous verrons": "we shall see.",
+    "populous": "having many people living there.",
+    "laughing-stock": "someone everyone laughs at.",
+    "perplexing": "confusing.",
+    "expound": "explain in detail.",
+    "monograph": "a short written study on one subject.",
+    "decrepitude": "weakness from old age or disease.",
+    "chronic": "lasting a long time.",
+    "scandal": "public gossip and shame.",
+    "gaol": "a jail or prison.",
+    "incarnate": "in human form, like a devil.",
+    "diggings": "gold mining camps.",
+    "took to the bush": "became an outlaw hiding in the wild.",
+    "sticking up": "robbing travellers at gunpoint.",
+    "convoy": "a group of vehicles travelling together.",
+    "troopers": "armed police officers.",
+    "swag": "stolen money or goods.",
+    "hail": "a greeting distance or shouting range.",
+    "compunction": "a guilty feeling or hesitation.",
+    "acquitted": "declared not guilty in court."
+  }
 }

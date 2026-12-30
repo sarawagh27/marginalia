@@ -133,7 +133,7 @@ export default function App() {
     initialRoute.kind === 'passage' ? initialRoute.passageId : null,
   )
   const [missing, setMissing] = useState(initialRoute.kind === 'missing')
-  const [pendingEmailLink, setPendingEmailLink] = useState(false)
+  const [pendingEmailLink, setPendingEmailLink] = useState<string | null>(null)
   const [showAuth, setShowAuth] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [open, setOpen] = useState<Open | null>(null)
@@ -338,7 +338,7 @@ export default function App() {
         // Complete passwordless email magic-link sign-in when returning with ?oobCode=...
         if (fb.isSignInWithEmailLink(auth, landingUrl)) {
           const askForEmail = () => {
-            setPendingEmailLink(true)
+            setPendingEmailLink(landingUrl)
             setShowAuth(true)
           }
           const savedEmail = window.localStorage.getItem(EMAIL_LINK_STORAGE_KEY)
@@ -781,8 +781,9 @@ export default function App() {
     if (!user) return
     deletingRef.current = true
     try {
-      // Links first: their keys are part of the data about to be deleted
-      if (alsoLinks) for (const share of shares) await deleteSharedPassage(share.id, share.key)
+      // Links first: their keys are part of the data about to be deleted.
+      // Each leaves the list as it goes, so a retry after a failure carries on from there.
+      if (alsoLinks) for (const share of shares) await deleteShare(share)
       const cloud = await import('./lib/sync/cloudSync')
       await cloud.deleteUserCloud(user.uid)
     } catch (err) {
@@ -1186,7 +1187,7 @@ export default function App() {
             lastSyncedAt={lastSyncedAt}
             pendingEmailLink={pendingEmailLink}
             onCompleteEmailLink={() => {
-              setPendingEmailLink(false)
+              setPendingEmailLink(null)
               window.history.replaceState({}, '', window.location.pathname || '/')
             }}
             counts={{

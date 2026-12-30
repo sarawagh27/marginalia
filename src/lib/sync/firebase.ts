@@ -32,7 +32,7 @@ const firebaseConfig = {
   appId: import.meta.env.VITE_FIREBASE_APP_ID || '1:885163357603:web:c31eec0dbe9a35a0d69616',
 }
 
-export const EMAIL_LINK_STORAGE_KEY = 'marginalia.emailLinkPending'
+export { EMAIL_LINK_STORAGE_KEY } from './storage'
 
 export const firebaseConfigured = Boolean(
   firebaseConfig.apiKey && firebaseConfig.projectId && firebaseConfig.appId,

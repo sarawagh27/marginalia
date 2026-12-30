@@ -1,5 +1,12 @@
-import { describe, expect, it } from 'vitest'
-import { decodeStatelessPassage, encodeStatelessPassage } from './passagesApi'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import {
+  decodeStatelessPassage,
+  deleteSharedPassage,
+  encodeStatelessPassage,
+  fetchSharedPassage,
+} from './passagesApi'
+
+afterEach(() => vi.unstubAllGlobals())
 
 describe('passagesApi', () => {
   it('round-trips compact UTF-8 stateless passage links cleanly', () => {
@@ -28,6 +35,19 @@ describe('passagesApi', () => {
       note: 'Dostoevsky capturing fleeting longing.',
       storage: 'stateless',
     })
+  })
+
+  it('tells a rate limit apart from a missing link', async () => {
+    const answer = (status: number) =>
+      vi.stubGlobal('fetch', async () => new Response(null, { status }))
+    answer(429)
+    expect(await fetchSharedPassage('abcd2345')).toBe('busy')
+    await expect(deleteSharedPassage('abcd2345', 'key')).rejects.toThrow('Try again in a minute')
+    answer(404)
+    expect(await fetchSharedPassage('abcd2345')).toBeNull()
+    await expect(deleteSharedPassage('abcd2345', 'key')).resolves.toBeUndefined()
+    answer(500)
+    await expect(deleteSharedPassage('abcd2345', 'key')).rejects.toThrow('Check your connection')
   })
 
   it('returns null for malformed passage slugs', () => {
